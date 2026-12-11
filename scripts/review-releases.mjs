@@ -18,6 +18,7 @@ const root = join(__dirname, '..')
 const TODAY = process.env.RADAR_DATE || new Date().toISOString().slice(0, 10)
 const THRESHOLD = new Date(new Date(TODAY).getTime() - 90 * 86400000).toISOString().slice(0, 10)
 const UA = 'radar-agentes-release-review'
+const agentsOnly = process.argv.includes('--agents-only')
 
 const agentsIndexPath = join(root, 'research', 'index.json')
 const adesIndexPath = join(root, 'research', 'ades', 'index.json')
@@ -157,7 +158,8 @@ async function review(item, type, folder) {
   let data = null
   if (item.repo) data = await releaseData(item.repo)
   const entries = data?.entries || []
-  const latest = entries.find(e => !/^(mobile-build|mobile-announced)\//i.test(e.tag)) || entries[0] || null
+  const isAuxTag = tag => /^(mobile-build|mobile-announced|ios-v|android-v|exact-v|speech-helper-|remote-desktop-runtime-|channel-|nightly$)/i.test(String(tag || ''))
+  const latest = entries.find(e => !isAuxTag(e.tag)) || entries[0] || null
   let status = latest ? statusFor(latest) : (data ? 'repo sin releases' : 'sin repo de releases')
 
   let changelog = null
@@ -191,7 +193,7 @@ async function review(item, type, folder) {
     last_release_url: effective?.url || (data ? `https://github.com/${data.repo}/releases` : changelog?.url || item.website),
     last_release_days: daysFor(effective?.date),
     releases_90: releases90,
-    releases_recent: entries.slice(0, 6).map(e => ({ tag: e.tag, date: e.date, pre: e.pre, url: e.url })),
+    releases_recent: entries.slice(0, 10).map(e => ({ tag: e.tag, date: e.date, pre: e.pre, url: e.url })),
     release_note: releaseNote,
     release_status: status,
     release_source: data?.source || (changelog ? 'changelog' : 'none'),
@@ -225,18 +227,22 @@ for (const p of agentsIndex.projects) {
   await new Promise(r => setTimeout(r, 120))
 }
 
-for (const p of adesIndex.projects) {
-  const updated = await review(p, 'ade', join(root, 'research', 'ades', p.slug))
-  Object.assign(p, updated)
-  results.push({ type: 'ADE', name: p.name, slug: p.slug, ...updated })
-  console.log(`D ${p.slug} · ${updated.last_release_tag || '—'} · ${updated.last_release || '—'} · ${updated.releases_90} en 90d · ${updated.release_status}`)
-  await new Promise(r => setTimeout(r, 120))
+if (!agentsOnly) {
+  for (const p of adesIndex.projects) {
+    const updated = await review(p, 'ade', join(root, 'research', 'ades', p.slug))
+    Object.assign(p, updated)
+    results.push({ type: 'ADE', name: p.name, slug: p.slug, ...updated })
+    console.log(`D ${p.slug} · ${updated.last_release_tag || '—'} · ${updated.last_release || '—'} · ${updated.releases_90} en 90d · ${updated.release_status}`)
+    await new Promise(r => setTimeout(r, 120))
+  }
 }
 
 agentsIndex.projects.sort((a, b) => b.total - a.total || a.name.localeCompare(b.name))
-adesIndex.projects.sort((a, b) => b.total - a.total || a.name.localeCompare(b.name))
 writeFileSync(agentsIndexPath, JSON.stringify(agentsIndex, null, 2) + '\n', 'utf8')
-writeFileSync(adesIndexPath, JSON.stringify(adesIndex, null, 2) + '\n', 'utf8')
+if (!agentsOnly) {
+  adesIndex.projects.sort((a, b) => b.total - a.total || a.name.localeCompare(b.name))
+  writeFileSync(adesIndexPath, JSON.stringify(adesIndex, null, 2) + '\n', 'utf8')
+}
 
 const report = {
   checked_at: TODAY,
@@ -254,7 +260,7 @@ const rows = results.map(r => {
 const md = `# Revisión de releases · ${TODAY}
 
 - Ventana de 90 días: desde ${THRESHOLD}
-- Revisados: ${results.length} proyectos (${agentsIndex.projects.length} agentes + ${adesIndex.projects.length} ADEs)
+- Revisados: ${results.length} proyectos (${agentsIndex.projects.length} agentes${agentsOnly ? '' : ` + ${adesIndex.projects.length} ADEs`})
 - Fuente: feeds \`releases.atom\` / \`tags.atom\` de GitHub y changelogs oficiales cuando no hay repo.
 
 | Tipo | Proyecto | Última versión | Fecha | Releases 90d | Estado | Nota |

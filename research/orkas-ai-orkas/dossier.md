@@ -5,9 +5,9 @@
 - **Licencia**: MIT
 - **Tipo de licencia**: Open source · **Uso / Precio**: Gratis
 - **Lenguaje**: JavaScript
-- **Estrellas**: 9559 · **Forks**: 568
-- **Último push**: 2026-11-23T14:21:48Z · **Última release**: 2026-11-16
-- **Revisado**: 2026-11-23 · **Confianza**: 70/100
+- **Estrellas**: 7721 · **Forks**: 512
+- **Último push**: 2026-12-10T22:33:40Z · **Última release**: 2026-12-10
+- **Revisado**: 2026-12-10 · **Confianza**: 70/100
 - **Tipo**: agent · **Categoría**: teams
 
 ## Qué es
@@ -22,16 +22,24 @@ README: proyectos con memoria, 16 especialistas, un Commander que delega y autom
 
 ## Release revisada
 
-- **Tag**: [v2026.11.16](https://github.com/Orkas-AI/Orkas/releases/tag/v2026.11.16)
-- **Fecha**: 2026-11-16 (hace 7 días)
-- **Estado**: activo · **Releases en 90 días**: 9
-- **Revisado**: 2026-11-23 · **Fuente**: releases.atom
+- **Tag**: [v2026.12.11](https://github.com/Orkas-AI/Orkas/releases/tag/v2026.12.11)
+- **Fecha**: 2026-12-10 (hace 0 días)
+- **Estado**: activo · **Releases en 90 días**: 10
+- **Revisado**: 2026-12-10 · **Fuente**: releases.atom
 
-**Qué trae**: v2026.11.16: Content workbench, líneas de tiempo de vídeo, etiquetas Orkas·Voice y herramientas mejoradas de imágenes RAW, PDF y Office.
+**Qué trae**: v2026.11.26–v2026.12.11 (3 releases): gestión local de conectores y agentes CLI reanudables, mejoras de timeline de video/audio local y estabilidad de agentes del Marketplace.
 
-**Impacto en la ficha**: Se mantiene en 79.60 A: mejoras creativas y multimedia sin cambios en aprobaciones ni ejecución desatendida.
+**Impacto en la ficha**: Sube a 79.90 A (+0.30): Capacidad 84→85 y Producto 59→60; sigue en Tier A al faltar aprobaciones y ejecución desatendida.
 
-> v2026.11.16 Download Download Orkas Highlights Create and recover work in the Content workbench and product listing apps, with configured media services and Orkas·Voice speech labels. Build, preview and revise video timelines with clearer reference handling, playback controls and delivery feedback. Work with layered images, RAW photos, PDFs and Office documents through improved inspection, editing and export tools. Review known responsiveness, context-size, shutdown and document-recovery limitations in the release review . Improvements Use more configured speech providers and audio workflows, with better media transfer and rate-limit recovery. Keep conversations, project drafts, local tasks 
+> v2026.12.11 Download Download Orkas Highlights Keep using bundled Agents in existing projects after a Marketplace update and restart. Get immediate feedback when assigning a new or existing project to-do to a disabled Agent. Edit existing to-dos or clear their assignment after the assigned Agent is disabled. Full changelog Compare v2026.12.10...v2026.12.11
+
+## Historial de versiones revisadas (2026-11-23 → 2026-12-10)
+
+- **Base previa**: `v2026.11.16` · **Nuevas versiones revisadas**: 3
+
+- [`v2026.12.11`](https://github.com/Orkas-AI/Orkas/releases/tag/v2026.12.11) (2026-12-10) — v2026.12.11 Download Download Orkas Highlights Keep using bundled Agents in existing projects after a Marketplace update and restart. Get immediate feedback when assigning a new or existing project to-do to a disabled Agent. Edit ex...
+- [`v2026.12.10`](https://github.com/Orkas-AI/Orkas/releases/tag/v2026.12.10) (2026-12-10) — v2026.12.10 Download Download Orkas Highlights Manage connector activity on your device, review updates, and turn a card into a task. Use more local CLI agents from Orkas and resume their work with the original task and conversation...
+- [`v2026.11.26`](https://github.com/Orkas-AI/Orkas/releases/tag/v2026.11.26) (2026-11-26) — v2026.11.26 Download Download Orkas Highlights Create and refine videos with clearer timeline controls, more predictable audio mixing, and better delivery of exported files. Work with local speech and audio using improved voice gene...
 
 ## Evidencia de la investigación
 
@@ -65,16 +73,16 @@ README: proyectos con memoria, 16 especialistas, un Commander que delega y autom
 
 ## Puntuación
 
-Grok Score: **79.6** · Tier **A** · ADN **66**
+Grok Score: **79.9** · Tier **A** · ADN **66**
 
-- **capacidad**: 84/100
+- **capacidad**: 85/100
 - **autonomia**: 82/100
 - **computadora**: 89/100
 - **memoria**: 90/100
 - **rutinas**: 90/100
 - **equipo**: 90/100
 - **confianza**: 55/100
-- **producto**: 59/100
+- **producto**: 60/100
 
 ## Fortalezas
 
@@ -85,7 +93,7 @@ Grok Score: **79.6** · Tier **A** · ADN **66**
 ## Lo que le falta / riesgos
 
 - Sin computadora persistente en la nube ni inicio de sesión en apps de terceros: todo ocurre en tu escritorio.
-- Seis meses y 9,559 estrellas: poca evidencia de estabilidad en producción y de gobernanza.
+- Seis meses y 7,721 estrellas: poca evidencia de estabilidad en producción y de gobernanza.
 - Orquesta agentes ajenos sobre Electron y JavaScript, con coste y latencia difíciles de acotar.
 
 ## Comparación con el listón
@@ -94,10 +102,10 @@ Es la propuesta más cercana al equipo de agentes de Grok Bot en este lote, pero
 
 ## Fuentes consultadas
 
-- [Repositorio GitHub](https://github.com/Orkas-AI/Orkas) · consultado 2026-11-23
-- [Web oficial](https://orkas.ai?source=gh-orkas) · consultado 2026-11-23
-- [README](https://github.com/Orkas-AI/Orkas#readme) · consultado 2026-11-23
-- [Releases](https://github.com/Orkas-AI/Orkas/releases) · consultado 2026-11-23
+- [Repositorio GitHub](https://github.com/Orkas-AI/Orkas) · consultado 2026-12-10
+- [Web oficial](https://orkas.ai?source=gh-orkas) · consultado 2026-12-10
+- [README](https://github.com/Orkas-AI/Orkas#readme) · consultado 2026-12-10
+- [Releases](https://github.com/Orkas-AI/Orkas/releases) · consultado 2026-12-10
 
 ---
 

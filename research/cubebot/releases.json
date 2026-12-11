@@ -1,87 +1,87 @@
 {
   "repo": "vicotrbb/cubebot",
   "source": "releases.atom",
-  "checked_at": "2026-11-23",
+  "checked_at": "2026-12-10",
   "entries": [
     {
-      "tag": "v0.5.3",
-      "title": "v0.5.3",
-      "date": "2026-11-20",
-      "url": "https://github.com/vicotrbb/cubebot/releases/tag/v0.5.3",
+      "tag": "v0.8.0",
+      "title": "v0.8.0",
+      "date": "2026-12-10",
+      "url": "https://github.com/vicotrbb/cubebot/releases/tag/v0.8.0",
       "pre": false,
-      "note": "What's Changed Meeting reconnects, a Devin connector, and smaller dev builds by @vicotrbb in #164 Release v0.5.3 by @vicotrbb in #165 Full Changelog : v0.5.2...v0.5.3"
+      "note": "What's Changed Record each response's stage and cache writes in usage_events by @vicotrbb in #199 Agent bug fixes: cut-off replies, dropped streams, bash env, argument errors by @vicotrbb in #200 Completion check on turns that changed code by @vicotrbb in #201 Keep coding state across turns and compactions by @vicotrbb in #202 Pause runaway turns at hard ceilings; let the watchdog pause a loop by @vicotrbb in #203 Cache hygiene: stable instructions, 1-hour prefix, cache hit rate by @vicotrbb in #204 Measure agents on 30 real tasks graded on end state by @vicotrbb in #205 Clear old tool output and keep recent steps through compaction by @vicotrbb in #206 Buildable sandboxes: current toolchains, bigger guests, shell git through a credential proxy by @vicotrbb in #207 Ask a person before connector sends, deletes and pushes by @vicotrbb in #208 Let edits survive whitespace slips and point at"
     },
     {
-      "tag": "v0.5.2",
-      "title": "v0.5.2",
-      "date": "2026-11-20",
-      "url": "https://github.com/vicotrbb/cubebot/releases/tag/v0.5.2",
-      "pre": false,
-      "note": "What's Changed Run room requests as one team led by one agent by @vicotrbb in #160 Release v0.5.2-rc by @vicotrbb in #161 Ship Doom on agent desktops, playable by agents and people by @vicotrbb in #162 Release v0.5.2 by @vicotrbb in #163 Full Changelog : v0.5.1...v0.5.2"
-    },
-    {
-      "tag": "v0.5.2-rc",
-      "title": "v0.5.2-rc",
-      "date": "2026-11-19",
-      "url": "https://github.com/vicotrbb/cubebot/releases/tag/v0.5.2-rc",
+      "tag": "v0.8.0-rc.3",
+      "title": "v0.8.0-rc.3",
+      "date": "2026-12-09",
+      "url": "https://github.com/vicotrbb/cubebot/releases/tag/v0.8.0-rc.3",
       "pre": true,
-      "note": "What's Changed Run room requests as one team led by one agent by @vicotrbb in #160 Release v0.5.2-rc by @vicotrbb in #161 Full Changelog : v0.5.1...v0.5.2-rc"
+      "note": "What's Changed Fix task-run problems: screenshot resume, cross-agent files, image reads, orchestrator diagnostics, python writes by @vicotrbb in #230 Release v0.8.0-rc.3 by @vicotrbb in #231 Full Changelog : v0.8.0-rc.2...v0.8.0-rc.3"
     },
     {
-      "tag": "v0.5.1",
-      "title": "v0.5.1",
-      "date": "2026-11-19",
-      "url": "https://github.com/vicotrbb/cubebot/releases/tag/v0.5.1",
-      "pre": false,
-      "note": "What's Changed Trace every reply, vault payment cards, update hint, coding harness by @vicotrbb in #156 Release v0.5.0-rc by @vicotrbb in #157 Show everyone in a meeting, copy its link from inside, and push what needs you by @vicotrbb in #158 Release v0.5.1 by @vicotrbb in #159 Full Changelog : v0.4.2...v0.5.1"
-    },
-    {
-      "tag": "v0.5.0-rc",
-      "title": "v0.5.0-rc",
-      "date": "2026-11-19",
-      "url": "https://github.com/vicotrbb/cubebot/releases/tag/v0.5.0-rc",
+      "tag": "v0.8.0-rc.2",
+      "title": "v0.8.0-rc.2",
+      "date": "2026-12-09",
+      "url": "https://github.com/vicotrbb/cubebot/releases/tag/v0.8.0-rc.2",
       "pre": true,
-      "note": "What's Changed Trace every reply, vault payment cards, update hint, coding harness by @vicotrbb in #156 Release v0.5.0-rc by @vicotrbb in #157 Full Changelog : v0.4.2...v0.5.0-rc"
+      "note": "What's Changed Make checks fail on any failing command; scratch helpers are not code by @vicotrbb in #227 Fix problems seen in long task runs by @vicotrbb in #228 Release v0.8.0-rc.2 by @vicotrbb in #229 Full Changelog : v0.8.0-rc...v0.8.0-rc.2"
     },
     {
-      "tag": "v0.4.2",
-      "title": "v0.4.2",
-      "date": "2026-11-18",
-      "url": "https://github.com/vicotrbb/cubebot/releases/tag/v0.4.2",
-      "pre": false,
-      "note": "What's Changed Agent character, finishing work, meeting follow-ups, message copy and delete by @vicotrbb in #154 Release v0.4.2 by @vicotrbb in #155 Full Changelog : v0.4.1...v0.4.2"
-    },
-    {
-      "tag": "v0.4.1",
-      "title": "v0.4.1",
-      "date": "2026-11-18",
-      "url": "https://github.com/vicotrbb/cubebot/releases/tag/v0.4.1",
-      "pre": false,
-      "note": "What's Changed Meetings: transcript export, noise cancellation, listen-only chips, summary fix by @vicotrbb in #152 Release v0.4.1 by @vicotrbb in #153 Full Changelog : v0.4.0...v0.4.1"
-    },
-    {
-      "tag": "v0.4.0",
-      "title": "v0.4.0",
-      "date": "2026-11-18",
-      "url": "https://github.com/vicotrbb/cubebot/releases/tag/v0.4.0",
-      "pre": false,
-      "note": "What's Changed Cubebot Apps and listen-only meetings by @vicotrbb in #148 Release v0.4.0-rc by @vicotrbb in #149 Apps on iOS, card select above dialogs, running apps in vitals by @vicotrbb in #150 Release v0.4.0 by @vicotrbb in #151 Full Changelog : v0.3.7...v0.4.0"
-    },
-    {
-      "tag": "v0.4.0-rc",
-      "title": "v0.4.0-rc",
-      "date": "2026-11-17",
-      "url": "https://github.com/vicotrbb/cubebot/releases/tag/v0.4.0-rc",
+      "tag": "v0.8.0-rc",
+      "title": "v0.8.0-rc",
+      "date": "2026-12-08",
+      "url": "https://github.com/vicotrbb/cubebot/releases/tag/v0.8.0-rc",
       "pre": true,
-      "note": "What's Changed Cubebot Apps and listen-only meetings by @vicotrbb in #148 Release v0.4.0-rc by @vicotrbb in #149 Full Changelog : v0.3.7...v0.4.0-rc"
+      "note": "What's Changed A failed orchestrator restart no longer strands its ownership claim by @vicotrbb in #198 Record each response's stage and cache writes in usage_events by @vicotrbb in #199 Agent bug fixes: cut-off replies, dropped streams, bash env, argument errors by @vicotrbb in #200 Completion check on turns that changed code by @vicotrbb in #201 Keep coding state across turns and compactions by @vicotrbb in #202 Pause runaway turns at hard ceilings; let the watchdog pause a loop by @vicotrbb in #203 Cache hygiene: stable instructions, 1-hour prefix, cache hit rate by @vicotrbb in #204 Measure agents on 30 real tasks graded on end state by @vicotrbb in #205 Clear old tool output and keep recent steps through compaction by @vicotrbb in #206 Buildable sandboxes: current toolchains, bigger guests, shell git through a credential proxy by @vicotrbb in #207 Ask a person before connector sends"
     },
     {
-      "tag": "v0.3.7",
-      "title": "v0.3.7",
-      "date": "2026-11-17",
-      "url": "https://github.com/vicotrbb/cubebot/releases/tag/v0.3.7",
+      "tag": "v0.7.3",
+      "title": "v0.7.3",
+      "date": "2026-12-02",
+      "url": "https://github.com/vicotrbb/cubebot/releases/tag/v0.7.3",
       "pre": false,
-      "note": "What's Changed Agent wakes, Needs you inbox, Speech tab, dreaming dropdown by @vicotrbb in #146 Release v0.3.7 by @vicotrbb in #147 Full Changelog : v0.3.6...v0.3.7"
+      "note": "What's Changed Consolidate safe Dependabot dependency bumps by @vicotrbb in #196 Release v0.7.3 by @vicotrbb in #197 A failed orchestrator restart no longer strands its ownership claim by @vicotrbb in #198 Full Changelog : v0.7.2...v0.7.3"
+    },
+    {
+      "tag": "v0.7.4",
+      "title": "v0.7.4",
+      "date": "2026-12-02",
+      "url": "https://github.com/vicotrbb/cubebot/releases/tag/v0.7.4",
+      "pre": false,
+      "note": "What's Changed Consolidate safe Dependabot dependency bumps by @vicotrbb in #196 Release v0.7.3 by @vicotrbb in #197 Full Changelog : v0.7.2...v0.7.4"
+    },
+    {
+      "tag": "v0.7.2",
+      "title": "v0.7.2",
+      "date": "2026-11-30",
+      "url": "https://github.com/vicotrbb/cubebot/releases/tag/v0.7.2",
+      "pre": false,
+      "note": "What's Changed Add nine connectors and local models through Ollama or any OpenAI-compatible server by @vicotrbb in #194 Release v0.7.2 by @vicotrbb in #195 Full Changelog : v0.7.1...v0.7.2"
+    },
+    {
+      "tag": "v0.7.1",
+      "title": "v0.7.1",
+      "date": "2026-11-30",
+      "url": "https://github.com/vicotrbb/cubebot/releases/tag/v0.7.1",
+      "pre": false,
+      "note": "What's Changed Show the Doom launcher on agents made before v0.5.3 by @vicotrbb in #192 Release v0.7.1 by @vicotrbb in #193 Full Changelog : v0.7.0...v0.7.1"
+    },
+    {
+      "tag": "v0.7.0",
+      "title": "v0.7.0",
+      "date": "2026-11-28",
+      "url": "https://github.com/vicotrbb/cubebot/releases/tag/v0.7.0",
+      "pre": false,
+      "note": "What's Changed Let members own and share what they create, with roles, groups and account security by @vicotrbb in #181 Release v0.7.0 by @vicotrbb in #182 Full Changelog : v0.6.1...v0.7.0"
+    },
+    {
+      "tag": "v0.6.1",
+      "title": "v0.6.1",
+      "date": "2026-11-24",
+      "url": "https://github.com/vicotrbb/cubebot/releases/tag/v0.6.1",
+      "pre": false,
+      "note": "What's Changed Watch inside and around each sandbox and the platform's own pods by @vicotrbb in #179 Release v0.6.1 by @vicotrbb in #180 Full Changelog : v0.6.0...v0.6.1"
     }
   ]
 }

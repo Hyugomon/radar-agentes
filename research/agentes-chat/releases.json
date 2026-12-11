@@ -1,87 +1,87 @@
 {
   "repo": "agentes-chat/agentes-chat",
   "source": "releases.atom",
-  "checked_at": "2026-11-23",
+  "checked_at": "2026-12-10",
   "entries": [
     {
-      "tag": "ios-v0.1.6",
-      "title": "ios-v0.1.6: - style: the test's long line on the formatter's lines",
-      "date": "2026-11-23",
-      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/ios-v0.1.6",
-      "pre": true,
-      "note": "fix(mobile): a computer's line keeps its rows' room fix(mobile): the agents' conversation is taken by its header; no close plate fix(mobile): an agent's face inside a line of words stands in its sky tile fix(client): the working line says an agent's work while its question to another agent is out test: match the sheet bar across its lines style: the asked agent's face on the formatter's lines fix(mobile): framed faces in the working line; the agents' conversation takes the sheets' bar fix(mobile): a list in my own message keeps its words fix(mobile): a canvas pin's corners follow its face too feat(mobile): take a Drive file off a task; a picture pin's corners follow its face chore(mobile): android 0.1.9 fix(realtime): missed events start over at most once a minute; app catch-ups spread out chore(mobile): android 0.1.8 fix(adapters): a slow NOTIFY no longer has every app read its workspac"
+      "tag": "ios-v0.1.24",
+      "title": "ios-v0.1.24",
+      "date": "2026-12-10",
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/ios-v0.1.24",
+      "pre": false,
+      "note": "feat(routines): a webhook routine can be marked as fed by the works…"
     },
     {
-      "tag": "ios-v0.1.5",
-      "title": "ios-v0.1.5: - i18n: Mark on a file's bar in the other twelve languages",
-      "date": "2026-11-23",
-      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/ios-v0.1.5",
+      "tag": "android-v0.1.25",
+      "title": "android-v0.1.25: - chore(mobile): ios 0.1.24",
+      "date": "2026-12-10",
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/android-v0.1.25",
       "pre": false,
-      "note": "fix(web): a Mark button turns marking a file off and on; a comment pin's corners follow its face fix(mobile): a labeled field's ⓘ goes after its value, never in the label's column fix: what the full suite found in the inbox fix(web): a video opened from its chat tile goes on where the tile was fix(mobile): the same frame and roles for the cards left out fix(mobile): one hierarchy for the words of every card in a message fix(mobile): one frame for every card in a message test(mobile): the decided requests' status is one word test: the inbox's tests, and what they found fix(mobile): the working orbit turns on every row of the lists chore: the inbox in the other languages, its decision record, formatting chore(mobile): android 0.1.7 feat(web): proposals waiting on the person are rows of the inbox, and the inbox reaches the foot chore(mobile): android 0.1.6 feat(mobile): the inbox on the pho"
+      "note": "feat(routines): a webhook routine can be marked as fed by the workspace's own systems ( #2319 ) feat(surface): name the account on every link, and name a chat sign-up's workspace the way the app names one ( #2320 ) fix(antigravity): neon models take no effort level ( #2318 ) feat(surface): reusable chat-page links on /v/, and the app's own connect-AI flow on the chat's page ( #2297 ) fix(push): a person's photo address is parsed, not matched by a pattern that could run long fix(mobile): the push-faces module takes expo-notifications as Expo's modules take one another style: Biome's import order and line breaks; typed test inputs for the sender's face feat(push): the sender's face on the phone's notifications, in place of the app's icon fix(mobile): the soft edge in thin strips with no line where it ends, the floating day over it feat(web,mobile): a routine an agent starts from a conversa"
     },
     {
-      "tag": "android-v0.1.10",
-      "title": "android-v0.1.10: - chore(mobile): ios 0.1.6",
-      "date": "2026-11-23",
-      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/android-v0.1.10",
+      "tag": "ios-v0.1.23",
+      "title": "ios-v0.1.23",
+      "date": "2026-12-09",
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/ios-v0.1.23",
       "pre": false,
-      "note": "style: the test's long line on the formatter's lines fix(mobile): a computer's line keeps its rows' room fix(mobile): the agents' conversation is taken by its header; no close plate fix(mobile): an agent's face inside a line of words stands in its sky tile fix(client): the working line says an agent's work while its question to another agent is out test: match the sheet bar across its lines style: the asked agent's face on the formatter's lines fix(mobile): framed faces in the working line; the agents' conversation takes the sheets' bar fix(mobile): a list in my own message keeps its words fix(mobile): a canvas pin's corners follow its face too feat(mobile): take a Drive file off a task; a picture pin's corners follow its face fix(realtime): missed events start over at most once a minute; app catch-ups spread out"
+      "note": "test(policy): the long-line deny-list speed tests can't flake on a …"
     },
     {
-      "tag": "android-v0.1.9",
-      "title": "android-v0.1.9",
-      "date": "2026-11-23",
-      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/android-v0.1.9",
+      "tag": "desktop-v0.9.12",
+      "title": "agentes.chat 0.9.12",
+      "date": "2026-12-09",
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.12",
       "pre": false,
-      "note": "fix(adapters): a slow NOTIFY no longer has every app read its works…"
+      "note": "fix(surface): no AI yet: a page to connect one from the chat, not an app link ( #2291 ) fix(web): a file row's author is cut like its name, whole on hover feat: a reply that sends pages on the outside chat shows the same pages as buttons in the app ( #2204 ) feat: the agent's cursor at the system's size, a shape per gesture and a bubble that says it ( #2171 ) fix(web): the details column passes the UI counters and keeps a file row two lines tall fix(surface): a relay reaches an account its chat left for another, and a nudge's summary goes to the nudge's place ( #2284 ) feat: the agent's computer opens for a person, and its card shows its last picture ( #2149 ) fix(web): chat links keep their token; ended-link screens show the title alone ( #2286 ) fix(web): the code section toggle's hover without a kit class in its selector; Biome's format feat(web): code sections read as the sidebar's p"
     },
     {
-      "tag": "android-v0.1.8",
-      "title": "android-v0.1.8: - chore(mobile): ios 0.1.5",
-      "date": "2026-11-23",
-      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/android-v0.1.8",
+      "tag": "desktop-v0.9.11",
+      "title": "agentes.chat 0.9.11",
+      "date": "2026-12-09",
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.11",
       "pre": false,
-      "note": "i18n: Mark on a file's bar in the other twelve languages fix(web): a Mark button turns marking a file off and on; a comment pin's corners follow its face fix(mobile): a labeled field's ⓘ goes after its value, never in the label's column fix: what the full suite found in the inbox fix(web): a video opened from its chat tile goes on where the tile was fix(mobile): the same frame and roles for the cards left out fix(mobile): one hierarchy for the words of every card in a message fix(mobile): one frame for every card in a message test(mobile): the decided requests' status is one word test: the inbox's tests, and what they found fix(mobile): the working orbit turns on every row of the lists chore: the inbox in the other languages, its decision record, formatting feat(web): proposals waiting on the person are rows of the inbox, and the inbox reaches the foot feat(mobile): the inbox on the phon"
+      "note": "MCP and Lodi can do much more of what you can do in the app. Lodi gives an agent read-only access when asked. Reusable page links from WhatsApp. Opening a channel at an older message lands on it reliably. Agents' talk shows one row per exchange. Installing (first open) The desktop app is in beta: the Mac build isn't notarized by Apple yet and the Windows installer isn't signed by Microsoft, so the first open asks once. After that it opens and updates by itself. macOS : drag agentes.chat to Applications and open it, click Done , then open System Settings › Privacy &amp; Security and click Open Anyway (it shows up only right after you try to open the app, for about an hour). Confirm with Touch ID or your password. If the button never shows up, or macOS says the app is damaged, run xattr -dr com.apple.quarantine /Applications/agentes.chat.app in Terminal and open it again. Windows ( x64-set"
     },
     {
-      "tag": "android-v0.1.7",
-      "title": "android-v0.1.7: - feat(mobile): touch-first buttons and segmented control",
-      "date": "2026-11-23",
-      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/android-v0.1.7",
+      "tag": "android-v0.1.24",
+      "title": "android-v0.1.24: - chore(mobile): ios 0.1.23",
+      "date": "2026-12-09",
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/android-v0.1.24",
       "pre": false,
-      "note": "fix(mobile): a handed work's Stop as an icon on its row; its bubble grows with its words fix(mobile): an agent's role beside its name as the web's tag"
+      "note": "test(policy): the long-line deny-list speed tests can't flake on a busy runner ( #2215 ) fix(watch): agents wear their accessories, and the microphone records a voice message (ADR 0279) feat(surface): questions, choices, votes and events answered with a tap on the chat surface ( #2183 ) style: format the new work test feat(engine): a work the server moves to the background says what it is fix(mobile): the plugin screens on the spacing scale, a logic-only test, the index key's reason back test(engine): live view typing test holds the first round trip instead of timing it ( #2205 ) fix(web): a person's row always says something: \"Disponível\" when online with no status feat(engine): set things up by words on an outside chat, at once with undo ( #2184 ) feat(engine): outside chats show a mention as the person's or agent's name ( #2172 ) test(engine): the email pattern's speed test can't flak"
     },
     {
-      "tag": "ios-v0.1.4",
-      "title": "ios-v0.1.4",
-      "date": "2026-11-22",
-      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/ios-v0.1.4",
+      "tag": "v0.1.29",
+      "title": "v0.1.29",
+      "date": "2026-12-08",
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.29",
       "pre": false,
-      "note": "Comentários de arquivo em tela empurrada; citação entre agentes; Pass…"
+      "note": "The server for agentes.chat 2026.12.07.16. New Agents can ask for your location, once, when what you asked depends on it. You share it or decline on a card, and the card never shows the exact point. On the web this needs your server on HTTPS. Links in a message show a preview with the page's title, a short description and its picture, up to three per message. Only links a person typed, or that the agent found or opened on the web, get one. Phone numbers in a message are links you can call. Improved Approvals, questions, secrets and an agent's other requests read like a message, with the main button in the agent's color. Options on a choice card have numbers instead of letters, and the keys 1 to 9 pick them. A web address in a message shows as a pill with a short name, and known services have their logo. A quote in a paragraph of its own shows as a block, and one inside a sentence in ital"
     },
     {
-      "tag": "ios-v0.1.3",
-      "title": "ios-v0.1.3",
-      "date": "2026-11-22",
-      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/ios-v0.1.3",
+      "tag": "desktop-v0.9.10",
+      "title": "agentes.chat 0.9.10",
+      "date": "2026-12-08",
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.10",
       "pre": false,
-      "note": "fix(mobile): a title beside a wide right side starts by the back bu…"
+      "note": "Code sessions as a working space. Real website icons in chat, tables, cards and the Vault. What you ask in your own words is done at once, with Undo. Agents know the workspace's people and find a name spelled another way. Motion stays smooth when the window is behind another. Installing (first open) The desktop app is in beta: the Mac build isn't notarized by Apple yet and the Windows installer isn't signed by Microsoft, so the first open asks once. After that it opens and updates by itself. macOS : drag agentes.chat to Applications and open it, click Done , then open System Settings › Privacy &amp; Security and click Open Anyway (it shows up only right after you try to open the app, for about an hour). Confirm with Touch ID or your password. If the button never shows up, or macOS says the app is damaged, run xattr -dr com.apple.quarantine /Applications/agentes.chat.app in Terminal and o"
     },
     {
-      "tag": "ios-v0.1.2",
-      "title": "ios-v0.1.2",
-      "date": "2026-11-22",
-      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/ios-v0.1.2",
+      "tag": "desktop-v0.9.9",
+      "title": "agentes.chat 0.9.9",
+      "date": "2026-12-08",
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.9",
       "pre": false,
-      "note": "fix(mobile): an empty message field is one line high again after a …"
+      "note": "Agents can type a saved password again after a sign-in page reloads. A working agent keeps moving while another window is in front. Lodi has the blue look of the app's icon. New saved logins work on their whole site. Approval cards name what will really run. Installing (first open) The desktop app is in beta: the Mac build isn't notarized by Apple yet and the Windows installer isn't signed by Microsoft, so the first open asks once. After that it opens and updates by itself. macOS : drag agentes.chat to Applications and open it, click Done , then open System Settings › Privacy &amp; Security and click Open Anyway (it shows up only right after you try to open the app, for about an hour). Confirm with Touch ID or your password. If the button never shows up, or macOS says the app is damaged, run xattr -dr com.apple.quarantine /Applications/agentes.chat.app in Terminal and open it again. Wind"
     },
     {
-      "tag": "android-v0.1.6",
-      "title": "android-v0.1.6: - chore(mobile): ios 0.1.4",
-      "date": "2026-11-22",
-      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/android-v0.1.6",
+      "tag": "v0.1.28",
+      "title": "v0.1.28",
+      "date": "2026-12-07",
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.28",
       "pre": false,
-      "note": "fix(mobile): a service's page reads as one hierarchy fix(mobile): no colored bar at a left edge; quotes and plates on the scale's corner with room fix(mobile): strips that scroll sideways fade at their edges; the service page's sky moves; one icon for the home's view feat(engine): agents show pictures from the web on their reply (show_image, ADR 0217) feat(connectors): Canva connects through Composio feat(engine,server): each run stamped with its coding CLI's version, and GET /cli-runs counts failures by build fix(web): an agent with no owner reads \"Admins\", who answer for it feat(mobile): featured connectors at the top, each over its own sky fix(mobile): the agents' talk sheet after main: its title alone, no unused channel name feat(web): a task manager row's actions in one ⋯ menu feat(web,mobile,engine): a file's comments open with it, and its line in the chat counts them at once feat("
+      "note": "The server for agentes.chat 2026.12.07.2. New On the phone, a computer's page looks like the system's Settings. On the phone, a new agent is made on one card. On the phone, tapping a member opens your chat with them, and the row's ⋯ opens its menu. Improved Each face in the agents' talk line sits by its name, and the arrows' color shows the state. Option lists in dialogs, such as Connect an AI, run the full width. A routine's webhook keeps at most 10 calls waiting. Calls past that answer 429 and show in the routine's call log. Buttons have no shadows now. Fixed A burst of webhook calls into one routine can no longer use up the server's database connections and slow everyone else down. The health check answers within 3 seconds instead of hanging, and the server restarts itself if its database connections stop working while the database still answers. On the phone, the agents' talk line no"
     }
   ]
 }

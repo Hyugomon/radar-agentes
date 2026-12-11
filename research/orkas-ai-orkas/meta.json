@@ -5,10 +5,10 @@
   "homepage": "https://orkas.ai?source=gh-orkas",
   "license": "MIT",
   "language": "JavaScript",
-  "stars": 9559,
-  "forks": 568,
-  "open_issues": 22,
-  "pushed_at": "2026-11-23T14:21:48Z",
+  "stars": 7721,
+  "forks": 512,
+  "open_issues": 26,
+  "pushed_at": "2026-12-10T22:33:40Z",
   "created_at": "2026-04-29T12:19:08Z",
   "topics": [
     "agent-collaboration",
@@ -34,5 +34,5 @@
   ],
   "archived": false,
   "api_status": 200,
-  "fetched_at": "2026-11-23"
+  "fetched_at": "2026-12-10"
 }

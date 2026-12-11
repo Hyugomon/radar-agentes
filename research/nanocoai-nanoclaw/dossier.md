@@ -5,9 +5,9 @@
 - **Licencia**: MIT
 - **Tipo de licencia**: Open source · **Uso / Precio**: Gratis
 - **Lenguaje**: TypeScript
-- **Estrellas**: 31149 · **Forks**: 12632
-- **Último push**: 2026-11-23T20:44:47Z · **Última release**: 2026-11-21
-- **Revisado**: 2026-11-23 · **Confianza**: 64/100
+- **Estrellas**: 31254 · **Forks**: 12570
+- **Último push**: 2026-12-10T18:29:01Z · **Última release**: 2026-11-21
+- **Revisado**: 2026-12-10 · **Confianza**: 64/100
 - **Tipo**: agent · **Categoría**: teams
 
 ## Qué es
@@ -23,15 +23,21 @@ Revisión v2026.11.0 estable (2026-11-21): añade tarjetas de aprobación en gat
 ## Release revisada
 
 - **Tag**: [v2026.11.0](https://github.com/nanocoai/nanoclaw/releases/tag/v2026.11.0)
-- **Fecha**: 2026-11-21 (hace 2 días)
-- **Estado**: activo · **Releases en 90 días**: 10
-- **Revisado**: 2026-11-23 · **Fuente**: releases.atom
+- **Fecha**: 2026-11-21 (hace 19 días)
+- **Estado**: reciente · **Releases en 90 días**: 10
+- **Revisado**: 2026-12-10 · **Fuente**: releases.atom
 
 **Qué trae**: v2026.11.0 estable: llaves aisladas por agente (OneCLI 1.45), tarjetas de aprobación en gateway, creación de agentes desde plantillas, Cursor SDK y tarjetas KPI en Slack.
 
-**Impacto en la ficha**: Sube a Tier S (+2.85, ADN 76→86): Confianza 55→76, Capacidad 80→82 y Producto 70→73; Aprobaciones pasa a ON.
+**Impacto en la ficha**: Revisión 2026-12-10: sin nuevas releases desde v2026.11.0 (2026-11-21); se mantiene sin cambios.
 
 > NanoClaw 2026.11.0 is the new stable release, so /update-nanoclaw on the default stable channel now offers it. 🦐 It covers everything since 2026.10.0 and was tested on the beta channel through nine pre-releases. Five changes you'll notice first: Each agent gets only the keys you give it. OneCLI moves to 1.45, where new agent groups get only their model key and other keys go to the groups you choose. OneCLI's database also gets its own password, which closes a critical security hole (see Security below). On OneCLI installs, both need a step from you. ( #4094 , #4439 ) Agents can create other agents from templates. Ask for one in chat, or pick one from ncl templates list or the public library
+
+## Historial de versiones revisadas (2026-11-23 → 2026-12-10)
+
+- **Base previa**: `v2026.11.0` · **Nuevas versiones revisadas**: 0
+
+- Sin nuevas releases publicadas entre 2026-11-23 y 2026-12-10.
 
 ## Evidencia de la investigación
 
@@ -96,10 +102,10 @@ Es el competidor open source más cercano a la visión de bots persistentes de G
 
 ## Fuentes consultadas
 
-- [Repositorio GitHub](https://github.com/nanocoai/nanoclaw) · consultado 2026-11-23
-- [Web oficial](https://nanoclaw.dev) · consultado 2026-11-23
-- [README](https://github.com/nanocoai/nanoclaw#readme) · consultado 2026-11-23
-- [Releases](https://github.com/nanocoai/nanoclaw/releases) · consultado 2026-11-23
+- [Repositorio GitHub](https://github.com/nanocoai/nanoclaw) · consultado 2026-12-10
+- [Web oficial](https://nanoclaw.dev) · consultado 2026-12-10
+- [README](https://github.com/nanocoai/nanoclaw#readme) · consultado 2026-12-10
+- [Releases](https://github.com/nanocoai/nanoclaw/releases) · consultado 2026-12-10
 
 ---
 

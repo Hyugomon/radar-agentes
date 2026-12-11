@@ -5,9 +5,9 @@
 - **Licencia**: AGPL-3.0
 - **Tipo de licencia**: Open source · **Uso / Precio**: Gratis
 - **Lenguaje**: TypeScript
-- **Estrellas**: 725 · **Forks**: 90
-- **Último push**: 2026-11-23T18:58:25Z · **Última release**: 2026-11-18
-- **Revisado**: 2026-11-23 · **Confianza**: 55/100
+- **Estrellas**: 964 · **Forks**: 120
+- **Último push**: 2026-12-10T18:07:08Z · **Última release**: 2026-12-10
+- **Revisado**: 2026-12-10 · **Confianza**: 55/100
 - **Tipo**: agent · **Categoría**: teams
 
 ## Qué es
@@ -22,16 +22,27 @@ Revisión v0.1.8–v0.1.9 y README actual: navegador aislado por misión con gra
 
 ## Release revisada
 
-- **Tag**: [v0.1.9](https://github.com/ai-timon/timon/releases/tag/v0.1.9)
-- **Fecha**: 2026-11-18 (hace 5 días)
-- **Estado**: activo · **Releases en 90 días**: 3
-- **Revisado**: 2026-11-23 · **Fuente**: releases.atom
+- **Tag**: [v0.1.15](https://github.com/ai-timon/timon/releases/tag/v0.1.15)
+- **Fecha**: 2026-12-10 (hace 0 días)
+- **Estado**: activo · **Releases en 90 días**: 9
+- **Revisado**: 2026-12-10 · **Fuente**: releases.atom
 
-**Qué trae**: v0.1.9 (y v0.1.8): soporte Google Antigravity (agy) con tarjetas Allow/Deny, grabaciones de navegador con pausa humana, actualizaciones in-app, modo Free sin licencia y mejoras en Windows.
+**Qué trae**: v0.1.10–v0.1.15 (6 releases): Computer Use nativo en escritorio con control visible y parada inmediata, Remote Computer Use + panel lateral en Chrome, lienzo visual de agentes (organigrama/círculo/línea), diálogo de permisos de carpetas y arranque/updates mucho más rápidos en Windows.
 
-**Impacto en la ficha**: Sube a Tier A (+13.65, ADN 42→100): Computadora, Memoria, Rutinas y Apps pasan a ON; Producto 29→46 (sigue siendo proyecto joven).
+**Impacto en la ficha**: Sube a 77.80 A (+5.10): Computadora 72→82, Producto 46→56, Capacidad 68→76 y Autonomía 68→74 al incorporar Computer Use local/remoto y extensión Chrome.
 
-> Highlights A new version now shows as a card at the bottom left, and Update installs it without leaving Timon. Without a licence Timon is simply Free, and a briefly unreachable licensing service no longer shows anything. Errors and Timon's own messages now read in your language. New Settings › System › Privacy: mission history is cleaned after 180 days, and usage statistics turn off in one click. Windows: many fixes to updates, the background service, worktrees and exports. Added On Linux, when you refuse the approval screen of an AppImage the app updated itself, Go back to x.y.z puts the previous version back and opens it. A task created from the board or by a raw API call can be attached t
+> Highlights On Windows, updates finish sooner and the interface appears about 12 seconds sooner after an update; the window also opens about a second and a half sooner at every launch. Settings › System › Updates has an Update channel row, so you can follow the beta channel and get each new version as soon as it is out. When an agent shows you a card, its explanation now appears as a chat message right above it, and a card that expired while you were away can still be answered. The Chrome extension finds Timon on any local port, says why a connection failed, and agents open their pages as tabs in your own window. An agent that keeps repeating the same tool call is warned, then stopped, instea
+
+## Historial de versiones revisadas (2026-11-23 → 2026-12-10)
+
+- **Base previa**: `v0.1.9` · **Nuevas versiones revisadas**: 6
+
+- [`v0.1.15`](https://github.com/ai-timon/timon/releases/tag/v0.1.15) (2026-12-10) — Highlights On Windows, updates finish sooner and the interface appears about 12 seconds sooner after an update; the window also opens about a second and a half sooner at every launch. Settings › System › Updates has an Update channe...
+- [`v0.1.14`](https://github.com/ai-timon/timon/releases/tag/v0.1.14) (2026-12-06) — Highlights A new Agents canvas: arrange workspaces as a circle, a line or an org chart, find any agent with a search, see live glints between agents at work, and give agents free names with capitals, spaces and emoji. A smoother cha...
+- [`v0.1.13`](https://github.com/ai-timon/timon/releases/tag/v0.1.13) (2026-12-01) — Highlights Timon in Chrome: a side panel to talk to your agents, lend them a tab, annotate, compare, fill or watch pages, and let autonomous agents browse in a window of their own. Remote computer use: an agent running on a server c...
+- [`v0.1.12`](https://github.com/ai-timon/timon/releases/tag/v0.1.12) (2026-12-01) — Highlights Computer use: let an agent control the desktop applications you allow. It reads windows through accessibility first, can work in the background, and you can watch its pointer glide to each click and stop it at any moment....
+- [`v0.1.11`](https://github.com/ai-timon/timon/releases/tag/v0.1.11) (2026-11-24) — Highlights Windows: installing an update now asks for permission while Timon is still open, so it no longer closes and then seems to do nothing; saying No keeps Timon open. Fixed Windows: installing an update from the app now asks f...
+- [`v0.1.10`](https://github.com/ai-timon/timon/releases/tag/v0.1.10) (2026-11-24) — Highlights When the mission fence blocks an agent, the chat names the folder and offers Allow for this agent , which opens it and restarts the mission; an agent can also be given extra folders, read-only or writable, from its page....
 
 ## Evidencia de la investigación
 
@@ -69,16 +80,16 @@ Revisión v0.1.8–v0.1.9 y README actual: navegador aislado por misión con gra
 
 ## Puntuación
 
-Grok Score: **72.7** · Tier **A** · ADN **100**
+Grok Score: **77.8** · Tier **A** · ADN **100**
 
-- **capacidad**: 68/100
-- **autonomia**: 68/100
-- **computadora**: 72/100
+- **capacidad**: 76/100
+- **autonomia**: 74/100
+- **computadora**: 82/100
 - **memoria**: 82/100
 - **rutinas**: 84/100
 - **equipo**: 90/100
 - **confianza**: 90/100
-- **producto**: 46/100
+- **producto**: 56/100
 
 ## Fortalezas
 
@@ -88,7 +99,7 @@ Grok Score: **72.7** · Tier **A** · ADN **100**
 
 ## Lo que le falta / riesgos
 
-- Proyecto joven (725 estrellas) con historial corto frente a alternativas consolidadas
+- Proyecto joven (964 estrellas) con historial corto frente a alternativas consolidadas
 - Depende de suscripciones/CLIs de terceros (Claude, Antigravity, etc.) y sus cuotas
 - Ecosistema de plugins todavía pequeño
 
@@ -98,9 +109,9 @@ Apunta al patrón correcto de 2026, pero hoy es solo una promesa sin historial f
 
 ## Fuentes consultadas
 
-- [Repositorio GitHub](https://github.com/ai-timon/timon) · consultado 2026-11-23
-- [README](https://github.com/ai-timon/timon#readme) · consultado 2026-11-23
-- [Releases](https://github.com/ai-timon/timon/releases) · consultado 2026-11-23
+- [Repositorio GitHub](https://github.com/ai-timon/timon) · consultado 2026-12-10
+- [README](https://github.com/ai-timon/timon#readme) · consultado 2026-12-10
+- [Releases](https://github.com/ai-timon/timon/releases) · consultado 2026-12-10
 
 ---
 

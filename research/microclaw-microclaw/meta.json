@@ -5,10 +5,10 @@
   "homepage": "https://microclaw.org",
   "license": "MIT",
   "language": "Rust",
-  "stars": 757,
+  "stars": 760,
   "forks": 144,
-  "open_issues": 2,
-  "pushed_at": "2026-11-19T06:53:41Z",
+  "open_issues": 0,
+  "pushed_at": "2026-12-10T22:38:22Z",
   "created_at": "2026-02-07T08:28:51Z",
   "topics": [
     "bot",
@@ -18,5 +18,5 @@
   ],
   "archived": false,
   "api_status": 200,
-  "fetched_at": "2026-11-23"
+  "fetched_at": "2026-12-10"
 }

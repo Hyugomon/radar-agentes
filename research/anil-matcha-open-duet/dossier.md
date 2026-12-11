@@ -5,9 +5,9 @@
 - **Licencia**: Apache-2.0
 - **Tipo de licencia**: Open source · **Uso / Precio**: Gratis
 - **Lenguaje**: Python
-- **Estrellas**: 7158 · **Forks**: 931
-- **Último push**: 2026-11-23T18:03:42Z · **Última release**: 2026-11-16
-- **Revisado**: 2026-11-23 · **Confianza**: 60/100
+- **Estrellas**: 7290 · **Forks**: 962
+- **Último push**: 2026-12-10T08:04:20Z · **Última release**: 2026-12-07
+- **Revisado**: 2026-12-10 · **Confianza**: 60/100
 - **Tipo**: agent · **Categoría**: teams
 
 ## Qué es
@@ -22,16 +22,28 @@ Revisión de release v0.8.6 (2026-11-11): espacios compartidos con miembros, rol
 
 ## Release revisada
 
-- **Tag**: [v0.8.7](https://github.com/Anil-matcha/suparagent/releases/tag/v0.8.7)
-- **Fecha**: 2026-11-16 (hace 7 días)
+- **Tag**: [v0.8.14](https://github.com/Anil-matcha/suparagent/releases/tag/v0.8.14)
+- **Fecha**: 2026-12-07 (hace 3 días)
 - **Estado**: activo · **Releases en 90 días**: 10
-- **Revisado**: 2026-11-23 · **Fuente**: releases.atom
+- **Revisado**: 2026-12-10 · **Fuente**: releases.atom
 
-**Qué trae**: v0.8.7: servidores MCP personalizados con login en navegador, búsqueda de herramientas y compartición en equipo.
+**Qué trae**: v0.8.8–v0.8.14 (7 releases): email y teléfono propios por agente (AgentMail/AgentPhone) con aprobaciones y auditoría, síntesis y perfiles de voz, workspace de datos DuckDB, runtime cloud 24/7, control nativo de escritorio, inbox/automatizaciones y auto-updater.
 
-**Impacto en la ficha**: Sube a 82.65 S (+0.45): Capacidad 82→83 y Producto 63→65 por MCP compartido en equipo.
+**Impacto en la ficha**: Sube a 85.10 S (+2.45): Producto 65→71, Capacidad 83→86, Autonomía 78→81, Computadora 85→88 y Confianza 90→92.
 
-> What's Changed feat: custom MCP servers with browser sign-in, tool search and team sharing by @inderpreet001 in #241 Full Changelog : v0.8.6...v0.8.7
+> Full Changelog : v0.8.13...v0.8.14
+
+## Historial de versiones revisadas (2026-11-23 → 2026-12-10)
+
+- **Base previa**: `v0.8.7` · **Nuevas versiones revisadas**: 7
+
+- [`v0.8.14`](https://github.com/Anil-matcha/suparagent/releases/tag/v0.8.14) (2026-12-07) — Full Changelog : v0.8.13...v0.8.14
+- [`v0.8.13`](https://github.com/Anil-matcha/suparagent/releases/tag/v0.8.13) (2026-12-07) — What's Changed ui: polish chat bubbles, Inter font, viewport overflow, agent panel links, and workspace routines by @jaiprasad04 in #369 fix: tell the team lead when a routine run fails before a turn starts by @inderpreet001 in #368...
+- [`v0.8.12`](https://github.com/Anil-matcha/suparagent/releases/tag/v0.8.12) (2026-12-07) — What's Changed fix(Claude): ignore the empty result a finished background task prints, so permission prompts work after a stop by @inderpreet001 in #362 fix: ship app-update.yml so the in-app updater works by @Anil-matcha in #365 fi...
+- [`v0.8.11`](https://github.com/Anil-matcha/suparagent/releases/tag/v0.8.11) (2026-12-04) — What's Changed Tests: guard that a conversation never loads outside pictures or fram… by @inderpreet001 in #359 feat: DuckDB Data workspace, 24/7 cloud runtime, native desktop control, inbox &amp; automations by @jaiprasad04 in #358...
+- [`v0.8.10`](https://github.com/Anil-matcha/suparagent/releases/tag/v0.8.10) (2026-12-01) — What's Changed fix(workflows): import Any used by the webhook trigger annotation by @kayaal34 in #346 Default image generation to gpt-image-2.6-flare by @AyhamJo7 in #338 Update Levea AI Video Editor listing wording and version by @...
+- [`v0.8.9`](https://github.com/Anil-matcha/suparagent/releases/tag/v0.8.9) (2026-11-26) — What's Changed feat(voice,mascots): speech synthesis, voice profiles, cursor mascots, and cross-platform test suites by @jaiprasad04 in #342 feat: MuAPI spoken replies, agent pictures and lookups, with a manifest-driven Integrations...
+- [`v0.8.8`](https://github.com/Anil-matcha/suparagent/releases/tag/v0.8.8) (2026-11-25) — What's Changed feat: agent-owned email and phone (AgentMail, AgentPhone) with per-agent assignment, approvals and audit by @inderpreet001 in #333 test: fix the 4 backend tests left red by the MuAPI and ads catalog changes by @Abhira...
 
 ## Evidencia de la investigación
 
@@ -65,16 +77,16 @@ Revisión de release v0.8.6 (2026-11-11): espacios compartidos con miembros, rol
 
 ## Puntuación
 
-Grok Score: **82.65** · Tier **S** · ADN **100**
+Grok Score: **85.1** · Tier **S** · ADN **100**
 
-- **capacidad**: 83/100
-- **autonomia**: 78/100
-- **computadora**: 85/100
+- **capacidad**: 86/100
+- **autonomia**: 81/100
+- **computadora**: 88/100
 - **memoria**: 90/100
 - **rutinas**: 90/100
 - **equipo**: 90/100
-- **confianza**: 90/100
-- **producto**: 65/100
+- **confianza**: 92/100
+- **producto**: 71/100
 
 ## Fortalezas
 
@@ -94,10 +106,10 @@ Es de lo más cercano en concepto a Grok Bot dentro del open source; los espacio
 
 ## Fuentes consultadas
 
-- [Repositorio GitHub](https://github.com/Anil-matcha/suparagent) · consultado 2026-11-23
-- [Web oficial](https://suparagent.ai) · consultado 2026-11-23
-- [README](https://github.com/Anil-matcha/suparagent#readme) · consultado 2026-11-23
-- [Releases](https://github.com/Anil-matcha/suparagent/releases) · consultado 2026-11-23
+- [Repositorio GitHub](https://github.com/Anil-matcha/suparagent) · consultado 2026-12-10
+- [Web oficial](https://suparagent.ai) · consultado 2026-12-10
+- [README](https://github.com/Anil-matcha/suparagent#readme) · consultado 2026-12-10
+- [Releases](https://github.com/Anil-matcha/suparagent/releases) · consultado 2026-12-10
 
 ---
 

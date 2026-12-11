@@ -5,9 +5,9 @@
 - **Licencia**: Apache-2.0
 - **Tipo de licencia**: Open source · **Uso / Precio**: Gratis
 - **Lenguaje**: Python
-- **Estrellas**: 5834 · **Forks**: 634
-- **Último push**: 2026-11-22T21:54:20Z · **Última release**: 2026-11-18
-- **Revisado**: 2026-11-23 · **Confianza**: 76/100
+- **Estrellas**: 5883 · **Forks**: 643
+- **Último push**: 2026-12-10T19:15:59Z · **Última release**: 2026-12-10
+- **Revisado**: 2026-12-10 · **Confianza**: 76/100
 - **Tipo**: agent · **Categoría**: teams
 
 ## Qué es
@@ -22,16 +22,28 @@ Revisión v0.7.4–v0.7.7 y README actual (ForeactLabs/OpenExecutive): documenta
 
 ## Release revisada
 
-- **Tag**: [v0.7.7](https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.7.7)
-- **Fecha**: 2026-11-18 (hace 5 días)
+- **Tag**: [v0.8.5](https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.5)
+- **Fecha**: 2026-12-10 (hace 0 días)
 - **Estado**: activo · **Releases en 90 días**: 10
-- **Revisado**: 2026-11-23 · **Fuente**: releases.atom
+- **Revisado**: 2026-12-10 · **Fuente**: releases.atom
 
-**Qué trae**: v0.7.7 (y v0.7.4–v0.7.6): navegador del usuario desde extensión Chrome, aprobación directa en chat/Slack/Google Chat con "Or tell me", página Schedule y workflows en segundo plano.
+**Qué trae**: v0.7.8–v0.8.5 (7 releases): puerta única de delegación con entrenamiento, tarjetas de alerta con Undo y conversación directa, hand-over de navegador en segundo plano, compartición de artefactos, páginas de memoria por tema, resúmenes semanales y respuestas en tópicos de Telegram.
 
-**Impacto en la ficha**: Sube a 78.40 A (+7.35, ADN 32→82): Memoria, Rutinas, Apps reales y Desatendido pasan a ON con evidencia del README y releases v0.7.5–v0.7.7.
+**Impacto en la ficha**: Sube a 80.35 S (+1.95): Computadora 62→66, Producto 70→73, Capacidad 82→84, Autonomía 78→80 y Memoria 84→86.
 
-> 0.7.7 (2026-11-18) Added alerts: give every card options and one "Or tell me" box ( #921 ) ( 0d42d34 ) alerts: give held step and email reply cards options and Or tell me ( #924 ) ( 2706d2f ) alerts: make held cards say who they wait on and why, and let Google Doc appends run ( #930 ) ( ad93df0 ) chat: approve a held step right in the chat and carry on ( #932 ) ( 253e63e ) delegation: join a follow-up email to its card and show its work as it runs ( #908 ) ( 2015b5c ) delegation: keep one version of a reply card's words and put the talk under Send ( #935 ) ( b89463b ) delegation: let a reply card send from the Executive, with you on cc ( #918 ) ( 9386eb9 ) integrations: give chat app cards t
+> 0.8.5 (2026-12-10) Fixed integrations: answer Telegram topic messages in their topic ( #1266 ) ( c02b2df )
+
+## Historial de versiones revisadas (2026-11-23 → 2026-12-10)
+
+- **Base previa**: `v0.7.7` · **Nuevas versiones revisadas**: 7
+
+- [`v0.8.5`](https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.5) (2026-12-10) — 0.8.5 (2026-12-10) Fixed integrations: answer Telegram topic messages in their topic ( #1266 ) ( c02b2df )
+- [`v0.8.4`](https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.4) (2026-12-09) — 0.8.4 (2026-12-09) Added briefing: let people choose weekly summaries instead of daily ( #1264 ) ( ade812a ) browser: set a slider, date or time field in one step ( #1223 ) ( fffa724 ) memory: make topic pages the way into what it k...
+- [`v0.8.3`](https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.3) (2026-12-05) — 0.8.3 (2026-12-05) Added artifacts: share a document with a teammate ( #1208 ) ( 70fc5e0 ) browser: leave a chat's hand-over in the background, open it on request ( #1183 ) ( 9255fea ) browser: let a follow-up someone set for themse...
+- [`v0.8.2`](https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.2) (2026-12-03) — 0.8.2 (2026-12-03) Added alerts: cards say what they are for, clear once read and carry on in their chat ( #1118 ) ( 6b56203 ) alerts: say why a card is there and clear a document card once opened ( #1114 ) ( 318beac ) alerts: title...
+- [`v0.8.1`](https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.1) (2026-12-01) — 0.8.1 (2026-12-01) Added alerts: talk with the Executive on a card ( #1052 ) ( ad834c3 ) briefing: learn from a person's own mail once, when they connect it ( #1041 ) ( b03891d ) briefing: retell only what moved and send teammates a...
+- [`v0.8.0`](https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.0) (2026-11-27) — 0.8.0 (2026-11-26) ⚠ BREAKING CHANGES delegation: send as you through the one gate, with one In training ( #986 ) Added briefing: offer a few real steps on Home with I can also take on ( #985 ) ( aa4627d ) briefing: tidy waiting ste...
+- [`v0.7.8`](https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.7.8) (2026-11-24) — 0.7.8 (2026-11-24) Added alerts: tidy up Needs you on its own, each with why and Undo ( #969 ) ( 663881a ) chat: give a chat turn one web search budget ( #963 ) ( da12e5a ) delegation: let every email card go from the Executive, and...
 
 ## Evidencia de la investigación
 
@@ -79,16 +91,16 @@ Revisión v0.7.4–v0.7.7 y README actual (ForeactLabs/OpenExecutive): documenta
 
 ## Puntuación
 
-Grok Score: **78.4** · Tier **A** · ADN **82**
+Grok Score: **80.25** · Tier **S** · ADN **82**
 
-- **capacidad**: 82/100
-- **autonomia**: 78/100
-- **computadora**: 62/100
-- **memoria**: 84/100
+- **capacidad**: 84/100
+- **autonomia**: 80/100
+- **computadora**: 66/100
+- **memoria**: 86/100
 - **rutinas**: 82/100
 - **equipo**: 90/100
 - **confianza**: 90/100
-- **producto**: 70/100
+- **producto**: 73/100
 
 ## Fortalezas
 
@@ -108,10 +120,10 @@ Se posiciona frente a asistentes ejecutivos como Lindy o agentes multi-rol tipo 
 
 ## Fuentes consultadas
 
-- [Repositorio GitHub](https://github.com/ForeactLabs/OpenExecutive) · consultado 2026-11-23
-- [Web oficial](https://openexecutive.ai) · consultado 2026-11-23
-- [README](https://github.com/ForeactLabs/OpenExecutive#readme) · consultado 2026-11-23
-- [Releases](https://github.com/ForeactLabs/OpenExecutive/releases) · consultado 2026-11-23
+- [Repositorio GitHub](https://github.com/ForeactLabs/OpenExecutive) · consultado 2026-12-10
+- [Web oficial](https://openexecutive.ai) · consultado 2026-12-10
+- [README](https://github.com/ForeactLabs/OpenExecutive#readme) · consultado 2026-12-10
+- [Releases](https://github.com/ForeactLabs/OpenExecutive/releases) · consultado 2026-12-10
 
 ---
 

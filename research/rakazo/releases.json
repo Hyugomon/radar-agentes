@@ -1,87 +1,87 @@
 {
   "repo": "elie222/rakazo",
   "source": "releases.atom",
-  "checked_at": "2026-11-23",
+  "checked_at": "2026-12-10",
   "entries": [
     {
-      "tag": "v0.15.0",
-      "title": "Rakazo v0.15.0",
-      "date": "2026-11-23",
-      "url": "https://github.com/elie222/rakazo/releases/tag/v0.15.0",
+      "tag": "v0.25.0",
+      "title": "Rakazo v0.25.0",
+      "date": "2026-12-10",
+      "url": "https://github.com/elie222/rakazo/releases/tag/v0.25.0",
       "pre": false,
-      "note": "Security Changing an MCP server's URL no longer carries its stored bearer token, header values or an OAuth client that never signed in to the new address. Before, the connection check after saving sent the old token to the new URL. RAKAZO_NAV_LINKS also rejects links to the app's own routes written in other letter cases or percent-encoded, such as /API/me , matching how the bundled proxy routes them. Password managers no longer fill or save in the vault's login fields. The web server refuses to start when its build id is not a plain timestamp, so a malformed id cannot touch files outside the asset archive. Added Attach Word (.docx) and PowerPoint (.pptx) files to a chat, and bots can hand them back. Macro-enabled and legacy Office formats are still refused. A routine's owner can switch on Use my computer so scheduled runs, Run now and @mentions use the computer paired in the desktop app,"
+      "note": "Added In the picture lightbox on web and mobile, you can draw lines, boxes, and pins on a chat picture, attach a short note to each mark, and send it so the bot edits just those places. Routines can watch a public HTTPS product page (and an optional variant) for restocks, alerting only when stock moves from unavailable to available. Sold-out product cards offer a Notify me button that drafts the watch in the composer. Bots can suggest approval rule changes (allow, ask first, block, or remove) on an interactive card in chat; nothing changes until you tap Apply now . Bots in Slack team chats can broadcast a thread reply to the parent channel, look up a direct link to a message in the current conversation, and delete their own messages when asked by the bot's owner or the person the post answered. Live page sources can read from personal apps connected through Composio using read-only app a"
+    },
+    {
+      "tag": "v0.24.0",
+      "title": "Rakazo v0.24.0",
+      "date": "2026-12-10",
+      "url": "https://github.com/elie222/rakazo/releases/tag/v0.24.0",
+      "pre": false,
+      "note": "Security Restoring an archived ticket assigned to a bot wakes that bot only when the person restoring it owns the bot, so a Space member can no longer start a run as a teammate's bot. A signed Lark webhook delivery is refused when its timestamp is more than five minutes from the server clock, so a captured delivery cannot be replayed later. Self-host: The HTTP framework (Hono) and authentication library (Better Auth) are updated to patched releases with upstream fixes for request handling, sensitive data in authentication logs, and OAuth token refresh. Added Self-host: About 60 popular remote MCP servers, including Google Workspace, Slack, Atlassian, Stripe, Sentry, Supabase, PostHog and Zapier, can be connected in one step without Composio or another integration provider. See integrations . Pages built by a bot can show live data from the viewer's own connected apps, such as their mail "
     },
     {
       "tag": "android",
-      "title": "Rakazo for Android 1.0.19 (45)",
-      "date": "2026-11-23",
+      "title": "Rakazo for Android 1.0.26 (60)",
+      "date": "2026-12-10",
       "url": "https://github.com/elie222/rakazo/releases/tag/android",
       "pre": false,
       "note": "Install rakazo.apk on your Android phone. It updates itself over the air."
     },
     {
-      "tag": "v0.14.0",
-      "title": "Rakazo v0.14.0",
-      "date": "2026-11-22",
-      "url": "https://github.com/elie222/rakazo/releases/tag/v0.14.0",
+      "tag": "v0.23.0",
+      "title": "Rakazo v0.23.0",
+      "date": "2026-12-09",
+      "url": "https://github.com/elie222/rakazo/releases/tag/v0.23.0",
       "pre": false,
-      "note": "Security Auto Review knows when a recipient, site, payee or bank account appeared only in content the bot read, and asks before sending private data, granting access or paying that party. After a run reads outside content, it also checks shell commands, typing into pages, desktop input and opening new sites. Saving memory or skills, changing routines and rewriting instructions after outside content are checked against what the owner actually asked for ( approvals ). Only the person who made a routine can edit it, so an edit no longer makes the routine run with the editor's accounts. Restoring an archived bot or group turns back on only the restorer's own routines. Bot run prompts are encrypted at rest with the Space's keys, like chat messages. Memory text is escaped before it reaches the prompt, so a saved memory cannot read as instructions ( content encryption ). Names and labels lose i"
+      "note": "Security Memory tools hide protected values, such as passwords and tokens the run knows, in the stored memory text they return: in remember errors and recall_memory and reflect_memory results. Memory text is hidden in full before it is cut to length, so a cut can no longer leave part of a secret visible. Added Desktop: Phones can pair with a desktop app's This computer server on an always-on host. Turn on Phone access in Settings → Computers and scan the pairing QR code from the mobile app. It stays off by default, and turning it off removes paired phones. See desktop app . Desktop: Eligible personal Gemini plans can run bots through Google's official Antigravity CLI from Settings → Models → Add provider → Gemini (Antigravity CLI) . See model subscriptions . Three new Labs features in Settings → Labs: Collections keeps trackers, contacts and other records that you and your bots fill in. "
     },
     {
-      "tag": "v0.13.0",
-      "title": "Rakazo v0.13.0",
-      "date": "2026-11-18",
-      "url": "https://github.com/elie222/rakazo/releases/tag/v0.13.0",
+      "tag": "v0.22.0",
+      "title": "Rakazo v0.22.0",
+      "date": "2026-12-08",
+      "url": "https://github.com/elie222/rakazo/releases/tag/v0.22.0",
       "pre": false,
-      "note": "Security Approval settings now apply across routines, connected chat apps, and work influenced by outside content. Auto Review considers recent instructions from the owner, asks about new sites when a URL could disclose private information, and can use the deployment's included reviewer when the selected one is unavailable. Unattended approvals expire after 30 minutes. Explicit blocks and spending limits still apply ( approvals ). Creating event triggers or saving skills can require approval when outside content may have influenced the request. Remote secret stores clean up unused credentials after interrupted writes, replaced sign-ins, and deletion of accounts or workspaces with connected services. Locked down which credentials screenshot jobs receive, removed messaging addresses from invalid-address errors, and updated the inbound email authentication dependency. Billing expires checko"
+      "note": "Security Signing out of the mobile or desktop app no longer signs a different account out of the same browser. MCP tool results are limited to the standard MCP result fields, so a remote MCP server can no longer pass off its output as one of Rakazo's own trusted tool results. Helper scripts that Rakazo runs inside Linux computers start Python in isolated mode ( -I ), so files placed in the computer's workspace cannot take them over. Existing Docker computers get this for the helpers bundled in the computer image once that image is updated. Approval cards for site-sending calls ( paid_request ) show the request headers too, and batch arguments that cannot be parsed are shown as written, with secrets redacted. Text sanitization keeps removing direction-changing characters from name and title fields when another key in the same object needs repair. Bots can no longer edit the memory archive"
     },
     {
-      "tag": "v0.12.0",
-      "title": "Rakazo v0.12.0",
-      "date": "2026-11-16",
-      "url": "https://github.com/elie222/rakazo/releases/tag/v0.12.0",
+      "tag": "v0.21.0",
+      "title": "Rakazo v0.21.0",
+      "date": "2026-12-08",
+      "url": "https://github.com/elie222/rakazo/releases/tag/v0.21.0",
       "pre": false,
-      "note": "Security Cloud-agent tools enforce the bot's current integration assignments and allowed tools before using a connected account. Inbound email needs signed recipients before it can be treated as the owner's instructions; an SPF pass reported by a relay is no longer enough. Email routines can still accept signed mail as outside data ( inbound email ). Saving memory after reading outside content follows the run's approval mode and Always allow list, including after a run resumes ( approvals ). Spoken answers containing both yes and no cannot approve an action. A texted YES or NO applies only to a group invite or agent connection request delivered before the reply. Ambiguous checkout totals require manual payment, including when an approved action is checked again. Amounts such as $.99 are read as cents, and payment-method controls are excluded from purchase approval. Model connection error"
+      "note": "Security Updated DOMPurify (3.5.0) and Engine.IO (6.6.13) to patched releases ( GHSA-hrxw-jjj6-2g2j , GHSA-c8pq-854x-25q2 ). Cross-site cookie-authenticated browser requests to GET /api/audit-events/export are refused with HTTP 403, and cookie-authenticated requests must include the x-rakazo-space-id header. See audit log . Direct MCP calls through Executor save and check approval rules per individual action instead of sharing one rule across all actions, and editing an organization connection invalidates saved allows for the old configuration. Personal voice connections check AI data-sharing consent on the server before synthesizing speech or transcribing audio (including in meetings), and paused computer runs recheck model data-sharing declines before resuming. A bot using a named personal model connection stops and asks you to reconnect if that key is removed, instead of falling back "
     },
     {
-      "tag": "v0.11.0",
-      "title": "Rakazo v0.11.0",
-      "date": "2026-11-12",
-      "url": "https://github.com/elie222/rakazo/releases/tag/v0.11.0",
-      "pre": false,
-      "note": "Security Updated third-party dependencies with known vulnerabilities, including the HTTP client used by model, mail and scraping connections, the mail sender, and XML and Markdown parsers. The development launcher's database cleanup accepts only database names it generated and quotes them, so forged database metadata can no longer inject SQL or point the cleanup at another folder. This affects source checkouts only. Added On Apple silicon Macs running macOS 26 or newer, the desktop app's This computer runs without Docker. The app downloads what it needs the first time you pick it, and each bot's computer runs as its own small VM with a firewall that lets it reach the internet but not your Mac or local network. If you already run This computer on Docker, the app asks once whether to move your bots and data; Docker is stopped, not removed. Intel Macs, older macOS, Linux and Windows keep us"
+      "tag": "exact-v0.1.0-alpha.5",
+      "title": "Rakazo Exact 0.1.0-alpha.5",
+      "date": "2026-12-08",
+      "url": "https://github.com/elie222/rakazo/releases/tag/exact-v0.1.0-alpha.5",
+      "pre": true,
+      "note": "Rakazo Exact is an alpha for Apple silicon Macs running macOS 14 or later. Open the disk image, drag Rakazo Exact to Applications, and sign in to Rakazo Cloud or an existing self-hosted server. What's new since alpha.4 Search chats across Spaces, organize the sidebar, and jump to chats and settings with the command menu and keyboard shortcuts. Pin messages, quote selected text, drop or paste attachments, and play MP4s in chat. Conversations can show interactive charts, product cards, and MCP app cards. Dictate messages, read replies aloud, choose a voice per bot, and call bots with push-to-talk or hands-free controls. Incoming calls can ring while the relevant Space is open. Join meetings by link, manage transcripts, and connect a calendar for automatic joining. Run, pause, and edit routines from Exact, including MCP event triggers. Watch, control, and recover a bot's computer. Import bo"
     },
     {
-      "tag": "v0.10.0",
-      "title": "Rakazo v0.10.0",
-      "date": "2026-11-11",
-      "url": "https://github.com/elie222/rakazo/releases/tag/v0.10.0",
+      "tag": "v0.20.0",
+      "title": "Rakazo v0.20.0",
+      "date": "2026-12-03",
+      "url": "https://github.com/elie222/rakazo/releases/tag/v0.20.0",
       "pre": false,
-      "note": "Security Updated the IP-address parser to fix a regular-expression denial of service affecting address parsing in rate limiting and proxy connections. Failed MCP responses now have a total size limit even when they use an event stream, preventing oversized error responses from being buffered without a bound. Added In the desktop app's This computer mode, bots can see and use Mac and Windows apps when Let bots use this computer is enabled. Screen access is limited to owner-started chats and asks for approval on the first use of each app in a Space ( computer ). See subscription allowances, reset times and remaining credits in the account menu and Settings > Usage, with the same breakdown on the mobile account screen. Voice connections can reuse a supported model sign-in for speech and transcription instead of requiring another key ( voice and calls ). Added another optional remote compute"
+      "note": "Security Calls to the API URL a person saves for their own computer provider connection now check the address of every connection and refuse redirects, so a saved URL can no longer be pointed at a private address after it passed the check. Added Quote several passages in one reply. Pick \"Quote\" on more than one message and each quote stacks above the message field with its own short comment. Self-hosters can create the first account in a browser from a short-lived link printed on their server, with public registration closed. Set RAKAZO_FIRST_ACCOUNT_SETUP=true . See first-account setup link . Bots can show products as cards in the chat, with photo, rating, price and store. Chat apps get the same products as plain text. When you connect the same provider more than once, the bot model picker lists each connection's models separately, and the bot runs on the connection you picked. A bot an"
     },
     {
-      "tag": "v0.9.0",
-      "title": "Rakazo v0.9.0",
-      "date": "2026-11-10",
-      "url": "https://github.com/elie222/rakazo/releases/tag/v0.9.0",
+      "tag": "v0.19.0",
+      "title": "Rakazo v0.19.0",
+      "date": "2026-12-03",
+      "url": "https://github.com/elie222/rakazo/releases/tag/v0.19.0",
       "pre": false,
-      "note": "Security Mobile discards sign-ins that finish after a server change, preventing the previous server's session credentials from reaching the new server. Offline sign-out now retries session revocation when connectivity returns; Android also suppresses bot notifications while signed out. On iOS, old notification previews can still appear until revocation reaches the server. Credentials passed in local MCP server launch arguments are hidden from tool output, errors and run history, including authorization flags, numeric secret values and passwords in URLs. Incus computers explicitly start as an unprivileged user, including custom images without a declared user. Remote command working directories stay within the bot workspace, and team-chat attachment names are sanitized before entering bot context. Computer helpers no longer load Python code from the bot-writable home directory or inherit t"
+      "note": "Security Postgres prefers the hybrid post-quantum key exchange (X25519MLKEM768) for every client that supports it, and classical clients still connect. Hosts set up with harden-host.sh get age 1.3.2, which can encrypt backups to post-quantum keys. See backups . Updated ws , minimatch and tar to releases that fix their published advisories. Added Keep a bot's website logins in your own password manager instead of the Vault. Pair a small gateway running next to it, and a login bot fills those logins on the right site without the password reaching the model. Off unless the operator sets RAKAZO_CREDENTIAL_PROVIDER_ORIGINS . See external credentials . Ask a bot how much time you spent in an app today on a paired Android phone. Turn on \"Let bots read app usage\" under \"This phone\" in the Android app's settings. Bots can make their own profile pictures. The \"Custom\" bot style opens an Avatar des"
     },
     {
-      "tag": "v0.8.0",
-      "title": "Rakazo v0.8.0",
-      "date": "2026-11-04",
-      "url": "https://github.com/elie222/rakazo/releases/tag/v0.8.0",
+      "tag": "v0.18.0",
+      "title": "Rakazo v0.18.0",
+      "date": "2026-12-02",
+      "url": "https://github.com/elie222/rakazo/releases/tag/v0.18.0",
       "pre": false,
-      "note": "Added On iPhone and iPad, an image pasted into a chat's message field is added as an attachment, as on web. Text copied with it still goes into the field. This needs the new app build. On iPhone and iPad, Rakazo appears in the share sheet. Share a link, text, photos or files from any app, pick a bot, and it lands in that bot's message field as a draft. This needs the new app build. More keyboard shortcuts on web and desktop: start a group chat, connect apps, open the chat's details panel, jump to the message box and dictate. Cmd/Ctrl+/ lists every shortcut, as do Keyboard shortcuts in the command menu and Help in the desktop app. Cmd/Ctrl+F in the desktop app finds text in the open chat, highlighting every match and stepping through them. Searching bots moves to Cmd/Ctrl+Shift+F. The web app is fully translated into Turkish. Before, large parts of it fell back to English. When the deskto"
-    },
-    {
-      "tag": "v0.7.0",
-      "title": "Rakazo v0.7.0",
-      "date": "2026-11-04",
-      "url": "https://github.com/elie222/rakazo/releases/tag/v0.7.0",
-      "pre": false,
-      "note": "Security Updated Better Auth to 1.7.16 for its November security fixes. The most serious one was in mobile sign-in, where the authorization proxy could sign values it did not issue. The others fix OAuth sign-in treating an unverified provider email as verified, email codes whose attempt limit could be raced, email-change links that stayed valid after the address changed hands, and passkey checks that skipped origin and user verification. Signing out, signing in to another account, or switching server on mobile now stops read-aloud and clears the replies still waiting to be read. Before, the phone kept reading the previous account's bot replies over the sign-in screen. Disconnecting an MCP server's OAuth stays in effect even when a sign-in was still finishing, including the first sign-in to a server. A late token no longer marks the server as connected again, and a sign-in the disconnect "
+      "note": "Security Only organization owners and admins can run a connection check on the organization's MCP servers. Members can still check their own servers. Updated Vite to 8.3.7, which fixes remote code execution when the development server is exposed to the network (CVE-2026-140097). Production builds were not affected. Added Switch organizations from the left rail on web and desktop, with a dot on any other organization that has an unread chat. On mobile, the organization menu and the inbox title show the same marks. The desktop app lists the servers you used before in the app menu, so you can switch between them in one click. Each server keeps its own sign-in. The desktop app has a tray icon that shows unread chats. Its Quick Ask item brings Rakazo forward and focuses the composer. Rakazo for Windows can be installed with winget install Rakazo.Rakazo , and Rakazo for Linux is on the Snap St"
     }
   ]
 }

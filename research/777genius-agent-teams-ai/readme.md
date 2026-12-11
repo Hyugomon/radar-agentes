@@ -1,8 +1,10 @@
-### [Boss, watch the video](https://agentteams.live/)
+# You're the boss - give your teams a goal
+
+[Boss, watch video](https://agentteams.live/)
 
 <p align="center">
   <a href="https://agentteams.live/">
-    <img alt="Agent Teams AI - Get a lot done by doing very little" width="100%" src="docs/assets/agent-teams-overview.webp" />
+    <img alt="Agent Teams AI product overview" width="100%" src="docs/assets/agent-teams-overview.webp" />
   </a>
 </p>
 
@@ -15,7 +17,8 @@
 </p>
 
 <p align="center">
-  <sub>Free cross-platform desktop app for AI agent teams. Start with a free model with no auth - no signup, API key, or card - or connect Claude Code, Codex, OpenCode, Cursor, SuperGrok, GitHub Copilot, Z.AI, MiniMax, Kiro, and many more. For coding and broader project work.</sub>
+  Choose the teams and roles, then tell your leads how to work together. They can delegate tasks and coordinate handoffs across teams. Ask them to bring you the result, flag blockers they can't resolve and call on you for the decisions you want to own.<br />
+  <sub>Free, open-source desktop app for macOS, Windows and Linux. For coding and broader project work. <strong>300+ models · 200+ LLM providers · Free models with no auth</strong> — no signup, API key or credit card needed to get started. Connect Claude Code, Codex, OpenCode, Cursor, SuperGrok, GitHub Copilot, Kiro, Z.AI, Xiaomi, MiniMax, Kimi and more.</sub>
 
   <sub>Check also:
   - [universal-agent-plugins](https://universal-agent-plugins.com) - Multi-agent CLI to install, update, repair, and remove Agent Plugins 1.0 and Agent Skills across Codex/ChatGPT, Claude, Cursor, Gemini, Copilot, Qoder, Pi, OpenCode, and more. 1,500+ plugins. SDK for universal plugins (hooks, detect, install/manage) 
@@ -163,7 +166,11 @@ No prerequisites - the app can detect installed Claude Code, Codex, and OpenCode
 </td>
 <td align="center">
   <a href="https://github.com/777genius/agent-teams-ai/releases/latest/download/Agent.Teams.AI.Setup.exe">
-    <img src="https://img.shields.io/badge/Windows-Download_.exe-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
+    <img src="https://img.shields.io/badge/Windows_x64-Download_.exe-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows x64" />
+  </a>
+  <br />
+  <a href="https://github.com/777genius/agent-teams-ai/releases/latest/download/Agent.Teams.AI.Setup-arm64.exe">
+    <img src="https://img.shields.io/badge/Windows_ARM64-Download_.exe-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows ARM64" />
   </a>
   <br />
   <sub>May trigger SmartScreen - click "More info" -> "Run anyway"</sub>
@@ -220,24 +227,48 @@ No prerequisites - the app can detect installed Claude Code, Codex, and OpenCode
 
 ## What is this
 
-An orchestration layer for AI agent teams across Codex/Claude/OpenCode/Cursor/Grok/GitHub/Kiro/Z.AI/Xiaomi/MiniMax/Kimi...(300+ models, 200+ LLM providers, free models no auth)
-- **Assemble your team** — create agent teams (using 1 prompt) with different roles that work autonomously in parallel
-- **Sit back and watch** — tasks change status on the kanban board while agents handle everything on their own
-- **Agents talk to each other** — they communicate, create and manage their own tasks, review, leave comments
-- **Cross-team communication** — agents can fully communicate across different teams; you can configure or prompt them to collaborate and message each other between teams
-- **Built-in review workflow** — easily see how agents review each other's tasks to make sure everything went exactly as planned
-- **Token analytics and budgets** — see input, output, cache, and reasoning usage across teams, agents, tasks, projects, models, runtimes, sessions, commands, and runs. Spot expensive work, track trends and forecasts, set monthly token or estimated-cost budgets, and get alerts at 80% and 100%
-- **Organizations and global overview** — group teams into departments, squads, or any nested structure. Track every organization on one live map with team and agent status, task progress, dependencies, delegation, and cross-team communication
+Agent Teams AI is a free, open-source workspace for building and running AI teams across Codex, Claude Code, OpenCode, Cursor, Grok, GitHub Copilot, Kiro, Z.AI, Xiaomi, MiniMax, Kimi and more (300+ models, 200+ LLM providers through supported runtimes and provider integrations, free models with no auth).
+
+For example, give the lead a brief in your own words.
+
+> Get CSV export ready for customers. Have the engineering team build it and the QA team check it with a large file. Send questions about the format directly to each other. Come to me if we need to change the scope, and send me the test result when it’s ready.
+
+- **Assemble your teams** — create a team of up to 30 agents from a prompt or template. Choose a lead, assign specialist roles and select a model and runtime for each agent.
+- **Set communication rules** — spell out who should coordinate, which handoffs belong in task comments and when the lead should message you. Agents can message another team about a dependency and share the answer with their teammates.
+- **Delegate verification** — give a reviewer the acceptance criteria and ask them to work through findings with the builder. The lead can report the verified result.
+- **Follow a handoff** — the live graph shows messages and task assignments across teams. Agents update the Kanban board as they work. Open a task for its owner, dependencies, comments and execution logs.
+- **Token analytics and budgets** — see input, output, cache, and reasoning usage across teams, agents, tasks, projects, models, runtimes, sessions, commands, and runs. Spot expensive work, track trends, forecasts and activity calendars. Set monthly token or estimated-cost budgets globally, per team or per project, with configurable alert thresholds (including 80% and 100%). Costs are estimates, not provider invoices.
+- **Organizations and global overview** — organize teams into departments, squads or any nested hierarchy. Edit organization structures and relationships; navigate each organization on a live map with team and agent status, task progress, dependencies, delegation and cross-team communication.
 - **Stay in control** — send a direct message to any agent (DM or group chat), drop a comment on a task, or pick a quick action right on the kanban card whenever you want to clarify something or add new work
-- **Flexible autonomy** — let agents run fully autonomous, or review and approve supported tool actions one by one (you'll get a notification) — configure the level of control that fits your security needs
+- **Attention across all teams** — see tasks requiring your attention and unread messages in one place, with a header indicator and a dedicated Attention page. Go straight to the task or conversation instead of opening every team
+- **Flexible autonomy** — let agents work autonomously, or review and approve supported tool actions one by one (you'll get a notification). Set per-team approval preferences and review flow, and see the provider-aware project trust notice before launch.
 - **Task-specific logs and messages** — clearly see agent/runtime logs (tools), actions and messages in isolation for each individual task, making it easy to trace what happened for any assignment
 - **Integrated terminal workspace** — run commands in a visual PTY scoped to each team and project, with local shell tabs, persistent history, autocomplete, and terminal settings
 - **Solo mode** — one-member team: a single agent that creates its own tasks and shows live progress. Saves tokens; can expand to a full team anytime
-- **Multi-provider orchestration** — start with a free model with no auth, auto-detect available Claude Code, Codex, and OpenCode runtimes, or connect Cursor, SuperGrok, GitHub Copilot, Z.AI, MiniMax, Kiro and more, using the subscriptions or API keys you already have
-- **Review changes like in Cursor** — see what code each task changed, then approve, reject, or comment
+- **Multi-provider orchestration** — choose a runtime and model for each teammate. Auto-detect installed Claude Code, Codex and OpenCode runtimes, or connect Cursor, SuperGrok, GitHub Copilot, Z.AI, MiniMax, Kiro and more. Mix them in the same team, start with a free model with no auth, or use the subscriptions or API keys you already have
+- **Local and self-hosted models** — use Ollama, LM Studio, llama.cpp, [OpenDesign Go](https://go.open-design.ai/), or other supported OpenAI-compatible endpoints on your computer, local network or a remote HTTPS server. Make models available per project or globally, configure context/output limits, and test compatibility before launch.
+- **Separate project context** — reuse a team across projects without mixing their tasks and conversations. New teams use separate project histories by default; existing teams retain their shared history
+- **Scheduled automation** — schedule individual agents or entire teams, including recurring cron schedules and time zones. Preview upcoming runs, optionally link them to board tasks, inspect run history and set scheduled-run budget caps.
+- **Local-first workspace** — teams, tasks and project data are managed locally by the desktop app. No Agent Teams cloud backend stores your code; connected AI runtimes and providers may process project data under their own terms.
 
 <details>
 <summary><strong>More features</strong></summary>
+
+- **Reusable team templates** — create, edit, import and export your own templates or use built-in ones for development and other work such as sales, support, operations and learning. Reuse roles and instructions without copying task or conversation history. Thanks to [@hassanbht](https://github.com/hassanbht).
+
+- **AI-assisted team creation and import** — create or edit team drafts through installed Claude Code or Codex, or import an existing Claude-style agent folder. Preview detected members, skills and project path before creating a draft; choose providers before launch.
+
+- **Group chats with agents** — create named conversations with selected teammates or ask an agent to create one. Link them to tasks, reply to messages, attach supported files and view OpenUI charts, tables and Mermaid diagrams directly in chat.
+
+- **Messenger and message controls** — use fullscreen chats and 1:1 threads, queue messages with Cmd/Ctrl+Enter for manual sending, and see unconfirmed group-message delivery. Edit or remove queued messages before sending.
+
+- **Task organization** — organize tasks into folders with drag-and-drop, link tasks and blockers, and open individual tasks in separate tabs with edits and drafts shared across views.
+
+- **External agent connection** — connect external AI agents to the running desktop app with guided local MCP setup for supported team management operations, including creating and editing teams.
+
+- **Provider and model management** — connect supported subscriptions or API keys, browse and refresh model catalogs, identify free models, and check provider/model compatibility before launch. Manage supported runtime installations and updates from the app, including OpenCode 1.x/2.x.
+
+- **Per-teammate gateways** — configure supported Anthropic/OpenAI-compatible API gateways for individual teammates and see their attributed usage.
 
 - **Live process section** — see registered background services, stop them, and open their URLs directly in the browser
 
@@ -246,6 +277,8 @@ An orchestration layer for AI agent teams across Codex/Claude/OpenCode/Cursor/Gr
 - **Task creation with attachments** — send a message to the team lead with any attached images. The lead will automatically create a fully described task and attach your files directly to the task for complete context.
 
 - **Auto-resume after rate limits** — when the lead hits a Claude rate limit and the reset time is known, the app can automatically nudge the lead to continue once the cooldown has passed
+
+- **Agent readiness and recovery** — inspect startup status and diagnostics, retry a failed supported teammate without restarting the whole team, and resume stalled work from the team page. Guarded nudges help agents reconnect with their tasks and reviews.
 
 - **Deep session analysis** — detailed breakdown of each agent session: agent output, tool calls, bash commands, and subprocesses
 
@@ -257,9 +290,15 @@ An orchestration layer for AI agent teams across Codex/Claude/OpenCode/Cursor/Gr
 
 - **Zero-setup onboarding** — start with the free model with no auth, then connect paid/account providers only when you need them
 
-- **29 interface languages** - choose the app language and preferred agent communication language. Includes English, Chinese, Spanish, Hindi, Portuguese, French, Arabic, German, Japanese, Korean, Russian, Ukrainian, and 17 more.
+- **30 interface languages** — choose the app language and preferred agent communication language. Includes English, Simplified Chinese, Traditional Chinese (Taiwan), Spanish, Hindi, Portuguese, French, Arabic, German, Japanese, Korean, Russian, Ukrainian, and 17 more. Thanks to [@keepinmind2054](https://github.com/keepinmind2054) for Traditional Chinese.
 
-- **Built-in code editor** — edit project files with Git support without leaving the app
+- **Inspect code changes when needed** — open a task’s diff to comment on a change, accept or reject individual hunks, or undo a review decision.
+
+- **Built-in code editor** — edit project files with Git support without leaving the app. Built-in Git handles app diffs, worktrees and cloning without a separate Git installation. Restore open editor tabs when returning to a project.
+
+- **Document previews** — open PDF, Word, Excel and PowerPoint files directly in the project editor. Preview task attachments on the board or open saved attachments in the editor.
+
+- **Personalize the workspace** — use local UI fonts, adjust text size and app scaling, and import or export portable JSON themes.
 
 - **Branch strategy** - choose per teammate at launch: use the main checkout or run selected agents in their own git worktree. You can still spell out branch rules in the provisioning prompt.
 
@@ -267,9 +306,9 @@ An orchestration layer for AI agent teams across Codex/Claude/OpenCode/Cursor/Gr
 
 - **Attach code context** — reference files or snippets in messages, like in Cursor. You can also mention tasks using `#task-id`, or refer to another team with `@team-name` in your messages.
 
-- **Notification system** — configurable alerts when tasks complete, agents need your response, new comments arrive, or errors occur
+- **Notification system** — configurable alerts when tasks complete, agents need your response, new comments arrive, or errors occur. Route selected events to Telegram, Discord, Slack, Microsoft Teams, Google Chat or custom HTTPS webhooks
 
-- **MCP integration** — supports the built-in `mcp-server` (see [mcp-server folder](./mcp-server)) for integrating external tools and extensible agent plugins out of the box
+- **MCP integration** — supports the built-in `mcp-server` (see [mcp-server folder](./mcp-server)) for integrating external tools and extensible agent plugins out of the box. Configure supported MCP settings for individual teammates.
 
 - **Post-compact context recovery** — when the active runtime compacts its context, the app restores the key team-management instructions so kanban/task-board coordination stays consistent and important operational context is not lost
 
@@ -281,38 +320,38 @@ An orchestration layer for AI agent teams across Codex/Claude/OpenCode/Cursor/Gr
 
 ## Comparison
 
-| Feature                             | Agent Teams                                                                                             | Gas Town                                                             | Paperclip                                                              | Cursor                                                         | Claude Code CLI                                              | OpenRig |
-| ----------------------------------- | ------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- | ---------------------------------------------------------------------- | -------------------------------------------------------------- | ------------------------------------------------------------ | ------- |
-| **Supported desktop platforms**     | macOS · Windows · Linux (native desktop app)                                                            | macOS · Windows · Linux (CLI binaries)                               | No native desktop app (self-hosted control plane)                        | macOS · Windows · Linux (desktop IDE)                         | macOS · Windows · Linux (CLI)                               | macOS · Linux; Windows via WSL2 (not native) |
-| **Live team collaboration**         | ✅ █████████░ 9/10 · Agents plan, delegate, work, and review together                                   | ✅ ████████░░ 8/10 · Persistent teams with coordination and recovery | ⚠️ ███████░░░ 7/10 · Scheduled agents + MCP task collaboration, less live peer teamwork | ⚠️ ██████░░░░ 6/10 · Parallel agents + subagents, no peer team | ⚠️ ███████░░░ 7/10 · Experimental teams + cross-session messaging; recovery limits | ✅ ████████░░ 8/10 · Persistent roles, delegation, owned-work queues, and review handoffs |
-| **Human control and approvals**     | ✅ Per-action approvals, roles, and notifications                                                       | ✅ Gates, roles, escalation, recovery                                | ✅ Board approvals, roles, pause, stop                                 | ⚠️ Command controls and admin policies                         | ✅ Permissions + hooks                                       | ✅ Runner permission requests, audited policies, typing guard, and stop controls |
-| **Visual team progress**            | ✅ Teammates, tasks, blockers, handoffs, activity, logs                                                 | ⚠️ Agent tree + feed panels                                          | ⚠️ Org chart and run status, not a task/log map                        | ⚠️ Agents Window, no shared peer-team map                      | ⚠️ Terminal team panel, no graphical UI                      | ✅ TUI topology graph, seat state, missions, and activity feed |
-| **Team workspace**                  | ✅ Tasks, code, terminal, review, and teammates in one app                                              | ⚠️ Mail/feed/dashboard across tools                                  | ⚠️ Board + task chats, less live teammate view                         | ⚠️ Agents Window, no peer team workspace                       | ❌ No desktop UI                                             | ⚠️ TUI, tmux, task-following terminal views; optional maintenance web UI |
-| **Easy setup**                      | ✅ Start free, no signup or API key                                                                     | ❌ Manual CLI stack                                                  | ⚠️ `npx` onboarding + browser app                                      | ⚠️ App install + account                                       | ⚠️ CLI + env flag                                            | ⚠️ Node + tmux + provider login; guided setup on macOS/Linux |
-| **Agent readiness and recovery**    | ✅ Clear ready/stuck status with launch diagnostics                                                     | ✅ Working/stalled/failed health with recovery controls              | ⚠️ Run status and orphan recovery                                      | ⚠️ Agent status in Agents Window                               | ⚠️ Statuses in terminal, no graphical UI                     | ✅ Readiness checks, snapshots, and explicit per-seat restore outcomes |
-| **Kanban board**                    | ✅ 5 columns, real-time                                                                                 | ❌ Dashboard, not Kanban                                             | ✅ 7 columns, drag-and-drop                                            | ❌                                                             | ❌                                                           | ❌ Owned-work queue and mission views; no Kanban board |
-| **Code review**                     | ✅ Agent review plus accept, reject, and comment in the app                                             | ⚠️ Merge queue, no diff UI                                           | ⚠️ Review gates + experimental GitHub review bot; no in-app hunk review                                | ✅ Local Agent Review + PR Bugbot                               | ⚠️ Agent review, no review UI                                | ⚠️ Reviewer rigs and proof approvals; no task-level hunk review UI |
-| **Cross-team communication**        | ✅ Direct agent messages and shared task links across teams                                             | ⚠️ Mailboxes + handoffs                                              | ⚠️ Comments + @mentions                                                | N/A                                                            | ⚠️ Cross-session messaging, no shared cross-team task graph   | ✅ Cross-rig messages, broadcasts, chatrooms, and queue handoffs |
-| **Linked tasks**                    | ✅ Tasks can link to and block each other                                                               | ✅ Task deps + grouped work                                          | ✅ Goals, parent tasks, blockers                                       | ❌                                                             | ✅ Shared task list                                          | ✅ Queue blockers, workflow dependencies, and transactional handoffs |
-| **Agent activity and history**      | ✅ Messages, tool calls, timeline, token use, and cost                                                  | ⚠️ Session recall, feed, metrics                                     | ⚠️ Run transcripts + audited cost ledger (estimates possible)                                        | ⚠️ Agent chat + terminal                                       | ⚠️ CLI transcripts + background logs                         | ✅ Activity feed, transcripts, queue audit, and runtime-dependent telemetry |
-| **Organizations & global overview** | ✅ Nested groups, live team/task status, relations, cross-team activity                                 | ⚠️ Coordination hierarchy, no editable org map                       | ✅ Org chart + board governance                                        | ⚠️ Team admin, no live org map                                 | ❌                                                           | ⚠️ Org/group policies + topology; no editable company org map |
-| **Mixed AI teammates**              | ✅ Claude Code, Codex, OpenCode, Cursor, SuperGrok, GitHub Copilot, Z.AI, MiniMax, and Kiro in one team | ✅ Many providers, terminal-first                                    | ✅ Own runtimes + MCP clients; experimental Runner adapters                                      | ⚠️ Multi-model parent + subagents, no peer team                | ⚠️ Claude-only experimental teams                            | ✅ Claude, Codex, Pi, Oh My Pi + experimental hosted MCP members |
-| **Budget controls**                 | ✅ Budget alerts + hard caps for scheduled runs                                                         | ⚠️ Cost tiers + digest, no hard caps                                 | ✅ Per-agent budgets + hard stops                                      | ⚠️ Usage + cloud spend limits                                  | ⚠️ Usage/org limits + print-mode hard cap                    | ⚠️ Token-burn/provider-window monitoring; no documented spend cap |
-| **Separate agent workspaces**       | ✅ Optional workspace per teammate                                                                      | ✅ Core primitive                                                    | ✅ Worktrees / branches                                                | ✅ Agents Window worktrees                                     | ✅ Built-in for sessions and subagents                       | ⚠️ Per-seat working directories; externally managed Git worktrees |
-| **Terminal**                        | ✅ Built-in visual terminal for team and local commands                                                 | ⚠️ Terminal-based workflow, no built-in terminal                     | ⚠️ Runs commands, no interactive terminal                              | ✅ Built-in IDE terminal                                       | ⚠️ Runs in your terminal                                     | ✅ tmux + herdr/cmux integration; optional maintenance web terminal |
-| **Built-in code editor**            | ✅ With Git support                                                                                     | ❌                                                                   | ❌ Control plane, not editor                                           | ✅ Full IDE                                                    | ❌                                                           | ⚠️ Basic file editor in optional maintenance web UI |
-| **Task attachments**                | ✅ Auto-attach, agents read & attach files                                                              | ❌ Not task-level                                                    | ✅ Docs, attachments, work products                                    | ⚠️ Prompt context, not task attachments                        | ⚠️ Prompt files/images, not task attachments                 | ⚠️ Queue evidence refs, proof media, and Slack file attachments |
-| **Price**                           | **Free OSS UI + free model with no auth**, paid providers optional                                      | Free OSS, runtime plans needed                                       | Free OSS, self-hosted + infra                                          | Free + paid usage                                              | Claude plan or API usage                                     | Free OSS; Apache-2.0; provider usage and hosting costs apply |
+| Feature                             | Agent Teams                                                                                             | Gas Town                                                             | Paperclip                                                              | Cursor                                                         | Claude Code CLI                                              | OpenRig | Grok Bot |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- | ---------------------------------------------------------------------- | -------------------------------------------------------------- | ------------------------------------------------------------ | ------- | -------- |
+| **Supported desktop platforms**     | macOS · Windows · Linux (native desktop app)                                                            | macOS · Windows · Linux (CLI binaries)                               | No native desktop app (self-hosted control plane)                        | macOS · Windows · Linux (desktop IDE)                         | macOS · Windows · Linux (CLI)                               | macOS · Linux; Windows via WSL2 (not native) | ✅ macOS · Windows · Linux (desktop app) |
+| **Live team collaboration**         | ✅ █████████░ 9/10 · Agents plan, delegate, work, and review together                                   | ✅ ████████░░ 8/10 · Persistent teams with coordination and recovery | ⚠️ ███████░░░ 7/10 · Scheduled agents + MCP task collaboration, less live peer teamwork | ⚠️ ██████░░░░ 6/10 · Parallel agents + subagents, no peer team | ⚠️ ███████░░░ 7/10 · Experimental teams + cross-session messaging; recovery limits | ✅ ████████░░ 8/10 · Persistent roles, delegation, owned-work queues, and review handoffs | ✅ ████████░░ 8/10 · Parallel Bots, direct handoffs and group chats; no shared task board documented |
+| **Human control and approvals**     | ✅ Per-action approvals, roles, and notifications                                                       | ✅ Gates, roles, escalation, recovery                                | ✅ Board approvals, roles, pause, stop                                 | ⚠️ Command controls and admin policies                         | ✅ Permissions + hooks                                       | ✅ Runner permission requests, audited policies, typing guard, and stop controls | ✅ Auto Review, approval cards, custom rules and team admin controls |
+| **Visual team progress**            | ✅ Teammates, tasks, blockers, handoffs, activity, logs and Attention across teams | ⚠️ Agent tree + feed panels                                          | ⚠️ Org chart and run status, not a task/log map                        | ⚠️ Agents Window, no shared peer-team map                      | ⚠️ Terminal team panel, no graphical UI                      | ✅ TUI topology graph, seat state, missions, and activity feed | ⚠️ Chat activity, Bot status and live computer view; no shared task graph documented |
+| **Team workspace**                  | ✅ Tasks, conversations, code, Git, terminal, review and teammates in one app | ⚠️ Mail/feed/dashboard across tools                                  | ⚠️ Board + task chats, less live teammate view                         | ⚠️ Agents Window, no peer team workspace                       | ❌ No desktop UI                                             | ⚠️ TUI, tmux, task-following terminal views; optional maintenance web UI | ⚠️ Chat-first workspace with shared cloud computer; coding via Cloud Agents |
+| **Easy setup**                      | ✅ Start free, no signup or API key                                                                     | ❌ Manual CLI stack                                                  | ⚠️ `npx` onboarding + browser app                                      | ⚠️ App install + account                                       | ⚠️ CLI + env flag                                            | ⚠️ Node + tmux + provider login; guided setup on macOS/Linux | ⚠️ Desktop app + account; eligible plan or trial |
+| **Agent readiness and recovery**    | ✅ Clear ready/stuck status with launch diagnostics                                                     | ✅ Working/stalled/failed health with recovery controls              | ⚠️ Run status and orphan recovery                                      | ⚠️ Agent status in Agents Window                               | ⚠️ Statuses in terminal, no graphical UI                     | ✅ Readiness checks, snapshots, and explicit per-seat restore outcomes | ⚠️ Working status, retry and cloud computer recovery |
+| **Kanban board**                    | ✅ 5 columns, real-time                                                                                 | ❌ Dashboard, not Kanban                                             | ✅ 7 columns, drag-and-drop                                            | ❌                                                             | ❌                                                           | ❌ Owned-work queue and mission views; no Kanban board | — No built-in Kanban documented |
+| **Code review**                     | ✅ Agent review plus accept, reject, and comment in the app                                             | ⚠️ Merge queue, no diff UI                                           | ⚠️ Review gates + experimental GitHub review bot; no in-app hunk review                                | ✅ Local Agent Review + PR Bugbot                               | ⚠️ Agent review, no review UI                                | ⚠️ Reviewer rigs and proof approvals; no task-level hunk review UI | ⚠️ Bot reviews and delegated Cursor Cloud Agent work; no task-level hunk review documented |
+| **Cross-team communication**        | ✅ Direct agent messages and shared task links across teams                                             | ⚠️ Mailboxes + handoffs                                              | ⚠️ Comments + @mentions                                                | N/A                                                            | ⚠️ Cross-session messaging, no shared cross-team task graph   | ✅ Cross-rig messages, broadcasts, chatrooms, and queue handoffs | ⚠️ Bot-to-Bot handoffs and group chats; no cross-team task graph documented |
+| **Linked tasks**                    | ✅ Tasks can link to and block each other                                                               | ✅ Task deps + grouped work                                          | ✅ Goals, parent tasks, blockers                                       | ❌                                                             | ✅ Shared task list                                          | ✅ Queue blockers, workflow dependencies, and transactional handoffs | — No structured task dependency board documented |
+| **Agent activity and history**      | ✅ Messages, tool calls, timeline, token use, and cost                                                  | ⚠️ Session recall, feed, metrics                                     | ⚠️ Run transcripts + audited cost ledger (estimates possible)                                        | ⚠️ Agent chat + terminal                                       | ⚠️ CLI transcripts + background logs                         | ✅ Activity feed, transcripts, queue audit, and runtime-dependent telemetry | ⚠️ Chats, handoffs, usage by Bot/source; underlying model not shown |
+| **Organizations & global overview** | ✅ Nested groups, live team/task status, relations, cross-team activity                                 | ⚠️ Coordination hierarchy, no editable org map                       | ✅ Org chart + board governance                                        | ⚠️ Team admin, no live org map                                 | ❌                                                           | ⚠️ Org/group policies + topology; no editable company org map | ⚠️ Sidebar sections, shared Team Bots and admin controls; no live org map documented |
+| **Mixed AI teammates**              | ✅ Claude Code, Codex, OpenCode, Cursor, SuperGrok, GitHub Copilot, Z.AI, MiniMax, Kiro and more in one team; 300+ models, 200+ LLM providers | ✅ Many providers, terminal-first                                    | ✅ Own runtimes + MCP clients; experimental Runner adapters                                      | ⚠️ Multi-model parent + subagents, no peer team                | ⚠️ Claude-only experimental teams                            | ✅ Claude, Codex, Pi, Oh My Pi + experimental hosted MCP members | ⚠️ Automatic model routing across providers; no model picker or user-selected independent runtimes |
+| **Budget controls**                 | ✅ Budget alerts + hard caps for scheduled runs                                                         | ⚠️ Cost tiers + digest, no hard caps                                 | ✅ Per-agent budgets + hard stops                                      | ⚠️ Usage + cloud spend limits                                  | ⚠️ Usage/org limits + print-mode hard cap                    | ⚠️ Token-burn/provider-window monitoring; no documented spend cap | ✅ Weekly allowance and monthly extra-spend limits; running tasks may exceed the cap |
+| **Separate agent workspaces**       | ✅ Optional workspace per teammate                                                                      | ✅ Core primitive                                                    | ✅ Worktrees / branches                                                | ✅ Agents Window worktrees                                     | ✅ Built-in for sessions and subagents                       | ⚠️ Per-seat working directories; externally managed Git worktrees | ⚠️ Separate Bot context, shared per-user computer; delegated Cloud Agents run separately |
+| **Terminal**                        | ✅ Built-in visual terminal for team and local commands                                                 | ⚠️ Terminal-based workflow, no built-in terminal                     | ⚠️ Runs commands, no interactive terminal                              | ✅ Built-in IDE terminal                                       | ⚠️ Runs in your terminal                                     | ✅ tmux + herdr/cmux integration; optional maintenance web terminal | ⚠️ Cloud computer terminal and optional local commands; no team-scoped terminal documented |
+| **Built-in code editor**            | ✅ With Git support                                                                                     | ❌                                                                   | ❌ Control plane, not editor                                           | ✅ Full IDE                                                    | ❌                                                           | ⚠️ Basic file editor in optional maintenance web UI | — No dedicated editor documented; coding runs can open in Cursor |
+| **Task attachments**                | ✅ Auto-attach, agents read & attach files                                                              | ❌ Not task-level                                                    | ✅ Docs, attachments, work products                                    | ⚠️ Prompt context, not task attachments                        | ⚠️ Prompt files/images, not task attachments                 | ⚠️ Queue evidence refs, proof media, and Slack file attachments | ⚠️ Chat attachments and Cloud Agent result files |
+| **Price**                           | **Free OSS (AGPL-3.0) + free models with no auth**, paid providers optional | Free OSS, runtime plans needed                                       | Free OSS, self-hosted + infra                                          | Free + paid usage                                              | Claude plan or API usage                                     | Free OSS; Apache-2.0; provider usage and hosting costs apply | Paid eligible plans; limited usage-credit trial for some accounts |
 
 
-_Live collaboration scores are qualitative editorial assessments of documented communication, task ownership and dependencies, completion, and review capabilities; they are not benchmark results._
+_Live collaboration scores are qualitative editorial assessments of documented communication, task ownership and dependencies, completion, and review capabilities; they are not benchmark results. “Not documented” means the reviewed public sources did not establish the capability, not that it is necessarily absent._
 
 <details>
 <summary><strong>Sources and methodology</strong></summary>
 
 <br />
 
-Research refreshed November 6, 2026 using published releases and official docs: Agent Teams v2.18.6 (November 5), Gas Town v1.2.1, Paperclip v2026.1023.0, Claude Code v2.1.318, and OpenRig v0.7.8 (November 5). Desktop platform coverage is about native app/CLI support only; web and mobile are excluded. Experimental capabilities are explicitly qualified. Scores are editorial, not live benchmarks. [Updated evidence](docs/research/desktop-comparison-2026-11-06.md).
+The existing competitor research was refreshed November 6, 2026 using published releases and official docs: Gas Town v1.2.1, Paperclip v2026.1023.0, Claude Code v2.1.318, and OpenRig v0.7.8 (November 5). Agent Teams was updated to [v2.19.0 (November 25)](https://github.com/777genius/agent-teams-ai/releases/tag/v2.19.0), and Grok Bot was added using its official documentation as of November 25, 2026. Desktop platform coverage is about native app/CLI support only; web and mobile are excluded. Experimental capabilities are explicitly qualified. Scores are editorial, not live benchmarks. [Updated evidence](docs/research/desktop-comparison-2026-11-06.md).
 
 - **Agent Teams:** [collaboration controller](agent-teams-controller/src/internal), [organizations feature](src/features/organizations/README.md), [terminal workspace](src/features/terminal-workspace/renderer/ui/TerminalWorkspacePanel.tsx), [token usage budgets](src/features/token-usage/contracts/dto.ts), [scheduled run budget cap](src/main/services/schedule/ScheduledTaskExecutor.ts)
 - **Gas Town:** [README](https://github.com/gastownhall/gastown), [provider guide](https://github.com/gastownhall/gastown/blob/main/docs/agent-provider-integration.md), [scheduler](https://github.com/gastownhall/gastown/blob/main/docs/design/scheduler.md), [dashboard source](https://github.com/gastownhall/gastown/blob/main/internal/web/templates/convoy.html), [v1.2.1 release](https://github.com/gastownhall/gastown/releases/tag/v1.2.1)
@@ -320,144 +359,11 @@ Research refreshed November 6, 2026 using published releases and official docs: 
 - **Cursor:** [desktop downloads](https://cursor.com/download), [terminal](https://cursor.com/docs/agent/tools/terminal), [Cloud Agents](https://cursor.com/docs/cloud-agent), [Agents Window](https://cursor.com/docs/agent/agents-window), [subagents](https://cursor.com/docs/subagents), [Agent Review](https://cursor.com/docs/agent/agent-review), [Bugbot](https://cursor.com/docs/bugbot), [worktrees](https://cursor.com/docs/configuration/worktrees), [models and pricing](https://cursor.com/docs/models-and-pricing), [team pricing](https://cursor.com/docs/account/teams/pricing)
 - **Claude Code CLI:** [supported platforms](https://code.claude.com/docs/en/setup), [CLI](https://code.claude.com/docs/en/cli-usage), [agent teams](https://code.claude.com/docs/en/agent-teams), [cross-session messaging](https://code.claude.com/docs/en/cross-session-messaging), [worktrees](https://code.claude.com/docs/en/worktrees), [subagents](https://code.claude.com/docs/en/sub-agents), [dynamic workflows](https://code.claude.com/docs/en/workflows), [costs](https://code.claude.com/docs/en/costs), [Claude pricing](https://claude.com/pricing), [v2.1.246 release](https://github.com/anthropics/claude-code/releases/tag/v2.1.318)
 - **OpenRig:** [stable v0.7.8 release](https://github.com/mvschwarz/openrig/releases/tag/v0.7.8), [platform requirements](https://github.com/mvschwarz/openrig/blob/main/docs/reference/getting-started.md), [historical v0.6.5 README](https://github.com/mvschwarz/openrig/blob/5ea35e93bca9460db94da0fc31afbc3716ea14ba/README.md), [OpenRig coordination and queue](https://github.com/mvschwarz/openrig/blob/5ea35e93bca9460db94da0fc31afbc3716ea14ba/docs/as-built/architecture/coordination-primitive.md), [OpenRig snapshot and restore](https://github.com/mvschwarz/openrig/blob/5ea35e93bca9460db94da0fc31afbc3716ea14ba/docs/as-built/architecture/lifecycle-snapshot-restore.md), [OpenRig workspace model](https://github.com/mvschwarz/openrig/blob/5ea35e93bca9460db94da0fc31afbc3716ea14ba/docs/as-built/architecture/workspace-primitive.md), [OpenRig basic web editor](https://github.com/mvschwarz/openrig/blob/5ea35e93bca9460db94da0fc31afbc3716ea14ba/packages/ui/src/components/files/FilesWorkspace.tsx); [row-by-row evidence](docs/research/openrig-comparison-2026-10-06.md)
+- **Grok Bot:** [overview](https://docs.x.ai/grok-bot/overview), [desktop platforms and account setup](https://docs.x.ai/grok-bot/get-started), [Bot handoffs and group chats](https://docs.x.ai/grok-bot/chat-and-collaboration), [approval controls](https://docs.x.ai/grok-bot/approvals-security-and-privacy), [cloud computer and Cloud Agents](https://docs.x.ai/grok-bot/how-grok-bot-works), [shared computer and model selection FAQ](https://docs.x.ai/grok-bot/faq), [Bot sections](https://docs.x.ai/grok-bot/bots), [activity and spending](https://docs.x.ai/grok-bot/settings-and-notifications), [team administration](https://docs.x.ai/grok-bot/teams-and-enterprises), [files and coding results](https://docs.x.ai/grok-bot/files-and-results), [recovery](https://docs.x.ai/grok-bot/troubleshooting). The collaboration score reflects parallel Bot work, direct handoffs and review between Bots; a shared structured task board/dependency graph was not established by these sources.
 - **Historical fact ledger (June–August 2026):** [comparison research notes](docs/research/gastown-paperclip-comparison-2026-06-25.md)
 
 </details>
 
 ---
 
-## Quick start
-
-1. **Download** the app for your platform (see [Installation](#installation))
-2. **Launch the desktop app** - start with the free model with no auth, or let the setup wizard detect runtimes and guide provider authentication
-3. **Create a team** — Pick a project, define roles, write a provisioning prompt
-4. **Watch** — Agents spawn, create tasks, and work. You see it all on the kanban board
-
-The desktop app is the main product. The web version is currently in development.
-
----
-
-## FAQ
-
-<details>
-<summary><strong>Why not just use Claude Code with pre-configured agents?</strong></summary>
-<br />
-We're seeing an interesting trend. First, AI agents started communicating with each other (something Claude and Codex didn't support before). Then we started seeing messenger-style AI assistants like Grok Bot, Meta Muse and OpenAI Dots, where you can create a team (or even multiple teams, as in Grok) and communicate with agents just like in a regular messenger. This is a much more natural and familiar way for people to interact with AI (like with humans).
-
-For the general audience, that might be enough. But people often need to build many/large/complex  projects, and that's where bigger teams of agents become necessary, each with their own roles and responsibilities.
-
-And when you have a lot of teammates, you need a good way to organize and manage them. That's exactly where Agent Teams comes in. You can see everything clearly in a visual interface, understand what's happening across your teams, and easily interact with individual agents.
-
-Sure, you can set up something similar with regular Claude, but keeping track of everything without a proper frontend is difficult, and we are targeting precisely this multi-agent use case.
-
-For us, it's not just about running multi-agent systems. It's about having full visibility into who's doing what, keeping everything organized, and making it easy to interact with your agents.
-</details>
-
-<details>
-<summary><strong>Does it read or upload my code?</strong></summary>
-<br />
-The app reads local runtime/session data to power the UI, but it does not upload, sync, or send your project or code to Agent Teams servers. There is no Agent Teams cloud backend for storing your code. If you launch an external AI runtime, that runtime communicates directly with its provider under the provider's own terms. Setup checks only verify provider access and capabilities; they do not upload your project to Agent Teams.
-</details>
-
-<details>
-<summary><strong>Can agents communicate with each other?</strong></summary>
-<br />
-Yes. Agents send direct messages, create shared tasks, and leave comments - all coordinated by the app's own orchestration layer.
-</details>
-
-<details>
-<summary><strong>Is it free?</strong></summary>
-<br />
-Yes. The app is free and open source, and you can start with a free model with no auth - no registration, API keys, or credit card. If you want more models, connect the provider access you already have, including Claude Code, Codex, OpenCode/OpenRouter, Cursor, SuperGrok, GitHub Copilot, Z.AI, MiniMax, and Kiro.
-</details>
-
-<details>
-<summary><strong>Can I review code changes before they're applied?</strong></summary>
-<br />
-Yes. Tasks with detected code changes include a full diff view where you can accept, reject, or comment on individual code hunks — similar to Cursor's review flow.
-</details>
-
-<details>
-<summary><strong>What happens if an agent gets stuck?</strong></summary>
-<br />
-Send a direct message to course-correct, or open the teammate status to inspect diagnostics and restart the agent. Agent Teams also has a nudge system: the app can send a short control message when there is a clear reason to wake an agent up, such as after a known rate-limit cooldown, when a teammate has not synced with its current task or review, or when progress appears stalled. Nudges are guarded and rate limited, so they are meant to help the agent continue, not spam it. If an agent needs your input, you'll get a notification and the task will show a distinct badge on the board.
-</details>
-
-<details>
-<summary><strong>Does it support multiple projects and teams?</strong></summary>
-<br />
-Yes. Run multiple teams in one project or across different projects, even simultaneously. To avoid Git conflicts, enable git worktree isolation for selected teammates when launching the team, and use the provisioning prompt for any extra branch or merge rules.
-</details>
-
-<details>
-<summary><strong>What if the Linux app freezes or shows a blank window over RDP?</strong></summary>
-<br />
-Some RDP (Remote Desktop Protocol) sessions expose virtual GPU drivers that can break Electron rendering. Launch with `AGENT_TEAMS_DISABLE_GPU=1` to disable Electron hardware acceleration for that run, for example `AGENT_TEAMS_DISABLE_GPU=1 pnpm dev` from source or `AGENT_TEAMS_DISABLE_GPU=1 ./Agent.Teams.AI.AppImage` for AppImage builds.
-</details>
-
----
-
-## Roadmap (new)
-
-- [ ] Launching 24/7 autonomous teams in the cloud (in progress)
-- [ ] Automatic account switching (in progress)
-- [ ] Navigating very complex long tasks without losing context (in progress)
-- [x] Multiple AI runtimes and provider-backed coding agents (more in progress)
-- [ ] A secure universal plugin system regardless of the type of agents ([in progress](https://github.com/777genius/universal-agent-plugins))
-- [ ] Efficiency and controllability under load with 50-100+ agents in parallel (in progress)
-
-## Vision
-
-Agent Teams AI is moving toward a simple interface for highly autonomous work. From a phone, users should be able to see only the high-level tasks that matter and give the lead agent instructions by voice. The lead should route each request to the right project and team, while agents break it down, work in parallel, communicate, review, resolve blockers, and prepare the final result with minimal supervision.
-
-Technical subtasks and coordination should remain available as a secondary layer, while the main view surfaces only the decisions, blockers, and outcomes that genuinely need attention. Agents should first try to solve problems together and involve the user only when human input is truly required.
-
-This vision is not tied to a specific SDLC or workflow. Users should be free to organize teams however they prefer and continue using their existing plugins, skills, MCP servers, rules, and agent settings.
-
-## Development
-
-For feature architecture and implementation guidance:
-
-- Canonical standard - [docs/FEATURE_ARCHITECTURE_STANDARD.md](docs/FEATURE_ARCHITECTURE_STANDARD.md)
-- Repo working instructions - [CLAUDE.md](CLAUDE.md)
-- Feature root guidance - [src/features/README.md](src/features/README.md)
-- Reference implementation - `src/features/recent-projects`
-
-## Tech stack
-
-Electron 40, React 19, TypeScript 5, Tailwind CSS 3, Zustand 4. The desktop app reads local project, app, and runtime/session data. Claude Code data under `~/.claude/` is one supported local source, while some runtime modes may also use provider or startup capability services when required.
-
-<details>
-<summary><strong>Build from source</strong></summary>
-
-<br />
-
-**Prerequisites:** Node.js 26.12.1 Current (recommended for source builds) or Node.js 24.22.1 LTS, pnpm 11.22.0
-
-On macOS, official Node.js 24 prebuilt binaries require macOS 13.5+.
-Node.js 26 does not bundle Corepack; install the pinned pnpm version separately if `pnpm` is unavailable.
-
-```bash
-git clone https://github.com/777genius/agent-teams-ai.git
-cd agent-teams-ai
-pnpm install
-pnpm dev
-```
-
-`pnpm dev` starts the desktop Electron app. Do not start a browser/web dev server for normal development; that path is limited and is not the supported way to run agent teams locally.
-
-To run the desktop app against a local orchestrator checkout during development, point it at the
-source launcher:
-
-```bash
-CLAUDE_AGENT_TEAMS_ORCHESTRATOR_CLI_PATH=/absolute/path/to/agent_teams_orchestrator/cli-source \
-  pnpm dev
-```
-
-This runs the current orchestrator sources directly through Bun and avoids rebuilding the complete
-runtime bundle on every app start. Do not use `CLAUDE_DEV_RUNTIME_ROOT` for the normal source
-development loop: that override runs `bun run build:dev` before Electron starts and can make the app
-appear stuck at `bun run ./scripts/build.ts --dev`. Use it only when intentionally validating the
-generated development bundle.
-
-Use `pnpm dev:mcp` for automated interactive or visual UI veri
+## Quick st

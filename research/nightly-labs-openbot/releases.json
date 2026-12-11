@@ -1,87 +1,87 @@
 {
   "repo": "nightly-labs/openbot",
   "source": "releases.atom",
-  "checked_at": "2026-11-23",
+  "checked_at": "2026-12-10",
   "entries": [
     {
-      "tag": "v0.77.0",
-      "title": "OpenBot v0.77.0",
-      "date": "2026-11-23",
-      "url": "https://github.com/nightly-labs/openbot/releases/tag/v0.77.0",
+      "tag": "v0.88.0",
+      "title": "v0.88.0",
+      "date": "2026-12-10",
+      "url": "https://github.com/nightly-labs/openbot/releases/tag/v0.88.0",
       "pre": false,
-      "note": "What's Changed Let a steer reach a Claude agent while a tool runs by @NorbertBodziony in #14259 Add the ghost, jellyfish and octopus avatar shapes by @NorbertBodziony in #14274 Show a refused key and stop retrying it every 10 minutes by @Sniezka1927 in #14271 Free a browser tab whose page stops answering by @Sniezka1927 in #14273 Tell agents why a sidebar folder tool failed by @Sniezka1927 in #14290 Let a Muse agent run when one of its apps does not start by @Sniezka1927 in #14286 build(nix): install OpenBot 0.76.1 by @github-actions[bot] in #14291 Keep agent IDs in Local scripts responses by @Sniezka1927 in #14308 Read replies aloud in any language with a cloud voice by @Sniezka1927 in #14316 Keep the wake origin when a Claude subagent starts its own task by @Sniezka1927 in #14317 Recover an OpenCode chat after a server says multimodal is not enabled by @Sniezka1927 in #14324 Keep a rel"
+      "note": "OpenBot v0.88.0"
     },
     {
-      "tag": "mobile-build/ios/1.4.13/41/fb68d91f414bd250d45ca204e041e59dfa9fc88a",
-      "title": "mobile-build/ios/1.4.13/41/fb68d91f414bd250d45ca204e041e59dfa9fc88a: release: prepare the mobile app v1.4.13 (#15360)",
-      "date": "2026-11-23",
-      "url": "https://github.com/nightly-labs/openbot/releases/tag/mobile-build%2Fios%2F1.4.13%2F41%2Ffb68d91f414bd250d45ca204e041e59dfa9fc88a",
+      "tag": "v0.87.0",
+      "title": "OpenBot v0.87.0",
+      "date": "2026-12-09",
+      "url": "https://github.com/nightly-labs/openbot/releases/tag/v0.87.0",
       "pre": false,
-      "note": "Set the mobile version to 1.4.13 and move the notes in apps/mobile/changelog.d into apps/mobile/CHANGELOG.md. Co-authored-by: Claude Opus 5.5 noreply@anthropic.com"
+      "note": "What's Changed Tell the agent the latest skill revision when revise_skill refuses it by @Sniezka1927 in #25886 Open the ChatGPT page from OpenBot when a Windows user adds an account by @Sniezka1927 in #25939 Read Bitwarden logins when a login has an empty website row by @Sniezka1927 in #25943 Count skills that ACP agents read with a shell command by @Sniezka1927 in #25946 Attach files from drives that Windows' native realpath cannot resolve by @Sniezka1927 in #25973 Treat the Gemini \"network issue\" error as a connection failure by @Sniezka1927 in #26007 Show Codex and Claude models whose id has a space by @Sniezka1927 in #26023 Read Gemini usage when Gemini is idle and has no reading by @Sniezka1927 in #26107 Clear the Signal rebalance home sg by @NorbertBodziony in #26096 Let an owner or admin turn on agent credits with Allow on the phone by @NorbertBodziony in #26103 Add the Hevy app t"
     },
     {
-      "tag": "mobile-build/android/1.4.13/31/15fa32c1d86fd58b98eb5d6914e19159a417d59a",
-      "title": "mobile-build/android/1.4.13/31/15fa32c1d86fd58b98eb5d6914e19159a417d59a: release: prepare the mobile app v1.4.13 (#15360)",
-      "date": "2026-11-23",
-      "url": "https://github.com/nightly-labs/openbot/releases/tag/mobile-build%2Fandroid%2F1.4.13%2F31%2F15fa32c1d86fd58b98eb5d6914e19159a417d59a",
+      "tag": "v0.86.1",
+      "title": "OpenBot v0.86.1",
+      "date": "2026-12-08",
+      "url": "https://github.com/nightly-labs/openbot/releases/tag/v0.86.1",
       "pre": false,
-      "note": "Set the mobile version to 1.4.13 and move the notes in apps/mobile/changelog.d into apps/mobile/CHANGELOG.md. Co-authored-by: Claude Opus 5.5 noreply@anthropic.com"
+      "note": "What's Changed build(nix): install OpenBot 0.86.0 by @github-actions[bot] in #25686 Record the database schema for OpenBot 0.86.0 by @NorbertBodziony in #25685 Set SIGNIN_D1_MODE to shadow in production by @NorbertBodziony in #24992 Stop the go-away reconnect loop of waiting desktop clients by @NorbertBodziony in #25812 Connect WhatsApp agents with an API key, and keep the linked device as legacy by @Sniezka1927 in #25814 Keep agent lists working when a queued message is missing by @Sniezka1927 in #25837 release: prepare v0.86.1 by @Sniezka1927 in #25847 Full Changelog : v0.86.0...v0.86.1"
     },
     {
-      "tag": "v0.76.1",
-      "title": "OpenBot v0.76.1",
-      "date": "2026-11-21",
-      "url": "https://github.com/nightly-labs/openbot/releases/tag/v0.76.1",
+      "tag": "mobile-build/ios/1.4.17/49/f6e601e9d88634ced498d3f5277c5984c669382b",
+      "title": "mobile-build/ios/1.4.17/49/f6e601e9d88634ced498d3f5277c5984c669382b",
+      "date": "2026-12-08",
+      "url": "https://github.com/nightly-labs/openbot/releases/tag/mobile-build%2Fios%2F1.4.17%2F49%2Ff6e601e9d88634ced498d3f5277c5984c669382b",
       "pre": false,
-      "note": "What's Changed Let Stop end a Claude turn that Claude no longer runs by @Sniezka1927 in #14228 Preview Word documents and open the agent workspace from Files by @NorbertBodziony in #14223 Ignore Linux GPU records that earlier versions wrote by mistake by @Sniezka1927 in #14236 build(nix): install OpenBot 0.76.0 by @github-actions[bot] in #14243 Keep only the newest boat snapshots and accept a changed apt Label by @NorbertBodziony in #14245 Move late 0.76.0 release notes into CHANGELOG.md by @NorbertBodziony in #14249 Open the agent browser in its own window by @NorbertBodziony in #14225 Release v0.76.1 by @NorbertBodziony in #14258 Full Changelog : v0.76.0...v0.76.1"
+      "note": "Show download progress on file preview buttons for joined server file…"
     },
     {
-      "tag": "v0.76.0",
-      "title": "OpenBot v0.76.0",
-      "date": "2026-11-21",
-      "url": "https://github.com/nightly-labs/openbot/releases/tag/v0.76.0",
+      "tag": "mobile-build/android/1.4.17/42/301a4fcc83f9e27aa3c170d860ce2d0b8c0f2d4b",
+      "title": "mobile-build/android/1.4.17/42/301a4fcc83f9e27aa3c170d860ce2d0b8c0f2d4b: Upload the Wear OS bundle to the wear:internal track (#26480)",
+      "date": "2026-12-08",
+      "url": "https://github.com/nightly-labs/openbot/releases/tag/mobile-build%2Fandroid%2F1.4.17%2F42%2F301a4fcc83f9e27aa3c170d860ce2d0b8c0f2d4b",
       "pre": false,
-      "note": "What's Changed Let agents find threads with the settings search by @Sniezka1927 in #13588 Show a question card that the runtime snapshot leaves out by @Sniezka1927 in #13585 Show why a provider Connect failed, and keep Pi warnings out of Last error by @Sniezka1927 in #13586 Hide the OpenBot launcher when another launcher starts the AppImage by @Sniezka1927 in #13596 Fit the window to a tile on tiling Linux desktops by @NorbertBodziony in #13589 Let an agent run tasks at the same time and get their results back by @NorbertBodziony in #13577 End an Antigravity routine run after routine_no_update by @Sniezka1927 in #13599 Load older thread messages when the user scrolls near the top by @NorbertBodziony in #13594 Tell the agent when a Telegram call fails because the relay is down by @Sniezka1927 in #13613 build(nix): install OpenBot 0.75.0 by @github-actions[bot] in #13621 Send the channel r"
+      "note": "Google Play refused wear:qa with \"Track not found: wear:qa\" in the 1.4.16 and 1.4.17 Android release runs (46878947670, 46898953862, 48108346997). The phone lane uploads to the track \"internal\", and a form factor track is \":\", so the Wear OS internal track is wear:internal. Co-authored-by: Claude Opus 5.5 noreply@anthropic.com"
     },
     {
-      "tag": "v0.75.0",
-      "title": "OpenBot v0.75.0",
-      "date": "2026-11-20",
-      "url": "https://github.com/nightly-labs/openbot/releases/tag/v0.75.0",
+      "tag": "mobile-build/android/1.4.17/41/301a4fcc83f9e27aa3c170d860ce2d0b8c0f2d4b",
+      "title": "mobile-build/android/1.4.17/41/301a4fcc83f9e27aa3c170d860ce2d0b8c0f2d4b: Let agents try to solve a CAPTCHA before a takeover (#26410)",
+      "date": "2026-12-08",
+      "url": "https://github.com/nightly-labs/openbot/releases/tag/mobile-build%2Fandroid%2F1.4.17%2F41%2F301a4fcc83f9e27aa3c170d860ce2d0b8c0f2d4b",
       "pre": false,
-      "note": "What's Changed Refuse an unknown trigger event in edit_workflow by @Sniezka1927 in #12892 Price GPT-6.2 Sol in agent usage by @Sniezka1927 in #12913 release: prepare the mobile app v1.4.12 by @nrb-dev in #12915 Save memory changes that a background subagent makes after the turn ends by @Sniezka1927 in #12911 Send the Signal home on system_remote_connect by @NorbertBodziony in #12919 Stop busy servers from running out of memory and freezing by @Sniezka1927 in #12929 Show the agent's model on a workflow agent step by @NorbertBodziony in #12930 End an ACP session start that the agent never answers by @Sniezka1927 in #12935 Show the media node prompt panel only on hover by @NorbertBodziony in #12933 Say why an MCP server did not start when it is down or cannot be reached by @Sniezka1927 in #12937 Keep an ended turn from staying active after a late steer by @Sniezka1927 in #12936 Show a workf"
+      "note": "Let agents try to solve a CAPTCHA before a takeover Before, every CAPTCHA that the one checkbox click did not pass stopped the task until the user took over the browser, and a routine stopped at the same check on each run. Now the agent tries to solve the check from a screenshot on a task that the user asked for, also in a routine. It asks for a takeover (in a routine, a report) after 3 tries that fail or when a screenshot is refused. It sends no page data to a solver service. Blocks stay reports. Fixes #11161 Fixes #7323 Fixes #9984 Fixes #16925 Fixes #26131 Limit a CAPTCHA try to the puzzle itself The agent now picks images, moves a slider, or types the characters in the picture, and never types other data that the page asks for. A page that poses as a check cannot get account data this way. The snapshot text also says that a routine tries first, and that a model that cannot see the pi"
     },
     {
-      "tag": "mobile-announced/v1.4.12/ios",
-      "title": "mobile-announced/v1.4.12/ios",
-      "date": "2026-11-20",
-      "url": "https://github.com/nightly-labs/openbot/releases/tag/mobile-announced%2Fv1.4.12%2Fios",
+      "tag": "v0.86.0",
+      "title": "OpenBot v0.86.0",
+      "date": "2026-12-07",
+      "url": "https://github.com/nightly-labs/openbot/releases/tag/v0.86.0",
       "pre": false,
-      "note": "Mark the mobile app 1.4.12 available on iOS, and turn on its cloud se…"
+      "note": "What's Changed Add Codex accounts with an API key and list the models of the key by @NorbertBodziony in #24257 Give invalid_time for a restore time before the time index of the object by @NorbertBodziony in #24232 Fill the session token directory in production by @NorbertBodziony in #24284 Add a local 10x scale step test of the account Worker by @NorbertBodziony in #24305 Limit dictation threads to the processor count by @Sniezka1927 in #24322 build(nix): install OpenBot 0.85.0 by @github-actions[bot] in #24326 Add Claude and Gemini accounts with an API key by @NorbertBodziony in #24307 Add the v0.85.0 released database schema by @NorbertBodziony in #24330 Keep the extension sign-in request list in the AccountLive object by @NorbertBodziony in #24320 Cache Signal homes and chat routes per location in the account Worker by @NorbertBodziony in #24325 Serve the host list from a copy in the "
     },
     {
-      "tag": "mobile-announced/v1.4.12/android",
-      "title": "mobile-announced/v1.4.12/android",
-      "date": "2026-11-20",
-      "url": "https://github.com/nightly-labs/openbot/releases/tag/mobile-announced%2Fv1.4.12%2Fandroid",
+      "tag": "v0.85.0",
+      "title": "OpenBot v0.85.0",
+      "date": "2026-12-06",
+      "url": "https://github.com/nightly-labs/openbot/releases/tag/v0.85.0",
       "pre": false,
-      "note": "Mark the mobile app 1.4.12 available on Android, and turn on its clou…"
+      "note": "What's Changed Give openbot-ci-4 6 big CI slots by @Sniezka1927 in #23304 Open the full sign-in link from the device-code dialog by @Sniezka1927 in #23320 Keep closed question cards in task threads by @Sniezka1927 in #21140 Keep the phone agent list order while a finger is on it by @nrb-dev in #23201 Stretch an agent bubble with a Markdown table to its wide width by @Sniezka1927 in #22991 Remove unused OpenBot images on Docker instance hosts by @Sniezka1927 in #23328 Translate the Vault screens into Portuguese by @Sniezka1927 in #22319 Connect the phone app to servers without a hidden web view by @nrb-dev in #23322 Import the logins of a NordPass CSV export into the Vault by @Sniezka1927 in #21705 Remove a stale sent message copy from the end of a phone agent chat by @nrb-dev in #23315 Show chat pictures over 2 MB in the web app by @Sniezka1927 in #22433 Explain a server error from an MC"
     },
     {
-      "tag": "v0.74.0",
-      "title": "OpenBot v0.74.0",
-      "date": "2026-11-20",
-      "url": "https://github.com/nightly-labs/openbot/releases/tag/v0.74.0",
+      "tag": "v0.84.0",
+      "title": "OpenBot v0.84.0",
+      "date": "2026-12-05",
+      "url": "https://github.com/nightly-labs/openbot/releases/tag/v0.84.0",
       "pre": false,
-      "note": "What's Changed Add an Open Agent shortcut that opens the chat of the shortcut agent by @nrb-dev in #12036 Stop three iPhone crashes of the mobile app 1.4.10 by @nrb-dev in #12055 Free the upload slots of failed site replaces by @Sniezka1927 in #12069 Show the CRM form lists above the form dialog by @NorbertBodziony in #12071 Add the Singapore Signal home sg by @NorbertBodziony in #12065 Add an MCP server whose tool schema uses a boolean property schema by @Sniezka1927 in #12080 Start a stopped provider again on the next request by @Sniezka1927 in #8746 Close a browser tab that an earlier operation blocks by @Sniezka1927 in #12083 Send a routine's final answer after a teammate replies by @Sniezka1927 in #12076 Say that the sign-in page refused a relayed MCP sign-in by @Sniezka1927 in #11920 Stop loading ~/.claude memory into Claude agents when the Claude setup switch is off by @Sniezka192"
+      "note": "What's Changed Let a CI runner host use another Ubuntu mirror and document openbot-ci-4 by @Sniezka1927 in #22678 Find used translation keys from one set of code literals in i18n:check by @Sniezka1927 in #22691 Make agent charts more reliable and less expensive by @NorbertBodziony in #22696 build(nix): install OpenBot 0.83.0 by @github-actions[bot] in #22716 Add one command to install and check a CI runner host, and a capacity model by @Sniezka1927 in #22715 Keep the Signal handoff linked while the new slot reads a large state by @NorbertBodziony in #22730 Give each Contabo pool machine its own display name by @Sniezka1927 in #22726 Count token failures in the CI slot backoff and never let systemd give up a slot by @Sniezka1927 in #22733 Retry the upgrade check agent while its custom agent shows not installed by @NorbertBodziony in #22701 Copy the charts workspace manifest into the Signa"
     },
     {
-      "tag": "mobile-build/ios/1.4.12/40/958124356d6cada11486e34297c20d477d3a0e03",
-      "title": "mobile-build/ios/1.4.12/40/958124356d6cada11486e34297c20d477d3a0e03: Fix the iOS release build and the Google Play feature check (#12967)",
-      "date": "2026-11-19",
-      "url": "https://github.com/nightly-labs/openbot/releases/tag/mobile-build%2Fios%2F1.4.12%2F40%2F958124356d6cada11486e34297c20d477d3a0e03",
+      "tag": "remote-desktop-runtime-bbb899936a79699677c324f1fbb6501bcb23c2a7e2609bfec77a02760aaabe74",
+      "title": "Remote desktop runtime bbb899936a79699677c324f1fbb6501bcb23c2a7e2609bfec77a02760aaabe74",
+      "date": "2026-12-04",
+      "url": "https://github.com/nightly-labs/openbot/releases/tag/remote-desktop-runtime-bbb899936a79699677c324f1fbb6501bcb23c2a7e2609bfec77a02760aaabe74",
       "pre": false,
-      "note": "Make the react-native-screens 4.30.1 patch again from the 4.30.1 source. Two hunks for RNSScreenStackHeaderConfig.mm had the line numbers of the old version. Bun applies a hunk at its line number and does not check the context, so the patched file did not compile and the iOS archive failed. Declare android.hardware.screen.portrait and android.hardware.wifi as not required. The portrait orientation and the ACCESS_WIFI_STATE permission of expo-network made Google Play mark them as required, and Play stopped the review of 1.4.12. These native changes make a new runtime version for Android and iOS. Co-authored-by: Claude Opus 5.5 noreply@anthropic.com"
+      "note": "Pinned Sunshine and Moonlight Web runtime for OpenBot. This prerelease is not an OpenBot application update."
     }
   ]
 }

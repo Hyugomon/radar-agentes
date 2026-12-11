@@ -1,87 +1,87 @@
 {
   "repo": "agentvivekkumar/dontbemichael",
   "source": "releases.atom",
-  "checked_at": "2026-11-23",
+  "checked_at": "2026-12-10",
   "entries": [
     {
-      "tag": "v0.4.3",
-      "title": "v0.4.3",
-      "date": "2026-11-21",
-      "url": "https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.4.3",
+      "tag": "v0.5.8",
+      "title": "v0.5.8",
+      "date": "2026-12-10",
+      "url": "https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.5.8",
       "pre": false,
-      "note": "Don't Be Michael v0.4.3 An AI office for your small business. Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. What's new in 0.4.3 Run two separate businesses on one computer. Each business keeps its own settings, saved passwords and keys, files, history and, if you choose, its own Claude account. The business name in the top bar switches between them, and switching closes the open office properly first. Add a business while the open one keeps working. Setup opens over the office, and the new business's folder is named after it. Back up everything and restore it on a new computer. One file holds every business, with saved passwords and keys locked by a backup password. Always allowed, for the privacy check. List your business's own public names and links, and an Ask me card offers to allow what the check kept back. S"
+      "note": "Don't Be Michael v0.5.8 An AI office for your small business. Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. What's new in 0.5.8 The office opens even when antivirus or a sync tool holds one of its setup files, and nothing is saved to the office's shared history until its list of private files can be written. One member's folder that cannot be read no longer stops messages for the whole team, and a failed automatic update download is handled once. Automatic failure reports now name what broke, such as the Windows crash code, an engine crash, the part a Work style answer left out, or the system call that failed. Every feature, release by release: docs/FEATURES.md Download Platform Download Mac (Apple Silicon and Intel) Dont-Be-Michael-0.5.8-mac-universal.dmg Windows 11 (x64): Dont-Be-Michael-0.5.8-win-x64-setup.exe "
     },
     {
-      "tag": "v0.4.2",
-      "title": "v0.4.2",
-      "date": "2026-11-17",
-      "url": "https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.4.2",
+      "tag": "v0.5.7",
+      "title": "v0.5.7",
+      "date": "2026-12-10",
+      "url": "https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.5.7",
       "pre": false,
-      "note": "Don't Be Michael v0.4.2 An AI office for your small business. Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. What's new in 0.4.2 Team members attach files from their folder. Ask a team member to email a client the statements in its folder, and the files go with the email. On Send on approval the card lists each file: open it, or take it off before you approve. A file a teammate keeps is handed over first. Slow shares no longer stall a turn, and a network path is never shown as missing. Quoted text in the terminal links the file inside it, when the quote is a sentence rather than a path. Every feature, release by release: docs/FEATURES.md Download Platform Download Mac (Apple Silicon and Intel) Dont-Be-Michael-0.4.2-mac-universal.dmg Windows 11 (x64): Dont-Be-Michael-0.4.2-win-x64-setup.exe . ARM PCs aren't supporte"
+      "note": "Don't Be Michael v0.5.7 An AI office for your small business. Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. What's new in 0.5.7 Google Calendar and Drive, on any Google account. Sign in with Google in Settings, then give each member Calendar or Drive on their Access tab: Off, Read only or Can change. Members can add Google Meet links to events. Calendar guests outside the business follow each member's email Sending choice, so a member who cannot send freely asks you first. Settings shows the app's own connections in one group, and Waiting for you in the dock opens Michael's question with your reply started. Every feature, release by release: docs/FEATURES.md Download Platform Download Mac (Apple Silicon and Intel) Dont-Be-Michael-0.5.7-mac-universal.dmg Windows 11 (x64): Dont-Be-Michael-0.5.7-win-x64-setup.exe . A"
     },
     {
-      "tag": "v0.4.1",
-      "title": "v0.4.1",
-      "date": "2026-11-14",
-      "url": "https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.4.1",
+      "tag": "v0.5.6",
+      "title": "v0.5.6",
+      "date": "2026-12-09",
+      "url": "https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.5.6",
       "pre": false,
-      "note": "Don't Be Michael v0.4.1 An AI office for your small business. Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. What's new in 0.4.1 Job changes work in every office. A job change, such as a better job description offered for a team member, failed every time in an office whose folder Claude Code had never been opened in. These checks now run in a folder of their own that Claude never stops on. Every feature, release by release: docs/FEATURES.md Download Platform Download Mac (Apple Silicon and Intel) Dont-Be-Michael-0.4.1-mac-universal.dmg Windows 11 (x64): Dont-Be-Michael-0.4.1-win-x64-setup.exe . ARM PCs aren't supported. This build is not yet signed with a Microsoft certificate: when Windows says Windows protected your PC , click More info , then Run anyway . Linux will follow. Source code (zip) · Source code (tar.g"
+      "note": "Don't Be Michael v0.5.6 An AI office for your small business. Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. What's new in 0.5.6 An answer that comes before a card's check back time reaches you at once, and members are told the office's own time, so an evening follow up is never filed for the wrong day. The team starts a few at a time when the office opens, and a member only waiting on a slow Claude is no longer stopped as not reporting. A reply card from a Send only mailbox shows the email it answers, and the approved reply joins that email's thread. Every feature, release by release: docs/FEATURES.md Download Platform Download Mac (Apple Silicon and Intel) Dont-Be-Michael-0.5.6-mac-universal.dmg Windows 11 (x64): Dont-Be-Michael-0.5.6-win-x64-setup.exe . ARM PCs aren't supported. This build is not yet signed with"
     },
     {
-      "tag": "v0.4.0",
-      "title": "v0.4.0",
-      "date": "2026-11-13",
-      "url": "https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.4.0",
+      "tag": "v0.5.5",
+      "title": "v0.5.5",
+      "date": "2026-12-08",
+      "url": "https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.5.5",
       "pre": false,
-      "note": "Don't Be Michael v0.4.0 An AI office for your small business. Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. What's new in 0.4.0 Job changes and team checks work on every Mac. On some Macs a job change, such as a better job description offered for a team member, failed every time. Claude Code's startup warning now never stops them. Every feature, release by release: docs/FEATURES.md Download Platform Download Mac (Apple Silicon and Intel) Dont-Be-Michael-0.4.0-mac-universal.dmg Windows 11 (x64): Dont-Be-Michael-0.4.0-win-x64-setup.exe . ARM PCs aren't supported. This build is not yet signed with a Microsoft certificate: when Windows says Windows protected your PC , click More info , then Run anyway . Linux will follow. Source code (zip) · Source code (tar.gz) Installing on your Mac Open the downloaded .dmg and drag"
+      "note": "Don't Be Michael v0.5.5 An AI office for your small business. Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. What's new in 0.5.5 Michael starts on Windows again, and hire checks and Work style rewrites answer properly there. No member files its whole inbox at once, so approved work is never filed away unread. A member doing real work is no longer stopped for writing fast, and Haiku 5.5, Sonnet 5.5 and Fable 5.2 are in every model list. Every feature, release by release: docs/FEATURES.md Download Platform Download Mac (Apple Silicon and Intel) Dont-Be-Michael-0.5.5-mac-universal.dmg Windows 11 (x64): Dont-Be-Michael-0.5.5-win-x64-setup.exe . ARM PCs aren't supported. This build is not yet signed with a Microsoft certificate: when Windows says Windows protected your PC , click More info , then Run anyway . Linux will"
     },
     {
-      "tag": "v0.3.9",
-      "title": "v0.3.9",
-      "date": "2026-11-13",
-      "url": "https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.3.9",
+      "tag": "v0.5.4",
+      "title": "v0.5.4",
+      "date": "2026-12-07",
+      "url": "https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.5.4",
       "pre": false,
-      "note": "Don't Be Michael v0.3.9 An AI office for your small business. Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. What's new in 0.3.9 Pulse can change a job's set times for you. For a job that runs at set times or on chosen days, Run less and Run more offer its own times thinned or filled in, ready to apply with Undo. No more stuck loading screen after sleep. A window left on the loading screen when the Mac wakes is noticed and loaded again. Links to files with spaces in their names open, in a tab, instead of showing the raw path. A job change that cannot work says why, instead of asking you to try again for something a retry cannot fix. Every feature, release by release: docs/FEATURES.md Download Platform Download Mac (Apple Silicon and Intel) Dont-Be-Michael-0.3.9-mac-universal.dmg Windows 11 (x64): Dont-Be-Michael-0."
+      "note": "Don't Be Michael v0.5.4 An AI office for your small business. Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. What's new in 0.5.4 A new office shows itself setting up. A checklist card shows Michael and the team clocking in, schedules set and first tasks handed out, then a short tour and Michael's note on your first minute. Files you attach reach the member doing the work, in Ask me and Talk to Michael, wherever you keep them. Keys and login files are never handed over. The team fills the business dictionary, instead of waiting on you, and a busy member's card no longer says \"Nothing right now\". Every feature, release by release: docs/FEATURES.md Download Platform Download Mac (Apple Silicon and Intel) Dont-Be-Michael-0.5.4-mac-universal.dmg Windows 11 (x64): Dont-Be-Michael-0.5.4-win-x64-setup.exe . ARM PCs aren't "
     },
     {
-      "tag": "v0.3.8",
-      "title": "v0.3.8",
-      "date": "2026-11-12",
-      "url": "https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.3.8",
+      "tag": "v0.5.3",
+      "title": "v0.5.3",
+      "date": "2026-12-07",
+      "url": "https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.5.3",
       "pre": false,
-      "note": "Don't Be Michael v0.3.8 An AI office for your small business. Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. What's new in 0.3.8 A lighter app. Features owners never used are gone: voice, webhooks, Slack, the History tab, languages other than English and every AI engine but Claude Code, Codex and Gemini. All clear has something to say. With every question answered, Michael offers one tip from your office, a saving or an unused connector, or shows what the team did today. Pulse shows each change you applied, on its own line, with what it saves or costs and its own Undo. More private. The prompts you type to team members are no longer saved, and the ones an older version saved are deleted. Every feature, release by release: docs/FEATURES.md Download Platform Download Mac (Apple Silicon and Intel) Dont-Be-Michael-0.3."
+      "note": "Don't Be Michael v0.5.3 An AI office for your small business. Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. What's new in 0.5.3 The office floor says who made it. By Vivek is lettered small on the platform's left side, mirroring the GAACC AI Labs mark across the front corner. Click it to open vivekkumar.ai, in your browser. Rest the pointer on it to see the full name. It reads clearly on light and dark floors, just like the program mark. Every feature, release by release: docs/FEATURES.md Download Platform Download Mac (Apple Silicon and Intel) Dont-Be-Michael-0.5.3-mac-universal.dmg Windows 11 (x64): Dont-Be-Michael-0.5.3-win-x64-setup.exe . ARM PCs aren't supported. This build is not yet signed with a Microsoft certificate: when Windows says Windows protected your PC , click More info , then Run anyway . Linux w"
     },
     {
-      "tag": "v0.3.7",
-      "title": "v0.3.7",
-      "date": "2026-11-09",
-      "url": "https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.3.7",
+      "tag": "v0.5.2",
+      "title": "v0.5.2",
+      "date": "2026-12-06",
+      "url": "https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.5.2",
       "pre": false,
-      "note": "Don't Be Michael v0.3.7 An AI office for your small business. Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. What's new in 0.3.7 Cards show what they rest on. The pages, records, emails and files behind an Ask me card sit as chips under its question, and a card that says nothing was found shows where the team looked. Focus on one department, with a row of chips on Ask me, and answer a question with a file: paste a screenshot, drop a file or use the paperclip. A job update is worked into the member's own job, and its card shows exactly which lines it adds, changes and removes. Each team member works within its role. It asks the teammates who could know before Michael, and records such as the customer list live with the role that keeps them. A safer office. Team members save files only in their own folders, a member "
+      "note": "Don't Be Michael v0.5.2 An AI office for your small business. Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. What's new in 0.5.2 Business dictionary. The team proposes what words mean in your business, how they relate and the rules that hold, and nothing goes in until you approve it on Needs you. Edit it in Settings, in Memory and Knowledge, Business dictionary: add, rename, merge or retire items. The office floor shows who checks each channel, with WhatsApp as a phone stand beside the mailbox posts. Every feature, release by release: docs/FEATURES.md Download Platform Download Mac (Apple Silicon and Intel) Dont-Be-Michael-0.5.2-mac-universal.dmg Windows 11 (x64): Dont-Be-Michael-0.5.2-win-x64-setup.exe . ARM PCs aren't supported. This build is not yet signed with a Microsoft certificate: when Windows says Windows "
     },
     {
-      "tag": "v0.3.6",
-      "title": "v0.3.6",
-      "date": "2026-11-06",
-      "url": "https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.3.6",
+      "tag": "v0.5.1",
+      "title": "v0.5.1",
+      "date": "2026-12-06",
+      "url": "https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.5.1",
       "pre": false,
-      "note": "Don't Be Michael v0.3.6 An AI office for your small business. Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. What's new in 0.3.6 Anything your team finds for you reaches Needs you. Things only you can do wait on a card until you press Done, and notices with real stakes, such as money or a deadline, wait until you clear them. Routine email stays with the team. A question you leave open is never just dropped. The team member who asked decides whether to drop it, settle it or ask again, now or later. Open the original. A document links the file and email it came from, and an email attachment opens read only in its own app. Word documents keep their headings, lists and tables, and cards are short summaries that link their email. A new version and a ready case study arrive as Michael's cards, and the Needs you column mi"
+      "note": "Don't Be Michael v0.5.1 An AI office for your small business. Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. What's new in 0.5.1 WhatsApp Business, read and suggest. Connect your number through your own Bird account in Settings, Connections, WhatsApp, and keep using the WhatsApp Business app on your phone. Replies wait on Needs you, with Send from the office or Copy to WhatsApp to send it from your phone. Guided setup, with a button to each Bird page, and Michael answers how to connect. Every feature, release by release: docs/FEATURES.md Download Platform Download Mac (Apple Silicon and Intel) Dont-Be-Michael-0.5.1-mac-universal.dmg Windows 11 (x64): Dont-Be-Michael-0.5.1-win-x64-setup.exe . ARM PCs aren't supported. This build is not yet signed with a Microsoft certificate: when Windows says Windows protected your"
     },
     {
-      "tag": "v0.3.5",
-      "title": "v0.3.5",
-      "date": "2026-11-04",
-      "url": "https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.3.5",
+      "tag": "v0.5.0",
+      "title": "v0.5.0",
+      "date": "2026-12-04",
+      "url": "https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.5.0",
       "pre": false,
-      "note": "Don't Be Michael v0.3.5 An AI office for your small business. Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. What's new in 0.3.5 Get featured: a case study of your office. Pulse builds a customer story page in your own brand, with how your office is set up and the hours the team worked while you were away. Every number comes from Pulse, and you send it to us from your own mailbox. A custom REST connection can hold a saved call. Team members send only their words; the fixed parts stay fixed. Foundation lists stay open until you say that's all, and what your team's work sees waits for you to decide. A first click on an email opens it, and a sleeping Mac no longer holds a team member back. Every feature, release by release: docs/FEATURES.md Download Platform Download Mac (Apple Silicon and Intel) Dont-Be-Michael-0.3.5"
+      "note": "Don't Be Michael v0.5.0 An AI office for your small business. Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. What's new in 0.5.0 A new install opens cleanly. Opening the app from Finder for the first time, before setup, no longer reports an error. A git check that cannot run says so, instead of saying git is missing. Temp files are cleared, when the app quits or restarts. Every feature, release by release: docs/FEATURES.md Download Platform Download Mac (Apple Silicon and Intel) Dont-Be-Michael-0.5.0-mac-universal.dmg Windows 11 (x64): Dont-Be-Michael-0.5.0-win-x64-setup.exe . ARM PCs aren't supported. This build is not yet signed with a Microsoft certificate: when Windows says Windows protected your PC , click More info , then Run anyway . Linux will follow. Source code (zip) · Source code (tar.gz) Installing on y"
     },
     {
-      "tag": "v0.3.4",
-      "title": "v0.3.4",
-      "date": "2026-11-01",
-      "url": "https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.3.4",
+      "tag": "v0.4.9",
+      "title": "v0.4.9",
+      "date": "2026-12-02",
+      "url": "https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.4.9",
       "pre": false,
-      "note": "Don't Be Michael v0.3.4 An AI office for your small business. Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. What's new in 0.3.4 Give one team member access to one outside service. Custom integrations reach only the members you name, at Read only or Can change, and taking access away holds on the next call. Team members save email attachments. They go to the member's own folder, ready to read. Teammates hand files over by asking. The app carries the file across, so nobody opens another member's folder. Word, Excel, PowerPoint and PDF files open in an office tab, and a card that names a folder opens that folder. The dock stays calm. Older messages fold behind the latest exchange, and the unread count sits on the up arrow. About twenty fixes from contributors, including safer task board saves and terminal shortcuts o"
+      "note": "Don't Be Michael v0.4.9 An AI office for your small business. Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. What's new in 0.4.9 Ask for changes keeps your edits. Wording you change on an email card goes back to the team member with your note, and the new draft keeps it word for word. Files you took off stay off, unless your note says otherwise. A part you cleared is written anew, as your note asks, instead of coming back as the old draft. Every feature, release by release: docs/FEATURES.md Download Platform Download Mac (Apple Silicon and Intel) Dont-Be-Michael-0.4.9-mac-universal.dmg Windows 11 (x64): Dont-Be-Michael-0.4.9-win-x64-setup.exe . ARM PCs aren't supported. This build is not yet signed with a Microsoft certificate: when Windows says Windows protected your PC , click More info , then Run anyway . Linux "
     }
   ]
 }

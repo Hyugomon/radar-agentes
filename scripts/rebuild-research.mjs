@@ -4,7 +4,7 @@
  *
  * Uso: node scripts/rebuild-research.mjs
  */
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { dirname, join } from 'node:path'
 
@@ -69,6 +69,14 @@ function dossierFor(p) {
 - **Estado**: ${p.release_status || '—'} · **Releases en 90 días**: ${p.releases_90 ?? '—'}
 - **Revisado**: ${p.release_checked_at || '—'} · **Fuente**: ${p.release_source || '—'}
 ${p.release_highlight ? `\n**Qué trae**: ${p.release_highlight}\n` : ''}${p.release_impact ? `\n**Impacto en la ficha**: ${p.release_impact}\n` : ''}${releaseNote}`
+  const vLog = p.versions_since_last_review
+  const versionHistoryBlock = vLog
+    ? `\n## Historial de versiones revisadas (${vLog.from_date} → ${vLog.to_date})\n\n` +
+      `- **Base previa**: \`${vLog.baseline_tag || '—'}\` · **Nuevas versiones revisadas**: ${vLog.count}\n\n` +
+      (vLog.versions?.length
+        ? vLog.versions.map(v => `- [\`${v.tag}\`](${v.url}) (${v.date}${v.pre ? ', pre-release' : ''}) — ${v.summary || 'Sin notas detalladas.'}`).join('\n')
+        : `- Sin nuevas releases publicadas entre ${vLog.from_date} y ${vLog.to_date}.`) + '\n'
+    : ''
 
   return `# ${p.name} — dossier de investigación
 
@@ -88,7 +96,7 @@ ${p.summary || p.description || '—'}
 
 > ${p.tagline || ''}
 ${warningBlock}${note}
-${release}
+${release}${versionHistoryBlock}
 ## Evidencia de la investigación
 
 ${featureLines}
@@ -173,6 +181,23 @@ for (const p of index.projects) {
 
   const dir = join(researchRoot, p.slug)
   mkdirSync(dir, { recursive: true })
+  const verPath = join(dir, 'versions-2026-11-23-to-2026-12-10.json')
+  if (existsSync(verPath)) {
+    const verData = JSON.parse(readFileSync(verPath, 'utf8'))
+    p.versions_since_last_review = {
+      from_date: verData.from_date,
+      to_date: verData.to_date,
+      baseline_tag: verData.baseline_tag || null,
+      count: verData.count ?? (verData.versions || []).length,
+      versions: (verData.versions || []).map(v => ({
+        tag: v.tag,
+        date: v.date,
+        pre: !!v.pre,
+        url: v.url,
+        summary: v.summary
+      }))
+    }
+  }
   writeFileSync(join(dir, 'dossier.md'), dossierFor(p), 'utf8')
 }
 

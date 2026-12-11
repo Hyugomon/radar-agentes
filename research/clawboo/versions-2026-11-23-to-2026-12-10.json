@@ -1,0 +1,24 @@
+{
+  "slug": "clawboo",
+  "full_name": "clawboo/clawboo",
+  "repo": "https://github.com/clawboo/clawboo",
+  "from_date": "2026-11-23",
+  "to_date": "2026-12-10",
+  "baseline_tag": "clawboo@0.9.1",
+  "baseline_date": "2026-11-19",
+  "latest_tag": "clawboo@0.9.2",
+  "latest_date": "2026-11-26",
+  "count": 1,
+  "source": "releases.atom",
+  "versions": [
+    {
+      "tag": "clawboo@0.9.2",
+      "title": "clawboo@0.9.2",
+      "date": "2026-11-26",
+      "pre": false,
+      "url": "https://github.com/clawboo/clawboo/releases/tag/clawboo%400.9.2",
+      "summary": "Patch Changes 2d2cdc5 : A program that posts into an agent's one-to-one chat, such as a script, a bot bridge or a second app, can now send each message once and tell which rows answer it. POST /api/agents/:agentId/chat starts one tu...",
+      "body": "Patch Changes 2d2cdc5 : A program that posts into an agent's one-to-one chat, such as a script, a bot bridge or a second app, can now send each message once and tell which rows answer it. POST /api/agents/:agentId/chat starts one turn per entryId , ever. Sending the same id to the same chat again stores nothing, starts no turn and answers 202 with \"duplicate\": true , so retrying after a dropped connection is safe. To try again after a turn failed, send a new id. An id another chat already holds answers 409 with \"error\": \"entry_id_in_use\" . Before, that message was dropped and its turn still ran. Every 202 now returns the message's entryId , including the one the server makes when you send none. The reply and every notice of a message's turn (a paused agent, a budget, a failed run, a turn too large for the model, a busy agent, a hand-off that did not start) carry inReplyTo , that message's entryId . Two messages waiting for one agent are not always answered in the order they came, so this is how to match a reply to its message. Turns Clawboo starts by itself, such as Boo Zero reading results a team sent back, carry none. GET /api/agents/chat/heads?agents=a,b answers the newest row id of each chat, { \"heads\": { \" \": } } , for agents whose chat the server runs (Clawboo Native, Claude Code, Codex and Hermes). Open that chat's stream with ?since= to get exactly what comes after it. Without agents it lists every such agent that is not archived. It takes up to 200 ids. c47a201 : When the server runs Boo Zero's one-to-one chat (Clawboo Native, Claude Code, Codex and Hermes), the server now writes Boo Zero's rules into each turn, instead of the dashboard. A program that posts to Boo Zero with POST /api/agents/:agentId/chat sends the person's words and, for an @Team message, that team's teamId . The server adds Boo Zero's rules and what the team has been doing, so every client gets the same turn as the dashboard. The server knows when a turn carries what a team has been doing, which limits the teams it can hand work to. Words a person types that only look like a team's activity no longer limit it. A dashboard tab left open from before the update keeps working for this release: a message that already carries Boo Zero's rules gets no second set. 415411d : Settings for anyone who runs Clawboo for several people and wants a say over agents' screens on Linux. Each is an environment variable or a key in the operator settings file, and only an administrator sets them. CLAW"
+    }
+  ]
+}

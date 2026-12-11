@@ -1,87 +1,87 @@
 {
   "repo": "NousResearch/hermes-agent",
   "source": "releases.atom",
-  "checked_at": "2026-11-23",
+  "checked_at": "2026-12-10",
   "entries": [
     {
-      "tag": "canary.20261123T065600Z-v0.23.3",
-      "title": "Hermes Agent canary canary.20261123T065600Z-v0.23.3",
-      "date": "2026-11-23",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261123T065600Z-v0.23.3",
+      "tag": "rc.3-v1.0.1",
+      "title": "rc.3-v1.0.1",
+      "date": "2026-12-10",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.3-v1.0.1",
       "pre": true,
-      "note": "Hermes Agent v0.23.3+canary.20261123T065600Z (canary.20261123T065600Z-v0.23.3) Release Date: November 23, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIX Windows ARM (arm64 / aarch64) MSIX Native install/chat smoke Download availability is independent of smoke status. Each result covers all native legs in that format group. Linux AppImages and unsigned Store envelopes are not install-smoked. No-upload dry tags have no download handoff and are not smoke-qualified. Packages Smoke status macOS DMG + ZIP (arm64) Passed Windows MSIX (arm64) Passed Windows MSIX (x64) Passed ✨ Features Release): wire commit claims into stable-release.yml with read-only native legs ( 0c55aa60 ) — @ethernet8023 Plugin-catalog: add creatorplaybooks (unofficial community plugin) ( dd15386d ) — @1nc0gn30 Plugin-catalog): add valetudo plugin ( d56d4c"
+      "note": "{\"attempt\":3,\"autopublish\":false,\"claimEpoch\":1796943210,\"commit\":\"14…"
     },
     {
-      "tag": "canary.20261122T064429Z-v0.23.3",
-      "title": "canary.20261122T064429Z-v0.23.3",
-      "date": "2026-11-22",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261122T064429Z-v0.23.3",
+      "tag": "rc.2-v1.0.1",
+      "title": "rc.2-v1.0.1",
+      "date": "2026-12-10",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.2-v1.0.1",
       "pre": true,
-      "note": "{\"commit\":\"a26e2a10ea78daed0b018424e6a6e4c8f7195194\",\"kind\":\"canary\",…"
+      "note": "{\"attempt\":2,\"autopublish\":false,\"claimEpoch\":1796932634,\"commit\":\"3c…"
     },
     {
-      "tag": "canary.20261122T000948Z-v0.23.3",
-      "title": "canary.20261122T000948Z-v0.23.3",
-      "date": "2026-11-22",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261122T000948Z-v0.23.3",
+      "tag": "rc.1-v1.0.1",
+      "title": "rc.1-v1.0.1",
+      "date": "2026-12-10",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.0.1",
       "pre": true,
-      "note": "{\"commit\":\"a92fd337b0adfc736886029f844df1fbaa9e999e\",\"kind\":\"canary\",…"
+      "note": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1796929428,\"commit\":\"86…"
     },
     {
-      "tag": "canary.20261121T064420Z-v0.23.3",
-      "title": "canary.20261121T064420Z-v0.23.3",
-      "date": "2026-11-21",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261121T064420Z-v0.23.3",
+      "tag": "canary.20261210T143256Z-v1.0.0",
+      "title": "canary.20261210T143256Z-v1.0.0",
+      "date": "2026-12-10",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261210T143256Z-v1.0.0",
       "pre": true,
-      "note": "{\"commit\":\"a3b993b98a1c679193bd8d4ea99b89ce7614bfde\",\"kind\":\"canary\",…"
+      "note": "{\"commit\":\"4c6662f74a760d05691beb7841f7ef631c93a397\",\"kind\":\"canary\",…"
     },
     {
-      "tag": "v0.23.3",
-      "title": "Hermes Agent v0.23.3",
-      "date": "2026-11-20",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.3",
-      "pre": false,
-      "note": "Hermes Agent v0.23.3 Release Date: November 19, 2026 Patch release. This tag rolls up the ~370 PRs merged since v0.23.2 into a stable release for the GitHub release (CLI and installers), the Microsoft Store app, Docker and Hermes Cloud. Full curated notes for this window ship with v0.24.0. About this release Measured at commit caafe5389ae , the window since v0.23.2 contains 1,657 non-merge commits across 3,948 changed files (+222,379 / −96,154), 370 merged PRs and 60 closed issues . Also in the window, undocumented here on purpose: one prompt-cache lifecycle controller (warming through long tool runs, compaction of idle chats before the 1h cache expires, Nous Portal on the full 1h lifecycle, prompt_caching.cache_ttl defaulting to auto ), compaction that archives the tool results it drops, the proactive tool-result prune on by default, a one-question first-run CLI setup with the free tier"
+      "tag": "canary.20261210T065530Z-v1.0.0",
+      "title": "Hermes Agent canary canary.20261210T065530Z-v1.0.0",
+      "date": "2026-12-10",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261210T065530Z-v1.0.0",
+      "pre": true,
+      "note": "Hermes Agent v1.0.0+canary.20261210T065530Z (canary.20261210T065530Z-v1.0.0) Release Date: December 10, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and updates) Native install/chat smoke Download availability is independent of smoke status. Each result covers all native legs in that format group. Diagnostic Linux AppImage install/chat smokes run independently of the required table below; unsigned Store envelopes are not install-smoked. No-upload dry tags have no download handoff and are not smoke-qualified. Packages Smoke status macOS DMG + ZIP (arm64) Passed Windows MSIX (arm64) Passed Windows MSIX (x64) Passed ✨ Features Desktop): select Stable, Canary, or Main channel for Webapp and remote hosts ( 97c68e51 ) — @BearHuddlest"
     },
     {
-      "tag": "v0.23.3+canary.20261120T064609Z",
-      "title": "Hermes Agent canary v0.23.3+canary.20261120T064609Z",
-      "date": "2026-11-20",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.3%2Bcanary.20261120T064609Z",
+      "tag": "canary.20261210T022429Z-v1.0.0",
+      "title": "Hermes Agent canary canary.20261210T022429Z-v1.0.0",
+      "date": "2026-12-10",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261210T022429Z-v1.0.0",
       "pre": true,
-      "note": "Hermes Agent v0.23.3+canary.20261120T064609Z (v0.23.3+canary.20261120T064609Z) Release Date: November 20, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIX Windows ARM (arm64 / aarch64) MSIX Native install/chat smoke Download availability is independent of smoke status. Each result covers all native legs in that format group. Linux AppImages and unsigned Store envelopes are not install-smoked. No-upload dry tags have no download handoff and are not smoke-qualified. Packages Smoke status macOS DMG + ZIP (arm64) Passed Windows MSIX (arm64) Passed Windows MSIX (x64) Passed ✨ Features Plugin-catalog): add memrack (memory rack provider) - v0.11.1 ( 94688a1e ) — @Kesuek Plugin-catalog): add swarm-studio plugin ( c66486b2 ) — @Pukujan Catalog): add deapi ( 61271811 ) — @dawidope OneHaus to the plugin catalog ( a8603f0c ) — @Im5tu"
+      "note": "Hermes Agent v1.0.0+canary.20261210T022429Z (canary.20261210T022429Z-v1.0.0) Release Date: December 10, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and updates) Native install/chat smoke Download availability is independent of smoke status. Each result covers all native legs in that format group. Diagnostic Linux AppImage install/chat smokes run independently of the required table below; unsigned Store envelopes are not install-smoked. No-upload dry tags have no download handoff and are not smoke-qualified. Packages Smoke status macOS DMG + ZIP (arm64) Passed Windows MSIX (arm64) Passed Windows MSIX (x64) Passed ✨ Features Desktop): Portal quality pass + full Settings › Machines &amp; Hermes Market toolbar cleanups (HADESK-624"
     },
     {
-      "tag": "canary.20261120T173138Z-v0.23.3",
-      "title": "canary.20261120T173138Z-v0.23.3",
-      "date": "2026-11-20",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261120T173138Z-v0.23.3",
+      "tag": "abandoned-rc.2-v1.0.1",
+      "title": "abandoned-rc.2-v1.0.1",
+      "date": "2026-12-10",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/abandoned-rc.2-v1.0.1",
       "pre": true,
-      "note": "{\"commit\":\"514e2cbda616f57d35e7dd9e703d5db20a564bba\",\"kind\":\"canary\",…"
+      "note": "{\"attempt\":2,\"attemptRef\":\"rc.2-v1.0.1\",\"schema\":1,\"version\":\"1.0.1\"}"
     },
     {
-      "tag": "v0.23.2+canary.20261119T064637Z",
-      "title": "Hermes Agent canary v0.23.2+canary.20261119T064637Z",
-      "date": "2026-11-19",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.2%2Bcanary.20261119T064637Z",
+      "tag": "abandoned-rc.1-v1.0.1",
+      "title": "abandoned-rc.1-v1.0.1",
+      "date": "2026-12-10",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/abandoned-rc.1-v1.0.1",
       "pre": true,
-      "note": "Hermes Agent v0.23.2+canary.20261119T064637Z (v0.23.2+canary.20261119T064637Z) Release Date: November 19, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIX Windows ARM (arm64 / aarch64) MSIX Native install/chat smoke Download availability is independent of smoke status. Each result covers all native legs in that format group. Linux bundles are disabled; unsigned Store envelopes are not install-smoked. No-upload dry tags have no download handoff and are not smoke-qualified. Packages Smoke status macOS DMG + ZIP (arm64) Passed Windows MSIX (arm64) Passed Windows MSIX (x64) Passed ✨ Features Remedigenius to the plugin catalog ( a66bd08e ) — @RajaRenga Compression): cache-expiry compaction summarises on the conversation's warm prefix ( 4adb21a6 ) 🔧 Improvements Caching): prompt_cache_lifecycle becomes a package ( 58d6946d ) \ud83d"
+      "note": "{\"attempt\":1,\"attemptRef\":\"rc.1-v1.0.1\",\"schema\":1,\"version\":\"1.0.1\"}"
     },
     {
-      "tag": "rc.1-v0.23.3",
-      "title": "rc.1-v0.23.3",
-      "date": "2026-11-19",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v0.23.3",
+      "tag": "canary.20261209T065445Z-v1.0.0",
+      "title": "Hermes Agent canary canary.20261209T065445Z-v1.0.0",
+      "date": "2026-12-09",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261209T065445Z-v1.0.0",
       "pre": true,
-      "note": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1795124279,\"commit\":\"ca…"
+      "note": "Hermes Agent v1.0.0+canary.20261209T065445Z (canary.20261209T065445Z-v1.0.0) Release Date: December 09, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and updates) Native install/chat smoke Download availability is independent of smoke status. Each result covers all native legs in that format group. Diagnostic Linux AppImage install/chat smokes run independently of the required table below; unsigned Store envelopes are not install-smoked. No-upload dry tags have no download handoff and are not smoke-qualified. Packages Smoke status macOS DMG + ZIP (arm64) Passed Windows MSIX (arm64) Passed Windows MSIX (x64) Passed ✨ Features Docs): replace Docusaurus with Fumadocs and Next.js ( fc535da4 ) — @austinpickett 🔧 Improvements Update)"
     },
     {
-      "tag": "v0.23.2+canary.20261118T064620Z",
-      "title": "Hermes Agent canary v0.23.2+canary.20261118T064620Z",
-      "date": "2026-11-18",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.2%2Bcanary.20261118T064620Z",
+      "tag": "canary.20261209T001517Z-v1.0.0",
+      "title": "canary.20261209T001517Z-v1.0.0",
+      "date": "2026-12-09",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261209T001517Z-v1.0.0",
       "pre": true,
-      "note": "Hermes Agent v0.23.2+canary.20261118T064620Z (v0.23.2+canary.20261118T064620Z) Release Date: November 18, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIX Windows ARM (arm64 / aarch64) MSIX Native install/chat smoke Download availability is independent of smoke status. Each result covers all native legs in that format group. Linux bundles are disabled; unsigned Store envelopes are not install-smoked. No-upload dry tags have no download handoff and are not smoke-qualified. Packages Smoke status macOS DMG + ZIP (arm64) Passed Windows MSIX (arm64) Passed Windows MSIX (x64) Passed ✨ Features Models): support GPT-6.2 Astra and Sol ( 786314ce ) — @vortexopenclaw Image_gen): GPT Image 2.6 Flare and Sunburst join the FAL catalog ( 8f2c6064 ) Plugin-catalog: add barrier-shield, chaos-takens, eigen ( 4841eebc ) — @arjunbagga-xyz Pl"
+      "note": "{\"commit\":\"98dab3df4529f7da30e57fbebdc1688ac8edcea8\",\"kind\":\"canary\",…"
     }
   ]
 }

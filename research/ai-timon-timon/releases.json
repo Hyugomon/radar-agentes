@@ -1,8 +1,56 @@
 {
   "repo": "ai-timon/timon",
   "source": "releases.atom",
-  "checked_at": "2026-11-23",
+  "checked_at": "2026-12-10",
   "entries": [
+    {
+      "tag": "v0.1.15",
+      "title": "Timon 0.1.15",
+      "date": "2026-12-10",
+      "url": "https://github.com/ai-timon/timon/releases/tag/v0.1.15",
+      "pre": false,
+      "note": "Highlights On Windows, updates finish sooner and the interface appears about 12 seconds sooner after an update; the window also opens about a second and a half sooner at every launch. Settings › System › Updates has an Update channel row, so you can follow the beta channel and get each new version as soon as it is out. When an agent shows you a card, its explanation now appears as a chat message right above it, and a card that expired while you were away can still be answered. The Chrome extension finds Timon on any local port, says why a connection failed, and agents open their pages as tabs in your own window. An agent that keeps repeating the same tool call is warned, then stopped, instead of running until you stop it. Added When the code mailed to a member cannot arrive, an administrator can confirm their address from the Team page, which lets an invited person past the code screen. "
+    },
+    {
+      "tag": "v0.1.14",
+      "title": "Timon 0.1.14",
+      "date": "2026-12-06",
+      "url": "https://github.com/ai-timon/timon/releases/tag/v0.1.14",
+      "pre": false,
+      "note": "Highlights A new Agents canvas: arrange workspaces as a circle, a line or an org chart, find any agent with a search, see live glints between agents at work, and give agents free names with capitals, spaces and emoji. A smoother chat: queue messages while the agent works, edit a message you sent, and quote a passage of a reply into your draft. Partner program: agencies can apply from the setup or Settings › License, with the same form as on the website. Plugins go further: they can publish and listen to business events, provide their own MCP server and add a style to the Agents canvas; the SDK installs from npm. Added Right-click an agent in the Canvas, Projects view or a chat card, or press Shift+F10 on a focused Canvas node, to rename it in place, download its ZIP archive or open it in TIMs. An agent can have a free name with capitals, spaces, punctuation and emoji: Rename… and the Nam"
+    },
+    {
+      "tag": "v0.1.13",
+      "title": "Timon 0.1.13",
+      "date": "2026-12-01",
+      "url": "https://github.com/ai-timon/timon/releases/tag/v0.1.13",
+      "pre": false,
+      "note": "Highlights Timon in Chrome: a side panel to talk to your agents, lend them a tab, annotate, compare, fill or watch pages, and let autonomous agents browse in a window of their own. Remote computer use: an agent running on a server can now control the screen of your Mac or PC, with the apps you allow. Team packs: install a ready-made team of agents from the Agents page, or export yours as a pack others can install. Bypass means bypass: an agent in Bypass mode no longer stops for permission cards; it acts and leaves a line in the conversation. Smoother Windows updates: a progress window during the update, a reopen about twice as fast, and no more broken install after an update. Added The Antigravity provider page has a switch to turn off its quota gauge, which is marked experimental because it reads the quota through an internal interface of agy. In Settings › Chrome extension, \"Add to all"
+    },
+    {
+      "tag": "v0.1.12",
+      "title": "Timon 0.1.12",
+      "date": "2026-12-01",
+      "url": "https://github.com/ai-timon/timon/releases/tag/v0.1.12",
+      "pre": false,
+      "note": "Highlights Computer use: let an agent control the desktop applications you allow. It reads windows through accessibility first, can work in the background, and you can watch its pointer glide to each click and stop it at any moment. The built-in browser now works on a Linux server with no screen , with nothing more to install. New built-in providers: GLM (Z.ai) and Qwen Code. Codex now signs in from its page in the app, without a terminal. Pull requests, inside Timon: labels, force-pushes, reactions and review comments in the pull request window, and a notification card as soon as your agents open one. Added An agent's extra folders can also be listed and changed with timon agent extra-dirs and the agent_extra_dirs agent tool, under the same rules as the Workspace tab. timon job branch gives a sequential job its branch and a working folder on it in any project, and the planner names it f"
+    },
+    {
+      "tag": "v0.1.11",
+      "title": "Timon 0.1.11",
+      "date": "2026-11-24",
+      "url": "https://github.com/ai-timon/timon/releases/tag/v0.1.11",
+      "pre": false,
+      "note": "Highlights Windows: installing an update now asks for permission while Timon is still open, so it no longer closes and then seems to do nothing; saying No keeps Timon open. Fixed Windows: installing an update from the app now asks for permission in front of Timon before it closes, so the update no longer closes Timon and then seems to do nothing; refusing keeps Timon open. Known issues A Kanban task that depends on a code task which never gets a merge (no changes to review, or no reviewer) waits indefinitely; remove that dependency to release it. An agent's island card applied to a page other than the one on screen removes the tabs it replaces, but a replaced terminal keeps running: end it from the Terminal page. Chat: pressing Escape to close a dialog while dictating also cancels the dictation and puts the message back as it was before you clicked the mic. Chat: while a turn is being pr"
+    },
+    {
+      "tag": "v0.1.10",
+      "title": "Timon 0.1.10",
+      "date": "2026-11-24",
+      "url": "https://github.com/ai-timon/timon/releases/tag/v0.1.10",
+      "pre": false,
+      "note": "Highlights When the mission fence blocks an agent, the chat names the folder and offers Allow for this agent , which opens it and restarts the mission; an agent can also be given extra folders, read-only or writable, from its page. The Git stack gains Pull requests and Issues tabs: open a pull request in a window as GitHub shows it, update or resolve a contributor's branch, and import labelled issues as TO DO ideas. Kanban jobs can land through a GitHub pull request: one branch per job, a Jobs widget that follows its checks, and one-click Fix the checks or Resolve the conflict . Claude signs in from the app with no terminal, and Claude's page creates a long-lived token so missions never have to renew the sign-in. The built-in terminal keeps its shells when Timon's service restarts or updates. Added Agents installed from the ACP registry now show their own logo in the provider list and th"
+    },
     {
       "tag": "v0.1.9",
       "title": "Timon 0.1.9",

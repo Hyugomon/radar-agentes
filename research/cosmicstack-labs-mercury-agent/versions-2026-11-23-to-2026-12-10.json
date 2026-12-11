@@ -1,0 +1,14 @@
+{
+  "slug": "cosmicstack-labs-mercury-agent",
+  "full_name": "cosmicstack-labs/mercury-agent",
+  "repo": "https://github.com/cosmicstack-labs/mercury-agent",
+  "from_date": "2026-11-23",
+  "to_date": "2026-12-10",
+  "baseline_tag": "v1.5.5",
+  "baseline_date": "2026-11-22",
+  "latest_tag": "v1.5.5",
+  "latest_date": "2026-11-22",
+  "count": 0,
+  "source": "releases.atom",
+  "versions": []
+}

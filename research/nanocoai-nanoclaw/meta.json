@@ -5,10 +5,10 @@
   "homepage": "https://nanoclaw.dev",
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 31149,
-  "forks": 12632,
-  "open_issues": 1066,
-  "pushed_at": "2026-11-23T20:44:47Z",
+  "stars": 31254,
+  "forks": 12570,
+  "open_issues": 1079,
+  "pushed_at": "2026-12-10T18:29:01Z",
   "created_at": "2026-01-31T15:47:22Z",
   "topics": [
     "ai-agents",
@@ -24,5 +24,5 @@
   ],
   "archived": false,
   "api_status": 200,
-  "fetched_at": "2026-11-23"
+  "fetched_at": "2026-12-10"
 }

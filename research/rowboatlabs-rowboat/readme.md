@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-  <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.pt.md">Português</a>
+  <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.pt.md">Português</a> · <a href="docs/readme/README.ar.md">العربية</a>
 </p>
 
 </h5>
@@ -134,12 +134,14 @@ In the app, open the Spaces dialog, choose *Add a dev server*, and point it at `
 |---|---|
 | `HARBOR_MODE=deployment` | Multi-org mode: resolve the org from the request host. |
 | `DATABASE_URL` | Postgres. Schema is a versioned, append-only migration ladder. |
-| `APEX_DOMAIN` | Orgs live at `<slug>.<APEX_DOMAIN>`; the apex itself serves create-org and my-orgs. |
+| `APEX_DOMAIN` | Orgs live at `<slug>.<APEX_DOMAIN>`; the apex serves org creation and discovery. A first sign-in provisions an org with an open `general` space. |
 | `AUTH_ISSUER` | The OIDC issuer whose tokens are trusted (JWKS-verified). Without it Harbor falls back to dev tokens, which must never be exposed publicly. |
 | `AUTH_PUBLISHABLE_KEY` | Enables the login/consent page (social sign-in only; Harbor never sees a credential). |
 | `HARBOR_ALLOWED_DOMAINS` | Comma-separated email domains allowed to accept invites (single-org mode). |
 | `BLOBS_DIR` or `BLOBS_S3_BUCKET` | Where uploads go: local disk, or any S3-compatible bucket (`BLOBS_S3_ENDPOINT`, `BLOBS_S3_REGION`). |
 | `PORT` | Defaults to 4272. |
+
+The configured issuer must only issue verified email addresses. For Microsoft sign-in through Supabase, configure the `xms_edov` optional claim for ID and access tokens on the Microsoft app registration. [Supabase configuration](https://supabase.com/docs/guides/auth/social-login/auth-azure#guarding-against-unverified-email-domains)
 
 The wire contract between Harbor and everything that talks to it is the `@rowboat/spaces-protocol` package; [`apps/harbor/CONTRACT.md`](apps/harbor/CONTRACT.md) is its narrative, including the merge semantics, the invite ceremony, and what is deliberately still v0. Expect breaking changes while we dogfood.
 
@@ -315,9 +317,29 @@ The result is memory that compounds, rather than retrieval that starts cold ever
 ### Bring your own model
 
 Rowboat works with the model setup you prefer:
-- **Local models** via Ollama or LM Studio
+- **Local models** via Ollama, LM Studio, or [Rapid-MLX](#example-rapid-mlx-on-apple-silicon)
 - **Hosted models** (bring your own API key/provider)
 - Swap models anytime — your data stays in your local Markdown vault
+
+#### Example: Rapid-MLX on Apple Silicon
+
+[Rapid-MLX](https://github.com/raullenchai/Rapid-MLX) is an Apache-2.0 local inference server for macOS on Apple Silicon (M-series). Connect it through Rowboat's **OpenAI-Compatible** provider.
+
+Install Rapid-MLX and start a tool-capable chat model in a terminal:
+
+```bash
+pip install rapid-mlx
+rapid-mlx serve qwen3.5-4b-4bit
+```
+
+The first start downloads the model. Keep the server running while using Rowboat.
+
+1. Open **Settings → Models → Add provider → OpenAI-Compatible**.
+2. Set the endpoint URL to `http://127.0.0.1:8000/v1` and leave the API key blank; Rapid-MLX does not require one.
+3. Enter `mlx-community/Qwen3.5-4B-MLX-4bit` in **Model id (optional)** and connect. Rowboat also discovers available model IDs from `http://127.0.0.1:8000/v1/models`.
+4. Select that model in the chat composer and send a message, for example: "What is 12 × 7?"
+
+The loopback URL assumes Rowboat's desktop app or headless server runs on the same Mac as Rapid-MLX. Chat requests go to this local endpoint; any tools you enable may contact their configured services. To disconnect, use **Manage** on the OpenAI-Compatible provider in **Settings → Models**.
 
 ### Extend Rowboat with tools (MCP)
 

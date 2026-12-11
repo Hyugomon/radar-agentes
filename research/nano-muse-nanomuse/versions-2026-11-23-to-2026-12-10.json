@@ -1,0 +1,33 @@
+{
+  "slug": "nano-muse-nanomuse",
+  "full_name": "nano-muse/nanoMuse",
+  "repo": "https://github.com/nano-muse/nanoMuse",
+  "from_date": "2026-11-23",
+  "to_date": "2026-12-10",
+  "baseline_tag": "v1.0.9",
+  "baseline_date": "2026-10-30",
+  "latest_tag": "v1.0.11",
+  "latest_date": "2026-12-10",
+  "count": 2,
+  "source": "releases.atom",
+  "versions": [
+    {
+      "tag": "v1.0.11",
+      "title": "nanoMuse 1.0.11 · Lantern",
+      "date": "2026-12-10",
+      "pre": false,
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v1.0.11",
+      "summary": "nanoMuse 1.0.11 · Lantern 🐉 nanoMuse 1.0.11 “Lantern” brings your agent's personality, memory, own-key providers and chat media into sync across every device, while making everyday tasks calmer and harder to interrupt. Across Andro...",
+      "body": "nanoMuse 1.0.11 · Lantern 🐉 nanoMuse 1.0.11 “Lantern” brings your agent's personality, memory, own-key providers and chat media into sync across every device, while making everyday tasks calmer and harder to interrupt. Across Android, iPhone, desktop and the runtime, SOUL.md , USER.md , MEMORY.md ( GLOBAL.md ), IDENTITY.md and AGENTS.md now evolve as you talk and stay in sync through /v1/me/docs . Own-key and custom API providers can sync encrypted across devices via /v1/me/providers , chat history sync drops its old per-account count caps, and chat screenshots and uploaded media follow the conversation with a dedicated switch in Data controls. The other thread is smoother execution. Local safety levels (Cautious, Balanced and Unattended) let routine local work run without constant approval prompts while still pausing for protected actions, missing info or a sign-in hand-over, now including automatic browser hand-over on iPhone. Transient provider hiccups retry automatically with live status updates instead of aborting the turn mid-stream, Android's background screen mode defaults to a quiet Chat-only progress view with a frameless Picture-in-Picture option, and Linux ARM64 .deb joins the desktop release set. Highlights Living personality and memory documents evolve and sync across devices. SOUL.md , USER.md , MEMORY.md ( GLOBAL.md ), IDENTITY.md and AGENTS.md are updated proactively through structured tools instead of staying at default templates, and sync across desktop, runtime, Android and iPhone via /v1/me/docs with optimistic conflict handling, secret rejection and deterministic MEMORY.md merging. Long SOUL.md files now show a non-blocking hint instead of refusing to save. Own-key providers, unlimited chat history and chat media stay in sync. Encrypted own-key and custom API configurations sync across devices via /v1/me/providers (AES-256-GCM at rest, keeping local loopback URLs, OAuth logins and nanoMuse Cloud local), with an independent switch and one-tap cloud deletion under Data controls . Default per-account conversation and message limits are removed, and chat media/screenshots sync across devices by default with their own Data controls switch. Calmer local safety levels and iPhone browser hand-over. Cautious, Balanced and Unattended safety levels ship across Android, iPhone, desktop, web and runtime, with optional decline reasons. Unattended mode handles routine local actions without interruption while still pausing for protected steps, missi"
+    },
+    {
+      "tag": "v1.0.10",
+      "title": "nanoMuse 1.0.10 · Bridge",
+      "date": "2026-12-07",
+      "pre": false,
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v1.0.10",
+      "summary": "Android installer refreshed on 2026-12-07. Screen tasks started in chat now retain their Unattended approval scope at Send and Enter. New installs default to Unattended. Existing 1.0.10 users can download Android build 54 and instal...",
+      "body": "Android installer refreshed on 2026-12-07. Screen tasks started in chat now retain their Unattended approval scope at Send and Enter. New installs default to Unattended. Existing 1.0.10 users can download Android build 54 and install it over their current copy. Source · SHA-256 Android 安装包已于 2026 年 12 月 7 日更新。 从聊天发起屏幕任务后，点「发送」和按回车发送会沿用该轮的免打扰权限。全新安装默认开启免打扰。已安装 1.0.10 的用户可下载 Android 构建 54 覆盖安装。 源码 · SHA-256 Installers refreshed on 2026-12-07. Android and desktop now let you choose a safety level in Settings. The public version is 1.0.10 , and Android is still build 54 . If you already have 1.0.10, download the refreshed installer and install it over your current copy. Source commits and package checksums . 安装包已于 2026 年 12 月 7 日更新。 Android 和桌面版可在设置中选择安全等级。公开版本号仍为 1.0.10 ，Android 构建号仍为 54 。已安装 1.0.10 的用户可下载新版安装包覆盖安装。 对应源码和安装包校验值 。 Installers refreshed on 2026-12-06. Android and desktop downloads now include official service announcements, with a dismissible chat card and a list in Settings. The public version remains 1.0.10 , and Android remains build 54 . Existing 1.0.10 users need to download and install this refreshed package once; the version check does not offer a same-version update. Later announcements arrive without another app update. Source commits and package checksums . 安装包已于 2026 年 12 月 6 日更新。 Android 和桌面版新增官方公告，可在聊天中查看、关闭，也可从设置重新查看。公开版本号仍为 1.0.10 ，Android 构建号仍为 54 。已安装 1.0.10 的用户需要手动下载并覆盖安装一次，同版本替换不会触发更新提示。之后的新公告无需再次更新应用。 对应源码和安装包校验值 。 iOS: 1.0.10 (37), including safety levels and official announcements, is available through TestFlight . iOS： 含安全等级和官方公告的 1.0.10（37）已通过 TestFlight 分发。 nanoMuse 1.0.10 · Bridge 🐉 nanoMuse 1.0.10 “Bridge” lets an Android phone keep a screen task away from the display you are using, and helps every client return to commitments and sources that changed while you were away. On Android 14 and newer, a compatible app can run on a separate display while your keyboard, chat and Stop control stay on the main screen. The six-step setup watches Android's switches, reads the one-time wireless debugging code through the accessibility service when allowed, and connects by itself. During a run, a secure floating preview shows the last safe frame until the next one is ready, while the originating chat shows the phase and step without exposing screen text or model reasoning. This work was inspired by Mika ; the wireless pairing and floating-window code adapted from Mika is included under Apache-2.0 with its notice in the APK. The ot"
+    }
+  ]
+}

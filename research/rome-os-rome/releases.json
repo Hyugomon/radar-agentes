@@ -1,87 +1,87 @@
 {
   "repo": "rome-os/rome",
   "source": "releases.atom",
-  "checked_at": "2026-11-23",
+  "checked_at": "2026-12-10",
   "entries": [
     {
-      "tag": "v1.1.222",
-      "title": "Rome v1.1.222",
-      "date": "2026-11-23",
-      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.222",
+      "tag": "v1.1.259",
+      "title": "Rome v1.1.259",
+      "date": "2026-12-10",
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.259",
       "pre": false,
-      "note": "The Rome runtime image yunfanye/rome:1.1.222 , built from 1b6a946 . Rome Cloud offers it to instances on its own. To run it yourself, pull yunfanye/rome:1.1.222 . Changes since v1.1.221 Fixes relay: stop one failing webhook from holding the mailbox ( #2618 ) Full changelog: v1.1.221...v1.1.222"
+      "note": "The Rome runtime image yunfanye/rome:1.1.259 , built from cca06ca . Rome Cloud offers it to instances on its own. To run it yourself, pull yunfanye/rome:1.1.259 . Changes since v1.1.258 New desktop: run Computer Use inside the Mac app ( #3233 ) connector: follow new Gmail through Rome's Google connection ( #3232 ) concierge: say which task took a follow-up ( #3231 ) web: choose a platform when linking a device ( #3228 ) Fixes node: separate remote access controls ( #3234 ) web: load a newer Rome into pages left open across an upgrade ( #3196 ) computer-use: stop clicks from raising background windows ( #3222 ) Full changelog: v1.1.258...v1.1.259"
     },
     {
-      "tag": "v1.1.221",
-      "title": "Rome v1.1.221",
-      "date": "2026-11-23",
-      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.221",
+      "tag": "v1.1.258",
+      "title": "Rome v1.1.258",
+      "date": "2026-12-10",
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.258",
       "pre": false,
-      "note": "The Rome runtime image yunfanye/rome:1.1.221 , built from 533d567 . Rome Cloud offers it to instances on its own. To run it yourself, pull yunfanye/rome:1.1.221 . Changes since v1.1.220 No changes to what the image runs. Full changelog: v1.1.220...v1.1.221"
+      "note": "The Rome runtime image yunfanye/rome:1.1.258 , built from 15a6de9 . Rome Cloud offers it to instances on its own. To run it yourself, pull yunfanye/rome:1.1.258 . Changes since v1.1.257 New concierge: keep briefs to what the task cannot find itself ( #3200 ) connections: read LINE's webhook and its Messaging API ( #3178 ) Fixes web: set a sent comment's quotes at the message text's size ( #3225 ) web: set a sent comment's note at the message text's size ( #3224 ) core: give connected-account chats their session tools ( #3223 ) web: greet the signed-in member by name ( #3220 ) core: refuse empty or mislabelled input images early ( #3215 ) web: publish Rome Node with a required password ( #3218 ) web: keep the app page's message box in view in the Mac app ( #3217 ) Internal changes (1) core: share the image type check outside Codex code ( #3214 ) Full changelog: v1.1.257...v1.1.258"
     },
     {
-      "tag": "v1.1.220",
-      "title": "Rome v1.1.220",
-      "date": "2026-11-23",
-      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.220",
+      "tag": "v1.1.257",
+      "title": "Rome v1.1.257",
+      "date": "2026-12-09",
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.257",
       "pre": false,
-      "note": "The Rome runtime image yunfanye/rome:1.1.220 , built from 533d567 . Rome Cloud offers it to instances on its own. To run it yourself, pull yunfanye/rome:1.1.220 . Changes since v1.1.219 New web: make side pane tabs their own header ( #2616 ) chat: focus reply chains from quotes ( #2574 ) voice: talk with a chat's agent over /ws/voice-conversation ( #2598 ) Fixes discord: drop /rome from the Discord settings and docs ( #2617 ) Full changelog: v1.1.219...v1.1.220"
+      "note": "The Rome runtime image yunfanye/rome:1.1.257 , built from 21c6d73 . Rome Cloud offers it to instances on its own. To run it yourself, pull yunfanye/rome:1.1.257 . Changes since v1.1.256 Breaking changes computer-use: keep calls running through Stop Sharing ( #3205 ) computer-use: drop chat ownership of window sessions ( #3203 ) computer-use: bind CLI window sessions to chats ( #3193 ) computer-use: agents use the Mac through rome-node only ( #3180 ) New rome-node: describe returns the Computer Use guide ( #3209 ) connections: show when Rome's GitHub App waits on new permissions ( #3195 ) web: keep a voice conversation going across chats and pages ( #3176 ) web: size the server browser to the window showing it ( #3190 ) web: order side panel tabs by opening and show their icons ( #3191 ) Fixes computer-use: harden helper guards and capture stops ( #3216 ) computer-use: stop a stuck helper"
     },
     {
-      "tag": "v1.1.219",
-      "title": "Rome v1.1.219",
-      "date": "2026-11-23",
-      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.219",
+      "tag": "v1.1.256",
+      "title": "Rome v1.1.256",
+      "date": "2026-12-08",
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.256",
       "pre": false,
-      "note": "The Rome runtime image yunfanye/rome:1.1.219 , built from 8ac0cfc . Rome Cloud offers it to instances on its own. To run it yourself, pull yunfanye/rome:1.1.219 . Changes since v1.1.218 New AI Tools, default switching and provider failure cards (iOS), pinned hint on web ( #2560 ) voice: wire speech credentials in at startup, and renew a refused credential ( #2589 ) ios: list every shared link in Settings ( #2593 ) connections: keep the Slack app's token in Rome Cloud ( #2553 ) core: report turn endpoints from the transcriber in conversation mode ( #2588 ) voice: get speech credentials from Rome Cloud for voice mode ( #2582 ) ios: name audio and video outputs as the dashboard does ( #2583 ) web: filter a chat's outputs by every kind it holds ( #2543 ) Fixes core: send an agent message's data as a JSON attachment ( #2604 ) core: stop reporting made-up chat kinds and sender names ( #2601 ) "
+      "note": "The Rome runtime image yunfanye/rome:1.1.256 , built from cd34507 . Rome Cloud offers it to instances on its own. To run it yourself, pull yunfanye/rome:1.1.256 . Changes since v1.1.255 New web: move AI Tools to the top of Settings General ( #3186 ) Fixes computer-use: drop the role and turn-origin gates in Core ( #3173 ) Internal changes (3) web: give the AI Tools layout spec the cold-load budget ( #3189 ) web: format lucide import in team-section ( #3187 ) web: remove team members description line ( #3184 ) Full changelog: v1.1.255...v1.1.256"
     },
     {
-      "tag": "ios-v1.0.0-202611230637",
-      "title": "iOS 1.0.0 (202611230637) — TestFlight",
-      "date": "2026-11-23",
-      "url": "https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202611230637",
+      "tag": "v1.1.255",
+      "title": "Rome v1.1.255",
+      "date": "2026-12-08",
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.255",
+      "pre": false,
+      "note": "The Rome runtime image yunfanye/rome:1.1.255 , built from 61ea707 . Rome Cloud offers it to instances on its own. To run it yourself, pull yunfanye/rome:1.1.255 . Changes since v1.1.254 New connections: show Discord as one card, own bots under it ( #3181 ) concierge: write briefs as faithful, self-contained handoffs ( #3160 ) core: pay for generated images with Rome credits ( #3159 ) web: show Go to message on a pin as a message-locate icon ( #3168 ) web: put Go to message on the pinned tab's line ( #3161 ) connections: commit as the connected GitHub user ( #3148 ) chats: app chats, topic chats with one app beside them ( #2929 ) Fixes web: restore the Discord app blurb detail string ( #3179 ) ui: show the hand cursor on everything clickable ( #3177 ) ui: a tap does not open the ScrollArea's flick window ( #3172 ) ui: keep the ScrollArea thumb through a flick's momentum ( #3158 ) web: kee"
+    },
+    {
+      "tag": "ios-v1.0.0-202612080646",
+      "title": "iOS 1.0.0 (202612080646) — TestFlight",
+      "date": "2026-12-08",
+      "url": "https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612080646",
       "pre": true,
-      "note": "Internal TestFlight build 202611230637 (1.0.0), archived from 405d85f : main 0603549 plus the minimum bump. New AI Tools replaces AI model. Set a default, log in or out with confirms, see a pinned chat's hint and use Back to default, and get provider failure cards with Retry and Switch ( #2560 ) Archived opens from the Topic chats header, and the Older row lines up with the chats ( #2606 ) Settings lists every shared link ( #2593 ) Older topic chats fold under Older ( #2577 ) Audio and video outputs are named as on the dashboard ( #2583 ) Fewer accidental swipes, and a dated Archived sheet ( #2567 ) Fixes Chat, file and app links in replies open natively ( #2595 ) Minimum instance versions Background minimum: 1.1.216 → 1.1.219 Blocking minimum: 1.1.196 (unchanged)"
+      "note": "TestFlight build 202612080646 (1.0.0), archived from e2802cf (main). App Store release candidate. New An \"App Review sign-in\" link under the sign-in buttons opens Rome Cloud's review sign-in (email and password) for the App Review account ( #3174 ). The demo shows in English when the app runs in English ( #3169 ). Fixes The privacy manifest declares location, photos and audio ( #3170 ). The iPad sidebar stays in place when the keyboard comes up ( #3142 ). Minimum instance versions Unchanged: both stay at 1.1.247."
     },
     {
-      "tag": "v1.1.218",
-      "title": "Rome v1.1.218",
-      "date": "2026-11-22",
-      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.218",
+      "tag": "v1.1.254",
+      "title": "Rome v1.1.254",
+      "date": "2026-12-07",
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.254",
       "pre": false,
-      "note": "The Rome runtime image yunfanye/rome:1.1.218 , built from 64de317 . Rome Cloud offers it to instances on its own. To run it yourself, pull yunfanye/rome:1.1.218 . Changes since v1.1.217 New chats: fold older topic chats ( #2577 ) agents: make provider switching follow three rules ( #2572 ) Fixes discord: let the instance decide reply permissions ( #2579 ) web: render diagrams in Markdown output previews ( #2578 ) Full changelog: v1.1.217...v1.1.218"
+      "note": "The Rome runtime image yunfanye/rome:1.1.254 , built from cef5ce7 . Rome Cloud offers it to instances on its own. To run it yourself, pull yunfanye/rome:1.1.254 . Changes since v1.1.253 New web: use ScrollArea for the chat and its reply chain ( #3157 ) web: use ScrollArea for the sidebar's chat list and app rail ( #3156 ) ui: add ScrollArea on Radix, and use it for the Settings section ( #3155 ) web: float a rounded scrollbar over Settings, clear of the close button ( #3150 ) Fixes web: name the workspace each Slack Disconnect removes ( #3132 ) Internal changes (1) web: let the Team row lay out each person's account panels ( #3131 ) Full changelog: v1.1.253...v1.1.254"
     },
     {
-      "tag": "v1.1.217",
-      "title": "Rome v1.1.217",
-      "date": "2026-11-22",
-      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.217",
+      "tag": "v1.1.253",
+      "title": "Rome v1.1.253",
+      "date": "2026-12-07",
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.253",
       "pre": false,
-      "note": "The Rome runtime image yunfanye/rome:1.1.217 , built from 40ffd99 . Rome Cloud offers it to instances on its own. To run it yourself, pull yunfanye/rome:1.1.217 . Changes since v1.1.216 Breaking changes slack-app: make the Slack app Rome's only Slack connection ( #2451 ) connections: remove the older Slack bot ( #2537 ) New connections: add Rome's official Discord bot, and let a connection chat start tasks ( #2545 ) app-runtime: let an app list the chats and threads a connected account sees ( #2409 ) rome-node: add computer-use host for node daemon ( #2565 ) ios: find and unarchive archived topic chats ( #2549 ) rome-node: add computer-use protocol bridge ( #2564 ) rome-node: add macOS native computer-use helper ( #2563 ) node: add Audit log view to Rome Node Web UI ( #2542 ) chats follow a default model provider the guardian picks ( #2303 ) slack-app: ack Slack messages only once Chats "
+      "note": "The Rome runtime image yunfanye/rome:1.1.253 , built from 5b17ef1 . Rome Cloud offers it to instances on its own. To run it yourself, pull yunfanye/rome:1.1.253 . Changes since v1.1.252 New connections: offer the GitHub App by default ( #3144 ) web: reconnect a broken connection from its tile ( #3140 ) web: show Feishu's QR code first when connecting from its tile ( #3138 ) web: drop the instructions from the connect dialog ( #3137 ) web: connect a service from its tile ( #3135 ) web: group connections that need attention above Connected ( #3134 ) Fixes connections: name the GitHub App's connect card \"GitHub\" ( #3145 ) web: move a connected card's buttons under its name when they don't fit ( #3146 ) web: show a connection tile's hover by its shade alone ( #3143 ) Full changelog: v1.1.252...v1.1.253"
     },
     {
-      "tag": "ios-v1.0.0-202611220112",
-      "title": "iOS 1.0.0 (202611220112) — TestFlight",
-      "date": "2026-11-22",
-      "url": "https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202611220112",
+      "tag": "v1.1.252",
+      "title": "Rome v1.1.252",
+      "date": "2026-12-07",
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.252",
+      "pre": false,
+      "note": "The Rome runtime image yunfanye/rome:1.1.252 , built from 6df3973 . Rome Cloud offers it to instances on its own. To run it yourself, pull yunfanye/rome:1.1.252 . Changes since v1.1.251 New connections: show GitHub as one card, the GitHub App first ( #3139 ) web: connect your Slack account in Settings → Team ( #3061 ) Fixes desktop: enable Electron fuses ( #3133 ) core: stop a held Claude limit outliving the quota ( #3130 ) Full changelog: v1.1.251...v1.1.252"
+    },
+    {
+      "tag": "ios-v1.0.0-202612070808",
+      "title": "iOS 1.0.0 (202612070808) — TestFlight",
+      "date": "2026-12-07",
+      "url": "https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612070808",
       "pre": true,
-      "note": "TestFlight build 202611220112 of Rome for iOS (version 1.0.0). It was archived from this commit ( 406955a ) on 2026-11-22, and App Store Connect processed it as VALID. Internal testers only. New Select part of a message's text ( #2536 ): press and hold a message, pick Select text, and the paragraph you pressed is selected in place, with the system's Copy, Look Up and Translate menu. Drag the handles to change the selection. Archived topic chats ( #2549 ): an \"Archived · N\" row at the end of the topic chats opens a half-height list. Swipe or press and hold a row to unarchive or delete it. An archived chat opens read only, with an Unarchive banner. Search marks archived hits. An archived topic chat can't be renamed, on iOS or the web. Instance versions Unchanged: background minimum 1.1.216, blocking minimum 1.1.196. Every API these features use is in 1.1.216."
-    },
-    {
-      "tag": "ios-v1.0.0-202611202121",
-      "title": "iOS 1.0.0 (202611202121) — TestFlight",
-      "date": "2026-11-21",
-      "url": "https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202611202121",
-      "pre": true,
-      "note": "TestFlight build 202611202121 of Rome for iOS (version 1.0.0). It was archived from this commit ( 03346f8 ) on 2026-11-20, and App Store Connect processed it as VALID. Internal testers only. New One Tasks panel ( #2520 ): tasks are grouped as Needs you, Active, Later, Scheduled and Ended, as on the web. Press and hold a row to mark it done, stop it, pause or resume a routine, cancel a reminder or unfollow. Reply by swiping right ( #2502 ): you can reply to your own messages too, and the replied message stays in view. Pin topic chats ( #2494 ): swipe a drawer row to pin, archive or delete it. Fixes Pictures in a chat stay loaded when a long reply folds, when the app goes to the background and after a relaunch ( #2484 ). A reply's quote shows on its bubble while it is sending ( #2498 ). A chat that fails to load retries by itself and shows the error only after a second failure ( #2476 ). T"
-    },
-    {
-      "tag": "v1.1.216",
-      "title": "Rome v1.1.216",
-      "date": "2026-11-20",
-      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.216",
-      "pre": false,
-      "note": "The Rome runtime image yunfanye/rome:1.1.216 , built from f7c17ab . Rome Cloud offers it to instances on its own. To run it yourself, pull yunfanye/rome:1.1.216 . Changes since v1.1.215 Fixes concierge: say chat_start answers JSON text with a whole Markdown link ( #2512 ) Internal changes (1) concierge: restructure the Concierge prompt around a few principles ( #2518 ) Full changelog: v1.1.215...v1.1.216"
+      "note": "TestFlight build 202612070808 (1.0.0), archived from b69fac9 (main). Internal and external testing. New Settings regrouped into Rome, General, Data &amp; Privacy and About, with plain icons. Voice gets its own page: microphone, conversation voice with ▶ samples, and speed. Privacy policy, Terms of service and Send feedback open as pages inside the app; only ↗ rows leave it. Connections lists connected devices first, and a service only the web sets up says \"On the web\" ( #3136 ). Fixes Diagrams scale with text size on Mac Catalyst; flaky iOS tests fixed ( #3123 ). Minimum instance versions Unchanged: both stay at 1.1.247."
     }
   ]
 }

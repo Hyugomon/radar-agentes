@@ -1,87 +1,87 @@
 {
   "repo": "Fei-Craft/DS-Bot",
   "source": "releases.atom",
-  "checked_at": "2026-11-23",
+  "checked_at": "2026-12-10",
   "entries": [
     {
-      "tag": "v0.3.10",
-      "title": "v0.3.10",
-      "date": "2026-11-22",
-      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.3.10",
-      "pre": false,
-      "note": "Download / 下载 System / 系统 Download / 下载 Size / 大小 Windows 10/11 (64-bit / 64 位) Double-click to install / 双击安装 DS-Bot-0.3.10-win-x64.exe 291 MB macOS, Apple chip / Apple 芯片 DS-Bot-0.3.10-mac-arm64.zip 373 MB macOS, Intel DS-Bot-0.3.10-mac-x64.zip 389 MB Linux, AppImage DS-Bot-0.3.10-linux-x86_64.AppImage 372 MB Linux, deb (Debian, Ubuntu) DS-Bot-0.3.10-linux-amd64.deb 294 MB Android (phone app / 手机 App) DS-Bot-0.3.10-android.apk 58 MB The .blockmap , latest*.yml and ds-bot-*.tgz files and the source code archives are for updates and the plugin: you do not need to download them. .blockmap 、 latest*.yml 、 ds-bot-*.tgz 和源代码是给自动更新和插件用的，不用下载。 To check a download, compare its SHA-256 with SHA256SUMS.txt . / 下载后可以用 SHA256SUMS.txt 核对 SHA-256。 Added Settings console and redesign : Settings opens on an Overview page (with an in-place API key prompt when a Bot's provider lacks a key, team status, a"
+      "tag": "v0.4.10-alpha.4",
+      "title": "v0.4.10-alpha.4 (Alpha)",
+      "date": "2026-12-10",
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.10-alpha.4",
+      "pre": true,
+      "note": "Download / 下载 System / 系统 Download / 下载 Size / 大小 Windows 10/11 (64-bit / 64 位) Double-click to install / 双击安装 DS-Bot-0.4.10-alpha.4-win-x64.exe 348 MB macOS, Apple chip / Apple 芯片 DS-Bot-0.4.10-alpha.4-mac-arm64.zip 444 MB macOS, Intel DS-Bot-0.4.10-alpha.4-mac-x64.zip 460 MB Linux, AppImage DS-Bot-0.4.10-alpha.4-linux-x86_64.AppImage 406 MB Linux, deb (Debian, Ubuntu) DS-Bot-0.4.10-alpha.4-linux-amd64.deb 315 MB Android (phone app / 手机 App) DS-Bot-0.4.10-alpha.4-android.apk 59 MB The .blockmap , latest*.yml and ds-bot-*.tgz files and the source code archives are for updates and the plugin: you do not need to download them. .blockmap 、 latest*.yml 、 ds-bot-*.tgz 和源代码是给自动更新和插件用的，不用下载。 To check a download, compare its SHA-256 with SHA256SUMS.txt . / 下载后可以用 SHA256SUMS.txt 核对 SHA-256。 Alpha pre-release built from dev @ 6eb1a663 . Enable Alpha in Settings → About → Update channel to receive "
     },
     {
-      "tag": "v0.3.9",
-      "title": "v0.3.9",
-      "date": "2026-11-21",
-      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.3.9",
-      "pre": false,
-      "note": "Download / 下载 System / 系统 Download / 下载 Size / 大小 Windows 10/11 (64-bit / 64 位) Double-click to install / 双击安装 DS-Bot-0.3.9-win-x64.exe 291 MB macOS, Apple chip / Apple 芯片 DS-Bot-0.3.9-mac-arm64.zip 373 MB macOS, Intel DS-Bot-0.3.9-mac-x64.zip 389 MB Linux, AppImage DS-Bot-0.3.9-linux-x86_64.AppImage 372 MB Linux, deb (Debian, Ubuntu) DS-Bot-0.3.9-linux-amd64.deb 294 MB Android (phone app / 手机 App) DS-Bot-0.3.9-android.apk 58 MB The .blockmap , latest*.yml and ds-bot-*.tgz files and the source code archives are for updates and the plugin: you do not need to download them. .blockmap 、 latest*.yml 、 ds-bot-*.tgz 和源代码是给自动更新和插件用的，不用下载。 To check a download, compare its SHA-256 with SHA256SUMS.txt . / 下载后可以用 SHA256SUMS.txt 核对 SHA-256。 Added Asynchronous Bot work and background tasks : slow shell commands continue in the background after a configurable wait ( Settings → General → Background wor"
+      "tag": "v0.4.10-alpha.3",
+      "title": "v0.4.10-alpha.3 (Alpha)",
+      "date": "2026-12-10",
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.10-alpha.3",
+      "pre": true,
+      "note": "Download / 下载 System / 系统 Download / 下载 Size / 大小 Windows 10/11 (64-bit / 64 位) Double-click to install / 双击安装 DS-Bot-0.4.10-alpha.3-win-x64.exe 347 MB macOS, Apple chip / Apple 芯片 DS-Bot-0.4.10-alpha.3-mac-arm64.zip 444 MB macOS, Intel DS-Bot-0.4.10-alpha.3-mac-x64.zip 459 MB Linux, AppImage DS-Bot-0.4.10-alpha.3-linux-x86_64.AppImage 406 MB Linux, deb (Debian, Ubuntu) DS-Bot-0.4.10-alpha.3-linux-amd64.deb 315 MB Android (phone app / 手机 App) DS-Bot-0.4.10-alpha.3-android.apk 59 MB The .blockmap , latest*.yml and ds-bot-*.tgz files and the source code archives are for updates and the plugin: you do not need to download them. .blockmap 、 latest*.yml 、 ds-bot-*.tgz 和源代码是给自动更新和插件用的，不用下载。 To check a download, compare its SHA-256 with SHA256SUMS.txt . / 下载后可以用 SHA256SUMS.txt 核对 SHA-256。 Alpha pre-release built from dev @ 5d0de657 . Enable Alpha in Settings → About → Update channel to receive "
     },
     {
-      "tag": "v0.3.8",
-      "title": "v0.3.8",
-      "date": "2026-11-16",
-      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.3.8",
-      "pre": false,
-      "note": "Download / 下载 System / 系统 Download / 下载 Size / 大小 Windows 10/11 (64-bit / 64 位) Double-click to install / 双击安装 DS-Bot-0.3.8-win-x64.exe 291 MB macOS, Apple chip / Apple 芯片 DS-Bot-0.3.8-mac-arm64.zip 369 MB macOS, Intel DS-Bot-0.3.8-mac-x64.zip 385 MB Linux, AppImage DS-Bot-0.3.8-linux-x86_64.AppImage 371 MB Linux, deb (Debian, Ubuntu) DS-Bot-0.3.8-linux-amd64.deb 291 MB Android (phone app / 手机 App) DS-Bot-0.3.8-android.apk 58 MB The .blockmap , latest*.yml and ds-bot-*.tgz files and the source code archives are for updates and the plugin: you do not need to download them. .blockmap 、 latest*.yml 、 ds-bot-*.tgz 和源代码是给自动更新和插件用的，不用下载。 To check a download, compare its SHA-256 with SHA256SUMS.txt . / 下载后可以用 SHA256SUMS.txt 核对 SHA-256。 Added Local agent Bots add support for Antigravity ( agy ) and 24 more coding CLIs with automatic stdio MCP bridging, per-engine cwd isolation, reasoning-level r"
+      "tag": "v0.4.10-alpha.2",
+      "title": "v0.4.10-alpha.2 (Alpha)",
+      "date": "2026-12-10",
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.10-alpha.2",
+      "pre": true,
+      "note": "Download / 下载 System / 系统 Download / 下载 Size / 大小 Windows 10/11 (64-bit / 64 位) Double-click to install / 双击安装 DS-Bot-0.4.10-alpha.2-win-x64.exe 347 MB macOS, Apple chip / Apple 芯片 DS-Bot-0.4.10-alpha.2-mac-arm64.zip 444 MB macOS, Intel DS-Bot-0.4.10-alpha.2-mac-x64.zip 459 MB Linux, AppImage DS-Bot-0.4.10-alpha.2-linux-x86_64.AppImage 406 MB Linux, deb (Debian, Ubuntu) DS-Bot-0.4.10-alpha.2-linux-amd64.deb 316 MB Android (phone app / 手机 App) DS-Bot-0.4.10-alpha.1-android.apk (unchanged since v0.4.10-alpha.1 / 同 v0.4.10-alpha.1) 59 MB The .blockmap , latest*.yml and ds-bot-*.tgz files and the source code archives are for updates and the plugin: you do not need to download them. .blockmap 、 latest*.yml 、 ds-bot-*.tgz 和源代码是给自动更新和插件用的，不用下载。 To check a download, compare its SHA-256 with SHA256SUMS.txt . / 下载后可以用 SHA256SUMS.txt 核对 SHA-256。 Alpha pre-release built from dev @ d88e5122 . Enable "
     },
     {
-      "tag": "v0.3.6",
-      "title": "v0.3.6",
-      "date": "2026-11-12",
-      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.3.6",
-      "pre": false,
-      "note": "Download / 下载 System / 系统 Download / 下载 Size / 大小 Windows 10/11 (64-bit / 64 位) Double-click to install / 双击安装 DS-Bot-0.3.6-win-x64.exe 291 MB macOS, Apple chip / Apple 芯片 DS-Bot-0.3.6-mac-arm64.zip 369 MB macOS, Intel DS-Bot-0.3.6-mac-x64.zip 384 MB Linux, AppImage DS-Bot-0.3.6-linux-x86_64.AppImage 371 MB Linux, deb (Debian, Ubuntu) DS-Bot-0.3.6-linux-amd64.deb 291 MB Android (phone app / 手机 App) DS-Bot-0.3.6-android.apk 117 MB The .blockmap , latest*.yml and ds-bot-*.tgz files and the source code archives are for updates and the plugin: you do not need to download them. .blockmap 、 latest*.yml 、 ds-bot-*.tgz 和源代码是给自动更新和插件用的，不用下载。 To check a download, compare its SHA-256 with SHA256SUMS.txt . / 下载后可以用 SHA256SUMS.txt 核对 SHA-256。 Fixed In the Android phone app, tapping another Bot or a group chat in the sidebar or tapping an incoming notice banner no longer closes the app, and switching "
+      "tag": "v0.4.10-alpha.1",
+      "title": "v0.4.10-alpha.1 (Alpha)",
+      "date": "2026-12-09",
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.10-alpha.1",
+      "pre": true,
+      "note": "Download / 下载 System / 系统 Download / 下载 Size / 大小 Windows 10/11 (64-bit / 64 位) Double-click to install / 双击安装 DS-Bot-0.4.10-alpha.1-win-x64.exe 347 MB macOS, Apple chip / Apple 芯片 DS-Bot-0.4.10-alpha.1-mac-arm64.zip 444 MB macOS, Intel DS-Bot-0.4.10-alpha.1-mac-x64.zip 459 MB Linux, AppImage DS-Bot-0.4.10-alpha.1-linux-x86_64.AppImage 406 MB Linux, deb (Debian, Ubuntu) DS-Bot-0.4.10-alpha.1-linux-amd64.deb 316 MB Android (phone app / 手机 App) DS-Bot-0.4.10-alpha.1-android.apk 59 MB The .blockmap , latest*.yml and ds-bot-*.tgz files and the source code archives are for updates and the plugin: you do not need to download them. .blockmap 、 latest*.yml 、 ds-bot-*.tgz 和源代码是给自动更新和插件用的，不用下载。 To check a download, compare its SHA-256 with SHA256SUMS.txt . / 下载后可以用 SHA256SUMS.txt 核对 SHA-256。 Alpha pre-release built from dev @ 51f703e8 . Enable Alpha in Settings → About → Update channel to receive "
     },
     {
-      "tag": "v0.3.5",
-      "title": "v0.3.5",
-      "date": "2026-11-11",
-      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.3.5",
+      "tag": "v0.4.9",
+      "title": "v0.4.9",
+      "date": "2026-12-09",
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.9",
       "pre": false,
-      "note": "Download / 下载 System / 系统 Download / 下载 Size / 大小 Windows 10/11 (64-bit / 64 位) Double-click to install / 双击安装 DS-Bot-0.3.5-win-x64.exe 291 MB macOS, Apple chip / Apple 芯片 DS-Bot-0.3.5-mac-arm64.zip 369 MB macOS, Intel DS-Bot-0.3.5-mac-x64.zip 384 MB Linux, AppImage DS-Bot-0.3.5-linux-x86_64.AppImage 371 MB Linux, deb (Debian, Ubuntu) DS-Bot-0.3.5-linux-amd64.deb 291 MB Android (phone app / 手机 App) DS-Bot-0.3.5-android.apk 117 MB The .blockmap , latest*.yml and ds-bot-*.tgz files and the source code archives are for updates and the plugin: you do not need to download them. .blockmap 、 latest*.yml 、 ds-bot-*.tgz 和源代码是给自动更新和插件用的，不用下载。 To check a download, compare its SHA-256 with SHA256SUMS.txt . / 下载后可以用 SHA256SUMS.txt 核对 SHA-256。 Added DS Bot phone app for Android (beta). Pair a phone with the QR code in Settings → Phone, then chat with your Bots and group chats, send photos, answer ques"
+      "note": "Download / 下载 System / 系统 Download / 下载 Size / 大小 Windows 10/11 (64-bit / 64 位) Double-click to install / 双击安装 DS-Bot-0.4.9-win-x64.exe 347 MB macOS, Apple chip / Apple 芯片 DS-Bot-0.4.9-mac-arm64.zip 443 MB macOS, Intel DS-Bot-0.4.9-mac-x64.zip 459 MB Linux, AppImage DS-Bot-0.4.9-linux-x86_64.AppImage 405 MB Linux, deb (Debian, Ubuntu) DS-Bot-0.4.9-linux-amd64.deb 316 MB Android (phone app / 手机 App) DS-Bot-0.4.9-android.apk 59 MB The .blockmap , latest*.yml and ds-bot-*.tgz files and the source code archives are for updates and the plugin: you do not need to download them. .blockmap 、 latest*.yml 、 ds-bot-*.tgz 和源代码是给自动更新和插件用的，不用下载。 To check a download, compare its SHA-256 with SHA256SUMS.txt . / 下载后可以用 SHA256SUMS.txt 核对 SHA-256。 紧急修复 v0.4.8 重启后弹出异常暂停卡片挡住聊天区的问题。 移除输入框上方、收件箱与 Bot 互聊中的暂停确认卡片，不再遮挡聊天界面（ #3533 ） 重启后若对话曾短暂挂起，再次给 Bot 发消息会自动恢复，且不重复执行旧任务（ #3533 ） Hotfix removing unexpected pause c"
     },
     {
-      "tag": "v0.3.2",
-      "title": "v0.3.2",
-      "date": "2026-11-09",
-      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.3.2",
+      "tag": "v0.4.8",
+      "title": "v0.4.8",
+      "date": "2026-12-08",
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.8",
       "pre": false,
-      "note": "Download / 下载 System / 系统 Download / 下载 Size / 大小 Windows 10/11 (64-bit / 64 位) Double-click to install / 双击安装 DS-Bot-0.3.2-win-x64.exe 290 MB macOS, Apple chip / Apple 芯片 DS-Bot-0.3.2-mac-arm64.zip 369 MB macOS, Intel DS-Bot-0.3.2-mac-x64.zip 384 MB Linux, AppImage DS-Bot-0.3.2-linux-x86_64.AppImage 371 MB Linux, deb (Debian, Ubuntu) DS-Bot-0.3.2-linux-amd64.deb 290 MB The .blockmap , latest*.yml and ds-bot-*.tgz files and the source code archives are for updates and the plugin: you do not need to download them. .blockmap 、 latest*.yml 、 ds-bot-*.tgz 和源代码是给自动更新和插件用的，不用下载。 To check a download, compare its SHA-256 with SHA256SUMS.txt . / 下载后可以用 SHA256SUMS.txt 核对 SHA-256。 Added You can organize the sidebar into collapsible sections: create sections, drag Bots and groups between them, or let the Main Bot organize the team for you. ( #836 , #875 , #1176 ) Creating or editing a Bot puts its r"
+      "note": "Download / 下载 System / 系统 Download / 下载 Size / 大小 Windows 10/11 (64-bit / 64 位) Double-click to install / 双击安装 DS-Bot-0.4.8-win-x64.exe 347 MB macOS, Apple chip / Apple 芯片 DS-Bot-0.4.8-mac-arm64.zip 443 MB macOS, Intel DS-Bot-0.4.8-mac-x64.zip 459 MB Linux, AppImage DS-Bot-0.4.8-linux-x86_64.AppImage 405 MB Linux, deb (Debian, Ubuntu) DS-Bot-0.4.8-linux-amd64.deb 316 MB Android (phone app / 手机 App) DS-Bot-0.4.8-android.apk 59 MB The .blockmap , latest*.yml and ds-bot-*.tgz files and the source code archives are for updates and the plugin: you do not need to download them. .blockmap 、 latest*.yml 、 ds-bot-*.tgz 和源代码是给自动更新和插件用的，不用下载。 To check a download, compare its SHA-256 with SHA256SUMS.txt . / 下载后可以用 SHA256SUMS.txt 核对 SHA-256。 Added Unified model &amp; local CLI Agent switcher : switch between built-in models and local CLI agents from a single picker with flicker-free part rollover ( #"
     },
     {
-      "tag": "v0.3.1",
-      "title": "v0.3.1",
-      "date": "2026-11-07",
-      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.3.1",
-      "pre": false,
-      "note": "Download / 下载 System / 系统 Download / 下载 Size / 大小 Windows 10/11 (64-bit / 64 位) Double-click to install / 双击安装 DS-Bot-0.3.1-win-x64.exe 288 MB macOS, Apple chip / Apple 芯片 DS-Bot-0.3.1-mac-arm64.zip 366 MB macOS, Intel DS-Bot-0.3.1-mac-x64.zip 381 MB Linux, AppImage DS-Bot-0.3.1-linux-x86_64.AppImage 368 MB Linux, deb (Debian, Ubuntu) DS-Bot-0.3.1-linux-amd64.deb 288 MB The .blockmap , latest*.yml and ds-bot-*.tgz files and the source code archives are for updates and the plugin: you do not need to download them. .blockmap 、 latest*.yml 、 ds-bot-*.tgz 和源代码是给自动更新和插件用的，不用下载。 To check a download, compare its SHA-256 with SHA256SUMS.txt . / 下载后可以用 SHA256SUMS.txt 核对 SHA-256。 Fixed Opening Settings → Local agents no longer stops Bot settings and other DS Bot dialogs from opening until the window reloads. ( #1016 , #1017 ) Changed The Docker image runs DeepSeek Harness 0.2.2-rc.1. ( #983 )"
+      "tag": "nightly",
+      "title": "Nightly (dev @ c3787d1f)",
+      "date": "2026-12-07",
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/nightly",
+      "pre": true,
+      "note": "Nightly Build ( dev @ c3787d1f ) Commit : c3787d1fcde5850710c44dbdba9ede31623fb086 Base version : v0.4.7 Android APK : rebuilt for this nightly Channel : rolling GitHub Pre-release ( nightly ); never marked Latest and never published to npm latest . Release Readiness Active Milestone : none open above v0.4.7 Open PRs waiting on needs-product-ok : 40 [PR] #3455 refactor(mobile): keep the space above the input empty [PR] #3454 refactor(ui): one card system (Deep View) and nothing above the input [PR] #3453 feat(group): support /new-part in group chats (all idle or @bot ) [PR] #3450 feat(client): support mouse side-button back/forward conversation navigation ( #3445 ) [PR] #3449 fix(app): 锁定桌面端对话布局高度链，修复输入框不沉底与切 Bot 上浮 ( #3444 ) [PR] #3441 feat(plugins): let Bots install, uninstall, and manage plugins with user approval [PR] #3423 feat(ui): inline tool approval card unified with Computer Us"
     },
     {
-      "tag": "v0.3.0",
-      "title": "v0.3.0",
-      "date": "2026-11-06",
-      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.3.0",
+      "tag": "v0.4.7",
+      "title": "v0.4.7",
+      "date": "2026-12-05",
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.7",
       "pre": false,
-      "note": "Download / 下载 System / 系统 Download / 下载 Size / 大小 Windows 10/11 (64-bit / 64 位) Double-click to install / 双击安装 DS-Bot-0.3.0-win-x64.exe 288 MB macOS, Apple chip / Apple 芯片 DS-Bot-0.3.0-mac-arm64.zip 366 MB macOS, Intel DS-Bot-0.3.0-mac-x64.zip 381 MB Linux, AppImage DS-Bot-0.3.0-linux-x86_64.AppImage 368 MB Linux, deb (Debian, Ubuntu) DS-Bot-0.3.0-linux-amd64.deb 288 MB The .blockmap , latest*.yml and ds-bot-*.tgz files and the source code archives are for updates and the plugin: you do not need to download them. .blockmap 、 latest*.yml 、 ds-bot-*.tgz 和源代码是给自动更新和插件用的，不用下载。 To check a download, compare its SHA-256 with SHA256SUMS.txt . / 下载后可以用 SHA256SUMS.txt 核对 SHA-256。 Added Bots can use the apps on your computer, as far as you allow: turn it on in Settings → Computer use, give each Bot a level and its apps, and take over or hand back at any time. ( #917 , #918 ) Talk to your Bots from "
+      "note": "Download / 下载 System / 系统 Download / 下载 Size / 大小 Windows 10/11 (64-bit / 64 位) Double-click to install / 双击安装 DS-Bot-0.4.7-win-x64.exe 347 MB macOS, Apple chip / Apple 芯片 DS-Bot-0.4.7-mac-arm64.zip 443 MB macOS, Intel DS-Bot-0.4.7-mac-x64.zip 459 MB Linux, AppImage DS-Bot-0.4.7-linux-x86_64.AppImage 405 MB Linux, deb (Debian, Ubuntu) DS-Bot-0.4.7-linux-amd64.deb 315 MB Android (phone app / 手机 App) DS-Bot-0.4.7-android.apk 59 MB The .blockmap , latest*.yml and ds-bot-*.tgz files and the source code archives are for updates and the plugin: you do not need to download them. .blockmap 、 latest*.yml 、 ds-bot-*.tgz 和源代码是给自动更新和插件用的，不用下载。 To check a download, compare its SHA-256 with SHA256SUMS.txt . / 下载后可以用 SHA256SUMS.txt 核对 SHA-256。 Added Rich Markdown typography &amp; compact quote annotations : upgraded Markdown rendering with richer typography and bidirectional CJK bold (suggested by @lau"
     },
     {
-      "tag": "v0.2.7",
-      "title": "v0.2.7",
-      "date": "2026-11-03",
-      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.2.7",
+      "tag": "v0.4.6",
+      "title": "v0.4.6",
+      "date": "2026-12-05",
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.6",
       "pre": false,
-      "note": "Download / 下载 System / 系统 Download / 下载 Size / 大小 Windows 10/11 (64-bit / 64 位) Double-click to install / 双击安装 DS-Bot-0.2.7-win-x64.exe 275 MB macOS, Apple chip / Apple 芯片 DS-Bot-0.2.7-mac-arm64.zip 334 MB macOS, Intel DS-Bot-0.2.7-mac-x64.zip 350 MB Linux, AppImage DS-Bot-0.2.7-linux-x86_64.AppImage 347 MB Linux, deb (Debian, Ubuntu) DS-Bot-0.2.7-linux-amd64.deb 272 MB The .blockmap , latest*.yml and ds-bot-*.tgz files and the source code archives are for updates and the plugin: you do not need to download them. .blockmap 、 latest*.yml 、 ds-bot-*.tgz 和源代码是给自动更新和插件用的，不用下载。 To check a download, compare its SHA-256 with SHA256SUMS.txt . / 下载后可以用 SHA256SUMS.txt 核对 SHA-256。 Added A group's admin can set a goal with you, split it into checked stages for its members and run it to the end; the header shows the current stage and who is working on it, and you can pause, resume, stop or clear the "
+      "note": "Download / 下载 System / 系统 Download / 下载 Size / 大小 Windows 10/11 (64-bit / 64 位) Double-click to install / 双击安装 DS-Bot-0.4.6-win-x64.exe 346 MB macOS, Apple chip / Apple 芯片 DS-Bot-0.4.6-mac-arm64.zip 443 MB macOS, Intel DS-Bot-0.4.6-mac-x64.zip 459 MB Linux, AppImage DS-Bot-0.4.6-linux-x86_64.AppImage 405 MB Linux, deb (Debian, Ubuntu) DS-Bot-0.4.6-linux-amd64.deb 316 MB Android (phone app / 手机 App) DS-Bot-0.4.6-android.apk 59 MB The .blockmap , latest*.yml and ds-bot-*.tgz files and the source code archives are for updates and the plugin: you do not need to download them. .blockmap 、 latest*.yml 、 ds-bot-*.tgz 和源代码是给自动更新和插件用的，不用下载。 To check a download, compare its SHA-256 with SHA256SUMS.txt . / 下载后可以用 SHA256SUMS.txt 核对 SHA-256。 Added Multiple project folders for Bots and groups : configure and grant access to multiple project folders per Bot or group chat. ( #2780 ) On-demand local agen"
     },
     {
-      "tag": "v0.2.6",
-      "title": "v0.2.6",
-      "date": "2026-11-02",
-      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.2.6",
+      "tag": "v0.4.5",
+      "title": "v0.4.5",
+      "date": "2026-12-01",
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.5",
       "pre": false,
-      "note": "Hotfix for the desktop app. Group chats open again in a team imported by 0.2.2 or earlier. Those imports did not copy each group's own conversation, so a click on the group did nothing. At start, the app now copies the missing conversations from the DSH home the team came from; your old DSH home is only read. ( #551 , #837 )"
+      "note": "Download / 下载 System / 系统 Download / 下载 Size / 大小 Windows 10/11 (64-bit / 64 位) Double-click to install / 双击安装 DS-Bot-0.4.5-win-x64.exe 346 MB macOS, Apple chip / Apple 芯片 DS-Bot-0.4.5-mac-arm64.zip 442 MB macOS, Intel DS-Bot-0.4.5-mac-x64.zip 458 MB Linux, AppImage DS-Bot-0.4.5-linux-x86_64.AppImage 404 MB Linux, deb (Debian, Ubuntu) DS-Bot-0.4.5-linux-amd64.deb 317 MB Android (phone app / 手机 App) DS-Bot-0.4.5-android.apk 59 MB The .blockmap , latest*.yml and ds-bot-*.tgz files and the source code archives are for updates and the plugin: you do not need to download them. .blockmap 、 latest*.yml 、 ds-bot-*.tgz 和源代码是给自动更新和插件用的，不用下载。 To check a download, compare its SHA-256 with SHA256SUMS.txt . / 下载后可以用 SHA256SUMS.txt 核对 SHA-256。 Added Structured multi-mode history archive ( read_own_chat ) : upgraded read_own_chat and chat-index into a structured history archive supporting multi-dimensio"
     }
   ]
 }

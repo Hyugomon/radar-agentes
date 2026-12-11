@@ -1,8 +1,56 @@
 {
   "repo": "modelflare-ai/AnyModelBot",
   "source": "releases.atom",
-  "checked_at": "2026-11-23",
+  "checked_at": "2026-12-10",
   "entries": [
+    {
+      "tag": "v0.1.53",
+      "title": "v0.1.53",
+      "date": "2026-12-03",
+      "url": "https://github.com/modelflare-ai/AnyModelBot/releases/tag/v0.1.53",
+      "pre": false,
+      "note": "新增 在应用里充值和订阅： 登录 Modelflare 后，「充值」直接在应用里打开，和 Modelflare 充值页一样先选金额、再选支付方式：每一档都写着到账多少、送多少，订单摘要列出实付、到账额度、赠送、优惠券和发票费。确认后在浏览器里打开支付页面付款（微信支付在应用里扫码），到账后余额自动更新；有没付完的订单时会先拿出来。也能在这里买新的订阅套餐、用兑换码。换套餐、管理自动续费、下载发票和查看订单记录仍在网页上；企业托管的成员照旧在网页上充值。 匿名使用统计： 默认每天发送一份匿名使用统计，只有各功能的使用次数、成败和几项现状（比如接了哪些聊天软件），不含对话、文件、机器人名字和账号，用来看出哪些功能好用、哪些经常出错。第一次发送前会先给出说明；「设置 → 隐私与安全」里可以查看发送的原样内容并关闭，命令行和 Docker 可以用 AMB_TELEMETRY=0 或 DO_NOT_TRACK=1 关闭。 新增 在應用程式裡儲值和訂閱： 登入 Modelflare 後，「儲值」直接在應用程式裡開啟，和 Modelflare 儲值頁一樣先選金額、再選付款方式：每一檔都寫著到帳多少、送多少，訂單摘要列出實付、到帳額度、贈送、優惠券和發票費。確認後在瀏覽器裡開啟付款頁面付款（微信支付在應用程式裡掃碼），到帳後餘額自動更新；有沒付完的訂單時會先拿出來。也能在這裡買新的訂閱方案、使用兌換碼。更換方案、管理自動續訂、下載發票和查看訂單紀錄仍在網頁上；企業託管的成員照舊在網頁上儲值。 匿名使用統計： 預設每天傳送一份匿名使用統計，只有各功能的使用次數、成敗和幾項現狀（例如接了哪些聊天軟體），不含對話、檔案、機器人名字和帳號，用來看出哪些功能好用、哪些經常出錯。第一次傳送前會先給出說明；「設定 → 隱私與安全」裡可以查看傳送的原樣內容並關閉，命令列和 Docker 可以用 AMB_TELEMETRY=0 或 DO_NOT_TRACK=1 關閉。 New Top up and subscribe in the app: once you're signed in to Modelf"
+    },
+    {
+      "tag": "v0.1.52",
+      "title": "v0.1.52",
+      "date": "2026-12-03",
+      "url": "https://github.com/modelflare-ai/AnyModelBot/releases/tag/v0.1.52",
+      "pre": false,
+      "note": "新增 接入 WhatsApp： 在「设置 › 聊天渠道」添加 WhatsApp，用手机 WhatsApp 的「已关联的设备 › 关联设备」扫码就能连上，不需要公网地址，也不用申请商业账号。之后在 WhatsApp 里打开「给自己发消息」的对话和机器人聊，带机器人名字的那几条是它的回复；能收发图片和文件，回复写完后一次发出。默认只在这个对话里回复，别人发给你的消息它不看也不回；给机器人单独准备了一个号时，可以打开「其他人可以申请使用」。这是把电脑关联成你 WhatsApp 的一台设备，不是官方的机器人接口，个别账号可能被 WhatsApp 限制，扫码前界面上有说明。葡萄牙语和西班牙语界面的上手清单改为先接 WhatsApp。 语音消息转成文字： 在 WhatsApp、Telegram、Discord、Slack 里给机器人发语音，机器人拿到的是转好的文字，直接照着回答。语种自动识别，一条不超过 25 MB。转写经你连接的 Modelflare 完成，没连 Modelflare 但填了 OpenAI 官方 Key 时直接用 OpenAI；转不了时机器人会说明原因。微信的语音仍用微信自带的转写。 新的目录 Bot「Castaly」： 图片和视频的创作工作台，置顶在侧栏最上面。把一套海报、一组产品图或一条短片拆成清单逐个做到定稿，并记住你的人物、产品、风格图和长期要求；常做的东西可以存成配方，首页怎么排由你定。用你登录的 Modelflare 账户在 Castaly 生成，作品同步出现在 castaly.ai，那边做过的也能取回来接着做；还能提升视频清晰度和补帧。投稿到 Castaly 社区、撤回投稿和删除创作记录，每次都先问你。 接着 Claude Code 或 Codex 的会话继续： 桌面版新建机器人时，可以选这台电脑上 Claude Code 或 Codex 的一个会话，整段对话原样带过来，在这里接着聊。 改进与修复 长对话记得更牢： 上下文压缩不再过早开始（以前 128k 窗口的模型聊到约 3 万 tokens 就压缩），摘要改为按个人助手的需要来写：你是谁、要什么、"
+    },
+    {
+      "tag": "v0.1.51",
+      "title": "v0.1.51",
+      "date": "2026-12-02",
+      "url": "https://github.com/modelflare-ai/AnyModelBot/releases/tag/v0.1.51",
+      "pre": false,
+      "note": "新增 读 PDF、Word、Excel、PowerPoint，生成 Excel 和 Word： 网页对话里可以直接拖入 PDF、Word（.docx）、Excel（.xlsx）和 PowerPoint（.pptx），单个不超过 30 MiB，机器人读的是里面的文字：PDF 按页，Word 保留标题、列表和表格，Excel 按工作表，PowerPoint 带演讲者备注。代理模式下，很长的文档会接着往下读，聊天软件发来的文档也能读。机器人还能把数据整理成 Excel 表格、把内容写成 Word 文档。旧版 .doc / .xls / .ppt、设了打开密码的文件和没有文字的扫描件读不了，添加时会说明原因。 主模型出错时换用备用模型： 代理模式下，主模型暂时不可用（服务出错、没有可用线路、限流或几分钟没有返回），自动重试后仍然失败时，这一轮改用备用模型接着做，并在回复前说明；下一条消息仍先用原来的模型。余额不足、Key 无效这类问题不会换。可以在机器人设置里关掉，或指定备用模型。 回复边写边显示： 网页对话里，模型正在写的回复会一段段显示出来。状态行写明是在等回复、正在思考、准备调用工具、正在回复，还是出错后在重试；在微信、飞书里发 /status 也能看到。只要还在输出，长回复不会再被当成卡住而停掉。 改进与修复 用的模型下线后自动换掉： 机器人或对话里存的模型在当前服务里已经没有了（下线或改名），发消息前会换成同系列的新版本，没有新版本时改为跟随默认模型，并在回复前说一句。定时规则运行前也会核对。网页输入框上方会提前提示，可以直接换一个模型。 Windows 上提示条的 × 能点了： 窗口顶部的提示条（比如切换 Key 之后的那条）不再被窗口右上角的最小化、关闭按钮挡住。 新增 讀 PDF、Word、Excel、PowerPoint，產生 Excel 和 Word： 網頁對話裡可以直接拖入 PDF、Word（.docx）、Excel（.xlsx）和 PowerPoint（.pptx），單個不超過 30 MiB，機器人讀的是裡面的文字：PDF 按頁，Word 保留標題、清單"
+    },
+    {
+      "tag": "v0.1.50",
+      "title": "v0.1.50",
+      "date": "2026-12-01",
+      "url": "https://github.com/modelflare-ai/AnyModelBot/releases/tag/v0.1.50",
+      "pre": false,
+      "note": "新增 公式、图表和更完整的 Markdown： 回复里的 LaTeX 公式和 Mermaid 图表直接显示，公式可复制源码，图表可放大和看源码；写完的代码块按语言着色；还支持提示块、脚注、可折叠的 ，以及列表里的代码、表格和公式。价格、路径里的 $ 不会被当成公式；写错或加载不了时显示原文。对话、群聊、历史消息和右侧预览都一样，你发的消息里的代码和公式也会照样显示。 设置里新增「数据导入」页： 这一版还不能导入。WorkBuddy 的导入方式还在确认，千问办公、Claude Code、Codex、豆包工作即将支持。技能仍在「我的技能库」导入。 改进与修复 技能详情更好读： 弹框加宽，最高占窗口的四分之三，标题和关闭一直看得见；来源、使用它的机器人、文件、导入时间和位置分开列，位置可以复制完整路径；长描述可展开；技能说明按阅读样式显示，不再铺出开头的 YAML，也不加载外部图片。读不到的部分可以单独重试。 技能列表更清楚： 每行是名称、真实状态、来源标签和一句描述，英文不再从单词中间截断；示例口令移到详情里。机器人正在跑任务时，开和关都写明「当前任务结束后生效」；没保存上会恢复原来的开关并提示重试。 新增 公式、圖表和更完整的 Markdown： 回覆裡的 LaTeX 公式和 Mermaid 圖表直接顯示，公式可複製原始碼，圖表可放大和看原始碼；寫完的程式碼區塊按語言著色；還支援提示區塊、註腳、可摺疊的 ，以及清單裡的程式碼、表格和公式。價格、路徑裡的 $ 不會被當成公式；寫錯或載入不了時顯示原文。對話、群聊、歷史訊息和右側預覽都一樣，你傳的訊息裡的程式碼和公式也會照樣顯示。 設定裡新增「資料匯入」頁： 這一版還不能匯入。WorkBuddy 的匯入方式還在確認，千問辦公、Claude Code、Codex、豆包工作即將支援。技能仍在「我的技能庫」匯入。 改進與修復 技能詳情更好讀： 彈框加寬，最高佔視窗的四分之三，標題和關閉一直看得見；來源、使用它的機器人、檔案、匯入時間和位置分開列，位置可以複製完整路徑；長描述可展開；技能說明以閱讀樣式顯示，不再列出開頭的 YAML，也"
+    },
+    {
+      "tag": "v0.1.49",
+      "title": "v0.1.49",
+      "date": "2026-11-26",
+      "url": "https://github.com/modelflare-ai/AnyModelBot/releases/tag/v0.1.49",
+      "pre": false,
+      "note": "新增 新增繁体中文（台湾）。在「设置 → 常规 → 语言」中选择「繁體中文（台灣）」，或让应用跟随系统语言。 桌面和网页界面、托盘与系统消息、技能与任务库，以及四个内置机器人的工作台和示例都提供繁体中文。 新增 新增台灣繁體中文。開啟「設定 → 一般 → 語言」，選擇「繁體中文（台灣）」，也可以跟隨系統語言。 桌面與網頁介面、系統匣、系統訊息、技能庫與任務庫，以及四個內建機器人的工作台和範例都提供台灣繁體中文。 New Added Traditional Chinese (Taiwan). Select 繁體中文（台灣） in Settings → General → Language, or follow the system language. Traditional Chinese covers the desktop and web interfaces, tray and system messages, skill and task libraries, and workspaces and examples for all four built-in bots. 新機能 台湾の繁体字中国語に対応しました。設定 → 一般 → 言語で「繁體中文（台灣）」を選ぶか、システム言語に合わせてください。 デスクトップ版、Web 版、トレイ、システムメッセージ、スキルとタスクのライブラリ、および内蔵ボット 4 種のワークスペースとサンプルを台湾の繁体字中国語で利用できます。 새 기능 중국어 번체(대만)를 지원합니다. 설정 → 일반 → 언어에서 繁體中文（台灣）를 선택하거나 시스템 언어를 따를 수 있습니다. 데스크톱 및 웹 인터페이스, 트레이 메뉴와 시스템 메시지, 스킬 및 작업 라이브러리, 내장 봇 4종의 작업 공간과 예시를 대만 중국어 번체로 제공합니다. Новое Добавлен традиционный китайский (Тайвань). Выберите 繁體中文（台灣） в меню «Настройки → Основ"
+    },
+    {
+      "tag": "v0.1.48",
+      "title": "v0.1.48",
+      "date": "2026-11-24",
+      "url": "https://github.com/modelflare-ai/AnyModelBot/releases/tag/v0.1.48",
+      "pre": false,
+      "note": "新增 从本机导入技能： 桌面版可以把电脑上其他工具（Claude Code、Codex、Cursor、CodeBuddy 等）已经装好的技能一次导入。自动查找 ~/.claude/skills/ 等六个常见位置，也可以「选择文件夹…」选某个技能文件夹或项目；只看目录和文件名，勾选并点「下一步」后才读取。确认页逐项说明可导入、已存在、同名不同内容（默认跳过，可另存一份）或不兼容的原因；导入不会执行脚本，含疑似私人文件或无法等价保持的调用限制的技能不会导入。从机器人设置进入时，默认导入后就在这个机器人上使用。 我的技能库： 头像菜单里新增「我的技能库」，这台电脑上的技能在这里各存一份，可以搜索、查看内容和使用它的机器人。机器人设置的技能区新增「从技能库添加…」，开关只影响这个机器人。原来用 ZIP、GitHub 装的技能和「我存的」也都列在库里，不用重新导入。 改进与修复 改动共用的技能前先说明： 用 ZIP 或 GitHub 链接替换几个机器人都在用的技能，或更新在多个机器人上打开的「我的技能」时，确认处会写明还有哪些机器人一同生效。 删除机器人不再删掉它的技能： 它装过的技能留在「我的技能库」里，可以加到别的机器人上，不用了再从库里移除。 New Import skills from this machine: in the desktop app, skills already installed for other tools on your computer (Claude Code, Codex, Cursor, CodeBuddy and more) can be imported in one go. Six common places such as ~/.claude/skills/ are searched automatically, and Choose folder… picks a skill folder or a project; only folders and file names are listed until you select"
+    },
     {
       "tag": "v0.1.47",
       "title": "v0.1.47",
@@ -34,54 +82,6 @@
       "url": "https://github.com/modelflare-ai/AnyModelBot/releases/tag/v0.1.44",
       "pre": false,
       "note": "改进与修复 图片附件： 有几类图片拖进或粘贴进对话时会被当成不支持的格式，现在可以正常加入：扩展名和实际格式对不上的图片（比如存成 .jpg 的 PNG 或 WebP）、手机拍的带附加数据的 JPEG 和动态照片（只取其中的静态画面）、扩展名是 .jfif 或 .jpe 的图片。确实加不了的图片会提示转成 PNG 或 JPG，不再提示改用 Markdown、HTML 或 TXT。 预览安全： 预览机器人生成的网页时，页面里的脚本读不到同一文件夹里其他文件的内容（不能再用 fetch 读取）；样式、脚本、图片和字体照常加载。JSON 等数据文件不再提供给预览里的网页，页面要用的数据请内联进 HTML 或写成脚本。 应用内更新： macOS 上点「重启并更新」后，安装期间不再弹出「AnyModelBot 出错了」的窗口。这个修复从 0.1.44 起生效：从旧版本升到 0.1.44 的这一次仍可能弹出，更新会照常完成。 Improvements and fixes Image attachments: several kinds of images were rejected as an unsupported format when dragged or pasted into a chat and are now accepted: images whose extension does not match their real format (a PNG or WebP saved as .jpg, for example), phone JPEGs with extra data after the image and motion photos (only the still frame is used), and images with a .jfif or .jpe extension. An image that really cannot be added now asks you to convert it to PNG or JPG instead of"
-    },
-    {
-      "tag": "v0.1.43",
-      "title": "v0.1.43",
-      "date": "2026-11-19",
-      "url": "https://github.com/modelflare-ai/AnyModelBot/releases/tag/v0.1.43",
-      "pre": false,
-      "note": "新增 图片和文件附件： 在对话里粘贴截图或图片，或把图片和文本文件（Markdown、HTML、TXT、CSV、JSON、代码等）拖进对话，和文字一起发给机器人，只发附件也可以。图片交给能看图的模型，文件的完整文字交给模型阅读；点缩略图可以放大查看。每条消息最多 8 个附件，其中图片最多 4 张，每个不超过 10 MiB。当前模型不支持图片时会直接提示。PDF、Office 文档、压缩包和音视频暂不支持。 需求与反馈： 「意见和反馈」改为「需求与反馈」，分成「使用场景与建议」「遇到问题」「企业与合作」三类，各自保留草稿。联系方式默认不附带，只有你勾选同意后才随这次提交发出；日志也要你勾选才带，发送前可以查看完整内容。发现页新增企业场景分区。 改进与修复 整理本机文件： 请机器人整理桌面等文件夹里的文件时，不再要求先开启「辅助功能」或「屏幕录制」；超出工作区的操作照常先请你批准。真正需要操作桌面应用而缺少系统权限时，对话里会出现授权卡，由你点「去开启」。 预览： 焦点在右侧预览时，Cmd+W / Ctrl+W 只关闭当前标签；预览的空状态和「+」菜单会列出本对话打开过的文件。 技能： 「存成技能」默认整理最近完成的那件事；草稿卡上的选择在编辑后保留；导入完成后提示和卡片不再停在「加载中」。 对话与任务： 内容或输入框变高时对话仍贴着底部，提示行和卡片不再被输入框挡住；机器人的「任务」页会列出其他机器人交来的事，并标明来自谁。 New Image and file attachments: paste a screenshot or image into a chat, or drag in images and text files (Markdown, HTML, TXT, CSV, JSON, code and more), and send them with your message. You can also send attachments on their own. Images go to models that can see images, and t"
-    },
-    {
-      "tag": "v0.1.42",
-      "title": "v0.1.42",
-      "date": "2026-11-18",
-      "url": "https://github.com/modelflare-ai/AnyModelBot/releases/tag/v0.1.42",
-      "pre": false,
-      "note": "新增 应用内反馈： 账户菜单里的「意见和反馈」、对话里报错下方的「反馈这个问题」、「设置 → 故障排查」和「设置 → 关于」都能打开反馈窗口。选「遇到问题」「功能建议」或「其他」，写几句话就能发送。版本和系统信息会自动附带，从报错打开时还会带上那条报错；诊断信息由你勾选，发送前可以预览全文，不带对话内容和截图。登录 Modelflare 后，反馈会成为你账户下的一张工单，客服回复会发到邮箱，也能在 Modelflare 的工单页查看，每天最多发送 3 次。没登录时可以改用 GitHub 或邮件，内容会帮你填好。 改进与修复 邮件链接： 桌面版里点对话中的邮件链接，会用系统的邮件程序打开；之前点了没有反应。 New In-app feedback: open the feedback window from Feedback in the account menu, \"Report this problem\" under an error in chat, Settings → Troubleshooting or Settings → About. Choose Problem, Suggestion or Other, write a few lines and send. The version and system details are always included, and opening it from an error adds that error. Diagnostics are included only if you tick the box, you can preview the full text before sending, and conversations and screenshots are never attached. When you're signed in to Modelflare, your feedback becomes a support ticket on your account: replies are"
-    },
-    {
-      "tag": "v0.1.41",
-      "title": "v0.1.41",
-      "date": "2026-11-16",
-      "url": "https://github.com/modelflare-ai/AnyModelBot/releases/tag/v0.1.41",
-      "pre": false,
-      "note": "新增 土耳其语： 界面、托盘菜单、机器人发出的系统消息、官网和文档都可以用土耳其语。在首次引导或「设置 → 通用 → 语言」里选「Türkçe」；系统语言是土耳其语时会自动用上。百分号写在数字前面，美股研究的图表也能认出这种写法。首页演示视频仍是英文录屏。 New Turkish: The interface, tray menu, system messages from bots, website and documentation are available in Turkish. Pick Türkçe during setup or in Settings → General → Language. If your system language is Turkish, the app uses it automatically. The percent sign comes before the number, and US Stock Research charts read that form. The homepage demo is still the English recording. 新機能 トルコ語： 画面、トレイメニュー、ボットのシステムメッセージ、ウェブサイト、ドキュメントがトルコ語に対応しました。初回案内か「設定 → 一般 → 言語」で「Türkçe」を選べます。システムの言語がトルコ語なら自動で使います。パーセント記号は数字の前に置き、米国株リサーチのグラフもその書き方を読みます。ホームページのデモ動画は引き続き英語版です。 새 기능 튀르키예어: 화면, 트레이 메뉴, 봇의 시스템 메시지, 웹사이트와 문서가 튀르키예어를 지원합니다. 처음 안내 또는 설정 → 일반 → 언어에서 Türkçe를 고르세요. 시스템 언어가 튀르키예어이면 자동으로 사용합니다. 퍼센트 기호는 숫자 앞에 두며, 미국 주식 리서치 차트도 이 형식을 읽습니다. 홈페이지 데모 영상은 아직 영어 녹화본입니다. Новое Турецк"
-    },
-    {
-      "tag": "v0.1.40",
-      "title": "v0.1.40",
-      "date": "2026-11-15",
-      "url": "https://github.com/modelflare-ai/AnyModelBot/releases/tag/v0.1.40",
-      "pre": false,
-      "note": "新增 任务库： 「定时」页新增 20 个现成任务，涵盖资讯、工作、学习、生活和理财。选一条、填几项、选机器人和发送位置即可打开，也能在对话里让机器人从任务库创建规则。检查类任务可以先试一次，结果只在试跑窗口和运行记录里显示，不向聊天渠道发送。电脑和应用开着时才会运行。 更完整的文件预览： 代码支持行号、语法着色与自动换行，JSON 支持格式化与折叠，CSV / TSV 支持表格、排序、搜索和编码切换；Markdown 支持图片、任务列表、大纲和原文，图片可缩放、拖动，HTML 可切换预览与源码。 改进与修复 预览操作与刷新： 标签带文件类型图标和右键菜单，「+」可选本对话交付的文件；面板可放大到整个应用窗口，记住视图、缩放和换行设置，文件变化时更新预览。桌面版支持另存为、在文件夹中显示，以及用浏览器打开 HTML。 规则时间与结果： 支持每年提醒、每月或每年提前几天提醒；任务库检查可发送多行简报，试跑费用计入当月用量，常见 cron 时间显示得更易读。 官网： 社群入口改为文字菜单，悬停或键盘聚焦即可展开；简化首页功能区，更新日志只展示已经发布的版本。 New Task library: the Scheduled page adds 20 ready-made tasks for news, work, learning, daily life and finance. Pick one, fill in a few fields, choose a bot and destination, then turn it on; you can also ask a bot to create a library rule in chat. Check tasks can be tried once first, with results shown only in the trial dialog and run log, without sending them to chat channels. The computer and app must be runnin"
-    },
-    {
-      "tag": "v0.1.39",
-      "title": "v0.1.39",
-      "date": "2026-11-15",
-      "url": "https://github.com/modelflare-ai/AnyModelBot/releases/tag/v0.1.39",
-      "pre": false,
-      "note": "AnyModelBot 0.1.39"
-    },
-    {
-      "tag": "v0.1.38",
-      "title": "v0.1.38",
-      "date": "2026-11-15",
-      "url": "https://github.com/modelflare-ai/AnyModelBot/releases/tag/v0.1.38",
-      "pre": false,
-      "note": "新增 自动换回真实模型： 以前选过的「auto/…」模型（全局默认、机器人的默认模型、对话里临时换的），启动时自动换成对应的真实模型；找不到时改回跟随默认。 改进与修复 模型列表里不再出现「auto/…」模型： 一个模型同时由几处提供时（比如机器人开了单独预算，或另外填了官方 API Key），列表里会多出一个看起来和原模型一样、实际叫「auto/模型名」的条目，选了它请求会因模型不存在而失败。现在不再列出，也不会再这样发出去。 New Switches back to the real model: a model you picked earlier that was really \"auto/…\" (the global default, a bot's default or a model switched in a chat) changes to the matching real model at startup, or back to the default if there is none. Improvements and fixes No more \"auto/…\" models in the model list: when a model was offered by more than one source (for example a bot with its own budget, or an official API key added alongside Modelflare), the list gained an entry that looked like the original but was really \"auto/model-name\", and picking it made requests fail with an unknown model. It is no longer listed or sent. 新機能 実際のモデルに自動で戻す： 以前選んでいた「auto/…」のモデル（全体の既定、ボットの既定、チャ"
     }
   ]
 }

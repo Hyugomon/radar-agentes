@@ -5,9 +5,9 @@
 - **Licencia**: Apache-2.0
 - **Tipo de licencia**: Open source · **Uso / Precio**: Gratis
 - **Lenguaje**: Rust
-- **Estrellas**: 2427 · **Forks**: 253
-- **Último push**: 2026-11-23T20:39:01Z · **Última release**: 2026-11-22
-- **Revisado**: 2026-11-23 · **Confianza**: 62/100
+- **Estrellas**: 2676 · **Forks**: 298
+- **Último push**: 2026-12-10T23:55:16Z · **Última release**: 2026-12-10
+- **Revisado**: 2026-12-10 · **Confianza**: 62/100
 - **Tipo**: bot · **Categoría**: teams
 
 ## Qué es
@@ -22,16 +22,29 @@ Revisión v2.49.1–v2.53.0 (2026-11-22): añade trabajo en segundo plano con ev
 
 ## Release revisada
 
-- **Tag**: [v2.53.0](https://github.com/leepokai/Codync/releases/tag/v2.53.0)
-- **Fecha**: 2026-11-22 (hace 1 días)
+- **Tag**: [v2.60.0](https://github.com/leepokai/Codync/releases/tag/v2.60.0)
+- **Fecha**: 2026-12-10 (hace 0 días)
 - **Estado**: activo · **Releases en 90 días**: 10
-- **Revisado**: 2026-11-23 · **Fuente**: releases.atom
+- **Revisado**: 2026-12-10 · **Fuente**: releases.atom
 
-**Qué trae**: v2.53.0 (y v2.49–v2.52): Codync Cloud, rutinas con event box y watchdog, modo Advisor, subagentes en transcript y app Android en Google Play.
+**Qué trae**: v2.54.0–v2.60.0 (8 releases): carpetas y multiproyecto por bot, tareas en segundo plano que sobreviven reinicios del host, fallback automático por límite de cuota, hilos /plan con historial de versiones, editor visual de MEMORY.md, Stop instantáneo y servidores MCP por perfil de login.
 
-**Impacto en la ficha**: Sube a Tier S (+7.45, ADN 74→100): Rutinas 55→86, Autonomía 60→78, Computadora 83→86 y Producto 70→76; Rutinas y Desatendido pasan a ON.
+**Impacto en la ficha**: Sube a 85.50 S (+1.90): Producto 76→80, Autonomía 78→81, Capacidad 80→82, Memoria 90→92, Rutinas 86→88 y Computadora 86→87.
 
-> Release 2.53.0 (main is at 2.52.0). Also carries 2.52.1, which never reached main . Subagents in the transcript : when a Claude Code bot uses subagents, each subagent's steps now sit indented under the step that started it, in the unfolded working steps, Full conversation and a task's thread, on desktop, iPhone, Android and the terminal UI. That step shows the subagent's type, the tokens it used and how long it took, or that it runs in the background. Android : opening a long chat for the first time lands on its newest message instead of earlier ones. Bots messaging bots : a queued message_bot request now always reaches its recipient or tells its sender why it ended, including after a host r
+> Release 2.60.0 (main is at 2.59.1). MCP servers per login : Extensions › Login profiles gets a read-only MCP servers card for Claude Code and Codex. Pick a login to see the account connectors it brings and how the shared setup stands (connected, needs auth, failed), on iPhone, Android, desktop and the terminal UI. /side on more agents : side questions no longer need a Claude Code bot. Any agent that can be held read only answers without changing anything; one that can't says so. Summarize long chats for more agents : the setting now shows for every agent that reports its context window, not only Claude Code and Codex. While a fallback runs, the model panel on desktop, iPhone and Android show
+
+## Historial de versiones revisadas (2026-11-23 → 2026-12-10)
+
+- **Base previa**: `v2.53.0` · **Nuevas versiones revisadas**: 8
+
+- [`v2.60.0`](https://github.com/leepokai/Codync/releases/tag/v2.60.0) (2026-12-10) — Release 2.60.0 (main is at 2.59.1). MCP servers per login : Extensions › Login profiles gets a read-only MCP servers card for Claude Code and Codex. Pick a login to see the account connectors it brings and how the shared setup stand...
+- [`v2.59.1`](https://github.com/leepokai/Codync/releases/tag/v2.59.1) (2026-12-09) — Release 2.59.1 (main is at 2.58.3). Stop is instant : Stop on a Claude Code bot ends the turn as soon as Claude Code reports it stopped, instead of after the host's 15-second kill, also when the message was still queued. Stop on a C...
+- [`v2.58.3`](https://github.com/leepokai/Codync/releases/tag/v2.58.3) (2026-12-07) — Release 2.58.3 (main is at 2.58.2). Memory you can manage : memory is edited in the apps (the ⋯ on each MEMORY.md line edits, deletes, shows its source message or moves it into a note; notes can be created, renamed, edited or rolled...
+- [`v2.58.2`](https://github.com/leepokai/Codync/releases/tag/v2.58.2) (2026-12-06) — Release 2.58.2 (main is at 2.57.2). Plan threads : type /plan and a topic in a bot's chat (or Plan in the + menu) and the bot plans the work with you in a thread of its own, read only, with every version of the plan kept in Codync;...
+- [`v2.57.2`](https://github.com/leepokai/Codync/releases/tag/v2.57.2) (2026-12-03) — Release 2.57.2 (main is at 2.56.0). Agent fallback : when a bot or thread runs on a fallback agent because of a usage limit, the model button by the message box shows the agent, login and model in use, says why, and offers Switch ba...
+- [`v2.56.0`](https://github.com/leepokai/Codync/releases/tag/v2.56.0) (2026-12-01) — Release 2.56.0 (main is at 2.55.0). Bots keep working through a host restart : a turn running when the host stops (an update, a reinstall, a restart) goes on in the same agent and the next host carries on with it; a crash still resu...
+- [`v2.55.0`](https://github.com/leepokai/Codync/releases/tag/v2.55.0) (2026-11-30) — Release 2.55.0 (main is at 2.54.0). Threads keep working in the background : in a thread, what Claude Code runs in the background (a command, a workflow, a monitor) shows in a capsule above the message box, and the task stays in pro...
+- [`v2.54.0`](https://github.com/leepokai/Codync/releases/tag/v2.54.0) (2026-11-27) — Release 2.54.0 (main is at 2.53.0). Bots, projects and threads : a bot now lives in its own folder (its chat, routines and files) and works on its projects: add a project, make one the default or remove it, and pick a worktree mode...
 
 ## Evidencia de la investigación
 
@@ -61,16 +74,16 @@ Revisión v2.49.1–v2.53.0 (2026-11-22): añade trabajo en segundo plano con ev
 
 ## Puntuación
 
-Grok Score: **83.6** · Tier **S** · ADN **100**
+Grok Score: **85.5** · Tier **S** · ADN **100**
 
-- **capacidad**: 80/100
-- **autonomia**: 78/100
-- **computadora**: 86/100
-- **memoria**: 90/100
-- **rutinas**: 86/100
+- **capacidad**: 82/100
+- **autonomia**: 81/100
+- **computadora**: 87/100
+- **memoria**: 92/100
+- **rutinas**: 88/100
 - **equipo**: 90/100
 - **confianza**: 90/100
-- **producto**: 76/100
+- **producto**: 80/100
 
 ## Fortalezas
 
@@ -91,10 +104,10 @@ Con rutinas, trabajo en segundo plano, Codync Cloud y Android ya cubre los 8/8 p
 
 ## Fuentes consultadas
 
-- [Repositorio GitHub](https://github.com/leepokai/Codync) · consultado 2026-11-23
-- [Web oficial](https://www.codync.dev) · consultado 2026-11-23
-- [README](https://github.com/leepokai/Codync#readme) · consultado 2026-11-23
-- [Releases](https://github.com/leepokai/Codync/releases) · consultado 2026-11-23
+- [Repositorio GitHub](https://github.com/leepokai/Codync) · consultado 2026-12-10
+- [Web oficial](https://www.codync.dev) · consultado 2026-12-10
+- [README](https://github.com/leepokai/Codync#readme) · consultado 2026-12-10
+- [Releases](https://github.com/leepokai/Codync/releases) · consultado 2026-12-10
 
 ---
 

@@ -5,9 +5,9 @@
 - **Licencia**: MIT
 - **Tipo de licencia**: Open source · **Uso / Precio**: Gratis
 - **Lenguaje**: Python
-- **Estrellas**: 265650 · **Forks**: 60115
-- **Último push**: 2026-11-23T21:49:35Z · **Última release**: 2026-11-23
-- **Revisado**: 2026-11-23 · **Confianza**: 62/100
+- **Estrellas**: 270201 · **Forks**: 61719
+- **Último push**: 2026-12-10T23:46:05Z · **Última release**: 2026-12-10
+- **Revisado**: 2026-12-10 · **Confianza**: 62/100
 - **Tipo**: agent · **Categoría**: general
 
 ## Qué es
@@ -22,16 +22,42 @@ README: memoria persistente, skills que se auto-mejoran, cron, subagentes, backe
 
 ## Release revisada
 
-- **Tag**: [canary.20261123T065600Z-v0.23.3](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261123T065600Z-v0.23.3)
-- **Fecha**: 2026-11-23 (hace 0 días)
+- **Tag**: [rc.3-v1.0.1](https://github.com/NousResearch/hermes-agent/releases/tag/rc.3-v1.0.1)
+- **Fecha**: 2026-12-10 (hace 0 días)
 - **Estado**: activo · **Releases en 90 días**: 10
-- **Revisado**: 2026-11-23 · **Fuente**: releases.atom
+- **Revisado**: 2026-12-10 · **Fuente**: releases.atom
 
-**Qué trae**: v0.23.3 estable (y canary 2026-11-23): consolida ~370 PRs y 1,657 commits para CLI, Desktop (macOS/Windows MSIX), Microsoft Store, Docker y Hermes Cloud.
+**Qué trae**: v0.23.4–v0.23.6 → v1.0.0 estable (y RCs v1.0.1): hito 1.0 con >1.150 PRs acumulados, instaladores nativos Hermes Desktop (Windows/macOS/Linux + Microsoft Store) y arquitectura de plugins desacoplada.
 
-**Impacto en la ficha**: Sube a 83.85 S (+0.30): Producto 77→79 por la consolidación estable multiplataforma v0.23.3.
+**Impacto en la ficha**: Sube a 85.50 S (+1.65): Producto 79→83, Capacidad 80→83, Autonomía 75→78 y Computadora 85→86 al consolidar la versión estable v1.0.0.
 
-> Hermes Agent v0.23.3+canary.20261123T065600Z (canary.20261123T065600Z-v0.23.3) Release Date: November 23, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIX Windows ARM (arm64 / aarch64) MSIX Native install/chat smoke Download availability is independent of smoke status. Each result covers all native legs in that format group. Linux AppImages and unsigned Store envelopes are not install-smoked. No-upload dry tags have no download handoff and are not smoke-qualified. Packages Smoke status macOS DMG + ZIP (arm64) Passed Windows MSIX (arm64) Passed Windows MSIX (x64) Passed ✨ Features Release): wire commit claims into stable-relea
+> {"attempt":3,"autopublish":false,"claimEpoch":1796943210,"commit":"14…
+
+## Historial de versiones revisadas (2026-11-23 → 2026-12-10)
+
+- **Base previa**: `canary.20261123T065600Z-v0.23.3` · **Nuevas versiones revisadas**: 21
+
+- [`rc.3-v1.0.1`](https://github.com/NousResearch/hermes-agent/releases/tag/rc.3-v1.0.1) (2026-12-10, pre-release) — {"attempt":3,"autopublish":false,"claimEpoch":1796943210,"commit":"14…
+- [`rc.2-v1.0.1`](https://github.com/NousResearch/hermes-agent/releases/tag/rc.2-v1.0.1) (2026-12-10, pre-release) — {"attempt":2,"autopublish":false,"claimEpoch":1796932634,"commit":"3c…
+- [`rc.1-v1.0.1`](https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.0.1) (2026-12-10, pre-release) — {"attempt":1,"autopublish":false,"claimEpoch":1796929428,"commit":"86…
+- [`canary.20261210T143256Z-v1.0.0`](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261210T143256Z-v1.0.0) (2026-12-10, pre-release) — {"commit":"4c6662f74a760d05691beb7841f7ef631c93a397","kind":"canary",…
+- [`abandoned-rc.2-v1.0.1`](https://github.com/NousResearch/hermes-agent/releases/tag/abandoned-rc.2-v1.0.1) (2026-12-10, pre-release) — {"attempt":2,"attemptRef":"rc.2-v1.0.1","schema":1,"version":"1.0.1"}
+- [`abandoned-rc.1-v1.0.1`](https://github.com/NousResearch/hermes-agent/releases/tag/abandoned-rc.1-v1.0.1) (2026-12-10, pre-release) — {"attempt":1,"attemptRef":"rc.1-v1.0.1","schema":1,"version":"1.0.1"}
+- [`canary.20261209T001517Z-v1.0.0`](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261209T001517Z-v1.0.0) (2026-12-09, pre-release) — {"commit":"98dab3df4529f7da30e57fbebdc1688ac8edcea8","kind":"canary",…
+- [`canary.20261210T065530Z-v1.0.0`](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261210T065530Z-v1.0.0) (2026-12-10, pre-release) — # Hermes Agent v1.0.0+canary.20261210T065530Z (canary.20261210T065530Z-v1.0.0) **Release Date:** December 10, 2026 ## Downloads ### Hermes Desktop | OS | Architecture | Download | |---|---|---| | macOS | Apple Silicon (M-series) | [...
+- [`canary.20261210T022429Z-v1.0.0`](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261210T022429Z-v1.0.0) (2026-12-10, pre-release) — # Hermes Agent v1.0.0+canary.20261210T022429Z (canary.20261210T022429Z-v1.0.0) **Release Date:** December 10, 2026 ## Downloads ### Hermes Desktop | OS | Architecture | Download | |---|---|---| | macOS | Apple Silicon (M-series) | [...
+- [`canary.20261209T065445Z-v1.0.0`](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261209T065445Z-v1.0.0) (2026-12-09, pre-release) — # Hermes Agent v1.0.0+canary.20261209T065445Z (canary.20261209T065445Z-v1.0.0) **Release Date:** December 09, 2026 ## Downloads ### Hermes Desktop | OS | Architecture | Download | |---|---|---| | macOS | Apple Silicon (M-series) | [...
+- [`v1.0.0`](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0) (2026-12-08) — > [!NOTE] > Published with waived test: `Full CI pipeline / Python tests / e2e` (test-harness reds, product path verified: core Gemini e2e expected the provider that moved to the google plugin (removed in #166103); one-off meta-ai c...
+- [`canary.20261204T064749Z-v0.23.6`](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261204T064749Z-v0.23.6) (2026-12-04, pre-release) — # Hermes Agent v0.23.6+canary.20261204T064749Z (canary.20261204T064749Z-v0.23.6) **Release Date:** December 04, 2026 ## Downloads ### Hermes Desktop | OS | Architecture | Download | |---|---|---| | macOS | Apple Silicon (M-series) |...
+- [`v0.23.6`](https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6) (2026-12-02) — # Hermes Agent v0.23.6 **Release Date:** December 1, 2026 > Patch release. This tag rolls up the ~586 PRs merged since v0.23.5 into a stable release for the GitHub release (CLI and installers), the Microsoft Store app, Docker and He...
+- [`canary.20261201T024413Z-v0.23.5`](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261201T024413Z-v0.23.5) (2026-12-01, pre-release) — # Hermes Agent v0.23.5+canary.20261201T024413Z (canary.20261201T024413Z-v0.23.5) **Release Date:** December 01, 2026 ## Downloads ### Hermes Desktop | OS | Architecture | Download | |---|---|---| | macOS | Apple Silicon (M-series) |...
+- [`canary.20261130T232922Z-v0.23.5`](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261130T232922Z-v0.23.5) (2026-12-01, pre-release) — # Hermes Agent v0.23.5+canary.20261130T232922Z (canary.20261130T232922Z-v0.23.5) **Release Date:** November 30, 2026 ## Downloads ### Hermes Desktop | OS | Architecture | Download | |---|---|---| | macOS | Apple Silicon (M-series) |...
+- [`canary.20261130T065826Z-v0.23.5`](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261130T065826Z-v0.23.5) (2026-11-30, pre-release) — # Hermes Agent v0.23.5+canary.20261130T065826Z (canary.20261130T065826Z-v0.23.5) **Release Date:** November 30, 2026 ## Downloads ### Hermes Desktop | OS | Architecture | Download | |---|---|---| | macOS | Apple Silicon (M-series) |...
+- [`canary.20261129T161541Z-v0.23.5`](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261129T161541Z-v0.23.5) (2026-11-29, pre-release) — # Hermes Agent v0.23.5+canary.20261129T161541Z (canary.20261129T161541Z-v0.23.5) **Release Date:** November 29, 2026 ## Downloads ### Hermes Desktop | OS | Architecture | Download | |---|---|---| | macOS | Apple Silicon (M-series) |...
+- [`canary.20261129T064533Z-v0.23.5`](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261129T064533Z-v0.23.5) (2026-11-29, pre-release) — # Hermes Agent v0.23.5+canary.20261129T064533Z (canary.20261129T064533Z-v0.23.5) **Release Date:** November 29, 2026 ## Downloads ### Hermes Desktop | OS | Architecture | Download | |---|---|---| | macOS | Apple Silicon (M-series) |...
+- [`v0.23.5`](https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5) (2026-11-28) — # Hermes Agent v0.23.5 **Release Date:** November 27, 2026 > Patch release. This tag rolls up the ~338 PRs merged since v0.23.4 into a stable release for the GitHub release (CLI and installers), the Microsoft Store app, Docker and H...
+- [`canary.20261128T064458Z-v0.23.5`](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261128T064458Z-v0.23.5) (2026-11-28, pre-release) — # Hermes Agent v0.23.5+canary.20261128T064458Z (canary.20261128T064458Z-v0.23.5) **Release Date:** November 28, 2026 ## Downloads ### Hermes Desktop | OS | Architecture | Download | |---|---|---| | macOS | Apple Silicon (M-series) |...
+- [`v0.23.4`](https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.4) (2026-11-24) — # Hermes Agent v0.23.4 **Release Date:** November 23, 2026 > Patch release. This tag rolls up the ~229 PRs merged since v0.23.3 into a stable release for the GitHub release (CLI and installers), the Microsoft Store app, Docker and H...
 
 ## Evidencia de la investigación
 
@@ -61,21 +87,21 @@ README: memoria persistente, skills que se auto-mejoran, cron, subagentes, backe
 
 ## Puntuación
 
-Grok Score: **83.85** · Tier **S** · ADN **100**
+Grok Score: **85.5** · Tier **S** · ADN **100**
 
-- **capacidad**: 80/100
-- **autonomia**: 75/100
-- **computadora**: 85/100
+- **capacidad**: 83/100
+- **autonomia**: 78/100
+- **computadora**: 86/100
 - **memoria**: 90/100
 - **rutinas**: 90/100
 - **equipo**: 90/100
 - **confianza**: 90/100
-- **producto**: 79/100
+- **producto**: 83/100
 
 ## Fortalezas
 
 - Bucle de aprendizaje propio que convierte la experiencia en skills reutilizables, algo que casi ningún competidor ofrece
-- Adopción extraordinaria (265,650 estrellas) con app de escritorio, documentación propia y comunidad activa en Discord
+- Adopción extraordinaria (270,201 estrellas) con app de escritorio, documentación propia y comunidad activa en Discord
 - Se actualiza a diario y mantiene READMEs localizados, señal de producto cuidado y no de experimento
 
 ## Lo que le falta / riesgos
@@ -90,10 +116,10 @@ Está en la élite de los agentes de código abierto, pero aún a un paso del li
 
 ## Fuentes consultadas
 
-- [Repositorio GitHub](https://github.com/NousResearch/hermes-agent) · consultado 2026-11-23
-- [Web oficial](https://hermes-agent.nousresearch.com) · consultado 2026-11-23
-- [README](https://github.com/NousResearch/hermes-agent#readme) · consultado 2026-11-23
-- [Releases](https://github.com/NousResearch/hermes-agent/releases) · consultado 2026-11-23
+- [Repositorio GitHub](https://github.com/NousResearch/hermes-agent) · consultado 2026-12-10
+- [Web oficial](https://hermes-agent.nousresearch.com) · consultado 2026-12-10
+- [README](https://github.com/NousResearch/hermes-agent#readme) · consultado 2026-12-10
+- [Releases](https://github.com/NousResearch/hermes-agent/releases) · consultado 2026-12-10
 
 ---
 

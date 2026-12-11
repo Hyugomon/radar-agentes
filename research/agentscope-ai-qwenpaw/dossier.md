@@ -5,9 +5,9 @@
 - **Licencia**: Apache-2.0
 - **Tipo de licencia**: Open source · **Uso / Precio**: Gratis
 - **Lenguaje**: Python
-- **Estrellas**: 38131 · **Forks**: 3306
-- **Último push**: 2026-11-23T05:02:56Z · **Última release**: 2026-11-23
-- **Revisado**: 2026-11-23 · **Confianza**: 70/100
+- **Estrellas**: 38682 · **Forks**: 3358
+- **Último push**: 2026-12-10T12:34:22Z · **Última release**: 2026-12-03
+- **Revisado**: 2026-12-10 · **Confianza**: 70/100
 - **Tipo**: assistant · **Categoría**: teams
 
 ## Qué es
@@ -22,16 +22,22 @@ Revisión v2.3.0–v2.3.1-beta.1 y README actual: memoria de 3 capas (ReMe), cro
 
 ## Release revisada
 
-- **Tag**: [v2.3.1-beta.1](https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.3.1-beta.1)
-- **Fecha**: 2026-11-23 (hace 0 días)
+- **Tag**: [v2.3.1-beta.2](https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.3.1-beta.2)
+- **Fecha**: 2026-12-03 (hace 7 días)
 - **Estado**: activo · **Releases en 90 días**: 10
-- **Revisado**: 2026-11-23 · **Fuente**: releases.atom
+- **Revisado**: 2026-12-10 · **Fuente**: releases.atom
 
-**Qué trae**: v2.3.1-beta.1 (y v2.3.0/post1): aprobación obligatoria para envíos de correo/HTTP/uploads en shell, seguimiento de cron, plugins de terceros y modelos locales Piccolo.
+**Qué trae**: v2.3.1-beta.2: correcciones de manejo de errores RPC en plugins, consola y coroutines en rama beta.
 
-**Impacto en la ficha**: Sube a Tier A (+12.35, ADN 28→100): Memoria, Rutinas, Apps, Coordinación, Aprobaciones y Desatendido pasan a ON con evidencia verificada.
+**Impacto en la ficha**: Sin cambio de puntaje (78.05 A): parche de estabilidad sobre la línea 2.3.1-beta.
 
-> What's Changed fix(pawapp): disable proxy buffering on chat and tool-call SSE streams by @pcbeingused333 in #8730 chore: bump the version to 2.3.1b1 by @cuiyuebing in #8809 fix(loop): record tool calls appended to one reply message by @weweeeeee in #8701 fix(security): require approval for shell-based email sends, HTTP writes, and uploads by @cuiyuebing in #8810 fix(qq): support full group messages and honor mention-only filtering by @hongxicheng in #8658 fix(dingtalk): separate Markdown tables from preceding paragraphs in AI cards by @vincy-ch in #8601 feat(xiaoyi): add optional streaming and harden channel transport by @hongxicheng in #8694 feat(channels): add QQ C2C streaming message supp
+> What's Changed fix(plugins): log unhandled errors in RPC request handlers by @pcbeingused33 in #8818 fix(console): prevent tool configuration refresh loop by @zhaozhuang521 in #8862 test: stop leaking unawaited coroutines from scheduling mocks by @RerankerGuo in #8031 fix(token-usage): count Anthropic cache tokens in the live context meter by @RerankerGuo in #8060 fix(console): keep wide tables and code blocks scrollable in bubbles by @wilac-pv in #8823 docs: refresh bilingual docs for QwenPaw 2.3.1 by @cuiyuebing in #8869 chore: bump the version to 2.3.1b2 by @cuiyuebing in #8883 fix(skills): refine pool cards and builtin update status by @zhaozhuang521 in #8803 feat(sdk): expand plugin SDK
+
+## Historial de versiones revisadas (2026-11-23 → 2026-12-10)
+
+- **Base previa**: `v2.3.1-beta.1` · **Nuevas versiones revisadas**: 1
+
+- [`v2.3.1-beta.2`](https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.3.1-beta.2) (2026-12-03, pre-release) — What's Changed fix(plugins): log unhandled errors in RPC request handlers by @pcbeingused33 in #8818 fix(console): prevent tool configuration refresh loop by @zhaozhuang521 in #8862 test: stop leaking unawaited coroutines from sched...
 
 ## Evidencia de la investigación
 
@@ -92,7 +98,7 @@ Grok Score: **78.05** · Tier **A** · ADN **100**
 
 - Despliegue local, Docker o cloud con memoria de 3 capas (ReMe), cron, browser-use y computer-use
 - Subagentes independientes, protocolo ACP y modelos locales Piccolo para revisión y compactación
-- Ecosistema AgentScope detrás con más de 38,131 estrellas y amplia oferta de canales y plugins
+- Ecosistema AgentScope detrás con más de 38,682 estrellas y amplia oferta de canales y plugins
 
 ## Lo que le falta / riesgos
 
@@ -106,10 +112,10 @@ Asistente personal con gran tracción y ecosistema, pero en la liga de los copil
 
 ## Fuentes consultadas
 
-- [Repositorio GitHub](https://github.com/agentscope-ai/QwenPaw) · consultado 2026-11-23
-- [Web oficial](http://qwenpaw.agentscope.io/) · consultado 2026-11-23
-- [README](https://github.com/agentscope-ai/QwenPaw#readme) · consultado 2026-11-23
-- [Releases](https://github.com/agentscope-ai/QwenPaw/releases) · consultado 2026-11-23
+- [Repositorio GitHub](https://github.com/agentscope-ai/QwenPaw) · consultado 2026-12-10
+- [Web oficial](http://qwenpaw.agentscope.io/) · consultado 2026-12-10
+- [README](https://github.com/agentscope-ai/QwenPaw#readme) · consultado 2026-12-10
+- [Releases](https://github.com/agentscope-ai/QwenPaw/releases) · consultado 2026-12-10
 
 ---
 

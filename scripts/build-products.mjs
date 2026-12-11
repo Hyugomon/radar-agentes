@@ -154,6 +154,7 @@ const rows = (research.projects || []).map((p) => {
     release_impact: p.release_impact || '',
     release_checked_at: p.release_checked_at || null,
     changelog_url: p.changelog_url || null,
+    versions_since_last_review: p.versions_since_last_review || null,
     judged_day: p.judged_day,
     readme: '',
     topics: p.topics || [],

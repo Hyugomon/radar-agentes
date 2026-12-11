@@ -5,9 +5,9 @@
 - **Licencia**: MIT
 - **Tipo de licencia**: Open source · **Uso / Precio**: Gratis
 - **Lenguaje**: TypeScript
-- **Estrellas**: 595 · **Forks**: 493
-- **Último push**: 2026-11-21T21:54:20Z · **Última release**: 2026-11-21
-- **Revisado**: 2026-11-23 · **Confianza**: 62/100
+- **Estrellas**: 1381 · **Forks**: 584
+- **Último push**: 2026-12-10T23:38:59Z · **Última release**: 2026-12-10
+- **Revisado**: 2026-12-10 · **Confianza**: 62/100
 - **Tipo**: agent · **Categoría**: teams
 
 ## Qué es
@@ -22,16 +22,36 @@ Revisión previa + README: oficina de agentes de escritorio con identidad, memor
 
 ## Release revisada
 
-- **Tag**: [v0.4.3](https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.4.3)
-- **Fecha**: 2026-11-21 (hace 2 días)
+- **Tag**: [v0.5.8](https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.5.8)
+- **Fecha**: 2026-12-10 (hace 0 días)
 - **Estado**: activo · **Releases en 90 días**: 10
-- **Revisado**: 2026-11-23 · **Fuente**: releases.atom
+- **Revisado**: 2026-12-10 · **Fuente**: releases.atom
 
-**Qué trae**: v0.4.3 (y v0.4.2): soporte para gestionar varios negocios separados en el mismo equipo y adjuntos de archivos visibles en tarjetas de aprobación.
+**Qué trae**: v0.4.4–v0.5.8 (15 releases): Google Calendar y Drive con permisos granulares por miembro (Off/Read-only/Can change), enlaces Google Meet, control de aprobación para invitados externos, nuevos modelos y mayor resiliencia en Windows.
 
-**Impacto en la ficha**: Sube a 67.60 B (+0.45): Producto 47→50 por soporte multi-negocio y mejoras en tarjetas de aprobación.
+**Impacto en la ficha**: Sube a 70.15 A (+2.55): Producto 50→57, Capacidad 62→67 y Autonomía 55→60; asciende a Tier A.
 
-> Don't Be Michael v0.4.3 An AI office for your small business. Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. What's new in 0.4.3 Run two separate businesses on one computer. Each business keeps its own settings, saved passwords and keys, files, history and, if you choose, its own Claude account. The business name in the top bar switches between them, and switching closes the open office properly first. Add a business while the open one keeps working. Setup opens over the office, and the new business's folder is named after it. Back up everything and restore it on a new computer. One file holds every business, with save
+> Don't Be Michael v0.5.8 An AI office for your small business. Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. What's new in 0.5.8 The office opens even when antivirus or a sync tool holds one of its setup files, and nothing is saved to the office's shared history until its list of private files can be written. One member's folder that cannot be read no longer stops messages for the whole team, and a failed automatic update download is handled once. Automatic failure reports now name what broke, such as the Windows crash code, an engine crash, the part a Work style answer left out, or the system call that failed. Every f
+
+## Historial de versiones revisadas (2026-11-23 → 2026-12-10)
+
+- **Base previa**: `v0.4.3` · **Nuevas versiones revisadas**: 15
+
+- [`v0.5.8`](https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.5.8) (2026-12-10) — # Don't Be Michael v0.5.8 **An AI office for your small business.** Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. ## What's new in 0.5.8 - **The office opens...
+- [`v0.5.7`](https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.5.7) (2026-12-10) — # Don't Be Michael v0.5.7 **An AI office for your small business.** Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. ## What's new in 0.5.7 - **Google Calendar...
+- [`v0.5.6`](https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.5.6) (2026-12-09) — # Don't Be Michael v0.5.6 **An AI office for your small business.** Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. ## What's new in 0.5.6 - **An answer that c...
+- [`v0.5.5`](https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.5.5) (2026-12-08) — # Don't Be Michael v0.5.5 **An AI office for your small business.** Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. ## What's new in 0.5.5 - **Michael starts o...
+- [`v0.5.4`](https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.5.4) (2026-12-07) — # Don't Be Michael v0.5.4 **An AI office for your small business.** Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. ## What's new in 0.5.4 - **A new office sho...
+- [`v0.5.3`](https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.5.3) (2026-12-07) — # Don't Be Michael v0.5.3 **An AI office for your small business.** Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. ## What's new in 0.5.3 - **The office floor...
+- [`v0.5.2`](https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.5.2) (2026-12-06) — # Don't Be Michael v0.5.2 **An AI office for your small business.** Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. ## What's new in 0.5.2 - **Business diction...
+- [`v0.5.1`](https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.5.1) (2026-12-06) — # Don't Be Michael v0.5.1 **An AI office for your small business.** Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. ## What's new in 0.5.1 - **WhatsApp Busines...
+- [`v0.5.0`](https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.5.0) (2026-12-04) — # Don't Be Michael v0.5.0 **An AI office for your small business.** Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. ## What's new in 0.5.0 - **A new install op...
+- [`v0.4.9`](https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.4.9) (2026-12-02) — # Don't Be Michael v0.4.9 **An AI office for your small business.** Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. ## What's new in 0.4.9 - **Ask for changes...
+- [`v0.4.8`](https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.4.8) (2026-12-01) — # Don't Be Michael v0.4.8 **An AI office for your small business.** Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. ## What's new in 0.4.8 - **Close office is...
+- [`v0.4.7`](https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.4.7) (2026-11-29) — # Don't Be Michael v0.4.7 **An AI office for your small business.** Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. ## What's new in 0.4.7 - **Keep mail in the...
+- [`v0.4.6`](https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.4.6) (2026-11-28) — # Don't Be Michael v0.4.6 **An AI office for your small business.** Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. ## What's new in 0.4.6 - **A file you asked...
+- [`v0.4.5`](https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.4.5) (2026-11-28) — # Don't Be Michael v0.4.5 **An AI office for your small business.** Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. ## What's new in 0.4.5 - **What an email pr...
+- [`v0.4.4`](https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.4.4) (2026-11-27) — # Don't Be Michael v0.4.4 **An AI office for your small business.** Pick your kind of business, pick your team, and Michael, your office manager, runs the floor while you run the business. ## What's new in 0.4.4 - **Team members wor...
 
 ## Evidencia de la investigación
 
@@ -76,16 +96,16 @@ Revisión previa + README: oficina de agentes de escritorio con identidad, memor
 
 ## Puntuación
 
-Grok Score: **67.6** · Tier **B** · ADN **60**
+Grok Score: **70.15** · Tier **A** · ADN **60**
 
-- **capacidad**: 62/100
-- **autonomia**: 55/100
+- **capacidad**: 67/100
+- **autonomia**: 60/100
 - **computadora**: 67/100
 - **memoria**: 90/100
 - **rutinas**: 55/100
 - **equipo**: 90/100
 - **confianza**: 90/100
-- **producto**: 50/100
+- **producto**: 57/100
 
 ## Fortalezas
 
@@ -107,10 +127,10 @@ Es el patrón de «equipo de agentes de escritorio con orquestador» bien ejecut
 
 ## Fuentes consultadas
 
-- [Repositorio GitHub](https://github.com/agentvivekkumar/dontbemichael) · consultado 2026-11-23
-- [Web oficial](https://dontbemichael.com) · consultado 2026-11-23
-- [README](https://github.com/agentvivekkumar/dontbemichael#readme) · consultado 2026-11-23
-- [Releases](https://github.com/agentvivekkumar/dontbemichael/releases) · consultado 2026-11-23
+- [Repositorio GitHub](https://github.com/agentvivekkumar/dontbemichael) · consultado 2026-12-10
+- [Web oficial](https://dontbemichael.com) · consultado 2026-12-10
+- [README](https://github.com/agentvivekkumar/dontbemichael#readme) · consultado 2026-12-10
+- [Releases](https://github.com/agentvivekkumar/dontbemichael/releases) · consultado 2026-12-10
 
 ---
 

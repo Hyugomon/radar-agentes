@@ -20,6 +20,7 @@ const adesRoot = join(researchRoot, 'ades')
 const TODAY = process.env.RADAR_DATE || new Date().toISOString().slice(0, 10)
 const UA = 'radar-agentes-metadata-refresh'
 const onlyStale = process.argv.includes('--only-stale')
+const agentsOnly = process.argv.includes('--agents-only')
 
 const apiHeaders = {
   'User-Agent': UA,
@@ -113,11 +114,13 @@ for (const p of agentsIndex.projects || []) {
   if (onlyStale && isFreshMeta(join(researchRoot, p.slug, 'meta.json'))) continue
   if (!uniqueRepos.has(key.toLowerCase())) uniqueRepos.set(key.toLowerCase(), key)
 }
-for (const p of adesIndex.projects || []) {
-  const key = repoFromUrl(p.repo)
-  if (!key) continue
-  if (onlyStale && isFreshMeta(join(adesRoot, p.slug, 'meta.json'))) continue
-  if (!uniqueRepos.has(key.toLowerCase())) uniqueRepos.set(key.toLowerCase(), key)
+if (!agentsOnly) {
+  for (const p of adesIndex.projects || []) {
+    const key = repoFromUrl(p.repo)
+    if (!key) continue
+    if (onlyStale && isFreshMeta(join(adesRoot, p.slug, 'meta.json'))) continue
+    if (!uniqueRepos.has(key.toLowerCase())) uniqueRepos.set(key.toLowerCase(), key)
+  }
 }
 
 console.log(`Refrescando ${uniqueRepos.size} repositorios únicos${onlyStale ? ' (--only-stale)' : ''} (fecha ${TODAY})...`)
@@ -200,51 +203,55 @@ for (const p of agentsIndex.projects || []) {
 }
 
 let adesUpdated = 0
-for (const p of adesIndex.projects || []) {
-  const key = repoFromUrl(p.repo)?.toLowerCase()
-  if (!key) continue
-  const entry = repoCache.get(key) || null
+if (!agentsOnly) {
+  for (const p of adesIndex.projects || []) {
+    const key = repoFromUrl(p.repo)?.toLowerCase()
+    if (!key) continue
+    const entry = repoCache.get(key) || null
 
-  const dir = join(adesRoot, p.slug)
-  mkdirSync(dir, { recursive: true })
-  const metaPath = join(dir, 'meta.json')
+    const dir = join(adesRoot, p.slug)
+    mkdirSync(dir, { recursive: true })
+    const metaPath = join(dir, 'meta.json')
 
-  if (entry?.api.ok && entry.api.data) {
-    const gh = entry.api.data
-    const prevRepo = p.repo
-    const lic = validLicense(gh.license?.spdx_id)
-    p.repo = gh.html_url || p.repo
-    if (lic) p.license = lic
-
-    writeJson(metaPath, {
-      name: p.name,
-      repo: gh.full_name || entry.canonicalFullName,
-      github: gh,
-      fetched_at: TODAY
-    })
-    if (prevRepo !== p.repo) console.log(`  ↪ Redirect ADE ${p.slug}: ${prevRepo} -> ${p.repo}`)
-    adesUpdated += 1
-  } else if (!p.license && existsSync(metaPath)) {
-    try {
-      const existingMeta = JSON.parse(readFileSync(metaPath, 'utf8'))
-      const lic = validLicense(existingMeta?.github?.license?.spdx_id)
+    if (entry?.api.ok && entry.api.data) {
+      const gh = entry.api.data
+      const prevRepo = p.repo
+      const lic = validLicense(gh.license?.spdx_id)
+      p.repo = gh.html_url || p.repo
       if (lic) p.license = lic
-    } catch {
-      // ignore invalid meta.json
+
+      writeJson(metaPath, {
+        name: p.name,
+        repo: gh.full_name || entry.canonicalFullName,
+        github: gh,
+        fetched_at: TODAY
+      })
+      if (prevRepo !== p.repo) console.log(`  ↪ Redirect ADE ${p.slug}: ${prevRepo} -> ${p.repo}`)
+      adesUpdated += 1
+    } else if (!p.license && existsSync(metaPath)) {
+      try {
+        const existingMeta = JSON.parse(readFileSync(metaPath, 'utf8'))
+        const lic = validLicense(existingMeta?.github?.license?.spdx_id)
+        if (lic) p.license = lic
+      } catch {
+        // ignore invalid meta.json
+      }
     }
-  }
 
-  if (entry?.readme.ok && entry.readme.text) {
-    writeFileSync(join(dir, 'readme.md'), entry.readme.text.slice(0, 40000), 'utf8')
-  }
+    if (entry?.readme.ok && entry.readme.text) {
+      writeFileSync(join(dir, 'readme.md'), entry.readme.text.slice(0, 40000), 'utf8')
+    }
 
-  p.sources = buildAdeSources(p.website, p.repo)
-  writeJson(join(dir, 'sources.json'), p.sources)
+    p.sources = buildAdeSources(p.website, p.repo)
+    writeJson(join(dir, 'sources.json'), p.sources)
+  }
 }
 
 agentsIndex.generated_at = TODAY
-adesIndex.generated_at = TODAY
 writeJson(agentsIndexPath, agentsIndex)
-writeJson(adesIndexPath, adesIndex)
+if (!agentsOnly) {
+  adesIndex.generated_at = TODAY
+  writeJson(adesIndexPath, adesIndex)
+}
 
-console.log(`OK metadata: ${apiOkCount}/${uniqueRepos.size} repos API 200 (${apiFailCount} fallback) · ${agentsUpdated} agentes · ${adesUpdated} ADEs`)
+console.log(`OK metadata: ${apiOkCount}/${uniqueRepos.size} repos API 200 (${apiFailCount} fallback) · ${agentsUpdated} agentes · ${adesUpdated} ADEs${agentsOnly ? ' (--agents-only)' : ''}`)

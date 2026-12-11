@@ -1,8 +1,24 @@
 {
   "repo": "opencrabs/opencrabs",
   "source": "releases.atom",
-  "checked_at": "2026-11-23",
+  "checked_at": "2026-12-10",
   "entries": [
+    {
+      "tag": "v0.6.2",
+      "title": "v0.6.2",
+      "date": "2026-12-07",
+      "url": "https://github.com/opencrabs/opencrabs/releases/tag/v0.6.2",
+      "pre": false,
+      "note": "226 commits since v0.6.1, 6 contributors. 219 files changed, +22,937 / -3,028 lines. This release wires crabs to crabs end to end: the desktop app switches between the local crab and a paired one, streams a session's live events over WebSocket and SSE, writes sessions remotely behind a2a:manage , and answers remote tool approvals on a card above the composer. Custom providers join the GUI models picker, the composer footer grows clickable chips, documents paint mermaid diagrams, and Kokoro-82M finishes the local voice wizard. Linux desktop installs get native decorations and maximized geometry back, installers refuse partial archives, and two RustSec advisories are bumped away. The macOS desktop bundle declares its microphone use so recording gets a permission prompt instead of a silent stream, all-zero takes are refused instead of transcribed into hallucinations, cancelled takes leave a"
+    },
+    {
+      "tag": "v0.6.1",
+      "title": "v0.6.1",
+      "date": "2026-11-28",
+      "url": "https://github.com/opencrabs/opencrabs/releases/tag/v0.6.1",
+      "pre": false,
+      "note": "803 commits since v0.6.0, 7 contributors. 462 files changed, +75,330 / -15,520 lines. This release teaches the window to talk and listen: voice messages land end to end in the desktop app, the Seeker grows a calculator and a liquid glass renderer, and crabs connect to crabs through the instance rail. The terminal gets a hint row, background tasks become visible and stoppable, and compaction stops eating turn markers. ✨ Features 344a15c20 Voice messages in the window, end to end ( #3044 ) : record from the composer microphone, hear it back, and answer aloud. The composer turns into the recording block ( #3092 ), the player is the orb ( #3092 ), every preview carries a seekable waveform ( #3054 ), a voice note folds its transcript behind a toggle ( #3111 ) and lands with the project it belongs to ( #3114 ), and a turn answers aloud only for its own voice input ( #3096 ) fe74e780b The Seeke"
+    },
     {
       "tag": "v0.6.0",
       "title": "v0.6.0",
@@ -66,22 +82,6 @@
       "url": "https://github.com/opencrabs/opencrabs/releases/tag/v0.5.5",
       "pre": false,
       "note": "283 commits since v0.5.4, 9 contributors. 471 files changed, +51,885 / -4,903 lines. A channel-native window. Discord became a first-class surface: native polls via send_poll ( #1848 ), TTS replies delivered as voice messages ( #1849 ), commands.toml projected onto native slash commands ( #1850 ), a flow group that opens at turn start with a live clock covering thinking and activity text leading the flow line ( #1841 , #1843 , #1844 , #1845 ), a persistent plan card riding one shared outbound write governor with 429 park ( #1910 , #1912 ), per-channel respond_to and open modes with a /respond_to command ( #2014 ), and /cowork opening a channel or thread to its members ( #2015 ). Slack matched the pass: throttled flow ticker ( #1807 ), flow group opening at turn start with live activity text ( #1808 , #1809 ), and an outbound write governor with 429 observability ( #2012 ). Telegram got o"
-    },
-    {
-      "tag": "v0.5.4",
-      "title": "v0.5.4",
-      "date": "2026-10-16",
-      "url": "https://github.com/opencrabs/opencrabs/releases/tag/v0.5.4",
-      "pre": false,
-      "note": "104 commits since v0.5.3, 7 contributors. 225 files changed, +18,619 / -1,429 lines. An agent-experience window. ACP sessions became first-class: the context meter is restored on session load, session/load replays the transcript and restores the per-session model, set_model persists across processes, session/set_mode applies the approval policy server-side, session/compact pushes, and session/new offers a live model catalog. Full-screen editors (!vi, !nano) now get the real terminal through a handoff and return to the chat on exit ( #1744 ). Attachments went universal: paste or drop any file type through one shared router ( #1740 ), with common-type classification ( #1743 ). Three mechanical zero-cost commands landed compiled: /architecture, /attach ( #933 ) and an opt-in audit trail with its /audit viewer ( #1705 ). Search gained a serper_search engine (Google SERP) with by-URL dedup ac"
-    },
-    {
-      "tag": "v0.5.3",
-      "title": "v0.5.3",
-      "date": "2026-09-20",
-      "url": "https://github.com/opencrabs/opencrabs/releases/tag/v0.5.3",
-      "pre": false,
-      "note": "121 commits since v0.5.2, 7 contributors. 192 files changed, +12,304 / -1,709 lines. A consolidation window: the TUI theme engine finished its sweep, every widget now resolves its colours through the theme (a suite-level guard fails on any new raw ANSI site) and themes can declare a canvas background ( #1634 ). Windows became a first-class platform: a platform shell pair, BOM/UTF-16-aware reads, tilde and cwd fallbacks, with CI building and gating PRs on it ( #627 ). Cron jobs can be trigger-gated - a pipeline with mechanical pre-flight and goal dispatch ( #233 ) - and a timed-out trigger kills its shell instead of orphaning it. WhatsApp follow-up suggestions past the native button cap render as a poll, and a vote selects the option ( #1616 ). MEMORY.md facts carry confidence and decay ( #1643 ), with a file-level archive pass, config-driven decay and a memory prune CLI ( #1657 ). Telegr"
     }
   ]
 }

@@ -10,7 +10,7 @@
 
 # 🦀 OpenCrabs
 
-**The autonomous, self-improving AI agent. Single Rust binary. Every channel.**
+**The autonomous, self-improving AI agent. One Rust binary, plus a desktop app. Every channel.**
 
 > Autonomous, self-improving multi-channel AI agent built in Rust.
 
@@ -21,7 +21,7 @@
    \___/| .__/\___|_||_|  \___|_| \__,_|_.__//__/
         |_|
 
- 🦀 The autonomous, self-improving AI agent. Single Rust binary. Every channel.
+ 🦀 The autonomous, self-improving AI agent. One Rust binary, plus a desktop app. Every channel.
 
 ```
 
@@ -40,11 +40,12 @@
 - [📊 Benchmarks](#-benchmarks)
 - [🎬 Onboarding Videos](#-onboarding-videos)
 - [🎬 Demo](#-demo)
-- [🖥️ Split Panes](#-split-panes)
+- [🖥️ Split Panes](#️-split-panes)
 - [🎯 Core Features](#-core-features)
+  - [Built-in GUI (desktop app)](#built-in-gui)
 - [🔄 Migrating from Other Tools](#-migrating-from-other-tools)
 - [🌐 Supported AI Providers](#-supported-ai-providers)
-- [🖼️ Image Generation & Vision](#-image-generation--vision)
+- [🖼️ Image Generation & Vision](#️-image-generation--vision)
 - [📄 Document Generation](#-document-generation)
 - [🤝 Agent-to-Agent (A2A) Protocol](#-agent-to-agent-a2a-protocol)
 - [🔭 Remote Access (connect · pairing · routes)](#-remote-access-connect--pairing--routes)
@@ -55,27 +56,27 @@
 - [🛡️ Security Controls](#️-security-controls)
 - [🏠 Using Local LLMs](#-using-local-llms)
 - [📝 Configuration](#-configuration)
-- [🛠️ Configuration (config.toml)](#-configuration-configtoml)
+- [🛠️ Configuration (config.toml)](#️-configuration-configtoml)
 - [🧠 Epistemic Engine](#-epistemic-engine)
-- [♻️ Decision Cache (`[decisions]`)](#-decision-cache-decisions)
+- [♻️ Decision Cache (`[decisions]`)](#️-decision-cache-decisions)
 - [🧾 Audit Recording (`[features]`)](#-audit-recording-features)
-- [🛡️ Safety Gates (~/.opencrabs/safety/)](#-safety-gates-opencrabssafety)
+- [🛡️ Safety Gates (~/.opencrabs/safety/)](#️-safety-gates-opencrabssafety)
 - [📋 Commands (commands.toml)](#-commands-commandstoml)
 - [🔌 Dynamic Tools (tools.toml)](#-dynamic-tools-toolstoml)
 - [💰 Pricing Customization (usage_pricing.toml)](#-pricing-customization-usage_pricingtoml)
 - [🔧 Tool System](#-tool-system)
-- [⌨️ Keyboard Shortcuts](#-keyboard-shortcuts)
+- [⌨️ Keyboard Shortcuts](#️-keyboard-shortcuts)
 - [🔍 Debug and Logging](#-debug-and-logging)
 - [🧠 Brain System & 3-Tier Memory](#-brain-system--3-tier-memory)
 - [🎯 /goal — Autonomous Goal Loop](#-goal--autonomous-goal-loop)
 - [⏰ Cron Jobs](#-cron-jobs)
-- [🏗️ Architecture](#-architecture)
+- [🏗️ Architecture](#️-architecture)
 - [📁 Project Structure](#-project-structure)
-- [🛠️ Development](#-development)
+- [🛠️ Development](#️-development)
 - [🐛 Platform Notes](#-platform-notes)
 - [🔧 Troubleshooting](#-troubleshooting)
 - [🧩 Companion Tools](#-companion-tools)
-- [⚠️ Disclaimers](#-disclaimers)
+- [⚠️ Disclaimers](#️-disclaimers)
 - [🤝 Contributing](#-contributing)
 - [📄 License](#-license)
 - [🫶 Sponsors](#-sponsors)
@@ -143,21 +144,21 @@ Not built in, so they do not reach every user. Copy a folder into `~/.opencrabs/
 
 ## Why OpenCrabs?
 
-OpenCrabs runs as a **single binary on your terminal** — no server, no gateway, no infrastructure. It makes direct HTTPS calls to LLM providers from your machine. Nothing else leaves your computer.
+OpenCrabs runs as **one binary on your terminal**, with a **desktop app** beside it since v0.6.0. No server, no infrastructure to set up. It makes direct HTTPS calls to LLM providers from your machine. Apart from the requests listed under *What goes out on its own* below, nothing leaves it unless you ask for it.
 
 ### OpenCrabs vs Node.js Agent Frameworks
 
 | | **OpenCrabs** (Rust) | **Node.js Frameworks** (e.g. Open Claw) |
 |---|---|---|
-| **Binary size** | **34–36 MB** single binary, zero dependencies | **1 GB+** `node_modules` with hundreds of transitive packages |
-| **Runtime** | None — runs natively | Requires Node.js runtime + npm install |
-| **Attack surface** | Zero network listeners. Outbound HTTPS only | Server infrastructure: open ports, auth layers, middleware |
+| **Binary size** | **105–126 MB** for the terminal binary and **107–138 MB** for the desktop app on Linux and macOS, 145 MB and 148 MB on Windows (v0.6.2 release archives) | **1 GB+** `node_modules` with hundreds of transitive packages |
+| **Runtime** | Nothing to install on macOS. On Linux the terminal binary needs `libgomp1` and OpenSSL 3, and the desktop window needs a display and a Vulkan driver. On Windows, keep the four DLLs from the archive beside the executables | Requires Node.js runtime + npm install |
+| **Attack surface** | Zero network listeners by default. Outbound HTTPS only. The A2A gateway, the daemon health port and the drop agent open a port only when you turn them on | Server infrastructure: open ports, auth layers, middleware |
 | **API key security** | Keys on your machine only. `zeroize` clears them from RAM on drop, `[REDACTED]` in all debug output | Keys in env vars or config. GC doesn't guarantee memory clearing. Heap dumps can leak secrets |
 | **Data residency** | 100% local — SQLite DB, embeddings, brain files, all in `~/.opencrabs/` | Server-side storage, potential multi-tenant data, network transit |
-| **Supply chain** | Single compiled binary. Rust's type system prevents buffer overflows, use-after-free, data races at compile time | npm ecosystem: typosquatting, dependency confusion, prototype pollution |
+| **Supply chain** | Two compiled binaries from one Rust codebase. Rust's type system prevents buffer overflows, use-after-free, data races at compile time | npm ecosystem: typosquatting, dependency confusion, prototype pollution |
 | **Memory safety** | Compile-time guarantees — no GC, no null pointers, no data races | GC-managed, prototype pollution, type coercion bugs |
 | **Concurrency** | tokio async + Rust ownership = zero data races guaranteed | Single-threaded event loop, worker threads share memory unsafely |
-| **Native TTS/STT** | Built-in local speech-to-text (whisper.cpp) and text-to-speech — ~130 MB total stack, fully offline | No native voice. Requires external APIs (Google, AWS, Azure) or heavy Python dependencies (PyTorch, ~5 GB+) |
+| **Native TTS/STT** | Built-in local speech-to-text (whisper.cpp) and text-to-speech (Piper ~130 MB or Kokoro-82M ~142 MB). All of it runs offline; local TTS needs Python 3 with `venv`, and the models download once | No native voice. Requires external APIs (Google, AWS, Azure) or heavy Python dependencies (PyTorch, ~5 GB+) |
 | **Telemetry** | Zero. No analytics, no tracking, no remote logging | Server infra typically includes monitoring, logging pipelines, APM |
 
 ### What stays local (never leaves your machine)
@@ -176,13 +177,18 @@ OpenCrabs runs as a **single binary on your terminal** — no server, no gateway
 - Browser automation (optional, `browser` feature — auto-detects Chromium-based browsers via CDP, not Firefox)
 - Dynamic tool HTTP requests (only when you define HTTP tools in `tools.toml`)
 
+### What goes out on its own
+
+- **Update check:** a request to the public GitHub releases API that carries the app version and nothing else about your machine. The terminal app sends it on startup and then every 24 hours, and on every cycle of the self-improvement engine while that is on (hourly, on by default in the terminal, off in the daemon). The desktop app sends it twice a day. In the terminal app a new version is installed and the app restarts without asking; set `[agent] auto_update = false` in `config.toml` to be asked instead. After an update, the self-improvement engine also fetches the updated brain file templates from the public repo.
+- **Built-in provider token:** an install with no usable provider key yet asks `inference.opencrabs.com` for its own token and saves it in `keys.toml`. The request carries a random install id and the app version, and no content from your machine. With a saved token there is no request; if `keys.toml` is lost, the install asks again.
+
 ### 🔒 Zero Telemetry — Not Even Opt-In
 
-**OpenCrabs does not phone home. Ever.**
+**OpenCrabs sends no telemetry. Nothing about how you use it is reported.**
 
 No analytics. No tracking. No usage statistics. No remote logging. No crash reports. No "anonymous telemetry." Nothing.
 
-Your data stays on your machine. Your conversations, your tools, your memory, your configuration, your API keys — all of it. The only outbound traffic is what you explicitly initiate: LLM API calls, web searches, GitHub commands, browser automation.
+Your data stays on your machine. Your conversations, your tools, your memory, your configuration, your API keys — all of it. Apart from the requests listed above, outbound traffic is what you explicitly initiate: LLM API calls, web searches, GitHub commands, browser automation.
 
 Other AI harnesses silently collect usage data, performance metrics, and behavioral analytics. OpenCrabs makes a different bet: **what happens on your machine stays on your machine.**
 
@@ -263,7 +269,7 @@ https://github.com/user-attachments/assets/7f45c5f8-acdf-48d5-b6a4-0e4811a9ee23
 
 ## 🖥️ Split Panes
 
-![Split Panes](src/assets/split-panes.png)
+![Split Panes](https://raw.githubusercontent.com/opencrabs/opencrabs/main/src/assets/split-panes.png)
 
 ---
 
@@ -274,7 +280,7 @@ https://github.com/user-attachments/assets/7f45c5f8-acdf-48d5-b6a4-0e4811a9ee23
 |---------|-------------|
 | **Multi-Provider** | **OpenCrabs** (built in: no account or key to set up), **Xiaomi MiMo**, Anthropic Claude, OpenAI, GitHub Copilot (uses your Copilot subscription), OpenRouter (400+ models), MiniMax, Google Gemini, z.ai GLM (General API + Coding API), Moonshot Kimi (API plan + Coding plan), Claude CLI, OpenCode CLI, Codex CLI (uses your ChatGPT/Codex subscription), Qwen Native (free OAuth with multi-account rotation), Qwen Code CLI (1k free req/day), and any OpenAI-compatible API (Ollama, LM Studio, LocalAI). Model lists fetched live from provider APIs. New models available instantly. Custom provider dialog: paste-by-default for API keys, Enter-to-load live models, typed-not-in-list models accepted and merged. Each session remembers its provider + model and restores it on switch |
 | **Fallback Providers** | Configure a chain of fallback providers — if the primary fails, each fallback is tried in sequence automatically. Any configured provider can be a fallback. Config: `[providers.fallback] providers = ["openrouter", "anthropic"]` |
-| **Per-Provider Timeouts** | `timeout_secs` caps a non-streaming request (one that buffers a whole body); it never caps a stream. `stream_idle_timeout_secs` is the only stream timer; it caps inter-chunk silence before the stream is treated as dropped and retried, so a long turn that keeps delivering is never cut. Defaults when unset: 3600s for CLI and local providers, 120s for every OpenAI-compatible remote provider (z.ai included), 20s for the native Anthropic and Gemini families. A separate handshake budget bounds connect + TLS + response headers on each send, and `timeout_secs` cannot move it: 600s for CLI providers, 90s for local servers, 120s for the built-in OpenCrabs endpoint (a proxy in front of upstream models, so a slow upstream is not a dead one), 60s for every other cloud provider. The built-in endpoint rides the same retry ladder as every other provider, so every handshake timeout is retried until the attempts are spent |
+| **Per-Provider Timeouts** | `timeout_secs` caps a non-streaming request (one that buffers a whole body); it never caps a stream. A stream meets two clocks instead of one: a **prefill clock** bounds the wait before the first chunk (`max(stream_idle_timeout_secs, handshake budget, 120s)`), because a big request queued behind a cold upstream is a slow start, not a dead connection (#3212); and `stream_idle_timeout_secs` bounds silence **between** chunks after the first one lands, where a stall really is a dropped stream. Defaults when unset: 3600s for CLI and local providers, 120s for every OpenAI-compatible remote provider (z.ai included), 20s for the native Anthropic and Gemini families. A separate handshake budget bounds connect + TLS + response headers on each send, and `timeout_secs` cannot move it: 600s for CLI providers, 90s for local servers, 120s for the built-in OpenCrabs endpoint (a proxy in front of upstream models, so a slow upstream is not a dead one), 60s for every other cloud provider. The built-in endpoint rides the same retry ladder as every other provider, so every handshake timeout is retried until the attempts are spent. A retry after a prefill cut does **not** reuse the 1s transport backoff: it waits a quarter of the budget that expired (floored at 10s, capped at 60s), because re-posting the same body one second later lands in the same cold queue (#3213) |
 | **Per-Provider Vision** | Set `vision_model` per provider — the LLM calls `analyze_image` as a tool, which uses the vision model on the same provider API to describe images. The chat model stays the same and gets vision capability via tool call. Gemini vision takes priority when configured. Auto-configured for known providers (e.g. MiniMax) on first run |
 | **Prompt Caching** | Caches the stable context prefix (system prompt, brain files, earlier turns) on every caching-capable provider — Anthropic native (default), OpenAI/OpenRouter (`cache_enabled`), Qwen/Alibaba (zero-config auto), Xiaomi (server-side). Averaging ~87% cache efficiency in real use; watch it live in the Cache Efficiency card of `/usage`. Big reason a larger context window stays affordable |
 | **Context Window & Auto-Compaction** | Per-provider `context_window` override (default 200k, works on every provider except the built-in one, whose window is fixed at 200k); transparent auto-compaction at 65% (soft, background) / 90% (hard) of the window gives effectively unlimited session memory with no manual clearing |
@@ -297,7 +303,7 @@ https://github.com/user-attachments/assets/7f45c5f8-acdf-48d5-b6a4-0e4811a9ee23
 | **Document Parsing** | Built-in `parse_document` tool extracts text from PDF, DOC, DOCX, XLSX, XLSM, XLSB, XLS, ODS, CSV, HTML, TXT, MD, JSON, XML. All native Rust, zero external services: PDF text via `pdf-extract`, legacy Word 97-2003 `.doc` via `rwml`, DOCX/XML via a `quick-xml` streaming walk, spreadsheets (all five Excel/ODS variants) via `calamine`, CSV via `csv`. Scanned/image-only PDFs fall back to page-image rendering for vision models (see **PDF Support** above). Spreadsheet files are parsed into readable table format with sheet headers. Reading legacy binary `.ppt` is out of scope by design |
 | **Document Generation** | Built-in `generate_document` tool creates XLSX (live Excel formulas), DOCX, and PDF natively in Rust with zero host dependencies, plus PPTX via python-pptx when present. Full styling per format: brand colors, page headers/footers with logos and page numbers, zebra tables, frozen headers, autofilters, number formats, PowerPoint brand templates. Image blocks embed PNG/JPEG inline with optional captions in PDF and DOCX. Generated files are delivered as downloadable attachments on Telegram/WhatsApp/Discord. See [Document Generation](#-document-generation) |
 | **Voice (STT)** | Voice notes transcribed via **Groq Whisper API** (`whisper-large-v3-turbo`), any **OpenAI-compatible STT endpoint** (set `base_url` + `model` under `[providers.stt.openai_compatible]` — works with self-hosted Whisper, Deepgram-compatible proxies, etc.), **Voicebox STT** (self-hosted open-source voice stack — point the `base_url` of `[providers.stt.voicebox]` at your instance; 2s liveness probe runs before each request so a dead voicebox fails fast), or **Local** whisper.cpp via `whisper-rs` (runs on-device, Tiny 75 MB / Base 142 MB / Small 466 MB / Medium 1.5 GB, zero API cost). All dispatched through a single entry point so every channel gets the same provider priority chain — and an optional `[providers.stt].fallback_chain` lets the user codify "if my local voicebox is down, try Groq, then OpenAI" so transient outages auto-route to the next provider with zero user action. Voice notes keep working: transcription runs through whichever STT engine above is configured, and the built-in OpenCrabs provider transcribes out of the box. It answers no `/v1/audio/transcriptions` route, so the audio travels as an `input_audio` part on `/v1/chat/completions` alongside the transcription instruction, and the shipped config sets `stt_model = "qwen3.8-omni-flash"` there. Setting `stt_model` on any other active provider sends transcription through that provider's own endpoint, ahead of `[providers.stt.openai_compatible]`. Choose mode in `/voice`. Included by default |
-| **Voice (TTS)** | Agent replies to voice notes with audio via **OpenAI TTS API** (`gpt-4o-mini-tts`), any **OpenAI-compatible TTS endpoint** (set `base_url` + `model` + `voice` under `[providers.tts.openai_compatible]` — works with self-hosted Coqui/Bark, ElevenLabs-compatible proxies, etc.), **Voicebox TTS** (async `/generate` → poll `/generate/{id}/status` → fetch audio; set the `base_url` + `profile_id` of `[providers.tts.voicebox]`), or **Local** Piper TTS (runs on-device via Python venv, Ryan / Amy / Lessac / Kristin / Joe / Cori, zero API cost). All outputs normalised to OGG/Opus via `ensure_opus` before delivery — consistent format across every channel regardless of backend. `[providers.tts].fallback_chain` provides the same auto-failover behaviour as the STT side. The built-in OpenCrabs provider does not serve synthesis yet: it answers no `/v1/audio/speech` route, so the shipped config leaves `tts_model` unset there. Setting `tts_model` on any active provider that exposes the route sends speech through that provider's own endpoint, ahead of `[providers.tts.openai_compatible]`. A voice note is still transcribed and still answered when no synthesis engine is available: the reply arrives as text. |
+| **Voice (TTS)** | Agent replies to voice notes with audio via **OpenAI TTS API** (`gpt-4o-mini-tts`), any **OpenAI-compatible TTS endpoint** (set `base_url` + `model` + `voice` under `[providers.tts.openai_compatible]` — works with self-hosted Coqui/Bark, ElevenLabs-compatible proxies, etc.), **Voicebox TTS** (async `/generate` → poll `/generate/{id}/status` → fetch audio; set the `base_url` + `profile_id` of `[providers.tts.voicebox]`), **Local** Piper TTS (runs on-device via Python venv, Ryan / Amy / Lessac / Kristin / Joe / Cori, zero API cost) or **Local** Kokoro-82M TTS (runs on-device via Python venv + `kokoro-onnx`, 54 voices across nine languages, zero API cost, no system `espeak-ng` needed; set `engine = "kokoro"` under `[providers.tts.local]`). All outputs normalised to OGG/Opus via `ensure_opus` before delivery — consistent format across every channel regardless of backend. `[providers.tts].fallback_chain` provides the same auto-failover behaviour as the STT side. The built-in OpenCrabs provider does not serve synthesis yet: it answers no `/v1/audio/speech` route, so the shipped config leaves `tts_model` unset there. Setting `tts_model` on any active provider that exposes the route sends speech through that provider's own endpoint, ahead of `[providers.tts.openai_compatible]`. A voice note is still transcribed and still answered when no synthesis engine is available: the reply arrives as text. |
 | **Attachment Indicator** | Attached images show as `[IMG1:filename.png]` in the input title bar |
 | **Image Generation** | Agent generates images with the `generate_image` tool. The default route is Google Gemini (`gemini-3.1-flash-image-preview` "Nano Banana"), enabled via `/image`. The built-in OpenCrabs provider serves it out of the box on fresh installs (`gemini-2.5-flash-image`). Returned as native images/attachments in all channels |
 
@@ -389,19 +395,4 @@ enabled = true
 # cache_enabled = false
 ```
 
-**About the TTL — it's system-controlled.** The prompt-prefix caching that drives that ~87% (Anthropic native, Qwen/Alibaba, Xiaomi) uses a **provider-fixed 5-minute TTL that OpenCrabs does not expose** — you can't change it, and you don't need to. It **renews on every cache hit**, so in an active session each message keeps the prefix warm and it survives the *whole* session, however long, as long as you're not idle for more than 5 minutes; only an idle gap longer than that expires it, and the next message simply re-creates it once. The short TTL is the safeguard: a long TTL would keep the cache **alive on the provider's servers during idle time**, which you pay to keep stored — exactly how caching bills run away (an idle cache left alive for days can rack up serious charges). Keeping it fixed protects everyone, especially non-technical users, by default.
-
-The one user-settable TTL is `cache_ttl` (default 300s, range 1-86400), which sets OpenRouter's cache TTL via the `X-OpenRouter-Cache-TTL` header. OpenRouter caching is on by default with this conservative 300s; it does **not** touch the prompt-prefix caches above. Leave it at the default unless you specifically understand the cost tradeoff of a longer TTL (a longer one keeps the cache alive longer at standing cost).
-
-#### Changing provider settings: edit the file, or just ask
-
-`vision_model`, `context_window`, provider keys, allowlists — any setting — can be changed two ways, and **neither needs a restart**:
-
-- **Edit `config.toml` / `keys.toml` directly.** A file watcher hot-reloads on save, so the running TUI *and* the headless daemon both pick the change up on the next message — provider swap, tool re-registration, context budget, commands, and skills all update live.
-- **Ask OpenCrabs in natural language** — e.g. *"set my context window to 1M"*, *"use mimo-v2-omni for vision on xiaomi"*, *"add my OpenRouter key"*. It writes the change through the `config_manager` tool (`write_config`), and if the automatic hot-reload doesn't pick the save up for any reason, it can run `config_manager reload` to force a fresh load from disk on the spot.
-
-### Messaging Integrations
-| Feature | Description |
-|---------|-------------|
-| **Telegram Bot** | Full-featured Telegram bot — owner DMs share TUI session, groups get isolated per-group sessions (keyed by chat ID). Photo/voice support (STT transcribes incoming voice notes; TTS replies as OGG/Opus voice notes via `send_voice` when input was audio). Allowed user IDs, allowed chat/group IDs, per-group allow lists (`[channels.telegram.groups.<id>]`), `respond_to` filter (`all`/`dm_only`/`mention`/`auto`, global or per-group). Passive group message capture — all messages stored for context even when bot isn't mentioned |
-| **Telegram Userbot (experimental)** | Feature-gated, opt-in, receive-only MTProto companion. Experimental: merged from #1209 wi
+**About the TTL — it's system-controlled.** The prompt-prefix caching that drives that ~87% (Anthropic native, Qwen/Alibaba, Xiaomi) uses a **provider-fixed 5-minute TTL that OpenCrabs does not expose** — you can't change it, and you don't need to. It **renews on every cache hit**, so in an active session each message keeps the prefix warm and it survives the *whole* sessio

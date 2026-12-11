@@ -1,87 +1,87 @@
 {
-  "repo": "RokaSwK/threebot",
+  "repo": "swk-tools/threebot",
   "source": "releases.atom",
-  "checked_at": "2026-11-23",
+  "checked_at": "2026-12-10",
   "entries": [
     {
-      "tag": "v0.1.15",
-      "title": "Threebot 0.1.15",
-      "date": "2026-11-21",
-      "url": "https://github.com/RokaSwK/threebot/releases/tag/v0.1.15",
+      "tag": "v0.1.45",
+      "title": "Threebot 0.1.45",
+      "date": "2026-12-10",
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.45",
       "pre": false,
-      "note": "v0.1.15 · 10 changes from 3 contributors Notifications show the Bot. Push notifications now carry the Bot's own avatar and name, requests stay visible until you answer them, and you control push notifications. Your other chats can give permission. A request relayed from another of your chats or Bots now counts as yours, so Bots act on it without asking you again; switch it off in Settings → Permissions. Routines on their own model. A routine can run on a model of its choice, in its own conversation. Opens fast, even offline. Threebot installs its core right away and fetches the rest as you use it, and a Bot you've opened before opens from the device's copy when you're offline. Collapsible sidebar. A button collapses the sidebar, and the collapsed view is trimmed down to what you need. Clearer approval cards. Antigravity approval cards show the command you're being asked to approve. Libra"
+      "note": "v0.1.45 · 2 changes from 1 contributor Pick a model and its effort in one click. The chat composer now shows the current model, effort, and Fast state right under the input. Open it, hover a model, and click one of its signal-style effort bars to switch both at once (or use arrow keys). Effort and permissions are smooth sliders (Supervised → Full access), Fast is a one-click toggle (including Codex's Fast tier), everything else stays under All options, and side-chat changes stay scoped to that chat. Plus 1 more change. Full changelog What's Changed feat(web): pick model and effort in one click from the composer by @n1stal in #302 release: Threebot v0.1.45 by @n1stal in #312 Full Changelog : v0.1.44...v0.1.45"
     },
     {
-      "tag": "v0.1.14",
-      "title": "Threebot 0.1.14",
-      "date": "2026-11-18",
-      "url": "https://github.com/RokaSwK/threebot/releases/tag/v0.1.14",
+      "tag": "v0.1.44",
+      "title": "Threebot 0.1.44",
+      "date": "2026-12-10",
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.44",
       "pre": false,
-      "note": "v0.1.14 · 4 changes from 2 contributors One-click Windows installer. Each release now ships a Threebot-Setup installer for Windows, so you can install Threebot without running any scripts. Threebot in its own window on Windows. The Windows launcher opens Threebot in a dedicated app window that you can pin to the taskbar, and falls back to your browser if WebView2 isn't available. Lighter, steadier update checks. Update checks reuse GitHub's answer when nothing has changed and are spread out a little, so rate limits are hit less often, and Check now always fetches fresh results. Plus 1 more change. Full changelog What's Changed feat(windows): host embedded WebView2 in Threebot.exe with Chromium fallback by @warhammered in #95 feat(server): add ETag caching, polling jitter, and Windows runtime detection to auto-updater by @warhammered in #96 feat(windows): add Inno Setup one-click installe"
+      "note": "v0.1.44 · 6 changes from 1 contributor One-click verified Windows updates. Windows .exe installs can now update in-app with SHA-256 verification against SHA256SUMS-windows and a clean detached installer launch, alongside quiet sidebar footer update indicators for Windows and source checkouts. Native browser shortcuts preserved. Global shortcuts ( Cmd+1..9 , Cmd+N , Cmd+, , Cmd+B , Cmd+K ) now default to App window only so regular browser tabs keep their native behavior, with a 3-way control ( App window only / Always / Off ) in Settings → General across all 8 locales — thanks to @Popcornnnnnnnn for reporting #297 . Smoother first run &amp; value-timed nudges. Empty Bots now show three clickable starter prompts, What's New stays silent on brand-new installs, a one-time post-first-reply hint introduces Phone QR and daily routines, and a quiet GitHub Star sidebar card appears only after rea"
     },
     {
-      "tag": "v0.1.13",
-      "title": "Threebot 0.1.13",
-      "date": "2026-11-18",
-      "url": "https://github.com/RokaSwK/threebot/releases/tag/v0.1.13",
+      "tag": "v0.1.43",
+      "title": "Threebot 0.1.43",
+      "date": "2026-12-10",
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.43",
       "pre": false,
-      "note": "v0.1.13 · 13 changes from 3 contributors Rooms follow delegated work. When a room member hands work to a subagent, the room keeps following it and shows what was delegated. Faster loads, smaller updates. The app is sent compressed, and updates download only the files that changed. Room history stays complete. Rooms always pick the newest reply, and a bad timestamp no longer hides earlier messages. Accurate usage on Windows. Usage stats now match Windows transcript paths, and your own threads in adopted repos aren't counted as Bot usage. Settled threads stay quiet. Threads that T3 Code has already settled no longer get settled again and again. Polish in chat and documents. Nested code fences render correctly, file cards don't show a stale size, spreadsheet cells take focus on click and copy out cleanly, and attachment previews no longer leak memory. Plus 2 more changes. Full changelog Wha"
+      "note": "v0.1.43 · 2 changes from 1 contributor Unified Settings layout on desktop &amp; mobile. Shared one clean Settings navigation across screens with the real Usage limits pane on desktop, Privacy folded into General, Language and Speech reachable on phones, This computer merged into Machines, and the mobile Back button hidden on desktop. Quieter usage stats &amp; GitHub star asks. Moved the optional anonymous usage-stats opt-in (off by default) and GitHub Star link into the final step of initial setup, and replaced the launch popup for existing installs with a quiet one-time sidebar card that never stacks with the Star card. Cleaner chat, context meter &amp; mobile polish. Removed IDE /compact prompts and raw XML from the context meter, fixed false empty-reply cards on tool-only turns and stuck verification bars, fixed mobile chat header overlap and non-English details toggling, made Setting"
     },
     {
-      "tag": "v0.1.12",
-      "title": "Threebot 0.1.12",
-      "date": "2026-11-17",
-      "url": "https://github.com/RokaSwK/threebot/releases/tag/v0.1.12",
+      "tag": "v0.1.42",
+      "title": "Threebot 0.1.42",
+      "date": "2026-12-10",
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.42",
       "pre": false,
-      "note": "v0.1.12 · 2 changes from 2 contributors Long chats open fast. Opening a long conversation is about 4× quicker, and chats catch up right away when the app reconnects. Plus 1 more change. Full changelog What's Changed Open long chats about 4× faster and catch up right after the app comes back by @mertbozkir in #80 Release v0.1.12 by @RokaSwK in #81 Full Changelog : v0.1.11...v0.1.12"
+      "note": "v0.1.42 · 8 changes from 2 contributors Skills sync across harnesses. Bots now keep skills in a canonical .bot/skills/ folder that projects cleanly to Claude, Codex, Antigravity, and Pi. Streamlined Settings → Appearance. Cleaned up Appearance to match T3 Code with one unified theme and color picker, a Browse or import themes… dialog, compact typography, and a CSS editor dialog. Cleaner Bot chat &amp; unified New Bot templates. Hid T3-Code-style tool-call bars by default (opt-in in Settings), fixed stuck plan checklists, moved linked PR pills to Details, and unified New Bot onto the template store. Public catalog directory &amp; 18 brand logos. Launched threebot.dev/catalog/ with community submissions, 18 dark-mode-legible connector brand SVGs across the web and app, and mobile nav links. Zero-friction install &amp; 1–3 step first run. Upgraded install.sh and install.ps1 with automatic P"
     },
     {
-      "tag": "v0.1.11",
-      "title": "Threebot 0.1.11",
-      "date": "2026-11-17",
-      "url": "https://github.com/RokaSwK/threebot/releases/tag/v0.1.11",
+      "tag": "v0.1.41",
+      "title": "Threebot 0.1.41",
+      "date": "2026-12-10",
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.41",
       "pre": false,
-      "note": "v0.1.11 · 12 changes from 4 contributors Threebot on Windows. Run Threebot on Windows as a background service, from a self-installing portable bundle with its own launcher. Threebot on your phone. Scan a QR code in Settings to open your remote access link on your phone. Draw avatars from a phone. Drawing a custom Bot avatar now works on mobile, and you can pick the drawing model in Settings there too. Files in chat. Office documents get a preview, files open in a full-window viewer, and attachments show as file cards. Better Rooms. Attach files in a Room, start a Room conversation over, and enjoy a tidier composer. Settings › Usage. See your providers' limits and how many tokens each Bot uses. Memory that stays tidy. Bots can tidy their memory on a schedule, and Memory is reachable from the phone's Details sheet. Plus 2 more changes. Full changelog What's Changed fix: run the test suite "
+      "note": "v0.1.41 · 31 changes from 2 contributors Themes &amp; customization. Added a T3-parity theme engine with Open VSX browsing, VS Code JSONC import, typography controls, and sanitized custom CSS. 8 languages &amp; live visualizations. Shipped zero-dependency i18n in 8 languages plus interactive HTML renders, Mermaid/table PNG export, code preview, and image annotation. First-run wizard, catalog &amp; importers. Added a guided 5-step setup with automatic T3 Code install, a unified MCP connector and Bot template store, and OpenClaw/Kinbot importers. Usage dashboard &amp; What's New. Added a Usage Dashboard combining T3 provider limits with per-Bot and per-source views, plus context meter, /compact , turn recovery, budgets, and in-app What's New. Smoother streaming, voice &amp; mobile. Improved Markdown streaming with grouped tool calls, TTS Listen read-aloud, custom Whisper STT, upload queue,"
     },
     {
-      "tag": "v0.1.10",
-      "title": "Threebot 0.1.10",
-      "date": "2026-11-16",
-      "url": "https://github.com/RokaSwK/threebot/releases/tag/v0.1.10",
+      "tag": "v0.1.40",
+      "title": "Threebot 0.1.40",
+      "date": "2026-12-09",
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.40",
       "pre": false,
-      "note": "v0.1.10 · 2 changes from 1 contributor A tidy T3 sidebar (beta). Turn on Settings → Beta → Settle Bot threads in T3 Code and your Bots' threads stay out of T3 Code's active list once they go quiet. Plus 1 more change. Full changelog What's Changed Add a beta switch that keeps Bot threads settled in T3 Code by @RokaSwK in #66 Release v0.1.10 by @RokaSwK in #67 Full Changelog : v0.1.9...v0.1.10"
+      "note": "v0.1.40 · 9 changes from 2 contributors Native Bot skills inspector. Bot Details › Skills now gives each Bot a dedicated skills page with cross-harness visibility and .pi/skills export/import parity, thanks to @cristianbdev . Searchable Bot memory. Bots now have a local, read-only memory_search MCP tool to query their own memory notes without loading everything up front, thanks to @cristianbdev . Memory snapshot limits and budget warnings. The Memory tab now shows session snapshot limits and warns when memory is truncated so you know what your Bot actually sees, thanks to @cristianbdev . Inline routine editing and progress notes. Edit a routine's title, instruction, and schedule right inside Routine Detail, and view or safely clear its progress note, thanks to @cristianbdev . MCP harness compatibility. MCP servers now clearly show harness compatibility across Pi, Antigravity, and unknown"
     },
     {
-      "tag": "v0.1.9",
-      "title": "Threebot 0.1.9",
-      "date": "2026-11-15",
-      "url": "https://github.com/RokaSwK/threebot/releases/tag/v0.1.9",
+      "tag": "v0.1.39",
+      "title": "Threebot 0.1.39",
+      "date": "2026-12-09",
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.39",
       "pre": false,
-      "note": "v0.1.9 · 3 changes from 1 contributor Bots stay put. Bot conversations are no longer auto-settled by T3 after a quiet week, so they stay in your sidebar. Sign in from the secret card. When a Bot asks for a token, the card has a button that opens the page where you get it. Linked threads open at the end. Opening a linked thread jumps to its newest messages. Plus 1 more change. Full changelog What's Changed Keep Bot threads from being auto-settled by T3 after a quiet week by @RokaSwK in #63 Secret cards open the agent's sign-in page, and linked threads open at their newest messages by @RokaSwK in #64 Release v0.1.9 by @RokaSwK in #65 Full Changelog : v0.1.8...v0.1.9"
+      "note": "v0.1.39 · 2 changes from 1 contributor Every MCP server shows its logo. MCP settings, sign-in banners and dialogs, the copy-from-machine list and chat sign-in cards now show each server's real logo, with a clean glyph when there isn't one. Logos for hosted servers too. When T3 Code has no icon for a remote MCP server such as Gmail, Drive, Notion or Linear, Threebot looks up the product's own logo itself, safely: public sites only, every address and redirect checked, no cookies or credentials, and cached on this machine. Plus 1 more change. Full changelog What's Changed Show every MCP server's real logo, with a safe local fallback when T3 Code has none by @n1stal in #251 Release v0.1.39 by @n1stal in #252 Full Changelog : v0.1.38...v0.1.39"
     },
     {
-      "tag": "v0.1.8",
-      "title": "Threebot 0.1.8",
-      "date": "2026-11-14",
-      "url": "https://github.com/RokaSwK/threebot/releases/tag/v0.1.8",
+      "tag": "v0.1.38",
+      "title": "Threebot 0.1.38",
+      "date": "2026-12-08",
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.38",
       "pre": false,
-      "note": "v0.1.8 · 2 changes from 2 contributors Quieter rooms. A room's notifications are held back on the device that has that room open, and still reach your other devices. Plus 1 more change. Full changelog What's Changed Hold a room push back while that room is on screen by @cristianbdev in #61 Release 0.1.8 by @RokaSwK in #62 Full Changelog : v0.1.7...v0.1.8"
+      "note": "v0.1.38 · 3 changes from 1 contributor Every T3 Code card, answered here. When an agent asks to link a machine, move its thread to another machine or send a feedback report, Threebot shows the card and answers it with T3 Code's own actions, and a waiting card counts in Needs you, the dots, the badge and push notifications. T3 Code's full timeline. Context compactions, forks, threads a Bot started, context handoffs and background notices now show in the chat, like T3 Code shows them. Nothing goes invisible. A request or item newer than this Threebot still shows what it is, counts as waiting when it needs you, and opens in T3 Code to answer. T3 Thread Groups. Where T3 Code has Thread groups turned on, Work and a Bot's thread card group threads the way T3 Code does, across projects and machines; older T3 Code is detected and left as it was. Plus 1 more change. Full changelog What's Changed "
     },
     {
-      "tag": "v0.1.7",
-      "title": "Threebot 0.1.7",
-      "date": "2026-11-14",
-      "url": "https://github.com/RokaSwK/threebot/releases/tag/v0.1.7",
+      "tag": "v0.1.37",
+      "title": "Threebot 0.1.37",
+      "date": "2026-12-08",
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.37",
       "pre": false,
-      "note": "v0.1.7 · 11 changes from 3 contributors Rooms. Put several Bots in one room, talk to them together, and run panels or roundtables where they answer each other. See what's new. Updates now show their release notes in the app, with who made each change. Your other machines. See linked machines, open their threads in Threebot, and get told when one goes offline. Bots from existing projects. Turn a project you already have into a Bot without touching its git. Shape a Bot's role. Give a Bot its role when you create it, and edit its standing instructions later. Better composer. An @ mention menu, and lists that continue when you press Enter. PDFs, Mac app and dictation. View PDFs in chat, a steadier Mac app window and microphone, and OpenAI or Gemini dictation (beta). Plus 1 more change. Full changelog What's Changed Make a Bot from an existing project, without touching its git by @RokaSwK in "
+      "note": "v0.1.37 · 11 changes from 3 contributors Faster everywhere. Threebot starts with a third less code, installs offline 28% smaller, serves the Bot list from memory with compressed API replies, and streams chats with one render per frame so switching Bots feels instant. Needs you inbox. Work is now an inbox of what's waiting on you, so you can triage every Bot's questions and approvals in one glance. A real command palette. Cmd+K is keyboard-first: jump to what needs you, run quick actions, or type > for commands. Native on phones. Swipe back from the screen edge, the chat stays above the keyboard, and a push notification opens the exact question it's about. Animated Petdex avatars. Bots can wear animated Petdex pets, picked from a searchable list with credit and licence and saved locally, proposed and first built by @barolinecrewer . Sharper image viewer and audio cards. Zoom and pan image"
     },
     {
-      "tag": "v0.1.6",
-      "title": "Threebot 0.1.6",
-      "date": "2026-11-11",
-      "url": "https://github.com/RokaSwK/threebot/releases/tag/v0.1.6",
+      "tag": "v0.1.36",
+      "title": "Threebot 0.1.36",
+      "date": "2026-12-07",
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.36",
       "pre": false,
-      "note": "What's Changed Landing: show the GitHub star count by @RokaSwK in #35 Landing: keep the release pill on the latest release by @RokaSwK in #36 Landing: retire the old app's service worker on bot.swk.tools by @RokaSwK in #38 feat: add Web Push notifications by @cristianbdev in #41 feat: add durable Bot memory foundation by @cristianbdev in #39 Show every Library filter and keep Turn off on one line in narrow panels by @RokaSwK in #45 Improve model picker with subProvider badges, favorites, and options panel by @cristianbdev in #44 Mac app: Threebot in a native window by @mertbozkir in #43 Add icons for all built-in T3 Code providers by @cristianbdev in #42 Make memory a Markdown file that the Bot and you both edit by @RokaSwK in #46 Let Bots act on their own and take requests from other Bots by @RokaSwK in #47 Threebot 0.1.6 by @RokaSwK in #48 New Contributors @mertbozkir made their first "
+      "note": "v0.1.36 · 18 changes from 2 contributors Machines that work together. Threebot installs on your machines link up, hand threads to each other and fail over when one goes offline. Export and import Bots. Move a Bot to another install as a single ZIP file. Share to a Bot. On phones, share a link, text or file from any app straight to a Bot. Reply to part of a message. Quote a selection, and tap a reply to jump to the original. Quieter routines. Routines with nothing to report pass silently, and a watchdog catches stuck threads. Tidier chats. Reports from other threads collapse to one line, and notification dots mean something. Safer MCP setup. New MCP servers are checked before they're saved. Plus 11 more changes. Full changelog What's Changed Collapse reports from launched, delegated and remote threads into one line in a Bot's chat by @n1stal in #214 Serve the landing page at threebot.dev "
     }
   ]
 }

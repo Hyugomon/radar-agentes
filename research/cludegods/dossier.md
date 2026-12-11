@@ -5,9 +5,9 @@
 - **Licencia**: MIT
 - **Tipo de licencia**: Open source · **Uso / Precio**: Gratis
 - **Lenguaje**: TypeScript
-- **Estrellas**: 53 · **Forks**: 6
+- **Estrellas**: 56 · **Forks**: 6
 - **Último push**: 2026-11-02T15:10:51Z · **Última release**: 2026-11-02
-- **Revisado**: 2026-11-23 · **Confianza**: 58/100
+- **Revisado**: 2026-12-10 · **Confianza**: 58/100
 - **Tipo**: agent · **Categoría**: personal
 
 ## Qué es
@@ -23,15 +23,21 @@ README: toolkit macOS sobre Claude Code y VoiceMode con workers always-on, voz, 
 ## Release revisada
 
 - **Tag**: [v0.5.0](https://github.com/AKamaly/CludeGods/releases/tag/v0.5.0)
-- **Fecha**: 2026-11-02 (hace 21 días)
-- **Estado**: reciente · **Releases en 90 días**: 5
-- **Revisado**: 2026-11-23 · **Fuente**: releases.atom
+- **Fecha**: 2026-11-02 (hace 38 días)
+- **Estado**: estable · **Releases en 90 días**: 5
+- **Revisado**: 2026-12-10 · **Fuente**: releases.atom
 
 **Qué trae**: 0.5.0: instalación en una línea, voz guiada y plantillas de workers.
 
-**Impacto en la ficha**: Nuevo en el ranking: 73.20 A. 7/8 pilares; sin coordinación entre workers y solo macOS.
+**Impacto en la ficha**: Revisión 2026-12-10: sin nuevas releases desde v0.5.0 (2026-11-02); se mantiene sin cambios.
 
 > Added One-line install: curl -fsSL https://raw.githubusercontent.com/AKamaly/CludeGods/main/bootstrap.sh | bash clones CludeGods to ~/.cludegods/src , installs it and the three panes, and checks the result. Add | bash -s -- --voice for voice too. Safe to run again. cludegods ( ~/.claude/skills/gods/bin/cludegods ): setup voice (guided, picks up where it stopped, ends with a spoken self-test and a mic check), doctor (health checks with one-click repairs, also in the Workers pane), update , uninstall and version . uninstall.sh : removes CludeGods, backing everything up first; --keep-data keeps your workers, spaces and settings. Prebuilt CallPill: each published release carries CallPill-macos.z
+
+## Historial de versiones revisadas (2026-11-23 → 2026-12-10)
+
+- **Base previa**: `v0.5.0` · **Nuevas versiones revisadas**: 0
+
+- Sin nuevas releases publicadas entre 2026-11-23 y 2026-12-10.
 
 ## Evidencia de la investigación
 
@@ -83,7 +89,7 @@ Grok Score: **73.2** · Tier **A** · ADN **88**
 
 - Solo macOS Apple Silicon; es un toolkit, no un producto hosted
 - No coordina workers entre sí ni reparte trabajo automáticamente
-- Proyecto pequeño (53 estrellas) y dependiente de Claude Code/VoiceMode
+- Proyecto pequeño (56 estrellas) y dependiente de Claude Code/VoiceMode
 
 ## Comparación con el listón
 
@@ -91,9 +97,9 @@ Excelente para voz y workers always-on en Mac, pero no es un equipo coordinado n
 
 ## Fuentes consultadas
 
-- [Repositorio GitHub](https://github.com/AKamaly/CludeGods) · consultado 2026-11-23
-- [README](https://github.com/AKamaly/CludeGods#readme) · consultado 2026-11-23
-- [Releases](https://github.com/AKamaly/CludeGods/releases) · consultado 2026-11-23
+- [Repositorio GitHub](https://github.com/AKamaly/CludeGods) · consultado 2026-12-10
+- [README](https://github.com/AKamaly/CludeGods#readme) · consultado 2026-12-10
+- [Releases](https://github.com/AKamaly/CludeGods/releases) · consultado 2026-12-10
 
 ---
 

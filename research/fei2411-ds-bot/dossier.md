@@ -5,9 +5,9 @@
 - **Licencia**: Apache-2.0
 - **Tipo de licencia**: Open source · **Uso / Precio**: Gratis
 - **Lenguaje**: JavaScript
-- **Estrellas**: 8782 · **Forks**: 891
-- **Último push**: 2026-11-23T18:56:03Z · **Última release**: 2026-11-22
-- **Revisado**: 2026-11-23 · **Confianza**: 58/100
+- **Estrellas**: 10242 · **Forks**: 1037
+- **Último push**: 2026-12-10T22:54:24Z · **Última release**: 2026-12-10
+- **Revisado**: 2026-12-10 · **Confianza**: 58/100
 - **Tipo**: bot · **Categoría**: teams
 
 ## Qué es
@@ -22,16 +22,35 @@ Revisión v0.3.8–v0.3.10 y README actual (Fei-Craft/DS-Bot): memoria por bot/g
 
 ## Release revisada
 
-- **Tag**: [v0.3.10](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.3.10)
-- **Fecha**: 2026-11-22 (hace 1 días)
+- **Tag**: [v0.4.10-alpha.4](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.10-alpha.4)
+- **Fecha**: 2026-12-10 (hace 0 días)
 - **Estado**: activo · **Releases en 90 días**: 10
-- **Revisado**: 2026-11-23 · **Fuente**: releases.atom
+- **Revisado**: 2026-12-10 · **Fuente**: releases.atom
 
-**Qué trae**: v0.3.10 (y v0.3.8–v0.3.9): tareas asíncronas en segundo plano (task_start/stop), Antigravity + 24 CLIs con MCP stdio, consola Settings con búsqueda ⌘K y app Android.
+**Qué trae**: v0.4.0–v0.4.9 (+alphas 0.4.10): selector unificado de modelos y CLI locales con chequeo de cuotas, acceso remoto vía Tailscale/SSH/relay, archivo estructurado de historial (read_own_chat), múltiples carpetas de proyecto por bot/grupo y acciones rápidas en bandeja del sistema.
 
-**Impacto en la ficha**: Sube a Tier A (+11.45, ADN 40→74): Memoria, Apps reales y Aprobaciones pasan a ON; Capacidad 62→72, Autonomía 54→66 y Producto 50→64.
+**Impacto en la ficha**: Sube a 74.85 A (+2.45): Capacidad 72→76, Autonomía 66→70, Producto 64→68, Computadora 76→79 y Memoria 84→86.
 
-> Download / 下载 System / 系统 Download / 下载 Size / 大小 Windows 10/11 (64-bit / 64 位) Double-click to install / 双击安装 DS-Bot-0.3.10-win-x64.exe 291 MB macOS, Apple chip / Apple 芯片 DS-Bot-0.3.10-mac-arm64.zip 373 MB macOS, Intel DS-Bot-0.3.10-mac-x64.zip 389 MB Linux, AppImage DS-Bot-0.3.10-linux-x86_64.AppImage 372 MB Linux, deb (Debian, Ubuntu) DS-Bot-0.3.10-linux-amd64.deb 294 MB Android (phone app / 手机 App) DS-Bot-0.3.10-android.apk 58 MB The .blockmap , latest*.yml and ds-bot-*.tgz files and the source code archives are for updates and the plugin: you do not need to download them. .blockmap 、 latest*.yml 、 ds-bot-*.tgz 和源代码是给自动更新和插件用的，不用下载。 To check a download, compare its SHA-256 with SHA256SU
+> Download / 下载 System / 系统 Download / 下载 Size / 大小 Windows 10/11 (64-bit / 64 位) Double-click to install / 双击安装 DS-Bot-0.4.10-alpha.4-win-x64.exe 348 MB macOS, Apple chip / Apple 芯片 DS-Bot-0.4.10-alpha.4-mac-arm64.zip 444 MB macOS, Intel DS-Bot-0.4.10-alpha.4-mac-x64.zip 460 MB Linux, AppImage DS-Bot-0.4.10-alpha.4-linux-x86_64.AppImage 406 MB Linux, deb (Debian, Ubuntu) DS-Bot-0.4.10-alpha.4-linux-amd64.deb 315 MB Android (phone app / 手机 App) DS-Bot-0.4.10-alpha.4-android.apk 59 MB The .blockmap , latest*.yml and ds-bot-*.tgz files and the source code archives are for updates and the plugin: you do not need to download them. .blockmap 、 latest*.yml 、 ds-bot-*.tgz 和源代码是给自动更新和插件用的，不用下载。 To che
+
+## Historial de versiones revisadas (2026-11-23 → 2026-12-10)
+
+- **Base previa**: `v0.3.10` · **Nuevas versiones revisadas**: 14
+
+- [`v0.4.10-alpha.4`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.10-alpha.4) (2026-12-10, pre-release) — https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.10-alpha.4/SHA256SUMS.txt). / 下载后可以用 [SHA256SUMS.txt](https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.10-alpha.4/SHA256SUMS.txt) 核对 SHA-256。 > **Alpha pre-release...
+- [`v0.4.10-alpha.3`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.10-alpha.3) (2026-12-10, pre-release) — https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.10-alpha.3/SHA256SUMS.txt). / 下载后可以用 [SHA256SUMS.txt](https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.10-alpha.3/SHA256SUMS.txt) 核对 SHA-256。 > **Alpha pre-release...
+- [`v0.4.10-alpha.2`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.10-alpha.2) (2026-12-10, pre-release) — https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.10-alpha.2/SHA256SUMS.txt). / 下载后可以用 [SHA256SUMS.txt](https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.10-alpha.2/SHA256SUMS.txt) 核对 SHA-256。 > **Alpha pre-release...
+- [`v0.4.10-alpha.1`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.10-alpha.1) (2026-12-09, pre-release) — https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.10-alpha.1/SHA256SUMS.txt). / 下载后可以用 [SHA256SUMS.txt](https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.10-alpha.1/SHA256SUMS.txt) 核对 SHA-256。 > **Alpha pre-release...
+- [`v0.4.9`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.9) (2026-12-09) — https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.9/SHA256SUMS.txt). / 下载后可以用 [SHA256SUMS.txt](https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.9/SHA256SUMS.txt) 核对 SHA-256。 紧急修复 `v0.4.8` 重启后弹出异常暂停卡片挡住聊天区的问题。 - 移除...
+- [`v0.4.8`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.8) (2026-12-08) — https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.8/SHA256SUMS.txt). / 下载后可以用 [SHA256SUMS.txt](https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.8/SHA256SUMS.txt) 核对 SHA-256。 ### Added - **Unified model & local CLI...
+- [`nightly`](https://github.com/Fei-Craft/DS-Bot/releases/tag/nightly) (2026-11-28, pre-release) — ## Nightly Build (`dev` @ `c3787d1f`) - **Commit**: `c3787d1fcde5850710c44dbdba9ede31623fb086` - **Base version**: `v0.4.7` - **Android APK**: rebuilt for this nightly - **Channel**: rolling GitHub Pre-release (`nightly`); never mar...
+- [`v0.4.7`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.7) (2026-12-04) — https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.7/SHA256SUMS.txt). / 下载后可以用 [SHA256SUMS.txt](https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.7/SHA256SUMS.txt) 核对 SHA-256。 ### Added - **Rich Markdown typography...
+- [`v0.4.6`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.6) (2026-12-03) — https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.6/SHA256SUMS.txt). / 下载后可以用 [SHA256SUMS.txt](https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.6/SHA256SUMS.txt) 核对 SHA-256。 ### Added - **Multiple project folders...
+- [`v0.4.5`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.5) (2026-12-01) — https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.5/SHA256SUMS.txt). / 下载后可以用 [SHA256SUMS.txt](https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.5/SHA256SUMS.txt) 核对 SHA-256。 ### Added - **Structured multi-mode his...
+- [`v0.4.3`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.3) (2026-11-29) — https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.3/SHA256SUMS.txt). / 下载后可以用 [SHA256SUMS.txt](https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.3/SHA256SUMS.txt) 核对 SHA-256。 ### Added - **Redesigned Settings → Mod...
+- [`v0.4.2`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.2) (2026-11-28) — https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.2/SHA256SUMS.txt). / 下载后可以用 [SHA256SUMS.txt](https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.2/SHA256SUMS.txt) 核对 SHA-256。 ### Added - **macOS in-place auto-updat...
+- [`v0.4.1`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.1) (2026-11-27) — https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.1/SHA256SUMS.txt). / 下载后可以用 [SHA256SUMS.txt](https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.1/SHA256SUMS.txt) 核对 SHA-256。 Hotfix release for `v0.4.0`. ### Change...
+- [`v0.4.0`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.0) (2026-11-27) — https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.0/SHA256SUMS.txt). / 下载后可以用 [SHA256SUMS.txt](https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.0/SHA256SUMS.txt) 核对 SHA-256。 ### Added - **DS Bot desktop frontend &...
 
 ## Evidencia de la investigación
 
@@ -79,22 +98,22 @@ Revisión v0.3.8–v0.3.10 y README actual (Fei-Craft/DS-Bot): memoria por bot/g
 
 ## Puntuación
 
-Grok Score: **72.4** · Tier **A** · ADN **74**
+Grok Score: **74.85** · Tier **A** · ADN **74**
 
-- **capacidad**: 72/100
-- **autonomia**: 66/100
-- **computadora**: 76/100
-- **memoria**: 84/100
+- **capacidad**: 76/100
+- **autonomia**: 70/100
+- **computadora**: 79/100
+- **memoria**: 86/100
 - **rutinas**: 55/100
 - **equipo**: 90/100
 - **confianza**: 78/100
-- **producto**: 64/100
+- **producto**: 68/100
 
 ## Fortalezas
 
 - Patrón diferencial: bots persistentes que se hablan entre sí y forman grupos, no un único chat
 - Instalación sencilla en Windows sin Node ni DSH previo, con comunidad china muy activa
-- Tracción rápida: más de 8,782 estrellas en menos de un mes
+- Tracción rápida: más de 10,242 estrellas en menos de un mes
 
 ## Lo que le falta / riesgos
 
@@ -108,9 +127,9 @@ Es más un front-end de bots sobre DSH que un agente tipo Grok Bot; su orquestac
 
 ## Fuentes consultadas
 
-- [Repositorio GitHub](https://github.com/Fei-Craft/DS-Bot) · consultado 2026-11-23
-- [README](https://github.com/Fei-Craft/DS-Bot#readme) · consultado 2026-11-23
-- [Releases](https://github.com/Fei-Craft/DS-Bot/releases) · consultado 2026-11-23
+- [Repositorio GitHub](https://github.com/Fei-Craft/DS-Bot) · consultado 2026-12-10
+- [README](https://github.com/Fei-Craft/DS-Bot#readme) · consultado 2026-12-10
+- [Releases](https://github.com/Fei-Craft/DS-Bot/releases) · consultado 2026-12-10
 
 ---
 

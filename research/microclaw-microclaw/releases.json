@@ -1,87 +1,87 @@
 {
   "repo": "microclaw/microclaw",
   "source": "releases.atom",
-  "checked_at": "2026-11-23",
+  "checked_at": "2026-12-10",
   "entries": [
     {
-      "tag": "v0.31.0",
-      "title": "v0.31.0",
-      "date": "2026-11-13",
-      "url": "https://github.com/microclaw/microclaw/releases/tag/v0.31.0",
+      "tag": "v1.8.7",
+      "title": "v1.8.7",
+      "date": "2026-12-10",
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.8.7",
       "pre": false,
-      "note": "MicroClaw Code 0.31: private project memory, Claude Code plugins and idle compaction ( docs/roadmap/mccode-competitive-plan-2026-11-cn.md , N5–N7). Added Private project memory. Besides the shared .microclaw/memory.md (in the repository), trusted projects now have a private memory in ~/.mccode/projects/ - /memory.md for your preferences and this machine's setup. Both are in the prompt of every turn; the agent is told which kind of fact goes where (a stated preference never goes to the shared file), and writing the private file does not ask for the outside-the-project approval. Worktrees share the main checkout's private memory. /memory opens both files in $EDITOR ( shared , private , show ). mccode import claude adds Claude Code's auto memory of the same repository, mccode import codex the items of Codex's memories. Plugins in the Claude Code layout. mccode plugin add [--plugin ] [--proj"
+      "note": "A security patch for new serde_json advisories, with one contributed provider. Security serde_json 1.0.157 (from 1.0.151) for RUSTSEC-2026-0649, RUSTSEC-2026-0650 and RUSTSEC-2026-0659. The most serious one: parsing a JSON value from untrusted input could overflow the stack. MicroClaw parses JSON from outside (webhook channel messages, model responses, tool results). serde moves to 1.0.230 because 1.0.229 was yanked. Added AI/ML API as a provider preset ( llm_provider: aimlapi , OpenAI-compatible, AIMLAPI_API_KEY detected by setup) and as a web_search backend ( web_search.backend: aimlapi with web_search.aimlapi_api_key ). Search requests go only to tools.aimlapi.com , and redirects to any other host are refused so the key is never sent elsewhere. Contributed in #587 . Full changelog : v1.8.6...v1.8.7"
     },
     {
-      "tag": "v0.30.2",
-      "title": "v0.30.2",
-      "date": "2026-11-12",
-      "url": "https://github.com/microclaw/microclaw/releases/tag/v0.30.2",
+      "tag": "v1.8.6",
+      "title": "v1.8.6",
+      "date": "2026-12-05",
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.8.6",
       "pre": false,
-      "note": "Full Changelog : v0.30.1...v0.30.2"
+      "note": "A patch for a turn that ended with \"Error: run ended without a terminal result\", found in a real Telegram chat on the day 1.8.5 came out. Fixed Editing a file with Chinese text could end the whole turn. edit_file looked for further matches one byte after each match it found. When the text to replace started with a multi-byte character (any Chinese character, for example), that position fell inside the character and the server thread panicked; the chat got \"Error: run ended without a terminal result\", the edit was not made, and a message sent meanwhile was never answered. The search now continues after the whole match. A bug inside one tool ended the turn. A panic in any tool now comes back to the model as a tool_panicked tool error, so the turn goes on and the model can try another way. Weekly scheduled tasks could land on the wrong day. The cron library behind schedule_task counts weekd"
     },
     {
-      "tag": "v0.30.1",
-      "title": "v0.30.1",
-      "date": "2026-11-12",
-      "url": "https://github.com/microclaw/microclaw/releases/tag/v0.30.1",
+      "tag": "v1.8.5",
+      "title": "v1.8.5",
+      "date": "2026-12-05",
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.8.5",
       "pre": false,
-      "note": "Prepare MicroClaw 0.30.1 AtomSprout identity release"
+      "note": "A patch for scheduled tasks that duplicated themselves, found on a daily task after one day of use. (1.8.4 was not released.) Fixed A scheduled task could schedule a second copy of itself. While a task runs its status is running , and the chat's task list (the list_scheduled_tasks tool, /status , dreaming) only showed active and paused tasks. A run that looked at the list therefore saw \"no scheduled tasks\", concluded its own task had failed or was gone, created a replacement and told the user so; from the next day the chat got everything twice. A running task is now listed, marked as in progress and as staying scheduled. A task paused or cancelled during its own run came back. The end of the run set the task to active again whatever had happened meanwhile. A pause or cancel made during the run now stays. Resuming a running task could start it twice. resume_scheduled_task made a running t"
     },
     {
-      "tag": "v0.30.0",
-      "title": "v0.30.0",
-      "date": "2026-11-12",
-      "url": "https://github.com/microclaw/microclaw/releases/tag/v0.30.0",
+      "tag": "v1.8.3",
+      "title": "v1.8.3",
+      "date": "2026-12-05",
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.8.3",
       "pre": false,
-      "note": "MicroClaw Code closes four everyday gaps found by comparing it with Claude Code, Codex CLI and OpenCode ( docs/roadmap/mccode-competitive-plan-2026-11-cn.md , N1–N4). Added Ctrl+B moves a running shell command to the background. The agent's bash call returns at once with the process id and the agent carries on; it reads the output later with bash_output and stops it with bash_kill . /jobs (terminal and Zed) lists background commands and sub-agent runs, /jobs shows the latest output and /jobs kill stops one, also while a turn runs. Foreground commands in a workspace now run through the process registry for this (stdout and stderr arrive interleaved, as in a terminal); a cancelled run still stops its command. SDK: MicroClaw::background_running_commands , background_jobs , background_job_output , kill_background_job . /rewind also rewinds the conversation. Going back to before a turn restor"
+      "note": "A patch for replies that went missing or were shown as delivered when they were not, found while using the bot on Telegram for a day, and for the related gaps a review of the same paths turned up. Fixed A reply could be lost after send_message . When the agent sent a first message with the send_message tool and put the rest of its answer in the final reply, the final reply was dropped on every chat channel (and not stored on Web): any send_message call with text counted as \"the answer was delivered\". The final reply is now held back only when it repeats the text send_message already sent. Telegram: a message sent while a turn was running waited for that turn. The bot handled one update per chat at a time, so /stop did not stop a running task, the \"still working on the previous message\" notice never appeared, and a follow-up was not folded into the running turn; each was only seen after t"
     },
     {
-      "tag": "v0.29.1",
-      "title": "v0.29.1",
-      "date": "2026-11-11",
-      "url": "https://github.com/microclaw/microclaw/releases/tag/v0.29.1",
+      "tag": "v1.8.2",
+      "title": "v1.8.2",
+      "date": "2026-12-04",
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.8.2",
       "pre": false,
-      "note": "Fixed openai-codex no longer stops working when its OAuth token expires. The token from ~/.codex/auth.json was read and refreshed only when the provider was created at startup, so a long-running Server or mccode session kept sending an expired token and every request failed with HTTP 401 until a restart. The auth file is now read before every request, the token is refreshed (and written back) five minutes before it expires, and a 401 triggers one refresh and retry. Concurrent refreshes are serialised, so a rotated refresh token is never used twice. The startup refresh also used a blocking HTTP client inside the async runtime, which could panic when the token had already expired."
+      "note": "A patch from checking every documentation page against the code: where the two disagreed and the code was wrong, the code is fixed here. Changed Slack: channel messages that do not mention the bot are stored. They are still not answered, and their files are not downloaded. Before, Slack was the one channel that dropped them, so the bot saw none of the earlier channel talk when it was mentioned later. Discord and Slack: allowed_channels no longer drops direct messages. The list limits which server channels the bot listens in; a direct message is not a channel and always reaches the bot. If you relied on the list to keep people from messaging the bot directly, set operators for the channel (high-risk tools are then refused for everyone else). bash runs for up to 120 s by default, as intended. The stock default_tool_timeout_secs (30) overrode the longer built-in timeouts of bash (120), the "
     },
     {
-      "tag": "v0.29.0",
-      "title": "v0.29.0",
-      "date": "2026-11-10",
-      "url": "https://github.com/microclaw/microclaw/releases/tag/v0.29.0",
+      "tag": "v1.8.1",
+      "title": "v1.8.1",
+      "date": "2026-12-04",
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.8.1",
       "pre": false,
-      "note": "/goal works everywhere MicroClaw Code runs: the terminal, Zed and mccode -p . Zed also gains the common terminal commands. Added /goal in Zed and in mccode -p , sharing one loop with the terminal UI ( microclaw-code-core::goal ). --until makes a command the judge: the goal is reached only when it succeeds, it runs after every round, and its failing output goes into the next round. --rounds N sets the limit (default 8). In Zed one prompt runs every round and the stop button ends the goal; mccode -p \"/goal …\" exits 1 when the goal was not reached, and --json adds a goal object to the result. MicroClaw Code in Zed gains /btw , /check , /diff , /rewind [N] , /status , /export and /init , so the common terminal commands work there too. Trust stays a terminal decision ( mccode trust ). Changed /goal is stricter: GOAL COMPLETE counts only as the reply's last line, a reply ending in GOAL BLOCKED"
+      "note": "A patch from live tests of Telegram and Discord in a real client: private chat, first-chat onboarding, commands, approval buttons, group mentions and file sending all work on both; one bug turned up. Fixed A reply could be lost when the bot also sent a file. Asked for an answer and a file in one message (\"say who you are, then send me hello.txt\"), the bot sent the file and nothing else: the final reply was held back as a duplicate of the send_message call that carried the file. Only a send_message call that carries text counts as the answer now; after a file-only call the final reply is shown. Found in a live Telegram group test. Full changelog : v1.8.0...v1.8.1"
     },
     {
-      "tag": "v0.28.0",
-      "title": "v0.28.0",
-      "date": "2026-11-09",
-      "url": "https://github.com/microclaw/microclaw/releases/tag/v0.28.0",
+      "tag": "v1.8.0",
+      "title": "v1.8.0",
+      "date": "2026-12-04",
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.8.0",
       "pre": false,
-      "note": "The Matrix channel is removed, and security advisories are fixed. Matrix went because its SDK pinned a vulnerable SQLite for every product built from this repository, and nothing showed that anyone used it. Removed The Matrix channel ( channel-matrix ), the full Cargo feature and the microclaw-full release archives, Homebrew formula, install.sh --full and install.ps1 -Full variant. The full variant differed from the default build only by Matrix. A channels.matrix block in an existing config is ignored with a warning. In the Homebrew tap, microclaw-full now renames to microclaw , so brew update moves existing installs over. --full and -Full are still accepted by the install scripts and only print a notice. Security rusqlite 0.41 (from 0.40), which bundles SQLite 3.54.1 through libsqlite3-sys 0.39.1, for RUSTSEC-2026-0459 ( CVE-2026-119375 ): SQLite before 3.54.0 could return uninitialized"
+      "note": "The Feishu / Lark channel is removed, and a live test of Slack fixed file sending, approval prompts and setup's token checks. MicroClaw now talks to Telegram, Discord, Slack, the Web console and the generic webhook channel. Removed The Feishu / Lark channel ( channels.feishu ) is gone. Nobody on the project could test it against a live Feishu tenant any more, and an adapter that is not tested breaks without anyone noticing. MicroClaw now talks to Telegram, Discord, Slack, the Web console and the generic webhook channel itself; every other platform connects through the webhook channel and a bridge you run. What happens on upgrade: a config that still has a channels.feishu section does not load. microclaw start and microclaw config check print the reason, and microclaw upgrade --dry-run prints the channels.webhook.accounts.feishu block to start from (secrets are named, never printed). Dele"
     },
     {
-      "tag": "v0.27.1",
-      "title": "v0.27.1",
-      "date": "2026-11-09",
-      "url": "https://github.com/microclaw/microclaw/releases/tag/v0.27.1",
+      "tag": "v1.7.1",
+      "title": "v1.7.1",
+      "date": "2026-12-04",
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.7.1",
       "pre": false,
-      "note": "Fixes found by testing MicroClaw Code 0.27.0 in Zed and in the terminal with Anthropic's claude-opus-5 , including image prompts. Fixed Anthropic usage left out prompt-cache tokens (all products). Anthropic's input_tokens excludes cache reads and writes, so with prompt caching a request counted only a few input tokens. Token counts and costs were too low, /context and the context meter showed 0%, and mid-turn context-pressure compaction measured the wrong number. Cache reads and writes now count as input, streamed and not, as they already did for OpenAI-compatible providers. A final message_delta that carries only output_tokens no longer drops the input count. MicroClaw Code's model pickers (Zed's model selector and the TUI /model list) offered preset family names such as claude-sonnet , claude-opus and claude-1m . These are not model names, and choosing one failed with not_found_error ."
+      "note": "A patch from running the new setup against a real Discord bot. Added Setup checks a Discord bot beyond its token: it warns when Message Content Intent is off (Discord would refuse the connection), prints the invite link when the bot is in no server yet, and looks up the owner's user id so the account's name is shown and a mistyped id is asked again. microclaw setup --yes --discord-token-env turns Discord on without questions, with the same checks. Fixed The startup log line of a channel whose config has no bot name no longer ends in as @ . Setup: Chinese messages use a full-width colon before the bot and owner names, and the owner question reads naturally."
     },
     {
-      "tag": "v0.27.0",
-      "title": "v0.27.0",
-      "date": "2026-11-08",
-      "url": "https://github.com/microclaw/microclaw/releases/tag/v0.27.0",
+      "tag": "v1.7.0",
+      "title": "v1.7.0",
+      "date": "2026-12-03",
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.7.0",
       "pre": false,
-      "note": "MicroClaw Code becomes a first-class agent in Zed ( mccode acp ), and the website and docs now recommend Zed as the main way to use it, with the terminal interface as the alternative. Added MicroClaw Code in Zed ( mccode acp ) now speaks ACP protocol v1 with schema 1.15: mode and model selectors (session config options), slash commands ( /review , /compact , /undo , /cost , /context , /help and custom commands), the context and cost indicator, real file diffs with old and new text, absolute paths so Zed can follow the agent, project checks as their own tool cards, thread titles and history ( session/list , resume, close), notices and compaction updates, and a sign-in prompt that runs mccode setup in a terminal when no model is configured. scripts/acp_registry_entry.py writes the ACP Registry entry for a release ( packaging/acp-registry/ ). Fixed mccode acp and mccode mcp-server use model"
+      "note": "microclaw setup rebuilt: a few questions asked one at a time, each answer checked against the real service, and a second run that edits what is there. The full-screen form is gone. Changed microclaw setup is a conversation: it asks which model to use and where you want to chat, and nothing else on the quick path. A provider whose API key is already in the environment is offered first. Every question shows a default or the current value; Enter accepts it, Esc goes back one question, Ctrl-C quits without saving. Questions and messages are in English or Chinese ( --lang , or picked on the first run). Live checks while you answer: the model gets one small request and setup shows what the provider answered; a failure can be fixed on the spot (type the key again, change the model, or save anyway). Telegram, Discord, Slack and Feishu credentials are checked with the platform, and the bot's name"
     },
     {
-      "tag": "v0.26.0",
-      "title": "v0.26.0",
-      "date": "2026-11-07",
-      "url": "https://github.com/microclaw/microclaw/releases/tag/v0.26.0",
+      "tag": "v1.6.0",
+      "title": "v1.6.0",
+      "date": "2026-12-03",
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.6.0",
       "pre": false,
-      "note": "MicroClaw Code becomes a fully separate product from the MicroClaw Server. After upgrading, run mccode setup (or add a model profile to ~/.mccode/settings.yaml ); an old ~/.microclaw/code is not read. Changed MicroClaw Code is fully separate from the MicroClaw Server. Its home moves from ~/.microclaw/code to ~/.mccode (nothing is migrated: move the old directory by hand to keep settings and sessions). Code no longer borrows model credentials from MICROCLAW_CONFIG or ~/.microclaw/microclaw.config.yaml : it uses --config , MCCODE_CONFIG , ~/.mccode/config.yaml or a settings profile. Its variables are MCCODE_HOME , MCCODE_CONFIG , MCCODE_SANDBOX , MCCODE_MANAGED , MCCODE_LOCAL_SANDBOX , MCCODE_PATH_ALLOWLIST and MCCODE_REPO (the old MICROCLAW_CODE_* names are no longer read), and Server variables such as MICROCLAW_CONFIG , MICROCLAW_SKILLS_DIR and MICROCLAW_LOCAL_SANDBOX no longer affect it"
+      "note": "External coding agents you manage from the chat: each run on its own git branch, the agent's permission mode set by MicroClaw, several agents at once, ordered merges with tests, and runs that survive a restart. Tested with Claude Code. This release contains what the roadmap had split into 1.6 and 1.7. Added Permission mode per ACP target: subagents.acp.targets. .permission_mode is set on every new session with ACP session/set_mode . Without it Claude Code starts in auto and writes without asking; with default each file write and each command with side effects comes to the chat as a permission request. A mode the agent does not offer stops the run before it starts and the error lists the offered modes. doctor and the config self-check warn about a target without one. One git worktree per run: a target with repo gives every run its own worktree under /worktrees/ and its own branch microcla"
     }
   ]
 }

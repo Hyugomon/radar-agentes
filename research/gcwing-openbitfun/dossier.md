@@ -5,9 +5,9 @@
 - **Licencia**: MIT
 - **Tipo de licencia**: Open source · **Uso / Precio**: Gratis
 - **Lenguaje**: Rust
-- **Estrellas**: 4111 · **Forks**: 315
-- **Último push**: 2026-11-23T17:09:53Z · **Última release**: 2026-11-20
-- **Revisado**: 2026-11-23 · **Confianza**: 55/100
+- **Estrellas**: 4796 · **Forks**: 333
+- **Último push**: 2026-12-10T08:58:02Z · **Última release**: 2026-12-10
+- **Revisado**: 2026-12-10 · **Confianza**: 55/100
 - **Tipo**: agent · **Categoría**: general
 
 ## Qué es
@@ -22,16 +22,26 @@ Revisión v1.0.11–v1.0.12 y README actual (openBitFun/OpenBitFun): añade apro
 
 ## Release revisada
 
-- **Tag**: [v1.0.12](https://github.com/openBitFun/OpenBitFun/releases/tag/v1.0.12)
-- **Fecha**: 2026-11-20 (hace 3 días)
+- **Tag**: [v2.0.0-beta.3](https://github.com/openBitFun/OpenBitFun/releases/tag/v2.0.0-beta.3)
+- **Fecha**: 2026-12-10 (hace 0 días)
 - **Estado**: activo · **Releases en 90 días**: 10
-- **Revisado**: 2026-11-23 · **Fuente**: releases.atom
+- **Revisado**: 2026-12-10 · **Fuente**: releases.atom
 
-**Qué trae**: v1.0.12 (y v1.0.11): aprobación de herramientas basada en modelo, recuperación remota con Telegram/Feishu/WeChat, workbench LaTeX/PDF, cron y transporte WebSocket.
+**Qué trae**: v1.0.13 y beta pública v2.0.0-beta.1–beta.3: nueva generación 2.0 con superficies UI unificadas e instalador firmado para Windows.
 
-**Impacto en la ficha**: Sube a Tier A (+7.90, ADN 32→78): Memoria, Rutinas, Aprobaciones y Desatendido pasan a ON.
+**Impacto en la ficha**: Sube a 73.90 A (+0.75): Capacidad 78→80 y Producto 64→67 por el inicio de la beta pública 2.0.
 
-> What's Changed fix(web-ui): promote re-added workspaces within their device by @bobleer in #3938 fix(web-ui): show re-added workspace promotion immediately and keep it scoped by @bobleer in #3939 fix(web-ui): polish promoted workspace reveal, persistence, and CLI peer reorder by @bobleer in #3943 fix(installer): preserve legacy updates and allow parallel installations by @kev1n77 in #3944 fix(visual-skin): allow disabling the active skin by @kev1n77 in #3946 refactor(workspace): unify project open ordering in backend and drop display-order heuristics by @bobleer in #3955 fix(exec): Increase default yield time to 180s by @wsp1911 in #3945 fix(context): Estimate composition on demand by @wsp19
+> What's Changed fix(session): Use config IDs for token anchors by @wsp1911 in #4050 fix(installer): request elevation when the maintenance lock requires it by @kev1n77 in #4072 docs: announce OpenBitFun 2.0 public beta by @GCWing in #4083 chore(release): prepare 1.0.13 stable release by @wgqqqqq in #4082 fix(core): Backport compaction recovery and bounded image replay to 1.0 by @wsp1911 in #4107 fix(acp): synchronize model selection with session config by @guantw in #4103 fix(models): Stop offering image-service models as chat models by @wgqqqqq in #4110 perf(ci): cut 2.0 release packaging time by 41–59% with shared UI prebuild, lean split Rust cache, and crate-local LTO by @wgqqqqq in #4111 
+
+## Historial de versiones revisadas (2026-11-23 → 2026-12-10)
+
+- **Base previa**: `v1.0.12` · **Nuevas versiones revisadas**: 5
+
+- [`v2.0.0-beta.3`](https://github.com/openBitFun/OpenBitFun/releases/tag/v2.0.0-beta.3) (2026-12-10, pre-release) — What's Changed fix(session): Use config IDs for token anchors by @wsp1911 in #4050 fix(installer): request elevation when the maintenance lock requires it by @kev1n77 in #4072 docs: announce OpenBitFun 2.0 public beta by @GCWing in...
+- [`v2.0.0-beta.2`](https://github.com/openBitFun/OpenBitFun/releases/tag/v2.0.0-beta.2) (2026-12-08, pre-release) — What's Changed refactor(nsh-ui): unify frontend surfaces with shared components by @kev1n77 in #4081 fix(ci): sign and publish the Windows desktop installer by @kev1n77 in #4084 fix(nsh-ui): align desktop window chrome with scene to...
+- [`v2.0.0-beta.1`](https://github.com/openBitFun/OpenBitFun/releases/tag/v2.0.0-beta.1) (2026-12-04, pre-release) — What's Changed fix(release): verify macOS icons with the pinned package CLI by @wgqqqqq in #4025 fix(editor): open relative Markdown links as workspace files by @kev1n77 in #4020 fix: retire Antigravity subscription imports by @wgqq...
+- [`v1.0.13`](https://github.com/openBitFun/OpenBitFun/releases/tag/v1.0.13) (2026-12-04) — What's Changed fix(release): verify macOS icons with the pinned package CLI by @wgqqqqq in #4025 fix(editor): open relative Markdown links as workspace files by @kev1n77 in #4020 fix: retire Antigravity subscription imports by @wgqq...
+- [`channel-v2-beta`](https://github.com/openBitFun/OpenBitFun/releases/tag/channel-v2-beta) (2026-12-10, pre-release) — Mutable updater pointer. Installable beta releases use immutable version tags.
 
 ## Evidencia de la investigación
 
@@ -74,16 +84,16 @@ Revisión v1.0.11–v1.0.12 y README actual (openBitFun/OpenBitFun): añade apro
 
 ## Puntuación
 
-Grok Score: **73.15** · Tier **A** · ADN **78**
+Grok Score: **73.9** · Tier **A** · ADN **78**
 
-- **capacidad**: 78/100
+- **capacidad**: 80/100
 - **autonomia**: 72/100
 - **computadora**: 81/100
 - **memoria**: 80/100
 - **rutinas**: 76/100
 - **equipo**: 55/100
 - **confianza**: 78/100
-- **producto**: 64/100
+- **producto**: 67/100
 
 ## Fortalezas
 
@@ -93,7 +103,7 @@ Grok Score: **73.15** · Tier **A** · ADN **78**
 
 ## Lo que le falta / riesgos
 
-- Comunidad pequeña (~4,111 estrellas) frente a otros productos del lote
+- Comunidad pequeña (~4,796 estrellas) frente a otros productos del lote
 - Proyecto joven con poca validación externa
 - Mini apps y marketplace aún en fase temprana
 
@@ -103,10 +113,10 @@ Apunta al espacio de agentes de escritorio con computer-use, pero con mucha meno
 
 ## Fuentes consultadas
 
-- [Repositorio GitHub](https://github.com/openBitFun/OpenBitFun) · consultado 2026-11-23
-- [Web oficial](openbitfun.com) · consultado 2026-11-23
-- [README](https://github.com/openBitFun/OpenBitFun#readme) · consultado 2026-11-23
-- [Releases](https://github.com/openBitFun/OpenBitFun/releases) · consultado 2026-11-23
+- [Repositorio GitHub](https://github.com/openBitFun/OpenBitFun) · consultado 2026-12-10
+- [Web oficial](openbitfun.com) · consultado 2026-12-10
+- [README](https://github.com/openBitFun/OpenBitFun#readme) · consultado 2026-12-10
+- [Releases](https://github.com/openBitFun/OpenBitFun/releases) · consultado 2026-12-10
 
 ---
 

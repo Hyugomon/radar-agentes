@@ -5,9 +5,9 @@
 - **Licencia**: Apache-2.0
 - **Tipo de licencia**: Open source · **Uso / Precio**: Gratis
 - **Lenguaje**: TypeScript
-- **Estrellas**: 18316 · **Forks**: 1834
-- **Último push**: 2026-11-19T08:23:45Z · **Última release**: 2026-11-11
-- **Revisado**: 2026-11-23 · **Confianza**: 75/100
+- **Estrellas**: 18362 · **Forks**: 1848
+- **Último push**: 2026-12-10T16:58:14Z · **Última release**: 2026-12-08
+- **Revisado**: 2026-12-10 · **Confianza**: 75/100
 - **Tipo**: assistant · **Categoría**: teams
 
 ## Qué es
@@ -22,16 +22,26 @@ Revisión de release v1.0.9 (2026-11-11): Spaces con AI teammates, roles y perso
 
 ## Release revisada
 
-- **Tag**: [v1.0.9](https://github.com/rowboatlabs/rowboat/releases/tag/v1.0.9)
-- **Fecha**: 2026-11-11 (hace 12 días)
-- **Estado**: reciente · **Releases en 90 días**: 10
-- **Revisado**: 2026-11-23 · **Fuente**: releases.atom
+- **Tag**: [v1.1.4](https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.4)
+- **Fecha**: 2026-12-08 (hace 2 días)
+- **Estado**: activo · **Releases en 90 días**: 10
+- **Revisado**: 2026-12-10 · **Fuente**: releases.atom
 
-**Qué trae**: v1.0.9: Spaces con AI teammates, roles, agentes hosted y aprobaciones; superagentes y Composio.
+**Qué trae**: v1.1.0–v1.1.4 (5 releases): regreso de organizaciones, Spaces operados por agentes con tareas, organigrama de equipos, modo autónomo, calendario y conexiones de apps con eventos en vivo.
 
-**Impacto en la ficha**: Sube a Tier A (+8.05): Equipo 55→82 y Confianza 55→78; Identidad, Coordinación y Aprobaciones pasan a ON. Computadora sigue en falso.
+**Impacto en la ficha**: Sube a 77.30 A (+3.70) y ADN 58 (+16): activa Rutinas (60→78), Autonomía 68→74, Equipo 82→86, Capacidad 80→82 y Producto 76→78.
 
-> What's new This release brings together the major changes since v1.0.3 , with a focus on building and working with your own team of AI coworkers. 🤖 Bring your AI teammates into Spaces. Create hosted Hermes, Claude Code, and Codex agents, or connect agents you already run—including Claude Code and Codex on your own computer. Give them roles and personalities, add them to a shared space, and let them work alongside you and each other. Choose who can ask each agent for help, follow its progress, and handle approvals in the conversation. Managed agents gain Composio integrations for connected services, and super agents can create other agents to delegate work to, with permission prompts on by d
+> What's new 🤖 Agents that run the space: every space gets its own agent. Spaces gain tasks, an org chart with teams, autonomous mode, and a calendar. Super agents can set up new agents end to end in chat. 🔌 Connections: connect an app to a space and get its updates there. 🎨 A refreshed look: one theme and one component kit across the app, with a new canvas and sheet in Spaces, flat threads, inline thread cards with Reply, and keyboard-friendly dialogs and pickers. ⚡ Faster Spaces: live events update the feed in place instead of refetching it.
+
+## Historial de versiones revisadas (2026-11-23 → 2026-12-10)
+
+- **Base previa**: `v1.0.9` · **Nuevas versiones revisadas**: 5
+
+- [`v1.1.4`](https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.4) (2026-12-08) — What's new 🤖 Agents that run the space: every space gets its own agent. Spaces gain tasks, an org chart with teams, autonomous mode, and a calendar. Super agents can set up new agents end to end in chat. 🔌 Connections: connect an...
+- [`v1.1.3`](https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.3) (2026-12-08) — Merge pull request #1557 from rowboatlabs/kit-overlays Dialogs and pickers from the kit, so the keyboard works everywhere
+- [`v1.1.2`](https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.2) (2026-12-03) — perf(retention): traverse turn references without shifting the queue ( #… …1483 )
+- [`v1.1.1`](https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.1) (2026-12-02) — No content.
+- [`v1.1.0`](https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.0) (2026-11-24) — Return of organizations: restore the pre-November-9 org model
 
 ## Evidencia de la investigación
 
@@ -48,10 +58,11 @@ Revisión de release v1.0.9 (2026-11-11): Spaces con AI teammates, roles y perso
   - “It indexes your work into a living knowledge graph and uses that to get work done: email client, notes, browser, code mode, meeting note taker, and workspaces for different projects.” — https://github.com/rowboatlabs/rowboat#readme
   - “Type `@rowboat` in a space and your Rowboat works with your context on your machine, then brings the result back to the room as you.” — https://github.com/rowboatlabs/rowboat#readme
 
-### ❌ Rutinas
+### ✅ Rutinas
   - “</td> <td width="60%"> <img width="1512" height="948" alt="Email screenshot" src="assets/readme-dark/email.png" /> </td> </tr> <tr> <td width="40%" valign="middle"> <h3>Background agents</h3> You can set up background agents that run on events like new email or on schedule like every day at 8am.” — https://www.rowboatlabs.com
   - “That means you can plug in (for example) search, databases, CRMs, support tools, and automations - or your own internal tools.” — https://github.com/rowboatlabs/rowboat#readme
   - “</td> <td width="60%"> <img width="1512" height="951" alt="Background agents screenshot" src="assets/readme-dark/background-agents.png" /> </td> </tr> <tr> <td width="40%" valign="middle"> <h3>Built-in Browser</h3> Rowboat includes a browser that lets you and assistant collaborate on web tasks.” — https://www.rowboatlabs.com
+  - “Agents that run the space: every space gets its own agent. Spaces gain tasks, an org chart with teams, autonomous mode, and a calendar. Super agents can set up new agents end to end in chat. Connections: connect an app to a space and get its updates there.” — https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.4
 
 ### ❌ Apps reales
   - “</td> <td width="60%"> <img width="1512" height="949" alt="Apps screenshot" src="assets/readme-dark/apps.png" /> </td> </tr> <tr> <td width="40%" valign="middle"> <h3>Integrations</h3> Includes one-click integrations to most popular products.” — https://www.rowboatlabs.com
@@ -70,16 +81,16 @@ Revisión de release v1.0.9 (2026-11-11): Spaces con AI teammates, roles y perso
 
 ## Puntuación
 
-Grok Score: **73.6** · Tier **A** · ADN **42**
+Grok Score: **77.3** · Tier **A** · ADN **58**
 
-- **capacidad**: 80/100
-- **autonomia**: 68/100
+- **capacidad**: 82/100
+- **autonomia**: 74/100
 - **computadora**: 60/100
 - **memoria**: 90/100
-- **rutinas**: 60/100
-- **equipo**: 82/100
+- **rutinas**: 78/100
+- **equipo**: 86/100
 - **confianza**: 78/100
-- **producto**: 76/100
+- **producto**: 78/100
 
 ## Fortalezas
 
@@ -99,10 +110,10 @@ Ya compite como equipo de AI coworkers con roles, aprobaciones y Spaces, pero si
 
 ## Fuentes consultadas
 
-- [Repositorio GitHub](https://github.com/rowboatlabs/rowboat) · consultado 2026-11-23
-- [Web oficial](https://www.rowboatlabs.com) · consultado 2026-11-23
-- [README](https://github.com/rowboatlabs/rowboat#readme) · consultado 2026-11-23
-- [Releases](https://github.com/rowboatlabs/rowboat/releases) · consultado 2026-11-23
+- [Repositorio GitHub](https://github.com/rowboatlabs/rowboat) · consultado 2026-12-10
+- [Web oficial](https://www.rowboatlabs.com) · consultado 2026-12-10
+- [README](https://github.com/rowboatlabs/rowboat#readme) · consultado 2026-12-10
+- [Releases](https://github.com/rowboatlabs/rowboat/releases) · consultado 2026-12-10
 
 ---
 

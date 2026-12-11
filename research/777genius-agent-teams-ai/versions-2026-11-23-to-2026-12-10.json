@@ -1,0 +1,24 @@
+{
+  "slug": "777genius-agent-teams-ai",
+  "full_name": "777genius/agent-teams-ai",
+  "repo": "https://github.com/777genius/agent-teams-ai",
+  "from_date": "2026-11-23",
+  "to_date": "2026-12-10",
+  "baseline_tag": "v2.18.7",
+  "baseline_date": "2026-11-11",
+  "latest_tag": "v2.19.0",
+  "latest_date": "2026-11-25",
+  "count": 1,
+  "source": "releases.atom",
+  "versions": [
+    {
+      "tag": "v2.19.0",
+      "title": "v2.19.0",
+      "date": "2026-11-25",
+      "pre": false,
+      "url": "https://github.com/777genius/agent-teams-ai/releases/tag/v2.19.0",
+      "summary": "What's New Find tasks and unread messages across all teams on the new Attention page, with a header indicator. Create, edit, import, and export your own team templates, or use built-in templates (big thanks to @hassanbht ) Connect e...",
+      "body": "What's New Find tasks and unread messages across all teams on the new Attention page, with a header indicator. Create, edit, import, and export your own team templates, or use built-in templates (big thanks to @hassanbht ) Connect external AI agents to the running desktop app with guided setup. Route notifications by event to Telegram, Discord, Slack, Microsoft Teams, Google Chat, or custom HTTPS webhooks. Choose review flow settings New teams keep tasks and conversations separate for each project by default. Existing teams retain their shared history. Traditional Chinese (Taiwan) is now available (thanks @keepinmind2054 🙏🏼) Fixes Prevent unwanted console windows when Windows teammates run commands. Fix startup failures when launching OpenCode teammates on Linux. Prevent Settings crashes while provider model statuses refresh. Reuse only the correct Git worktree when restarting a teammate. Recover interrupted project-team launches with clearer retry guidance. Downloads May trigger SmartScreen - click \"More info\" then \"Run anyway\" Run normally. Administrator mode may be needed only if the app reports a specific OpenCode symlink or permission error."
+    }
+  ]
+}

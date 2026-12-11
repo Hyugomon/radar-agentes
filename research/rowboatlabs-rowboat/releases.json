@@ -1,8 +1,48 @@
 {
   "repo": "rowboatlabs/rowboat",
   "source": "releases.atom",
-  "checked_at": "2026-11-23",
+  "checked_at": "2026-12-10",
   "entries": [
+    {
+      "tag": "v1.1.4",
+      "title": "v1.1.4",
+      "date": "2026-12-08",
+      "url": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.4",
+      "pre": false,
+      "note": "What's new 🤖 Agents that run the space: every space gets its own agent. Spaces gain tasks, an org chart with teams, autonomous mode, and a calendar. Super agents can set up new agents end to end in chat. 🔌 Connections: connect an app to a space and get its updates there. 🎨 A refreshed look: one theme and one component kit across the app, with a new canvas and sheet in Spaces, flat threads, inline thread cards with Reply, and keyboard-friendly dialogs and pickers. ⚡ Faster Spaces: live events update the feed in place instead of refetching it."
+    },
+    {
+      "tag": "v1.1.3",
+      "title": "v1.1.3",
+      "date": "2026-12-08",
+      "url": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.3",
+      "pre": false,
+      "note": "Merge pull request #1557 from rowboatlabs/kit-overlays Dialogs and pickers from the kit, so the keyboard works everywhere"
+    },
+    {
+      "tag": "v1.1.2",
+      "title": "v1.1.2",
+      "date": "2026-12-03",
+      "url": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.2",
+      "pre": false,
+      "note": "perf(retention): traverse turn references without shifting the queue ( #… …1483 )"
+    },
+    {
+      "tag": "v1.1.1",
+      "title": "v1.1.1",
+      "date": "2026-12-02",
+      "url": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.1",
+      "pre": false,
+      "note": "No content."
+    },
+    {
+      "tag": "v1.1.0",
+      "title": "v1.1.0: Merge pull request #1425 from rowboatlabs/orgs-return",
+      "date": "2026-11-24",
+      "url": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.0",
+      "pre": false,
+      "note": "Return of organizations: restore the pre-November-9 org model"
+    },
     {
       "tag": "v1.0.9",
       "title": "v1.0.9",
@@ -42,46 +82,6 @@
       "url": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.0.5",
       "pre": false,
       "note": "No content."
-    },
-    {
-      "tag": "v1.0.4",
-      "title": "v1.0.4",
-      "date": "2026-09-22",
-      "url": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.0.4",
-      "pre": false,
-      "note": "Add ChatGPT onboarding login and simplify setup ( #1119 ) * Add ChatGPT onboarding login and simplify setup * Fix unnecessary onboarding scroll overflow * Focus onboarding dialog instead of API-key link on startup"
-    },
-    {
-      "tag": "v1.0.3",
-      "title": "v1.0.3",
-      "date": "2026-09-17",
-      "url": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.0.3",
-      "pre": false,
-      "note": "What's new 🌐 Introducing Rowboat Spaces. Every teammate. Their own agent. One Space. Rowboat becomes a multiplayer personal assistant for work. A Space brings your team’s conversations, files, and whiteboards together, and everyone brings their own Rowboat: their own memory, tools, and model keys. Your personal assistant can now work alongside your teammates and their assistants in the same room. 🤖 Ask in the Space. Your Rowboat takes it from there. Type @rowboat what is missing? and your Rowboat picks it up on your machine, draws on your Brain, email, meetings, and notes, and brings the answer back as “You (via Rowboat)” . Your personal knowledge stays on your machine; the Space holds what you and your agent choose to share. The room gets a 👀 while work is underway and a ✅ when it settles. If your Rowboat needs a decision, permission, or a private conversation, it leaves a ❗ and asks"
-    },
-    {
-      "tag": "v1.0.2",
-      "title": "v1.0.2",
-      "date": "2026-09-15",
-      "url": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.0.2",
-      "pre": false,
-      "note": "What's new 🌐 Introducing Rowboat Spaces. Every teammate. Their own agent. One Space. Rowboat becomes a multiplayer personal assistant for work. A Space brings your team’s conversations, files, and whiteboards together, and everyone brings their own Rowboat: their own memory, tools, and model keys. Your personal assistant can now work alongside your teammates and their assistants in the same room. 🤖 Ask in the Space. Your Rowboat takes it from there. Type @rowboat what is missing? and your Rowboat picks it up on your machine, draws on your Brain, email, meetings, and notes, and brings the answer back as “You (via Rowboat)” . Your personal knowledge stays on your machine; the Space holds what you and your agent choose to share. The room gets a 👀 while work is underway and a ✅ when it settles. If your Rowboat needs a decision, permission, or a private conversation, it leaves a ❗ and asks"
-    },
-    {
-      "tag": "v1.0.1",
-      "title": "v1.0.1",
-      "date": "2026-09-15",
-      "url": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.0.1",
-      "pre": false,
-      "note": "What's new 🌐 Introducing Rowboat Spaces. Every teammate. Their own agent. One Space. Rowboat becomes a multiplayer personal assistant for work. A Space brings your team’s conversations, files, and whiteboards together, and everyone brings their own Rowboat: their own memory, tools, and model keys. Your personal assistant can now work alongside your teammates and their assistants in the same room. 🤖 Ask in the Space. Your Rowboat takes it from there. Type @rowboat what is missing? and your Rowboat picks it up on your machine, draws on your Brain, email, meetings, and notes, and brings the answer back as “You (via Rowboat)” . Your personal knowledge stays on your machine; the Space holds what you and your agent choose to share. The room gets a 👀 while work is underway and a ✅ when it settles. If your Rowboat needs a decision, permission, or a private conversation, it leaves a ❗ and asks"
-    },
-    {
-      "tag": "v1.0.0",
-      "title": "v1.0.0",
-      "date": "2026-09-15",
-      "url": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.0.0",
-      "pre": false,
-      "note": "Merge pull request #1083 from rowboatlabs/copy-download feat(spaces): add file copy and download menu actions"
     }
   ]
 }

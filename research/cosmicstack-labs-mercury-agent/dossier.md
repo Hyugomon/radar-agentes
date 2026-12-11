@@ -5,9 +5,9 @@
 - **Licencia**: MIT
 - **Tipo de licencia**: Open source · **Uso / Precio**: Gratis
 - **Lenguaje**: TypeScript
-- **Estrellas**: 4066 · **Forks**: 416
-- **Último push**: 2026-11-23T09:01:12Z · **Última release**: 2026-11-22
-- **Revisado**: 2026-11-23 · **Confianza**: 74/100
+- **Estrellas**: 4114 · **Forks**: 428
+- **Último push**: 2026-12-10T22:59:28Z · **Última release**: 2026-11-22
+- **Revisado**: 2026-12-10 · **Confianza**: 74/100
 - **Tipo**: agent · **Categoría**: teams
 
 ## Qué es
@@ -23,15 +23,21 @@ README: memoria en SQLite, scheduler, bots persistentes con especialistas, aprob
 ## Release revisada
 
 - **Tag**: [v1.5.5](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.5)
-- **Fecha**: 2026-11-22 (hace 1 días)
-- **Estado**: activo · **Releases en 90 días**: 10
-- **Revisado**: 2026-11-23 · **Fuente**: releases.atom
+- **Fecha**: 2026-11-22 (hace 18 días)
+- **Estado**: reciente · **Releases en 90 días**: 10
+- **Revisado**: 2026-12-10 · **Fuente**: releases.atom
 
 **Qué trae**: v1.5.5 (y v1.5.3–v1.5.4): apps móviles iOS/Android con llamadas de voz en ~2s, Google Workspace en un comando, defensa anti-prompt-injection, tokens de dispositivo y escalado humano multicanal.
 
-**Impacto en la ficha**: Sube a 82.40 S (+1.70): Capacidad 74→78, Confianza 90→92 y Producto 67→73 por móvil/voz, Google Workspace y seguridad.
+**Impacto en la ficha**: Revisión 2026-12-10: sin nuevas releases desde v1.5.5 (2026-11-22); se mantiene sin cambios.
 
 > ☿ Mercury Agent v1.5.5 Devices sign in with a device token, Mercury asks you for what only you can do, and bots use fewer tokens. Devices sign in with a device token Password sign-in from other devices is now off by default. To connect a phone, Mercury Desktop or a browser on another computer, make a token on the computer Mercury runs on: /server token (or mercury devices add ), and paste it in. Devices already signed in keep working. Turn password sign-in back on with /server password on . /server is easier: add allowed addresses by typing them, copying a token closes the token screen, and in Mercury Desktop /server opens its own Remote access window. Mercury asks you for what only you can 
+
+## Historial de versiones revisadas (2026-11-23 → 2026-12-10)
+
+- **Base previa**: `v1.5.5` · **Nuevas versiones revisadas**: 0
+
+- Sin nuevas releases publicadas entre 2026-11-23 y 2026-12-10.
 
 ## Evidencia de la investigación
 
@@ -93,10 +99,10 @@ Se acerca a Open Interpreter y agentes personales locales, pero está lejos de G
 
 ## Fuentes consultadas
 
-- [Repositorio GitHub](https://github.com/cosmicstack-labs/mercury-agent) · consultado 2026-11-23
-- [Web oficial](https://mercuryagent.sh/) · consultado 2026-11-23
-- [README](https://github.com/cosmicstack-labs/mercury-agent#readme) · consultado 2026-11-23
-- [Releases](https://github.com/cosmicstack-labs/mercury-agent/releases) · consultado 2026-11-23
+- [Repositorio GitHub](https://github.com/cosmicstack-labs/mercury-agent) · consultado 2026-12-10
+- [Web oficial](https://mercuryagent.sh/) · consultado 2026-12-10
+- [README](https://github.com/cosmicstack-labs/mercury-agent#readme) · consultado 2026-12-10
+- [Releases](https://github.com/cosmicstack-labs/mercury-agent/releases) · consultado 2026-12-10
 
 ---
 

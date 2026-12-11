@@ -90,7 +90,7 @@ end.
 - **Connect tools and apps.** Connect services such as GitHub, Gmail, and Google
   Calendar through your own Composio key, then grant access to selected Claude
   or Codex agents. Changes wait for your approval. Add individual tools from
-  the MCP Marketplace. The MuAPI listing includes selected data research tools:
+  the MCP Marketplace. Connect MuAPI under Settings → Integrations to give chosen agents data research tools:
   search APIs, estimate USD cost, and make a lookup with a per-call cost cap.
   Paid calls use MuAPI credits and require approval. See
   [connected apps](docs/CONNECTED_APPS.md).
@@ -205,6 +205,9 @@ details](backend/README.md#scheduling) and [environment settings](backend/.env.e
   experimental and opt-in.
 - Desktop installers are unsigned and have limited platform verification. See
   [desktop setup details](docs/SETUP.md#desktop-app-from-a-source-checkout-experimental).
+- Closing the desktop window hides it to a tray icon when supported, so
+  routines and running turns keep going. Quit from the tray or the app to stop
+  them; packaged tray behavior still needs platform verification.
 - Connected apps are reached through Composio and tested against a fake
   Composio service, not yet the real service. Only Claude and Codex agents can
   use them, and changes wait for your approval.

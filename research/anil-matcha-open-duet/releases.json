@@ -1,8 +1,64 @@
 {
   "repo": "Anil-matcha/suparagent",
   "source": "releases.atom",
-  "checked_at": "2026-11-23",
+  "checked_at": "2026-12-10",
   "entries": [
+    {
+      "tag": "v0.8.14",
+      "title": "v0.8.14",
+      "date": "2026-12-07",
+      "url": "https://github.com/Anil-matcha/suparagent/releases/tag/v0.8.14",
+      "pre": false,
+      "note": "Full Changelog : v0.8.13...v0.8.14"
+    },
+    {
+      "tag": "v0.8.13",
+      "title": "v0.8.13",
+      "date": "2026-12-07",
+      "url": "https://github.com/Anil-matcha/suparagent/releases/tag/v0.8.13",
+      "pre": false,
+      "note": "What's Changed ui: polish chat bubbles, Inter font, viewport overflow, agent panel links, and workspace routines by @jaiprasad04 in #369 fix: tell the team lead when a routine run fails before a turn starts by @inderpreet001 in #368 ui: polish Settings two-pane layout, card elevation, and control alignment by @jaiprasad04 in #363 Full Changelog : v0.8.12...v0.8.13"
+    },
+    {
+      "tag": "v0.8.12",
+      "title": "v0.8.12",
+      "date": "2026-12-07",
+      "url": "https://github.com/Anil-matcha/suparagent/releases/tag/v0.8.12",
+      "pre": false,
+      "note": "What's Changed fix(Claude): ignore the empty result a finished background task prints, so permission prompts work after a stop by @inderpreet001 in #362 fix: ship app-update.yml so the in-app updater works by @Anil-matcha in #365 fix: agent settings panel crashed in floating mode by @Anil-matcha in #367 Full Changelog : v0.8.11...v0.8.12"
+    },
+    {
+      "tag": "v0.8.11",
+      "title": "v0.8.11",
+      "date": "2026-12-04",
+      "url": "https://github.com/Anil-matcha/suparagent/releases/tag/v0.8.11",
+      "pre": false,
+      "note": "What's Changed Tests: guard that a conversation never loads outside pictures or fram… by @inderpreet001 in #359 feat: DuckDB Data workspace, 24/7 cloud runtime, native desktop control, inbox &amp; automations by @jaiprasad04 in #358 Feat/workspace automations and UI by @jaiprasad04 in #355 Agents can come back to a chat later (check-backs), plus Continue and a slow-answer hint by @inderpreet001 in #357 feat(auto-continue):Let an agent continue a stopped turn by itself, up to 3 times by @inderpreet001 in #361 feat: add workspace NavRail, Team Map canvas, live model refresh, and Workflows light-mode/layout fixes by @jaiprasad04 in #360 Full Changelog : v0.8.10...v0.8.11"
+    },
+    {
+      "tag": "v0.8.10",
+      "title": "v0.8.10",
+      "date": "2026-12-01",
+      "url": "https://github.com/Anil-matcha/suparagent/releases/tag/v0.8.10",
+      "pre": false,
+      "note": "What's Changed fix(workflows): import Any used by the webhook trigger annotation by @kayaal34 in #346 Default image generation to gpt-image-2.6-flare by @AyhamJo7 in #338 Update Levea AI Video Editor listing wording and version by @brajendrak00068 in #336 fix(desktop): select running keyring on unrecognised Linux desktops by @IAmNo1Special in #332 fix(computers): create boxd computers as isolated machines by @MichielMAnalytics in #337 Keep the desktop app running in the background on window close by @imAYUSH621 in #210 feat : Add Slack chat channel and MuAPI chat engine by @inderpreet001 in #348 feat(chat,backend): add side-by-side branch panel, find bar, pinned messages, failed send retry, context warning, and auto read/search approvals by @jaiprasad04 in #351 Feat/Add an owner-only Discord direct-message channel by @inderpreet001 in #352 feat/Social posting: schedule, list and cancel p"
+    },
+    {
+      "tag": "v0.8.9",
+      "title": "v0.8.9",
+      "date": "2026-11-26",
+      "url": "https://github.com/Anil-matcha/suparagent/releases/tag/v0.8.9",
+      "pre": false,
+      "note": "What's Changed feat(voice,mascots): speech synthesis, voice profiles, cursor mascots, and cross-platform test suites by @jaiprasad04 in #342 feat: MuAPI spoken replies, agent pictures and lookups, with a manifest-driven Integrations page by @inderpreet001 in #341 ci: bound the ffmpeg install so a slow apt mirror cannot hold a job for 13 minutes by @Anil-matcha in #344 feat(chat,engines): composer model picker redesign, ACP reasoning effort levels, and engine usage limits by @jaiprasad04 in #345 Full Changelog : v0.8.8...v0.8.9"
+    },
+    {
+      "tag": "v0.8.8",
+      "title": "v0.8.8",
+      "date": "2026-11-25",
+      "url": "https://github.com/Anil-matcha/suparagent/releases/tag/v0.8.8",
+      "pre": false,
+      "note": "What's Changed feat: agent-owned email and phone (AgentMail, AgentPhone) with per-agent assignment, approvals and audit by @inderpreet001 in #333 test: fix the 4 backend tests left red by the MuAPI and ads catalog changes by @Abhiram-745 in #334 Add Levea AI Video Editor to Community MCP marketplace by @brajendrak00068 in #331 feat: add boxd as a Desktop cloud computer provider by @MichielMAnalytics in #232 fix(windows): cross-platform test fixes for workspace files, snapshots, service install, and session checks by @jaiprasad04 in #339 New Contributors @Abhiram-745 made their first contribution in #334 @brajendrak00068 made their first contribution in #331 @MichielMAnalytics made their first contribution in #232 Full Changelog : v0.8.7...v0.8.8"
+    },
     {
       "tag": "v0.8.7",
       "title": "v0.8.7",
@@ -26,62 +82,6 @@
       "url": "https://github.com/Anil-matcha/suparagent/releases/tag/mobile-v0.4.0",
       "pre": false,
       "note": "Co-Authored-By: Claude Sonnet 5.5 noreply@anthropic.com"
-    },
-    {
-      "tag": "v0.8.5",
-      "title": "v0.8.5",
-      "date": "2026-11-09",
-      "url": "https://github.com/Anil-matcha/suparagent/releases/tag/v0.8.5",
-      "pre": false,
-      "note": "Full Changelog : v0.8.4...v0.8.5"
-    },
-    {
-      "tag": "v0.8.4",
-      "title": "v0.8.4",
-      "date": "2026-11-06",
-      "url": "https://github.com/Anil-matcha/suparagent/releases/tag/v0.8.4",
-      "pre": false,
-      "note": "What's new Open your hosted workspace in the desktop app. The Workspace menu switches between this computer and your hosted workspace. Sign-in and sign-out are separate, and local data is not copied. This preview has source and automated checks; an installed build and hosted staging account have not been checked. Choose a cloud computer provider. Use Boat or Muapi. Muapi computers are shell-only and charge against your Muapi credits while running. The provider tests use a mocked API; live Muapi use has not been checked. Build workflows visually. Add notes and shapes with their toolbars, and see validation for workflow connections. Search Pixeltable's public documentation through the Community marketplace without an account or API key. Installers macOS Apple silicon DMG: signed with Developer ID and notarized. Windows x64 installer: packaged by CI. This is a prerelease. Installed-app setu"
-    },
-    {
-      "tag": "v0.8.3",
-      "title": "v0.8.3",
-      "date": "2026-11-05",
-      "url": "https://github.com/Anil-matcha/suparagent/releases/tag/v0.8.3",
-      "pre": false,
-      "note": "What's Changed feat(workflows): implement visual workflow builder and interactive trigger node by @jaiprasad04 in #230 Full Changelog : v0.8.2...v0.8.3"
-    },
-    {
-      "tag": "v0.8.2",
-      "title": "v0.8.2",
-      "date": "2026-11-05",
-      "url": "https://github.com/Anil-matcha/suparagent/releases/tag/v0.8.2",
-      "pre": false,
-      "note": "What's Changed merge remote changes by @jaiprasad04 in #224 fix(chat): keep a # that ends a Markdown heading word by @rudycelekli in #199 fix(chat): keep balanced parentheses in Markdown link targets by @rudycelekli in #200 fix(permissions): classify compound and option-bearing git commands conservatively by @monsterlag in #196 fix(sentinel): redact UNC paths in health-scan titles by @rudycelekli in #201 Allow a prefix when ; or > is only inside quotes by @rudycelekli in #205 Don't treat a dated example inside a code fence as a memory by @rudycelekli in #203 fix(memory): keep a comma inside a quoted topic alias by @rudycelekli in #202 Phone app: create and edit agents and rooms, local-network http://, and a fixed pairing QR by @inderpreet001 in #226 Add You.com to the Community MCP marketplace by @brainsparker in #225 feat: add local Whisper voice dictation, desktop OS notifications (BL-"
-    },
-    {
-      "tag": "mobile-v0.3.0",
-      "title": "Mobile: version 0.3.0",
-      "date": "2026-11-04",
-      "url": "https://github.com/Anil-matcha/suparagent/releases/tag/mobile-v0.3.0",
-      "pre": false,
-      "note": "This update lets you manage agents and rooms from your phone. It also lets you pair over your local network without HTTPS, and it fixes the QR scanner. What's new Create and edit agents from the phone. This needs a phone paired with the \"Chat, files and agents\" ( manage ) scope. Deleting an agent stays in the web app. Create, edit and delete rooms. You can set instructions and routing, change members, hold or resume a room, and delete it after typing its name. If the member list changed on the server while you were editing, the server refuses your edit. Plain http:// pairing on your own network. Addresses like localhost , 192.168.x.x , 10.x.x.x and *.local now work. Any other address still needs HTTPS. Fixes The QR scanner works in release builds. The camera used to show but never read a code. The pairing QR now points at the API address. Every agent action now shows on Android, and the "
-    },
-    {
-      "tag": "v0.8.1",
-      "title": "v0.8.1",
-      "date": "2026-11-02",
-      "url": "https://github.com/Anil-matcha/suparagent/releases/tag/v0.8.1",
-      "pre": false,
-      "note": "Full Changelog : v0.8.0...v0.8.1"
-    },
-    {
-      "tag": "v0.8.0",
-      "title": "v0.8.0",
-      "date": "2026-11-02",
-      "url": "https://github.com/Anil-matcha/suparagent/releases/tag/v0.8.0",
-      "pre": false,
-      "note": "What's Changed Add Muapi as first community MCP integration by @Anil-matcha in #220 Mobile: search, tables, web look, guided pairing and file access by @inderpreet001 in #221 Full Changelog : v0.7.0...v0.8.0"
     }
   ]
 }

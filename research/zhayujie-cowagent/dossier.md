@@ -5,9 +5,9 @@
 - **Licencia**: MIT
 - **Tipo de licencia**: Open source · **Uso / Precio**: Gratis
 - **Lenguaje**: Python
-- **Estrellas**: 48052 · **Forks**: 10446
-- **Último push**: 2026-11-23T12:31:02Z · **Última release**: 2026-10-30
-- **Revisado**: 2026-11-23 · **Confianza**: 66/100
+- **Estrellas**: 48303 · **Forks**: 10462
+- **Último push**: 2026-12-10T14:53:35Z · **Última release**: 2026-11-26
+- **Revisado**: 2026-12-10 · **Confianza**: 66/100
 - **Tipo**: assistant · **Categoría**: personal
 
 ## Qué es
@@ -22,12 +22,22 @@ Revisión previa + README: asistente personal con canales de mensajería, memori
 
 ## Release revisada
 
-- **Tag**: [2.2.2](https://github.com/zhayujie/CowAgent/releases/tag/2.2.2)
-- **Fecha**: 2026-10-30 (hace 24 días)
-- **Estado**: reciente · **Releases en 90 días**: 5
-- **Revisado**: 2026-11-23 · **Fuente**: releases.atom
+- **Tag**: [2.3.0](https://github.com/zhayujie/CowAgent/releases/tag/2.3.0)
+- **Fecha**: 2026-11-26 (hace 14 días)
+- **Estado**: reciente · **Releases en 90 días**: 6
+- **Revisado**: 2026-12-10 · **Fuente**: releases.atom
 
-> 🌐 English | 中文 💬 Guest Pages Share an Agent as a standalone chat page, or embed it in your website as a chat window. Visitors open the link and start chatting without signing in, which suits product inquiries, knowledge base Q&amp;A, customer support, and similar scenarios: Standalone pages : each page gets its own link, visitors keep their chat history, and the name, icon, theme color, welcome message, and suggested questions are all customizable. Embedded chat window : a single code snippet embeds the page in your website, with a chat button in the bottom-right corner. You can restrict which sites may embed it and preview the result while configuring. Try it live on the CowAgent website 
+**Qué trae**: 2.3.0: nueva app móvil nativa para iOS, Android y HarmonyOS (ejecución local en el teléfono o conexión remota a CowAgent en escritorio/servidor).
+
+**Impacto en la ficha**: Sube a 68.45 B (+0.45): Producto 77→80 por la llegada de la app móvil nativa.
+
+> 🌐 English | 中文 📱 Mobile App CowAgent now has a mobile app for iOS, Android, and HarmonyOS, on both phones and tablets. The app works in two ways: run the Agent directly on your phone, or connect to CowAgent on a computer or server. The app is in public beta. On iOS, install it through TestFlight; on Android, download the APK directly; on HarmonyOS, install it through the invitation test in Huawei AppGallery. The official release is coming to app stores soon. Scan the code on the download page to install. Give it a try, and share issues or suggestions through GitHub Issues . Run on your phone : the app includes the full Agent core, so no computer or server is needed. Once a model is configu
+
+## Historial de versiones revisadas (2026-11-23 → 2026-12-10)
+
+- **Base previa**: `2.2.2` · **Nuevas versiones revisadas**: 1
+
+- [`2.3.0`](https://github.com/zhayujie/CowAgent/releases/tag/2.3.0) (2026-11-26) — 🌐 English | 中文 📱 Mobile App CowAgent now has a mobile app for iOS, Android, and HarmonyOS, on both phones and tablets. The app works in two ways: run the Agent directly on your phone, or connect to CowAgent on a computer or server...
 
 ## Evidencia de la investigación
 
@@ -73,7 +83,7 @@ Revisión previa + README: asistente personal con canales de mensajería, memori
 
 ## Puntuación
 
-Grok Score: **68** · Tier **B** · ADN **22**
+Grok Score: **68.45** · Tier **B** · ADN **22**
 
 - **capacidad**: 70/100
 - **autonomia**: 58/100
@@ -82,11 +92,11 @@ Grok Score: **68** · Tier **B** · ADN **22**
 - **rutinas**: 55/100
 - **equipo**: 90/100
 - **confianza**: 55/100
-- **producto**: 77/100
+- **producto**: 80/100
 
 ## Fortalezas
 
-- Cuatro años de recorrido, 48,052 estrellas y despliegue en un comando
+- Cuatro años de recorrido, 48,303 estrellas y despliegue en un comando
 - Multi-canal, multi-modelo y multiagente con memoria y skills
 - Comunidad y documentación maduras, con releases frecuentes
 
@@ -102,10 +112,10 @@ Es el veterano de los asistentes multi-canal, superado en autonomía por NanoCla
 
 ## Fuentes consultadas
 
-- [Repositorio GitHub](https://github.com/zhayujie/CowAgent) · consultado 2026-11-23
-- [Web oficial](https://cowagent.ai) · consultado 2026-11-23
-- [README](https://github.com/zhayujie/CowAgent#readme) · consultado 2026-11-23
-- [Releases](https://github.com/zhayujie/CowAgent/releases) · consultado 2026-11-23
+- [Repositorio GitHub](https://github.com/zhayujie/CowAgent) · consultado 2026-12-10
+- [Web oficial](https://cowagent.ai) · consultado 2026-12-10
+- [README](https://github.com/zhayujie/CowAgent#readme) · consultado 2026-12-10
+- [Releases](https://github.com/zhayujie/CowAgent/releases) · consultado 2026-12-10
 
 ---
 

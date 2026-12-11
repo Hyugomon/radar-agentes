@@ -5,10 +5,10 @@
   "homepage": "https://cowagent.ai",
   "license": "MIT",
   "language": "Python",
-  "stars": 48052,
-  "forks": 10446,
-  "open_issues": 49,
-  "pushed_at": "2026-11-23T12:31:02Z",
+  "stars": 48303,
+  "forks": 10462,
+  "open_issues": 61,
+  "pushed_at": "2026-12-10T14:53:35Z",
   "created_at": "2022-08-07T08:33:41Z",
   "topics": [
     "ai",
@@ -31,5 +31,5 @@
   ],
   "archived": false,
   "api_status": 200,
-  "fetched_at": "2026-11-23"
+  "fetched_at": "2026-12-10"
 }

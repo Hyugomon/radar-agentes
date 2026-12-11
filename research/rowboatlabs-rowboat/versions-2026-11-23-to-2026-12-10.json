@@ -1,0 +1,60 @@
+{
+  "slug": "rowboatlabs-rowboat",
+  "full_name": "rowboatlabs/rowboat",
+  "repo": "https://github.com/rowboatlabs/rowboat",
+  "from_date": "2026-11-23",
+  "to_date": "2026-12-10",
+  "baseline_tag": "v1.0.9",
+  "baseline_date": "2026-11-11",
+  "latest_tag": "v1.1.4",
+  "latest_date": "2026-12-08",
+  "count": 5,
+  "source": "releases.atom",
+  "versions": [
+    {
+      "tag": "v1.1.4",
+      "title": "v1.1.4",
+      "date": "2026-12-08",
+      "pre": false,
+      "url": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.4",
+      "summary": "What's new 🤖 Agents that run the space: every space gets its own agent. Spaces gain tasks, an org chart with teams, autonomous mode, and a calendar. Super agents can set up new agents end to end in chat. 🔌 Connections: connect an...",
+      "body": "What's new 🤖 Agents that run the space: every space gets its own agent. Spaces gain tasks, an org chart with teams, autonomous mode, and a calendar. Super agents can set up new agents end to end in chat. 🔌 Connections: connect an app to a space and get its updates there. 🎨 A refreshed look: one theme and one component kit across the app, with a new canvas and sheet in Spaces, flat threads, inline thread cards with Reply, and keyboard-friendly dialogs and pickers. ⚡ Faster Spaces: live events update the feed in place instead of refetching it."
+    },
+    {
+      "tag": "v1.1.3",
+      "title": "v1.1.3",
+      "date": "2026-12-08",
+      "pre": false,
+      "url": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.3",
+      "summary": "Merge pull request #1557 from rowboatlabs/kit-overlays Dialogs and pickers from the kit, so the keyboard works everywhere",
+      "body": "Merge pull request #1557 from rowboatlabs/kit-overlays Dialogs and pickers from the kit, so the keyboard works everywhere"
+    },
+    {
+      "tag": "v1.1.2",
+      "title": "v1.1.2",
+      "date": "2026-12-03",
+      "pre": false,
+      "url": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.2",
+      "summary": "perf(retention): traverse turn references without shifting the queue ( #… …1483 )",
+      "body": "perf(retention): traverse turn references without shifting the queue ( #… …1483 )"
+    },
+    {
+      "tag": "v1.1.1",
+      "title": "v1.1.1",
+      "date": "2026-12-02",
+      "pre": false,
+      "url": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.1",
+      "summary": "No content.",
+      "body": "No content."
+    },
+    {
+      "tag": "v1.1.0",
+      "title": "v1.1.0: Merge pull request #1425 from rowboatlabs/orgs-return",
+      "date": "2026-11-24",
+      "pre": false,
+      "url": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.0",
+      "summary": "Return of organizations: restore the pre-November-9 org model",
+      "body": "Return of organizations: restore the pre-November-9 org model"
+    }
+  ]
+}

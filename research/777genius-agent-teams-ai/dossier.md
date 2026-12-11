@@ -5,9 +5,9 @@
 - **Licencia**: AGPL-3.0
 - **Tipo de licencia**: Open source · **Uso / Precio**: Gratis
 - **Lenguaje**: TypeScript
-- **Estrellas**: 2537 · **Forks**: 408
-- **Último push**: 2026-11-23T20:58:16Z · **Última release**: 2026-11-11
-- **Revisado**: 2026-11-23 · **Confianza**: 72/100
+- **Estrellas**: 2630 · **Forks**: 421
+- **Último push**: 2026-12-10T23:51:11Z · **Última release**: 2026-11-25
+- **Revisado**: 2026-12-10 · **Confianza**: 72/100
 - **Tipo**: agent · **Categoría**: teams
 
 ## Qué es
@@ -22,12 +22,22 @@ Revisión previa + README: app de escritorio para montar equipos de agentes con 
 
 ## Release revisada
 
-- **Tag**: [v2.18.7](https://github.com/777genius/agent-teams-ai/releases/tag/v2.18.7)
-- **Fecha**: 2026-11-11 (hace 12 días)
+- **Tag**: [v2.19.0](https://github.com/777genius/agent-teams-ai/releases/tag/v2.19.0)
+- **Fecha**: 2026-11-25 (hace 15 días)
 - **Estado**: reciente · **Releases en 90 días**: 10
-- **Revisado**: 2026-11-23 · **Fuente**: releases.atom
+- **Revisado**: 2026-12-10 · **Fuente**: releases.atom
 
-> Simplified the Dashboard and improved team creation and launch. Added a tasks table, built-in Git, improved schedules, and fixed OpenCode teammates sometimes not replying. Customize local fonts, text size, app scaling, and portable JSON themes. Simplified the Team screen. What's New Create teams from the Teams page; confirm templates before replacing an edited setup. Sort tasks in a live table with selectable, resizable columns. Schedule one agent or a whole team, with optional linked board tasks and avatar-based member selection. Built-in Git handles app diffs, worktrees, and cloning without a separate Git installation. Use OpenCode 2.x on Intel Macs. Choose local UI fonts, text size, whole
+**Qué trae**: v2.19.0: nueva página Attention para ver tareas y mensajes sin leer de todos los equipos + plantillas de equipo importables/exportables.
+
+**Impacto en la ficha**: Sube a 63.35 B (+0.30): Producto 59→61.
+
+> What's New Find tasks and unread messages across all teams on the new Attention page, with a header indicator. Create, edit, import, and export your own team templates, or use built-in templates (big thanks to @hassanbht ) Connect external AI agents to the running desktop app with guided setup. Route notifications by event to Telegram, Discord, Slack, Microsoft Teams, Google Chat, or custom HTTPS webhooks. Choose review flow settings New teams keep tasks and conversations separate for each project by default. Existing teams retain their shared history. Traditional Chinese (Taiwan) is now available (thanks @keepinmind2054 🙏🏼) Fixes Prevent unwanted console windows when Windows teammates run
+
+## Historial de versiones revisadas (2026-11-23 → 2026-12-10)
+
+- **Base previa**: `v2.18.7` · **Nuevas versiones revisadas**: 1
+
+- [`v2.19.0`](https://github.com/777genius/agent-teams-ai/releases/tag/v2.19.0) (2026-11-25) — What's New Find tasks and unread messages across all teams on the new Attention page, with a header indicator. Create, edit, import, and export your own team templates, or use built-in templates (big thanks to @hassanbht ) Connect e...
 
 ## Evidencia de la investigación
 
@@ -68,7 +78,7 @@ Revisión previa + README: app de escritorio para montar equipos de agentes con 
 
 ## Puntuación
 
-Grok Score: **63.05** · Tier **B** · ADN **22**
+Grok Score: **63.35** · Tier **B** · ADN **22**
 
 - **capacidad**: 73/100
 - **autonomia**: 60/100
@@ -77,13 +87,13 @@ Grok Score: **63.05** · Tier **B** · ADN **22**
 - **rutinas**: 55/100
 - **equipo**: 90/100
 - **confianza**: 55/100
-- **producto**: 59/100
+- **producto**: 61/100
 
 ## Fortalezas
 
 - Orquestación multi-agente real: equipos con roles, mensajería agente-a-agente, revisión por pares y tablero kanban como plano de control.
 - Cobertura de proveedores excepcional (300+ modelos, 200+ proveedores, modelos gratuitos sin auth) y reutilización de los mejores coding agents en vez de reimplementarlos.
-- Proyecto muy vivo: 12 releases en 90 días (v2.18.6), CI, 2,537 estrellas, 396 forks y Discord activo; app de escritorio instalable sin escribir código.
+- Proyecto muy vivo: 12 releases en 90 días (v2.18.6), CI, 2,630 estrellas, 396 forks y Discord activo; app de escritorio instalable sin escribir código.
 - Se dirige en lenguaje natural de alto nivel (eres 'el jefe'), lo que lo mantiene del lado del producto y no del framework.
 
 ## Lo que le falta / riesgos
@@ -99,10 +109,10 @@ Es un orquestador de equipos de agentes competente y muy activo, por encima de l
 
 ## Fuentes consultadas
 
-- [Repositorio GitHub](https://github.com/777genius/agent-teams-ai) · consultado 2026-11-23
-- [Web oficial](https://agentteams.live) · consultado 2026-11-23
-- [README](https://github.com/777genius/agent-teams-ai#readme) · consultado 2026-11-23
-- [Releases](https://github.com/777genius/agent-teams-ai/releases) · consultado 2026-11-23
+- [Repositorio GitHub](https://github.com/777genius/agent-teams-ai) · consultado 2026-12-10
+- [Web oficial](https://agentteams.live) · consultado 2026-12-10
+- [README](https://github.com/777genius/agent-teams-ai#readme) · consultado 2026-12-10
+- [Releases](https://github.com/777genius/agent-teams-ai/releases) · consultado 2026-12-10
 
 ---
 

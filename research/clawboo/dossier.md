@@ -5,9 +5,9 @@
 - **Licencia**: MIT
 - **Tipo de licencia**: Open source · **Uso / Precio**: Gratis
 - **Lenguaje**: TypeScript
-- **Estrellas**: 173 · **Forks**: 44
-- **Último push**: 2026-11-19T16:18:37Z · **Última release**: 2026-11-19
-- **Revisado**: 2026-11-23 · **Confianza**: 62/100
+- **Estrellas**: 175 · **Forks**: 44
+- **Último push**: 2026-12-01T06:44:30Z · **Última release**: 2026-11-26
+- **Revisado**: 2026-12-10 · **Confianza**: 62/100
 - **Tipo**: agent · **Categoría**: teams
 
 ## Qué es
@@ -22,16 +22,22 @@ README: estudio de equipos de agentes con Boo Zero como jefe, varios runtimes, m
 
 ## Release revisada
 
-- **Tag**: [clawboo@0.9.1](https://github.com/clawboo/clawboo/releases/tag/clawboo%400.9.1)
-- **Fecha**: 2026-11-19 (hace 4 días)
-- **Estado**: activo · **Releases en 90 días**: 7
-- **Revisado**: 2026-11-23 · **Fuente**: releases.atom
+- **Tag**: [clawboo@0.9.2](https://github.com/clawboo/clawboo/releases/tag/clawboo%400.9.2)
+- **Fecha**: 2026-11-26 (hace 14 días)
+- **Estado**: reciente · **Releases en 90 días**: 8
+- **Revisado**: 2026-12-10 · **Fuente**: releases.atom
 
-**Qué trae**: 0.9.1 (y 0.8.0–0.9.0): aislamiento por usuario de sistema operativo en Linux (perfil de navegador, display y procesos propios por agente) y dashboard rediseñado.
+**Qué trae**: clawboo@0.9.2: envío idempotente en chats 1:1 (POST /api/agents/:agentId/chat) para puentes, scripts y apps externas.
 
-**Impacto en la ficha**: Sube a Tier S (+1.50): Computadora 70→78 y Producto 68→70 por aislamiento real por usuario OS en Linux.
+**Impacto en la ficha**: Sin cambio de puntaje (81.00 S): mejora de interoperabilidad en chat API.
 
-> Patch Changes 919e2fe : When you take control of an agent's screen, a key you press right as control arrives is now let go if you switch to another window straight away. Before, that key could stay held down on the agent's display. 5563a96 : A dashboard opened around your sign-in proxy, on a server that counts only a person the proxy signed for, no longer says that moving cards is refused there. A card moved there does move; it just does not stop the run on it, which is what the notice now says.
+> Patch Changes 2d2cdc5 : A program that posts into an agent's one-to-one chat, such as a script, a bot bridge or a second app, can now send each message once and tell which rows answer it. POST /api/agents/:agentId/chat starts one turn per entryId , ever. Sending the same id to the same chat again stores nothing, starts no turn and answers 202 with "duplicate": true , so retrying after a dropped connection is safe. To try again after a turn failed, send a new id. An id another chat already holds answers 409 with "error": "entry_id_in_use" . Before, that message was dropped and its turn still ran. Every 202 now returns the message's entryId , including the one the server makes when you send no
+
+## Historial de versiones revisadas (2026-11-23 → 2026-12-10)
+
+- **Base previa**: `clawboo@0.9.1` · **Nuevas versiones revisadas**: 1
+
+- [`clawboo@0.9.2`](https://github.com/clawboo/clawboo/releases/tag/clawboo%400.9.2) (2026-11-26) — Patch Changes 2d2cdc5 : A program that posts into an agent's one-to-one chat, such as a script, a bot bridge or a second app, can now send each message once and tell which rows answer it. POST /api/agents/:agentId/chat starts one tu...
 
 ## Evidencia de la investigación
 
@@ -82,7 +88,7 @@ Grok Score: **81** · Tier **S** · ADN **100**
 
 ## Lo que le falta / riesgos
 
-- Proyecto pequeño (173 estrellas) y ecosistema joven
+- Proyecto pequeño (175 estrellas) y ecosistema joven
 - Aislamiento por usuario OS disponible solo en Linux (en macOS/Windows comparte entorno local)
 - Depende de runtimes externos y de sus propios límites de permisos
 
@@ -92,10 +98,10 @@ Coordina agentes como un equipo real, pero su computadora es local y su ecosiste
 
 ## Fuentes consultadas
 
-- [Repositorio GitHub](https://github.com/clawboo/clawboo) · consultado 2026-11-23
-- [Web oficial](https://www.claw.boo) · consultado 2026-11-23
-- [README](https://github.com/clawboo/clawboo#readme) · consultado 2026-11-23
-- [Releases](https://github.com/clawboo/clawboo/releases) · consultado 2026-11-23
+- [Repositorio GitHub](https://github.com/clawboo/clawboo) · consultado 2026-12-10
+- [Web oficial](https://www.claw.boo) · consultado 2026-12-10
+- [README](https://github.com/clawboo/clawboo#readme) · consultado 2026-12-10
+- [Releases](https://github.com/clawboo/clawboo/releases) · consultado 2026-12-10
 
 ---
 

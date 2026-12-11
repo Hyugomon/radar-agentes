@@ -5,9 +5,9 @@
 - **Licencia**: MIT
 - **Tipo de licencia**: Open source · **Uso / Precio**: Gratis
 - **Lenguaje**: TypeScript
-- **Estrellas**: 6212 · **Forks**: 983
-- **Último push**: 2026-11-23T16:27:36Z · **Última release**: 2026-11-21
-- **Revisado**: 2026-11-23 · **Confianza**: 68/100
+- **Estrellas**: 6460 · **Forks**: 1022
+- **Último push**: 2026-12-10T15:03:50Z · **Última release**: 2026-12-04
+- **Revisado**: 2026-12-10 · **Confianza**: 68/100
 - **Tipo**: agent · **Categoría**: general
 
 ## Qué es
@@ -22,16 +22,24 @@ Revisión previa + README: agente de escritorio construido sobre OpenClaw que ej
 
 ## Release revisada
 
-- **Tag**: [2026.11.20](https://github.com/netease-youdao/LobsterAI/releases/tag/2026.11.20)
-- **Fecha**: 2026-11-21 (hace 2 días)
+- **Tag**: [2026.12.3](https://github.com/netease-youdao/LobsterAI/releases/tag/2026.12.3)
+- **Fecha**: 2026-12-04 (hace 6 días)
 - **Estado**: activo · **Releases en 90 días**: 10
-- **Revisado**: 2026-11-23 · **Fuente**: releases.atom
+- **Revisado**: 2026-12-10 · **Fuente**: releases.atom
 
-**Qué trae**: 2026.11.20 (y 2026.11.16): contexto seleccionable hasta 1M tokens, edición de mensajes con historial de versiones, lectura en voz alta, búsqueda full-text y asistente PPT.
+**Qué trae**: 2026.11.27–2026.12.3 (3 releases): migración completa de motor desde OpenClaw a DeepSeek Harness (DSH, 106 PRs), colaboración y delegación entre agentes especialistas, control remoto móvil con aprobaciones, marketplace de conectores y restauración de todos los canales IM (WeCom/Weixin/Feishu/DingTalk/QQ/Telegram/Discord/POPO).
 
-**Impacto en la ficha**: Sube a 62.70 B (+0.60): Capacidad 76→78 y Producto 59→61.
+**Impacto en la ficha**: Salta a 71.85 A (+9.15) y ADN 46 (+32): activa Memoria, Coordinación y Aprobaciones tras la migración a DSH; suben Equipo 55→78, Memoria 60→78, Confianza 55→74, Producto 61→68, Computadora 55→60 y Capacidad 78→82.
 
-> Highlights 🎨 Guided PPT cover creation — a new step-by-step cover wizard, plus configurable homepage examples to get you started faster ( #3072 , #3129 ). ⏪ Session navigation &amp; prompt history — move back and forward between sessions and recall previous prompts with ease ( #3107 ). 🔍 Window zoom — zoom the main window in and out, with a clear on-screen indicator ( #3106 ). 🚀 New Features PPT: Configurable homepage examples and a guided cover-creation flow ( #3072 ) @btc69m979y-dotcom PPT: Smoother home quick actions and wizard navigation ( #3129 ) @fisherdaddy Sessions: Back/forward navigation and prompt history recall ( #3107 ) @fisherdaddy Window: Main-window zoom with a zoom-level 
+> What's Changed Remote control goes mobile, the connector marketplace gets real, and cloud sync stops dragging your account along. Highlights Your desktop, now in your pocket. Mobile remote control runs on the DSH runtime, so phone sessions behave like desktop ones — subagent activations, job settlement, and approvals for paid media generation all survive the trip. A bigger, sturdier connector marketplace. New connectors, an authorization flow that recovers instead of dead-ending, and clean Windows sign-in with no stray console windows. Cloud sync, minus the account lock-in. Account sync is now decoupled, the console is consolidated under one default policy, and older clients keep working thr
+
+## Historial de versiones revisadas (2026-11-23 → 2026-12-10)
+
+- **Base previa**: `2026.11.20` · **Nuevas versiones revisadas**: 3
+
+- [`2026.12.3`](https://github.com/netease-youdao/LobsterAI/releases/tag/2026.12.3) (2026-12-04) — What's Changed Remote control goes mobile, the connector marketplace gets real, and cloud sync stops dragging your account along. Highlights Your desktop, now in your pocket. Mobile remote control runs on the DSH runtime, so phone s...
+- [`2026.11.30`](https://github.com/netease-youdao/LobsterAI/releases/tag/2026.11.30) (2026-11-30) — What's Changed This release builds on the new DeepSeek Harness (DSH) engine with deeper plugin ecosystem compatibility, native binary attachment handling, resilient context-overflow compaction, live session telemetry, and full IM ch...
+- [`2026.11.27`](https://github.com/netease-youdao/LobsterAI/releases/tag/2026.11.27) (2026-11-27) — What's Changed This release moves the agent engine from OpenClaw to DeepSeek Harness (DSH) — 106 PRs, the largest architectural migration in LobsterAI's history. Sessions, experts, memory, IM channels, media generation, office editi...
 
 ## Evidencia de la investigación
 
@@ -45,10 +53,11 @@ Revisión previa + README: agente de escritorio construido sobre OpenClaw que ej
   - “| | **Computer use** | Let the agent operate desktop apps on Windows x64 and macOS 13 or later.” — https://lobsterai.youdao.com
   - “LobsterAI reads your files, runs tools, drives a browser,<br/> edits Office documents, and hands back finished work — at your desk or from your phone.” — https://lobsterai.youdao.com
 
-### ❌ Memoria
+### ✅ Memoria
   - “| | **Memory and Dreaming** | Durable memory files, plus optional scheduled "Dreaming" runs that consolidate what the agent learned, so preferences carry across sessions.” — https://lobsterai.youdao.com
   - “- The renderer is sandboxed with context isolation and talks to the main process only through the preload IPC bridge.” — https://github.com/netease-youdao/LobsterAI#readme
   - “Agent memory and runtime state live alongside it under `openclaw/`.” — https://github.com/netease-youdao/LobsterAI#readme
+  - “This release moves the agent engine from OpenClaw to DeepSeek Harness (DSH) — 106 PRs... Sessions, experts, memory, IM channels, media generation, office editing and plugins were all rebuilt on the new engine.” — https://github.com/netease-youdao/LobsterAI/releases/tag/2026.11.27
 
 ### ❌ Rutinas
   - “**Go further.** Install kits from **Kits · Skills · Connectors**, set up recurring work in **Scheduled Tasks**, or connect a chat app under **Settings → IM Bot**.” — https://github.com/netease-youdao/LobsterAI#readme
@@ -60,29 +69,30 @@ Revisión previa + README: agente de escritorio construido sobre OpenClaw que ej
   - “- **It keeps working when you step away.** Schedule recurring jobs, or message your desktop agent from WeChat, Feishu, DingTalk, Telegram, and more.” — https://github.com/netease-youdao/LobsterAI#readme
   - “| | **Computer use** | Let the agent operate desktop apps on Windows x64 and macOS 13 or later.” — https://lobsterai.youdao.com
 
-### ❌ Coordinación
-  - Sin evidencia directa en el README/web revisada.
+### ✅ Coordinación
+  - “Agents that work together — cross-agent collaboration and specialist delegation let the main agent hand off subtasks to dedicated specialists (#3137)” — https://github.com/netease-youdao/LobsterAI/releases/tag/2026.11.27
 
-### ❌ Aprobaciones
+### ✅ Aprobaciones
   - “**Give it a task.** Pick a working folder, describe what you want, and approve actions as it works.” — https://github.com/netease-youdao/LobsterAI#readme
   - “It owns sessions, messages, permissions, artifacts, agents, and IM bindings, and stores them locally in SQLite.” — https://github.com/netease-youdao/LobsterAI#readme
   - “- File operations, shell commands, and network access are permission-gated, and the agent asks before it acts.” — https://github.com/netease-youdao/LobsterAI#readme
+  - “Mobile remote control runs on the DSH runtime, so phone sessions behave like desktop ones — subagent activations, job settlement, and approvals for paid media generation all survive the trip.” — https://github.com/netease-youdao/LobsterAI/releases/tag/2026.12.3
 
 ### ❌ Desatendido
   - Sin evidencia directa en el README/web revisada.
 
 ## Puntuación
 
-Grok Score: **62.7** · Tier **B** · ADN **14**
+Grok Score: **71.85** · Tier **A** · ADN **46**
 
-- **capacidad**: 78/100
-- **autonomia**: 74/100
-- **computadora**: 55/100
-- **memoria**: 60/100
-- **rutinas**: 55/100
-- **equipo**: 55/100
-- **confianza**: 55/100
-- **producto**: 61/100
+- **capacidad**: 82/100
+- **autonomia**: 77/100
+- **computadora**: 60/100
+- **memoria**: 78/100
+- **rutinas**: 58/100
+- **equipo**: 78/100
+- **confianza**: 74/100
+- **producto**: 68/100
 
 ## Fortalezas
 
@@ -102,10 +112,10 @@ Está un escalón por debajo de Grok Bot: hace trabajo real en el escritorio y s
 
 ## Fuentes consultadas
 
-- [Repositorio GitHub](https://github.com/netease-youdao/LobsterAI) · consultado 2026-11-23
-- [Web oficial](https://lobsterai.youdao.com) · consultado 2026-11-23
-- [README](https://github.com/netease-youdao/LobsterAI#readme) · consultado 2026-11-23
-- [Releases](https://github.com/netease-youdao/LobsterAI/releases) · consultado 2026-11-23
+- [Repositorio GitHub](https://github.com/netease-youdao/LobsterAI) · consultado 2026-12-10
+- [Web oficial](https://lobsterai.youdao.com) · consultado 2026-12-10
+- [README](https://github.com/netease-youdao/LobsterAI#readme) · consultado 2026-12-10
+- [Releases](https://github.com/netease-youdao/LobsterAI/releases) · consultado 2026-12-10
 
 ---
 

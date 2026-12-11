@@ -1,87 +1,87 @@
 {
   "repo": "makecindy/cindy",
   "source": "releases.atom",
-  "checked_at": "2026-11-23",
+  "checked_at": "2026-12-10",
   "entries": [
     {
-      "tag": "v0.1.144",
-      "title": "v0.1.144",
-      "date": "2026-11-23",
-      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.144",
-      "pre": false,
-      "note": "Desktop release 0.1.144 更新说明 📁 侧栏浏览与文件预览 可以在右侧边栏直接浏览任务目录，就地预览图片、视频和 HTML 文件；预览远程文件时显示取回进度，打开独立侧栏窗口也能用同样的操作和快捷键。 🧩 插件引擎与供应商 插件引擎可以开放给同一账号的其他电脑或分享的朋友使用，对方无需安装插件。模型供应商设置里能统一管理插件提供的供应商并选择隐藏或停用，插件自动化也可以只在指定电脑上运行。 @MagicLizi @WZBbiao @dashhuang @fmfsaisai @joei4cm @xuzini-xzn @zqchris 🤝 伙伴与模型组 伙伴可以选择模型组，并自动挑选可用来源，远程控制的电脑和手机也能为伙伴选组。伙伴完成任务、遇到阻塞或需要决定时会主动回报，自动化的结果会回到对话，长时间安静的伙伴也会定期复盘。 @MagicLizi @dashhuang @elfcv @fmfsaisai @xuzini-xzn @zqchris ⚡ 连接、设备与云主机 手机切换 Wi-Fi 与移动网络后，重连从约 12 秒缩到 2 秒内，大消息走独立通道；两台 Mac 缺少本地网络权限时会提示并直达设置授权，已授权成员可在设备管理添加云主机、绑定 Linux 设备。 @MagicLizi @dashhuang 📱 手机端更顺手 iPhone 和 iPad 支持静态、动态壁纸，也能导入自己的照片或视频；折叠屏远程键盘和冰蓝复古皮肤重新打磨，任务列表与桌面端对齐，消息表格支持整表复制，推送登记失败后会自动补登。 @MagicLizi @dashhuang @elfcv @fmfsaisai @xuzini-xzn @zqchris 📊 模型、用量与速度 模型供应商的「隐藏」和「停用」分开了：隐藏只是不在选择器里出现，停用则停止使用；断网时会保留本机订阅模型并在网络恢复后刷新；使用统计改用匿名代号汇总，速度图按每次请求显示推理量与占比。 @dashhuang @elfcv @fmfsaisai @xuzini-xzn @zqchris 📥 收件"
-    },
-    {
-      "tag": "v0.1.144-beta",
-      "title": "v0.1.144-beta: Merge pull request #12134 from lancy69/feat/11956-plugin-task-worktree",
-      "date": "2026-11-22",
-      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.144-beta",
+      "tag": "v0.1.173-beta",
+      "title": "v0.1.173-beta",
+      "date": "2026-12-10",
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.173-beta",
       "pre": true,
-      "note": "fix(desktop): start local plugin tasks in checked-out worktrees"
+      "note": "Desktop release 0.1.173 更新说明 🤖 团队编排登场 新增团队编排视图，可以批量创建成员、开启协同或追加成员，并直接看到创建结果；使用共享供应商的 Worker 在重启后会自动续跑，中断详情里也会保留 Lead 的归档来源。 @fmfsaisai 🧩 插件交互视图跨端可用 插件交互视图代码包现在可以在远程电脑和手机上打开；决策模型支持远程与共享供应商，并提供统一的模型选择器。插件页的图标白屏、进页卡顿和行高错位已修复，实例停止后不再出现过期确认。 @MagicLizi @Shelly-lu-lab @dashhuang @fmfsaisai @xuzini-xzn 📱 移动端更顺手 宽屏 iPhone 的任务栏抽屉更流畅，滑动手势和返回栈恢复正常；离线伙伴换电脑、草稿重连和行内引用不再丢失或错乱。安卓横屏远程桌面的滚轮不再被遮挡，PDF 预览、附件上传和安装包体积也一并优化。 @dashhuang @elfcv @fmfsaisai @xuzini-xzn 💳 智能路由与用量更准确 智能路由遇到受阻或额度耗尽的来源会自动换走，有 credits 的账号不再置灰；来源行显示使用它的任务，关闭来源后对话下一条消息即换源。DeepSeek 余额、Codex 子代理费用和生图地址已修正。 @dashhuang @fmfsaisai @xuzini-xzn 🔄 跨电脑、Host 与审阅更可靠 附件上传在跨境网络变慢时会自动切到加速线路；同账号未开 Agent-Net 的电脑也能看到已接收的供应商分享。Host 模式支持任务标题与输入建议，本机审阅可以独占运行并转交确认后的材料。 @MagicLizi @dashhuang @qsoyq 👥 伙伴、群聊与通知更完整 群聊消息支持原地编辑，编辑后活跃任务会按新内容自动重跑；伙伴在客户端模式下可以正常新建，主会话不再只读，开启协同后也能永久删除。伙伴通知补上了发送者身份，飞书深链可以直接打开卡片与机器人设置页面。 @dashhuang @fmfsaisai @qsoyq @xuzini-xzn 🗂️ "
     },
     {
-      "tag": "v0.1.143",
-      "title": "v0.1.143",
-      "date": "2026-11-20",
-      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.143",
+      "tag": "v0.1.172",
+      "title": "v0.1.172",
+      "date": "2026-12-10",
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.172",
       "pre": false,
-      "note": "Desktop release 0.1.143 更新说明 🧩 插件引擎与扩展能力 插件现在可以作为独立执行引擎接入，在任务中切换引擎、查看权限菜单里的引擎模式，移动端、自动化和协作分工也能用；缺失插件可直接在任务内安装，授权插件还能调用 Cindy AI 生图、生视频与语音能力。 @GaoWeiLiuXD @MagicLizi @dashhuang @xuzini-xzn 💳 计费与礼品卡 新增购买礼品卡：可选面额（含自定义）、数量和署名留言，买完可逐张复制领取链接或兑换码、发送到指定邮箱，并在「我买的礼品卡」里查看领取与退款状态；月付额度滚存的套餐说明和赠送明细分页也已更新。 @GaoWeiLiuXD @xd-bobo 🤖 模型连接与生图 新增统一的 Google Gemini 连接，聊天与生图共用；供应商组可按文生图模型选路，也能用共享的 OpenAI 订阅生图。刷新模型列表会提示并确认清理上游已下线的模型，图片能力识别也更准确。 @DavidShenXD @GaoWeiLiuXD @guyong-zapo @midasism @xuzini-xzn @zqchris 🧠 模型组自动接替 模型组的首选模型不可用时，会自动接替到组内下一个可用模型，并保留会话与推理设置；Codex 任务启动失败或中途断开后的恢复也更可靠，不再留下错误的清理状态。 @DavidShenXD @MagicLizi @xuzini-xzn @zqchris 📱 手机端更顺手 侧边栏可直接查看套餐余量和 Token 用量，用量概览里有添加桌面小组件的分步指引；更多菜单可切换任务列表和收件箱，灵动岛在到期或显示器断开时会正确收敛，iOS 分享与长权限说明的显示也已修复。 @DavidShenXD @dashhuang 🖥️ 桌面交互与动效 截图时可按空格选中鼠标所在窗口；发送与停止按钮统一动效并在 AI 工作时发光，录音按钮随声音起伏；可拖出伙伴和群聊、从图片右键下载到本地，速度图显示每次请求的推理量与占比，排队与插话提示移到发送键上。 @DavidShenXD @dashhuang"
+      "note": "Desktop release 0.1.172 更新说明 📱 移动端更好用 Android 16 新增锁屏与状态栏实时更新，任务进度在后台也能同步；弱网首连不再误判离线，新建任务时设备上线会立即出现。登录首屏可直接扫码，中文输入中的引用和失败创建的取消页也不再丢失。 @dashhuang @xdanger @xuzini-xzn 🧠 记忆回执可查看和编辑 对话里「读取了 N 条记忆」「已记住」的回执现在可以点开，查看完整内容并直接修改或删除；跨电脑远控和手机端同样支持，共享任务访客仍只能查看文字。 @dashhuang 🤝 伙伴、群聊与 IM 更顺手 伙伴任务按待处理与进行中分栏，可直接完成或稍后处理；隐藏的群可以查看并恢复，群里的 Cindy 忙碌时也不会漏掉其他群请求。IM 主动外发新增编辑、撤回、表情、置顶和投票等能力，重试时不再丢失上下文，飞书启动失败会说明下一步。 @HugoSkylight @dashhuang @fmfsaisai @xuzini-xzn @zhanghengxd 🧩 插件能力与稳定性提升 插件可以为侧栏提供自定义单色图标，桌面推荐和手机插件列表的缩略图加载更快；跨端交互视图在远程设备上也能运行，安装、升级与卸载时市场记录不再丢失，客户端模式下的安装确认已恢复。 @dashhuang @fmfsaisai @xuzini-xzn 💳 模型与用量更准确 新增 OpenCode 与百炼的 12 月模型选项；模型组保存、用量卡刷新和 DeepSeek 余额不再显示旧数据，借用 Antigravity 配额时也显示正确图标。Pi 旧任务切到 OpenAI、远程切换窗口模型和账号组撞配额后的换号重试都已修复。 @dashhuang @fmfsaisai @xuzini-xzn 🎙️ 远程与语音更稳定 远程语音通话在恢复听写、等待上行和错误提示上更稳定；切换任务时不再丢掉远控确认，远程项目的浏览器自动化设置与本机隔离，带空格的截图路径也能正常显示。云主机上还没有创建任务的项目也会正常显示。 @dashhuang @xuzini-xzn ⏰ "
     },
     {
-      "tag": "v0.1.143-beta",
-      "title": "v0.1.143-beta: Merge pull request #11401 from xuzini-xzn/fix/9555-runtime-corruption",
-      "date": "2026-11-19",
-      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.143-beta",
+      "tag": "v0.1.172-beta",
+      "title": "v0.1.172-beta",
+      "date": "2026-12-10",
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.172-beta",
       "pre": true,
-      "note": "fix(local-db): 隔离运行时 SQLite 损坏"
+      "note": "fix(mobile): fix Kotlin return type mismatch in CindyAgentActivityMod…"
     },
     {
-      "tag": "v0.1.141",
-      "title": "v0.1.141",
-      "date": "2026-11-19",
-      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.141",
+      "tag": "v0.1.171-beta",
+      "title": "v0.1.171-beta",
+      "date": "2026-12-09",
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.171-beta",
+      "pre": true,
+      "note": "Desktop release 0.1.171 更新说明 🖥️ 电脑组与共享任务更顺畅 任务可以按电脑组分配，失败时一键换到组内另一台电脑继续，切走设备后会清掉旧分组绑定；共享任务最多可邀请 10 位访客，跨电脑续传、草稿图片和未缓存贴图在撤权或断网后也能正确送达，多台设备同时重试不会误清新一轮错误。 @AndrewYuan-XD @MagicLizi @dashhuang @fmfsaisai @xdanger @xuzini-xzn 🎙️ 新增跨电脑语音通话 新增同账号电脑之间的远程语音通话，查看另一台电脑上的任务或伙伴对话时可以直接发起；声纹确认后放出的开头不再被截断，迟到的中断也会保留之后的回复音频，排队消息里的听写内容仍会保留语音标记。 @WZBbiao @dashhuang @xdanger @xuzini-xzn 👥 群聊与伙伴更顺手 大群新增话题模式和发帖权限，群聊任务入口统一到回复底部，提示层级和停止按钮样式也一并统一；派出任务新增一览，长结果先给摘要，伙伴列表、收件箱与近况保持一致，群聊错误红点和模型故障提示按实际回复成员显示。 @AndrewYuan-XD @dashhuang @xuzini-xzn 🧩 插件更自主、更清楚 插件决策模型可以直接使用你自己的订阅或供应商，不占用 Cindy AI 额度；组织添加的市场插件会标为「团队共享」，社区提审失败会说明原因并可重新检查；插件生成的图片直接显示在折叠区外，还能用图片地址把任务里的图片写进项目。 @MagicLizi @dashhuang @fmfsaisai 💳 模型额度不再串池 Google Gemini / Antigravity 与 Claude、GPT 的额度分开显示，不再互相串成 0% 余量或误触发限流；好友共享账号按模型额度选择，多个分享的用量合并统计；自动智能供应商可改名并恢复默认名称，推理强度档位与 DeepSeek 余额刷新也更准确。 @AndrewYuan-XD @dashhuang @xuzini-xzn 🧠 记忆范围与迁移修复 记忆的范围选择、旧数据迁移和学习"
+    },
+    {
+      "tag": "v0.1.170",
+      "title": "v0.1.170",
+      "date": "2026-12-09",
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.170",
       "pre": false,
-      "note": "Desktop release 0.1.141 更新说明 🗂️ 项目管理焕新 新建项目、修改设置和授权目录共用一套表单，桌面和手机一致；可以从 Git 仓库链接直接创建项目，按仓库说明识别项目图标，首次建项目还会先看到简短介绍。 @dashhuang 📥 任务收件箱上线 桌面和手机新增任务收件箱，把需要你处理的跟进与协办任务集中起来，可按项目查看、稍后处理，点「完成」即归档；侧栏新增收件箱开关，首次开启时会介绍用法。 @dashhuang @xuzini-xzn ⚙️ 自动化运行更清晰 自动化运行可以集中收进「自动化」分组，不再散落在各个项目里；普通自动化支持按单个 PR 触发，定时检查持续跟进，授权失效或续跑失败会说明原因并保留恢复结果。 @DavidShenXD @dashhuang @yan-xdt 🤝 多智能体协作更可靠 Lead 有了自己的 Worker 运行时工具和更清晰的限制，可以给已停止的 Worker 更换模型；空闲回收不再中断后台工作，异常结束的 Worker 会自动续接，错误与清理失败会保留并重试。 @DavidShenXD @dashhuang @yan-xdt 🧩 插件安装与能力升级 插件可从 GitHub Releases 安装和升级，市场安装和更新会显示进度与失败原因；共享任务可暂停、恢复和重试，IM 插件在本地模式下也能设置共享项目和对话模型，Pi 包技能会出现在斜杠补全里。 @DavidShenXD @GaoWeiLiuXD @MagicLizi @dashhuang @xd-bobo 💬 飞书提问与群聊更顺手 官方飞书提问改为一题一张卡，答完自动收成回执，必答题没答会直接点名；相对路径图片和超大图片能正常发送，群聊话题回复可在侧栏定位，云端伙伴的名册与接管提示更可靠。 @DavidShenXD @MagicLizi @xd-bobo @xuzini-xzn @yan-xdt 🔗 多设备连接更稳 手机加入新的 Agent-Net 会话层，拓扑里能看到实际连接路径和延迟；弱网下远程连接更稳、报错更易懂，远程新建任务超时不再留下"
+      "note": "Desktop release 0.1.170 更新说明 🧠 记忆改为账号级 记忆改为账号级，并按项目所属仓库自动归并；新增记忆页，可查看和整理最近保存的内容，访客轮次写入记忆前会先征求你的确认。 @dashhuang 🖥️ 跨电脑协作更顺畅 跨电脑任务改为本机直接校验授权，收不到回复时提示一键授权；草稿、图片和附件可跨设备同步，桌面远控断网也能先写后发、重连按序补发；手机弱网重进时消息不再漏推、顺序恢复正确，本机凭据异常时可备份重置。 @dashhuang @qsoyq @xdanger @xuzini-xzn @yan-xdt 👥 伙伴与群聊更顺手 伙伴面板桌面与手机一致，右侧栏新增伙伴总览，任务按状态分组挂在伙伴下方；群聊失败红点只提示相关伙伴、看过后清除，@ 伙伴失败会在消息内说明原因，访客只读群聊遇到不支持的引擎或附件时也会说明并继续回复。 @dashhuang @fmfsaisai @xdanger @xuzini-xzn 🎙️ 语音通话更稳定 实时语音通话在断线重连时不再丢话，重连后会补回刚才说的内容；语音听写发出的消息会自动附上说明，提醒模型留意同音字和专有名词。 @dashhuang @fmfsaisai 🧩 技能与插件更可靠 升级后伙伴已有的技能和记忆会继续保留，MCP 目录读取失败时仍能搜索已学技能；卡片按钮点击后会一直显示处理中直到插件答复，等待权限或提问答复时插话不再中断整轮，异步提问默认可见。 @Yunkou @dashhuang @fmfsaisai 🔌 模型与供应商更省心 新增一批 OpenCode 模型；分享供应商的敏感操作卡会说明信任范围并支持一键信任，供应商在客户端模式下也能正常断开和删除；菜单栏配额耗尽时会显示最晚恢复的倒计时，模型服务报错会在当轮直接显示。 @dashhuang @elfcv @xuzini-xzn 💳 账单与订阅更完整 账单支持表单填写与退款，桌面端可直接打开订阅门户管理订阅。 @dashhuang 🪟 界面更稳更好用 导航显示设置改为分层菜单，普通窗口与展开侧栏各自记宽，导航异常不再拖垮窗口；"
     },
     {
-      "tag": "v0.1.141-beta",
-      "title": "v0.1.141-beta: feat(projects): 第一次新建项目前先介绍项目有什么用 (#11367)",
-      "date": "2026-11-18",
-      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.141-beta",
+      "tag": "v0.1.170-beta",
+      "title": "v0.1.170-beta: feat(memory): 账号级记忆、按仓库归并、记忆页与访客确认 (#9838)",
+      "date": "2026-12-08",
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.170-beta",
       "pre": true,
-      "note": "feat(projects): 第一次新建项目前先介绍项目有什么用 还没有项目的人第一次打开新建项目表单时，先出现一页「认识项目」： 成果都是你的文件、新任务不用重新交代、几件事各归各，关闭后进入表单。 沿用功能介绍的页面结构与小动画，按本机记录只出现一次，12 种语言同时提供。 Assisted-by: Cindy ( https://cindy.app ) Signed-off-by: Dash 125997726+dashhuang@users.noreply.github.com test(projects): 介绍页的界面检查拆成「出现」和「只出现一次」两个场景 PR 截图取每个场景最后一张；拆开后「出现」场景停在介绍页本身。 Assisted-by: Cindy ( https://cindy.app ) Signed-off-by: Dash 125997726+dashhuang@users.noreply.github.com fix(projects): skip introduction while remote projects are unknown Use existing discovery and bootstrap status to preserve the unseen state until both local and remote project lists are known. Add regressions for discovery, loading and failure followed by successful recovery. Assisted-by: Cindy ( https://cindy.app ) Signed-off-by: Dash 125997726+dashhuang@users.noreply.github.com Signed-off-by: Dash 125997726+dashhuang@users.noreply.github.com"
+      "note": "feat(memory): 账号级记忆、项目按仓库归并、索引上限、记忆页与访客确认 将原有记忆改造分支变基至最新 main，并修复法语术语表检查（en cours d'exécution）。 账号级记忆（user:account）与项目记忆按 Git 仓库主工作树归并，一次性对话仅读写账号级并自动并入旧记忆 MEMORY.md 索引软上限 4KB / 硬上限 12KB、新建时带回 savedRecently、明确记忆不代替机制 桌面记忆页、保存回执、跨项目整理入口（memory_scopes / project 参数）与伙伴项目读写「关于你」 群聊/访客轮次隐藏账号级索引并要求主人确认 cindy_memory 调用 Assisted-by: Cindy ( https://cindy.app ) Signed-off-by: Dash 125997726+dashhuang@users.noreply.github.com fix(memory): 共享任务隔离账号记忆、Windows 迁移大小写与语音作用域键 解决 PR #9838 的两条未关闭评审并修正语音记忆作用域键： 普通任务共享后隐藏「关于你」索引；若会话此前带索引运行，共享后发轮前按 runtime-refresh 回收重建；访客轮次调用 cindy_memory 走逐轮确认，且共享 访客不可代答记忆确认卡（仅任务所有者可批）；同步扩展远程代理协议编码 Windows 旧项目记忆并入仓库根时，最终路径比对改用大小写不敏感比较并补回归测试 语音通话读取账号级记忆由占位符 user:global 改为 USER_MEMORY_SCOPE_KEY，避免 每次在 maker-memory 下新建空的 user-global 目录 Assisted-by: Cindy ( https://cindy.app ) Signed-off-by: Dash 125997726+dashhuang@users.noreply.github.com feat(memory): 读取容错去重、搜索作用域过滤与懒创建 memor"
     },
     {
-      "tag": "v0.1.140",
-      "title": "v0.1.140",
-      "date": "2026-11-18",
-      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.140",
+      "tag": "v0.1.169-beta",
+      "title": "v0.1.169-beta",
+      "date": "2026-12-08",
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.169-beta",
+      "pre": true,
+      "note": "Desktop release 0.1.169 更新说明 🎙️ 语音输入更顺手 桌面端实时语音通话更流畅，静音时也能保持连接；iOS 26 及以上可在输入框按住说话，松手即发送。 @MagicLizi @dashhuang @fmfsaisai 🧠 上下文与模型更清楚 上下文容量环可展开查看占用明细，模型设置会显示连接实际生效的上下文上限与 Fast 支持，ACP 任务也会显示参考估值；展开选模菜单时不再误点到相邻模型。 @AndrewYuan-XD @KKgeigei @elfcv @xdanger @xuzini-xzn 💬 群聊与消息更可靠 群聊支持设置群头像；已读状态改为本地即时生效，断网恢复后自动补同步，群里的失败红点只提示与自己相关的伙伴，看过后即可清除。 @AndrewYuan-XD @dashhuang @xdanger @xuzini-xzn 🤝 伙伴与多设备更自由 伙伴可关闭云端同步、只在本机运行；云主机 Host 的更新可直接请服务端完成；跨电脑和共享插件引擎也能使用 Cindy Skill，Orca 回复下会显示已交给哪些 Worker。 @dashhuang @fmfsaisai @xuzini-xzn 🛠️ 插件与供应商更省心 插件目录吸顶与主题显示更自然，作品库确认改用统一的 Cindy 对话框；MCP 目录失败时伙伴已学技能仍会保留，供应商组清理失败会单独提示「清理未完成」。 @AndrewYuan-XD @dashhuang 🎨 界面细节更顺手 设置里的账号卡片新增「我的二维码」，扫码即可登录；项目图标新增柔和色与渐变色，置顶任务默认显示项目图标；macOS 窄窗也能并排阅读和发送消息，侧栏滚动时搜索入口会固定保留。 @AndrewYuan-XD @dashhuang @fmfsaisai @xuzini-xzn 📱 移动端更稳定 修复 iOS 上由 CarPlay、动画库和小组件引起的闪退，消息列表更稳定；壁纸模式下消息对齐桌面端，搜索框固定在底部，进入自动化页不再闪动。 @dashhuang @xuzini-xzn \ud83d"
+    },
+    {
+      "tag": "v0.1.168",
+      "title": "v0.1.168",
+      "date": "2026-12-08",
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.168",
       "pre": false,
-      "note": "Desktop release 0.1.140 更新说明 🧩 插件能力大更新 插件可以把微信等 IM 消息以频道卡片转进任务，消息可带图片、音视频和文件；缺插件提示固定在输入框上方，可原地安装，插件页也会标出安装来源。 @DavidShenXD @GaoWeiLiuXD @MagicLizi @dashhuang @fmfsaisai @xuzini-xzn 🤖 模型与账号更顺手 新增 Open Design、iFLYTEK Astron 模型预设，重置后思考开关不再丢失；模型选择器不再显示「账号待分配」，同名模型会标出供应商。借用他机模型时本机账号仍可管理，订阅与登录更稳。 @DavidShenXD @GaoWeiLiuXD @Hariketsu @dashhuang @guyong-zapo @xd-bobo @xuzini-xzn @yan-xdt @zhuoshaojian @zqchris 💳 礼品卡兑换上线 桌面端和手机端都能兑换礼品卡：输入卡号或粘贴链接，先看卡面和面额再确认领取，领到即进入赠送余额；组织身份会提示仅限个人用户领取。 @xd-bobo ⬇️ 下载安装更省心 下载和安装进度统一成一套界面，会显示速度和剩余时间；下载过慢时自动换连接续传，多个功能的更新下载不再长时间卡在同一个进度。 @dashhuang 🔗 多设备同步更可靠 断网重连、限流或目录变旧时，在线设备不会再被误移出同步名单；远程新建任务从第一帧就显示原文标题，切换任务时已发出的消息不会丢。控制 Linux 电脑时的剪贴板同步也恢复了。 @dashhuang @joei4cm @xuzini-xzn @yan-xdt @zhuoshaojian 📱 手机端更稳更快 弱网下新建任务不再被误切成「正在读取任务」，从分享链接进入也不会反复跳转；手机打开群聊明显更快，工具结果里的图片和音视频能正常显示，定时完成的提醒会按时送达。 @MagicLizi @dashhuang @nothingyuancando @xd-bobo @xuzini-xzn ⏱️ 任务续跑更可靠 任务中断或自"
+      "note": "Desktop release 0.1.168 更新说明 🖥️ 另一台电脑上的操作更完整 客户端模式下，远端 Codex 的安装、GitHub PR 与 GitLab MR 读取、SkillHub 技能管理和伙伴资料读写都改由那台电脑完成；远程主机重启后也能重新准备 Codex，模型供应商页和「配置模型」入口也统一到任务所在电脑。 @dashhuang @fmfsaisai @xdanger 🤝 跨电脑协同更顺 跨电脑 Worker 的项目选择界面统一，可选最近项目并设独立对话目录；任务归它的 Worker，Lead 不再代做；提供任务的电脑重启后仍能归档，批量归档前会先确认停止跨设备 Worker，侧栏 Lead 运行灯也会正确亮起。 @fmfsaisai 🤖 模型与智能路由更准 智能路由读取远程共享余额时，不会因为 Claude 用完就误跳过 Gemini；独立的 OpenAI Key 会显示欠费与失效，插件引擎可使用企业 BYOK 模型；MiniMax M4 的推理强度和 BYOK 在 Codex 下的费用估算也已修正。 @fmfsaisai 🗂️ 任务与自动化更灵活 运行中的任务可在本机换项目或选文件夹，「在另一台电脑继续」收进任务菜单；worktree 被回收后再发消息会从最新默认分支重新开始；插件卡片里的 PR 自动关联到所属任务，中断的 Claude 任务恢复不丢备份，取消学习后不再继续发送。 @dashhuang @fmfsaisai @qsoyq 💬 群聊与消息更可靠 群聊忙时不再跳过排队任务，任务卡结果不再重复 @ 发起人；飞书的后台附件与话题投递更稳，远端电脑离线时提示会本地化并自动切换来源，Discord 绑定也更可靠；删除伙伴后不再残留空白任务。 @Shelly-lu-lab @dashhuang 📱 手机端更好用 手机上的文件搜索能识别 Unicode 编码不同的同名文件，并标明搜索覆盖范围；设置首页恢复语音与礼品卡说明，协同 Worker 运行时首页 Lead 行会正确亮起运行灯，重载提问卡也会保留草稿的确认状态。 @Andre"
     },
     {
-      "tag": "v0.1.140-beta",
-      "title": "v0.1.140-beta: Merge pull request #11086 from makecindy/cindy/amazing-morse",
-      "date": "2026-11-17",
-      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.140-beta",
+      "tag": "v0.1.168-beta",
+      "title": "v0.1.168-beta: fix(agent-net): 刷新预构建 WASM 源摘要 (#16547)",
+      "date": "2026-12-08",
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.168-beta",
       "pre": true,
-      "note": "fix(models): 模型选择器不再显示「账号待分配」"
+      "note": "Assisted-by: Cindy ( https://cindy.app ) Signed-off-by: xuzini-xzn xuzini@xd.com"
     },
     {
-      "tag": "v0.1.139",
-      "title": "v0.1.139",
-      "date": "2026-11-17",
-      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.139",
-      "pre": false,
-      "note": "Desktop release 0.1.139 更新说明 🔐 首次登录不再卡住 修复了升级后首次登录可能停在完成阶段、进不了应用的问题。首次登录时本机已配置的模型密钥、插件和偏好暂不再自动带到新账号，后续版本会补回。 PRs #10332 #10445 #10574 #10814 #10842 #10875 #10876 #10880 #10885 #10893 #10896 #10898 #10909 #10910 #10915 #10918 #10921 #10924 #10926 #10928 #10929 #10931 #10932 #10934 #10938 #10940 #10947 #10950 #10952 commit: 9ffef6494dc9e2490cb68d669df61c8c0fdcc054 source tag: beta2026-11-17_14-24-05 regions: cn global iOS(cn):整包 0.1.27(2026111101) · 热更 83388e92 Android(cn):整包 0.1.40(53) · 热更 (无热更) iOS(global):整包 0.1.27(2026111101) · 热更 7c1e9460 Android(global):整包 0.1.40(48) · 热更 (无热更)"
-    },
-    {
-      "tag": "v0.1.139-beta",
-      "title": "v0.1.139-beta: revert(desktop): 回退首次登录资产交接，解除登录阻断",
-      "date": "2026-11-17",
-      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.139-beta",
+      "tag": "v0.1.167-beta",
+      "title": "v0.1.167-beta",
+      "date": "2026-12-07",
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.167-beta",
       "pre": true,
-      "note": "Reverts the local asset adoption introduced by #10357 ( 53b0ad0 ), retaining its unrelated Windows browser test synchronization fix. Preserve user files and migration records; document the restored first-login handoff limitation. Signed-off-by: David david@DaviddeMacBook-Air.local"
+      "note": "Desktop release 0.1.167 更新说明 🤖 模型与供应商更顺手 Copilot 支持企业版 GitHub 登录，离线预设新增 MiniMax M4；修复 Grok 读图后反复失败、Copilot 工具调用报错、Antigravity 验证链接打不开等问题。 @FicoHub @Yunkou @dashhuang @huahua-creator @xuzini-xzn 💳 退款与用量更清楚 订单记录里可直接申请退款并查看进度，进行中的申请还能撤回；百度千帆个人版和 Google Gemini / Antigravity 的余量在桌面、小组件和手机端都能正常显示。 @xuzini-xzn 🧩 插件更好找也更好管 插件市场支持按用途筛选，Agent 可以卸载指定插件；修复插件工具带参数时不可用、自动化绑定已有任务后无法解绑、组织默认插件位置被忽略等问题。 @Evol1213 @FicoHub @Yunkou 📱 手机端更好用也更稳 新增灵动岛与实时活动开关，设置重新分组，宽屏支持双栏；弱网断网时建任务、发消息不卡住，不误报电脑离线。iOS 键盘、后台返回断连、离线头像、待发消息、Android 壁纸、公告重复弹出等问题已修复。 @AndrewYuan-XD @FicoHub @dashhuang @xuzini-xzn 🔗 设备互联与弱网更稳 手机与电脑间的图片预览、资源列表和调度索引加载更快更省流量，弱网下连接更稳，远程代输入会给出正确的表单并支持粘贴。供应商共享重启后保留信任，关闭设备控制后不再读取共享名单，目录读取中断能自动恢复。 @FicoHub @dashhuang @fmfsaisai 👥 群聊与企微更顺 群话题列表改为服务端分页，历史消息补拉不再漏载；企业微信里缺少群名的会话用群 ID 尾号区分，已指定项目的企微任务会优先显示在项目中。群聊气泡现在随窗口宽度伸缩，页签点击不再被轻微移动吞掉。 @xuzini-xzn 🧠 智能体与任务更可靠 Orca 远控创建 Worker 时可选择运行设备和项目；远程任务的上下文窗口按执行电脑的线"
     }
   ]
 }

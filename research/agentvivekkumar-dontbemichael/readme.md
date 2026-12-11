@@ -9,6 +9,8 @@
 
 **[dontbemichael.com](https://dontbemichael.com)**
 
+Built by [Vivek Kumar](https://vivekkumar.ai) · [@vikceo on X](https://x.com/vikceo)
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./branding/reference/studio/home-dark.png">
   <img src="./branding/reference/studio/home-light.png" alt="The office: a pod for each department around Michael's glass office, and the Needs you board on the right with what waits on you" width="1240">
@@ -41,8 +43,8 @@ runs on your computer.
 > brings you only the calls that need you.
 
 > [!TIP]
-> **New in 0.4.3: run two separate businesses on one computer.** Each keeps its own settings,
-> passwords and files, and the business name in the top bar switches between them.
+> **New in 0.5.8: the office opens even when a setup file is held.** One member's unreadable
+> folder no longer stops the team, and automatic failure reports say what broke.
 
 ## Contents
 
@@ -139,7 +141,8 @@ business runs on, and each team member works from the one that matches its job.
 
 Outlook and Microsoft 365 are not supported yet. The Gmail and Calendar connected to your Claude
 account are separate: they are listed under Claude connectors in Settings, off until you turn them
-on and give them to a team member.
+on and give them to a team member. A mailbox reaches mail only: Google Calendar and Drive on any
+Google account come through Sign in with Google in Settings, Connections, Google.
 
 ## What the office does
 
@@ -251,12 +254,14 @@ and signs you in where you can see it, or takes an Anthropic API key instead.
 
 **Running the office**
 - **Needs you.** When the team needs a decision, Michael puts it on the Needs you board. Your answer goes back to whoever asked, and they remember it. Michael gets it too, as work he routes and then closes. Choices show as rows you pick with a click, and several questions get a line each; answer only some, or answer "Not yet", and the rest go back to whoever asked, who decides each one: drop it, settle it, ask again now or ask again later. Things only you can do wait on a card until you press Done, and notices with real stakes, such as money or a deadline, wait until you clear them with Got it or Don't show me these. A card about an email links that email, and a card that points to a file sums it up in a few lines: the result, up to three figures, what needs you, then the file. Minimize the board to a slim strip on the right edge that keeps the count in sight.
-- **Michael answers in the app.** A question you type in the Talk to Michael box opens a conversation above it. Each question shows where it stands, such as Michael has it, Waiting for you or Answered, and his reply arrives under it, with one count on the arrow beside the box and one notification per answer. It opens on your latest question, and older ones fold behind Show earlier. Commands such as /clear still go straight to his terminal. Scheduled outcomes, such as a weekly summary, arrive on Needs you as quiet Report cards you clear with Got it.
+- **Michael answers in the app.** A question you type in the Talk to Michael box opens a conversation above it. Each question shows where it stands, such as Michael has it, Waiting for you or Answered, and his reply arrives under it, with one count on the arrow beside the box and one notification per answer. Waiting for you is a link: it takes you to Michael's question with your reply started. It opens on your latest question, and older ones fold behind Show earlier. Commands such as /clear still go straight to his terminal. Scheduled outcomes, such as a weekly summary, arrive on Needs you as quiet Report cards you clear with Got it.
 - **Schedules.** Each team member's jobs on a clock live in the On a schedule section of its Access tab. Say when and which job ("Follow up on unpaid invoices", every weekday at 9), and the team member does it the way its Work style says. One job can have several "when" lines, like every 2 hours on weekdays plus 2 pm on weekends. A team member can ask for a schedule change; Michael decides it, and asks you on Needs you only when he can't settle it. Michael's Office schedule tab lists every job that is on.
 - **A mailbox for each team member.** Connect Gmail, Google Workspace, iCloud, Yahoo, Zoho or any other IMAP mailbox with an app password in Settings, Connections, Mailboxes. The password is tested before it is saved and stays encrypted on your computer. Then add it on a team member's Access tab to watch its inbox, and choose Can send, Send on approval or Draft only. Each mailbox has one team member watching it; others can be added to send only from it. Outlook is not supported yet.
+- **Connections in one place.** Settings, Connections opens with Don't Be Michael connections, the ones the app signs in and keeps itself: Mailboxes, Google, GitHub, WhatsApp and Other services, one line each with its state and its main button, its screen folded in place. The header counts what is connected and what needs you. Claude connectors follow below.
+- **Google Calendar and Drive.** In Settings, Connections, Google, sign in with Google in your browser, as many accounts as you like, none tied to your Claude login. On a team member's Access tab, give Calendar or Drive on each account as Off, Read only or Can change. Drive covers the files the office makes and the files you share with it, and an event can get a Google Meet link. Inviting guests from outside your business follows the team member's email Sending choice: Can send invites them, Send on approval makes the event without them and asks you on Needs you, and Draft only makes it without them and tells Michael. For team members on Claude. A build without the app's Google key shows Google as not in this build.
 - **Claude connectors.** Settings, Connections, Claude connectors lists every connector on your Claude account (HubSpot, Google Drive, Gmail, QuickBooks and the rest), read from Claude by itself. Each is off until you turn it on; then give it to the team members who need it on their Access tab. QuickBooks keeps Read only or Can make changes, and Oscar starts on and Read only. Your own Claude Code servers, plugin servers included, never reach the team.
-- **Integrations.** Add an outside service with a custom REST integration in Settings. Nobody has it until you give it to a team member on its Access tab, as Read only or Can change, and taking it away holds on the next call. The app keeps the key. A connection can hold one saved call: the team member sends only its words, and the app builds the request. For team members on Claude.
-- **Every team member's panel.** Profile first (the job, its folder and the instructions it works from), then Access (email, Claude connectors, integrations and schedules), Messages as a day by day history, Memory as readable notes, and Work, its session live.
+- **Integrations.** Add an outside service with a custom REST integration in Settings, Connections, Other services. Nobody has it until you give it to a team member on its Access tab, as Read only or Can change, and taking it away holds on the next call. The app keeps the key. A connection can hold one saved call: the team member sends only its words, and the app builds the request. For team members on Claude.
+- **Every team member's panel.** Profile first (the job, its folder and the instructions it works from), then Access (email, Google, Claude connectors, integrations and schedules), Messages as a day by day history, Memory as readable notes, and Work, its session live.
 - **Office, Tasks, Pulse, Who talks to whom.** Tabs in the top bar switch between the office, the whole task board, Pulse (what the office got done and what each team member costs, with ways to save that change nothing until you click Apply), and who talks to whom. Get featured in Pulse builds a case study page of your office in your own brand, for you to send us; it opens as a tab of its own. A file Michael names shows as a chip; open it, and Markdown, text, JSON, CSV and pictures get a tab of their own beside these. Word files show in a tab with their headings, lists and tables, and Excel, PowerPoint and PDF files show their words, each with Open in app for the file itself. A document a team member writes from an email or its attachment links the original file and the email. A team folder named on a card opens that folder.
 - **A fresh start without losing work.** A team member that has sat idle with a long conversation writes a handoff of anything unfinished, then starts fresh. You can bring the old conversation back.
 
@@ -264,6 +269,7 @@ and signs you in where you can see it, or takes an Anthropic API key instead.
 - **Company profile.** Your business name, owner, address, hours, time zone, currency and more, given to every team member. Change it in Settings.
 - **Company knowledge.** Add your documents and policies in Memory & Knowledge: Word, Excel, PowerPoint, PDF, and scans or photos (on a Mac or a Windows PC). Every team member can search them by words, and by meaning when MemPalace is installed, so "money back" finds your refund policy. Open one to read or change it in your own app; when you save, the team searches the new version.
 - **Company foundations.** One document of what each job needs to know about your business, such as who you sell to or your financial year. When a team member's work needs an answer that is still empty, Michael asks you for it on Needs you, weekly until it is answered, and what you teach the team fills it in too. A list, such as your customers or every place money comes in and goes out, stays open until you save it as the whole list, and anything the team's work saw that is missing from it waits on its card for you to add, mark Not ours or decide later.
+- **Business dictionary.** What words mean in your business, how they relate and the rules that hold, built from what the team learns as it works. Each new item reaches you as a card on Needs you with why the team needs it, who said it and their exact words, and nothing goes in until you approve, edit, merge or reject it. The team works only from your approved copy. Add, rename, merge or retire items in Settings, Memory & Knowledge.
 
 **Private folders**
 - Michael works in your business folder, and each team member works in its own folder inside it.
@@ -386,6 +392,9 @@ Contributions are welcome. Start with [`CONTRIBUTING.md`](./CONTRIBUTING.md). Fo
 idea? [Open an issue](https://github.com/agentvivekkumar/dontbemichael/issues).
 [`CONTRIBUTORS.md`](./CONTRIBUTORS.md) lists everyone with a merged pull request. Changes are in
 [`CHANGELOG.md`](./CHANGELOG.md).
+
+Don't Be Michael is built by [Vivek Kumar](https://vivekkumar.ai). Follow [@vikceo on X](https://x.com/vikceo) for
+updates.
 
 ## License
 

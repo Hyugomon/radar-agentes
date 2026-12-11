@@ -17,22 +17,24 @@
       "Slack"
     ],
     "pillars": {
+      "identidad": true,
+      "computadora": true,
       "memoria": true,
       "rutinas": true,
       "apps": true,
       "coordinacion": true,
       "aprobaciones": true,
-      "desatendido": false
+      "desatendido": true
     },
     "dimensions": {
-      "capacidad": 80,
-      "autonomia": 77,
-      "computadora": 83,
+      "capacidad": 83,
+      "autonomia": 80,
+      "computadora": 85,
       "memoria": 90,
-      "rutinas": 90,
+      "rutinas": 92,
       "equipo": 90,
-      "confianza": 90,
-      "producto": 72
+      "confianza": 92,
+      "producto": 77
     },
     "evidence": {
       "identidad": [
@@ -81,12 +83,21 @@
         {
           "text": "To keep working independently of your laptop, you need an always-on host, such as a separately configured server or the optional paid MausBot Cloud workspace.",
           "source": "https://www.mausbot.com/"
+        },
+        {
+          "text": "A fix release for servers of your own. A Cloud with many routines no longer freezes.",
+          "source": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.197"
+        },
+        {
+          "text": "This computer and My Cloud, together. If you have a personal Cloud, bots on this computer and on your Cloud show in one list, know about each other and can hand each other work.",
+          "source": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.182"
         }
       ]
     },
     "note": "README: cada bot tiene personalidad, modelo, computadora y apps; memoria y rutinas por bot; equipos y group chats; aprobaciones. Corre en tu máquina, así que no es 24/7 salvo que lo pongas en un VPS.",
-    "release_highlight": "v0.1.177 (y v0.1.170–v0.1.176): conversaciones bot-a-bot visibles en vivo, revisión \"Check before done\" por otro bot, auto-recordatorios, autocompactación y OpenCode en un clic.",
-    "release_impact": "Sube a 82.80 S (+1.35): Capacidad 78→80, Autonomía 74→77 y Producto 68→72. Desatendido sigue en falso para uso local sin nube/servidor."
+    "release_highlight": "v0.1.178–v0.1.201 (18 releases): Script Skill Burgers y rutinas en script, modo unificado equipo local + My Cloud en servidores propios, Local Apps instalables, Claude Agent SDK oficial, Grok Build + SuperGrok y fix de seguridad en conectores de red.",
+    "release_impact": "Sube a 85.15 S (+2.35) y completa ADN 100/100 (8/8): activa Desatendido al confirmar servidores Cloud propios con rutinas; Producto 72→77, Capacidad 80→83, Autonomía 77→80, Computadora 83→85, Rutinas 90→92 y Confianza 90→92.",
+    "judged_day": "2026-12-10"
   },
   "leepokai-codync": {
     "category": "teams",
@@ -166,14 +177,14 @@
     },
     "note": "Revisión v2.49.1–v2.53.0 (2026-11-22): añade trabajo en segundo plano con event box, rutinas y webhooks, Codync Cloud desde iOS/Android/escritorio, modo Advisor, ACP elicitation y app en Google Play. Rutinas y Desatendido pasan a ON (ADN 100).",
     "dimensions": {
-      "capacidad": 80,
-      "autonomia": 78,
-      "computadora": 86,
-      "memoria": 90,
-      "rutinas": 86,
+      "capacidad": 82,
+      "autonomia": 81,
+      "computadora": 87,
+      "memoria": 92,
+      "rutinas": 88,
       "equipo": 90,
       "confianza": 90,
-      "producto": 76
+      "producto": 80
     },
     "summary": "Convierte más de 40 agentes CLI (Claude Code, Codex, Gemini, Hermes, OpenCode…) en bots persistentes con memoria, rutinas, trabajo en segundo plano, aprobaciones, pantalla remota, Codync Cloud y apps nativas para macOS, Windows, Linux, iOS y Android.",
     "strengths": [
@@ -188,8 +199,9 @@
       "Ecosistema todavía mediano frente a plataformas más antiguas"
     ],
     "comparison": "Con rutinas, trabajo en segundo plano, Codync Cloud y Android ya cubre los 8/8 pilares de Grok Bot usando tus propios agentes CLI; su madurez de producto aún es menor.",
-    "release_highlight": "v2.53.0 (y v2.49–v2.52): Codync Cloud, rutinas con event box y watchdog, modo Advisor, subagentes en transcript y app Android en Google Play.",
-    "release_impact": "Sube a Tier S (+7.45, ADN 74→100): Rutinas 55→86, Autonomía 60→78, Computadora 83→86 y Producto 70→76; Rutinas y Desatendido pasan a ON."
+    "release_highlight": "v2.54.0–v2.60.0 (8 releases): carpetas y multiproyecto por bot, tareas en segundo plano que sobreviven reinicios del host, fallback automático por límite de cuota, hilos /plan con historial de versiones, editor visual de MEMORY.md, Stop instantáneo y servidores MCP por perfil de login.",
+    "release_impact": "Sube a 85.50 S (+1.90): Producto 76→80, Autonomía 78→81, Capacidad 80→82, Memoria 90→92, Rutinas 86→88 y Computadora 86→87.",
+    "judged_day": "2026-12-10"
   },
   "nanocoai-nanoclaw": {
     "category": "teams",
@@ -302,7 +314,8 @@
       "producto": 73
     },
     "release_highlight": "v2026.11.0 estable: llaves aisladas por agente (OneCLI 1.45), tarjetas de aprobación en gateway, creación de agentes desde plantillas, Cursor SDK y tarjetas KPI en Slack.",
-    "release_impact": "Sube a Tier S (+2.85, ADN 76→86): Confianza 55→76, Capacidad 80→82 y Producto 70→73; Aprobaciones pasa a ON."
+    "release_impact": "Revisión 2026-12-10: sin nuevas releases desde v2026.11.0 (2026-11-21); se mantiene sin cambios.",
+    "judged_day": "2026-12-10"
   },
   "nano-muse-nanomuse": {
     "category": "personal",
@@ -321,7 +334,20 @@
       "Voz",
       "Móvil"
     ],
-    "note": "Revisión previa + README: identidad, memoria y computer-use con aprobaciones en móvil, escritorio y web. Sin coordinación de varios bots."
+    "note": "Revisión previa + README: identidad, memoria y computer-use con aprobaciones en móvil, escritorio y web. Sin coordinación de varios bots.",
+    "dimensions": {
+      "capacidad": 80,
+      "autonomia": 80,
+      "computadora": 85,
+      "memoria": 92,
+      "rutinas": 55,
+      "equipo": 55,
+      "confianza": 90,
+      "producto": 58
+    },
+    "release_highlight": "v1.0.10 y v1.0.11 'Lantern': sincronización multidispositivo de SOUL.md/USER.md/MEMORY.md/IDENTITY.md/AGENTS.md, sincronización cifrada de proveedores BYOK y niveles locales de seguridad configurables (Cautious/Balanced/Unattended) en Android, iOS y escritorio.",
+    "release_impact": "Sube a 74.65 A (+1.25): Producto 51→58 y Memoria 90→92.",
+    "judged_day": "2026-12-10"
   },
   "modelflare-ai-anymodelbot": {
     "category": "personal",
@@ -344,17 +370,18 @@
     },
     "note": "README + revisión previa: workspace, memoria y control del escritorio por bot; multi-modelo, rutinas, canales y aprobaciones. No coordina varios bots entre sí.",
     "dimensions": {
-      "capacidad": 84,
+      "capacidad": 86,
       "autonomia": 78,
       "computadora": 89,
       "memoria": 90,
       "rutinas": 90,
       "equipo": 55,
       "confianza": 92,
-      "producto": 60
+      "producto": 65
     },
-    "release_highlight": "v0.1.47 (y v0.1.42–v0.1.46): sandbox estricto con bubblewrap en Linux, carpeta de trabajo in-place con aprobación fuera del límite, adjuntos ZIP/imágenes y generación de imágenes con confirmación de coste.",
-    "release_impact": "Sube a 79.35 A (+1.10): Confianza 90→92 y Producto 54→60 por sandbox bubblewrap, carpeta de trabajo y mejoras de UX."
+    "release_highlight": "v0.1.48–v0.1.53 (6 releases): canal WhatsApp nativo por QR sin servidor público, lectura de PDF/Word/Excel/PowerPoint y generación de Word/Excel, importación local de skills desde Claude Code/Codex/Cursor, LaTeX/Mermaid, chino tradicional y recarga in-app.",
+    "release_impact": "Sube a 80.40 S (+1.05): Capacidad 84→86 y Producto 60→65 al sumar WhatsApp y suite documental Office/PDF.",
+    "judged_day": "2026-12-10"
   },
   "anil-matcha-open-duet": {
     "category": "teams",
@@ -382,14 +409,14 @@
       "desatendido": true
     },
     "dimensions": {
-      "capacidad": 83,
-      "autonomia": 78,
-      "computadora": 85,
+      "capacidad": 86,
+      "autonomia": 81,
+      "computadora": 88,
       "memoria": 90,
       "rutinas": 90,
       "equipo": 90,
-      "confianza": 90,
-      "producto": 65
+      "confianza": 92,
+      "producto": 71
     },
     "strengths": [
       "Replica casi todo el listón: computadora aislada, rutinas, memoria y aprobaciones",
@@ -455,8 +482,9 @@
       ]
     },
     "note": "Revisión de release v0.8.6 (2026-11-11): espacios compartidos con miembros, roles y permisos, móvil chat-first y cambio de modelo. Se mantiene el slug histórico anil-matcha-open-duet.",
-    "release_highlight": "v0.8.7: servidores MCP personalizados con login en navegador, búsqueda de herramientas y compartición en equipo.",
-    "release_impact": "Sube a 82.65 S (+0.45): Capacidad 82→83 y Producto 63→65 por MCP compartido en equipo."
+    "release_highlight": "v0.8.8–v0.8.14 (7 releases): email y teléfono propios por agente (AgentMail/AgentPhone) con aprobaciones y auditoría, síntesis y perfiles de voz, workspace de datos DuckDB, runtime cloud 24/7, control nativo de escritorio, inbox/automatizaciones y auto-updater.",
+    "release_impact": "Sube a 85.10 S (+2.45): Producto 65→71, Capacidad 83→86, Autonomía 78→81, Computadora 85→88 y Confianza 90→92.",
+    "judged_day": "2026-12-10"
   },
   "rokaswk-threebot": {
     "category": "personal",
@@ -482,17 +510,18 @@
     },
     "note": "README: bot con memoria Markdown, rutinas, subagentes, navegador de T3 con control y aprobaciones. Depende de T3 Code y corre en tu máquina.",
     "dimensions": {
-      "capacidad": 64,
-      "autonomia": 66,
-      "computadora": 65,
+      "capacidad": 72,
+      "autonomia": 72,
+      "computadora": 72,
       "memoria": 90,
       "rutinas": 90,
       "equipo": 90,
       "confianza": 90,
-      "producto": 54
+      "producto": 66
     },
-    "release_highlight": "v0.1.15 (y v0.1.11–v0.1.14): instalador Windows en un clic + servicio en segundo plano, acceso móvil por QR, rutinas con modelo propio, salas que siguen subagentes y notificaciones push por bot.",
-    "release_impact": "Sube a 73.35 A (+3.30): Producto 40→54, Capacidad 60→64 y Autonomía 62→66 por madurez en Windows, móvil y salas."
+    "release_highlight": "v0.1.16–v0.1.45 (30 releases, repo migrado a swk-tools/threebot): máquinas enlazadas con failover automático, servidores MCP con OAuth, sincronización canónica .bot/skills/ entre Claude/Codex/Antigravity/Pi, parches de seguridad (GHSA-qm7q-q8h9-jg8q, GHSA-37g9-w4hg-h9qr, bloqueo de login), motor de temas, 8 idiomas y auto-update Windows con SHA-256.",
+    "release_impact": "Sube a 78.30 A (+4.95): Producto 54→66, Capacidad 64→72, Computadora 65→72 y Autonomía 66→72 tras un ciclo intenso de 30 releases.",
+    "judged_day": "2026-12-10"
   },
   "cosmicstack-labs-mercury-agent": {
     "category": "teams",
@@ -596,7 +625,8 @@
       "producto": 73
     },
     "release_highlight": "v1.5.5 (y v1.5.3–v1.5.4): apps móviles iOS/Android con llamadas de voz en ~2s, Google Workspace en un comando, defensa anti-prompt-injection, tokens de dispositivo y escalado humano multicanal.",
-    "release_impact": "Sube a 82.40 S (+1.70): Capacidad 74→78, Confianza 90→92 y Producto 67→73 por móvil/voz, Google Workspace y seguridad."
+    "release_impact": "Revisión 2026-12-10: sin nuevas releases desde v1.5.5 (2026-11-22); se mantiene sin cambios.",
+    "judged_day": "2026-12-10"
   },
   "opencrabs-opencrabs": {
     "category": "general",
@@ -611,7 +641,152 @@
       "Chat",
       "CLI"
     ],
-    "note": "Revisión previa + README: identidad, runtime persistente, rutinas y trabajo desatendido en Rust. Sin evidencia de apps GUI, memoria acumulada ni coordinación de equipo."
+    "note": "Revisión previa + README: identidad, runtime persistente, rutinas y trabajo desatendido en Rust. Sin evidencia de apps GUI, memoria acumulada ni coordinación de equipo.",
+    "pillars": {
+      "identidad": true,
+      "computadora": true,
+      "memoria": false,
+      "rutinas": true,
+      "apps": false,
+      "coordinacion": true,
+      "aprobaciones": true,
+      "desatendido": true
+    },
+    "dimensions": {
+      "capacidad": 78,
+      "autonomia": 77,
+      "computadora": 80,
+      "memoria": 60,
+      "rutinas": 90,
+      "equipo": 82,
+      "confianza": 84,
+      "producto": 68
+    },
+    "evidence": {
+      "identidad": [
+        {
+          "text": "Instead of a hardcoded system prompt, the agent assembles its personality, knowledge, and behavior from workspace files that can be edited between turns.",
+          "source": "https://github.com/opencrabs/opencrabs#readme"
+        },
+        {
+          "text": "After migrating, customize the new profile's `SOUL.md`, `USER.md`, and `config.toml` to give it a different personality and provider setup.",
+          "source": "https://github.com/opencrabs/opencrabs#readme"
+        },
+        {
+          "text": "If it has config files and brain/personality files, OpenCrabs can figure out the mapping.",
+          "source": "https://github.com/opencrabs/opencrabs#readme"
+        }
+      ],
+      "computadora": [
+        {
+          "text": "- **TUI** — to have the terminal UI open automatically on login, that's a terminal / desktop autostart, *not* the service installer: - **Linux desktop:** drop a `.desktop` file in `~/.config/autostart/` with `Exec=x-terminal-emulator -e opencrabs`.",
+          "source": "https://opencrabs.com"
+        },
+        {
+          "text": "The Linux archive carries `opencrabs.desktop` and `opencrabs.png` for the same reason, so your application menu has an entry with the real icon instead of a nameless terminal.",
+          "source": "https://github.com/opencrabs/opencrabs#readme"
+        },
+        {
+          "text": "Your terminal app needs filesystem access or the OS will block operations.",
+          "source": "https://github.com/opencrabs/opencrabs#readme"
+        }
+      ],
+      "memoria": [
+        {
+          "text": "Each session remembers its provider + model and restores it on switch | | **Fallback Providers** | Configure a chain of fallback providers — if the primary fails, each fallback is tried in sequence automatically.",
+          "source": "https://opencrabs.com"
+        },
+        {
+          "text": "**Per-session provider:** Each session remembers which provider and model it was using.",
+          "source": "https://github.com/opencrabs/opencrabs#readme"
+        },
+        {
+          "text": "This way OpenCrabs starts on boot, shuts down cleanly with the system, channels stay connected, and cron jobs keep ticking without you having to remember to start or stop it.",
+          "source": "https://github.com/opencrabs/opencrabs#readme"
+        }
+      ],
+      "rutinas": [
+        {
+          "text": "Use only when you genuinely cannot proceed without picking from a short list | | `cron_manage` | Schedule recurring jobs — create, list, enable/disable, delete.",
+          "source": "https://opencrabs.com"
+        },
+        {
+          "text": "### Cron Jobs — Scheduled Isolated Sessions Cron jobs run as isolated sessions in the background.",
+          "source": "https://opencrabs.com"
+        },
+        {
+          "text": "RSI scheduled as a cron job runs on the provider/model stored in the cron row itself (the `cron_manage` provider/model overrides), and `self_improvement_provider`/`self_improvement_model` are dormant there: changing them has no effect on cron-driven cycles.",
+          "source": "https://github.com/opencrabs/opencrabs#readme"
+        }
+      ],
+      "apps": [
+        {
+          "text": "#### Bot owner and owner-only commands Every channel has a `bot_owner` field (`[channels.telegram]`, `[channels.discord]`, `[channels.slack]`, `[channels.whatsapp]`, `[channels.trello]`).",
+          "source": "https://opencrabs.com"
+        },
+        {
+          "text": "**Deny-by-default access model (all channels):** if neither `allowed_users` (nor `allowed_phones`/`allowed_roles`) nor `bot_owner` is configured, the bot refuses all interactions — unconfigured installs are locked down by default on Telegram, Discord, Slack, and WhatsApp alike.",
+          "source": "https://github.com/opencrabs/opencrabs#readme"
+        },
+        {
+          "text": "Works in the TUI **and** every connected channel (Telegram, Discord, Slack, WhatsApp).",
+          "source": "https://github.com/opencrabs/opencrabs#readme"
+        }
+      ],
+      "coordinacion": [
+        {
+          "text": "Includes multi-agent debate (Bee Colony) with confidence-weighted consensus.",
+          "source": "https://github.com/opencrabs/opencrabs#readme"
+        },
+        {
+          "text": "#### Multi-Agent Orchestration OpenCrabs supports spawning specialized sub-agents that run autonomously in isolated sessions.",
+          "source": "https://opencrabs.com"
+        },
+        {
+          "text": "Auto-detects VPS environments and disables local embeddings | | **Dynamic Brain System** | System brain assembled from workspace MD files (SOUL, USER, AGENTS, TOOLS, MEMORY) — all editable live between turns | | **Multi-Agent Orchestration** | Spawn typed child agents (General, Explore, Plan, Code, Research) for parallel task execution.",
+          "source": "https://opencrabs.com"
+        },
+        {
+          "text": "This release wires crabs to crabs end to end: the desktop app switches between the local crab and a paired one, streams a session's live events over WebSocket and SSE, writes sessions remotely behind a2a:manage",
+          "source": "https://github.com/opencrabs/opencrabs/releases/tag/v0.6.2"
+        }
+      ],
+      "aprobaciones": [
+        {
+          "text": "Already unattended under the default `approval_policy`; `--auto-approve` / `--yolo` only when the policy is `ask`.",
+          "source": "https://github.com/opencrabs/opencrabs#readme"
+        },
+        {
+          "text": "| | **Owner-gated approvals** | Tool-approval and YOLO buttons re-check that the tapper is the owner on every channel, so a group member cannot approve a pending tool or flip the instance to unattended mode.",
+          "source": "https://opencrabs.com"
+        },
+        {
+          "text": "max_concurrent = 4 # tools per turn that may run in parallel (auto-approved batches only; 1 = fully sequential) plan_require_approval = true # true (default): a plan stays Editing until a human approves it (plan-card # button, /execute, reaction consent) or the agent approves under a # user-granted in-session autonomy.",
+          "source": "https://opencrabs.com"
+        },
+        {
+          "text": "and answers remote tool approvals on a card above the composer.",
+          "source": "https://github.com/opencrabs/opencrabs/releases/tag/v0.6.2"
+        }
+      ],
+      "desatendido": [
+        {
+          "text": "A background instance holding the profile is shut down on start, exactly as the terminal already preempts the daemon, and the transcript names the process it took over.",
+          "source": "https://github.com/opencrabs/opencrabs#readme"
+        },
+        {
+          "text": "Two tiers: - **65% — soft trigger:** spawns a background LLM compaction that summarizes history back down to ~65% of the budget.",
+          "source": "https://opencrabs.com"
+        },
+        {
+          "text": "Every widget resolves its colours through the theme engine, with no raw ANSI remaining (a suite-level guard fails on any new raw site), and themes can declare an optional canvas background (#1634).",
+          "source": "https://github.com/opencrabs/opencrabs#readme"
+        }
+      ]
+    },
+    "release_highlight": "v0.6.1 y v0.6.2 (1.029 commits): comunicación crab-a-crab end-to-end (a2a:manage, WebSocket/SSE), tarjetas de aprobación remota de herramientas, mensajes de voz end-to-end con Kokoro-82M local, tareas en segundo plano detenibles y parches RustSec.",
+    "release_impact": "Salta a 77.05 A (+8.75) y ADN 76 (+22): activa Coordinación (Equipo 55→82) y Aprobaciones (Confianza 55→84); suben Producto 59→68, Capacidad 72→78, Autonomía 74→77 y Computadora 77→80.",
+    "judged_day": "2026-12-10"
   },
   "microclaw-microclaw": {
     "category": "personal",
@@ -629,12 +804,154 @@
     ],
     "pillars": {
       "identidad": true,
+      "computadora": true,
+      "memoria": true,
+      "rutinas": true,
       "apps": false,
-      "coordinacion": false,
-      "aprobaciones": false,
+      "coordinacion": true,
+      "aprobaciones": true,
       "desatendido": true
     },
-    "note": "README: asistente self-hosted que vive en canales de chat, con memoria, rutinas y trabajo en segundo plano. No opera apps GUI."
+    "note": "README: asistente self-hosted que vive en canales de chat, con memoria, rutinas y trabajo en segundo plano. No opera apps GUI.",
+    "dimensions": {
+      "capacidad": 78,
+      "autonomia": 76,
+      "computadora": 78,
+      "memoria": 90,
+      "rutinas": 90,
+      "equipo": 84,
+      "confianza": 86,
+      "producto": 74
+    },
+    "evidence": {
+      "identidad": [
+        {
+          "text": "Read implementation details Personal Infrastructure Agent Run one Server across chats with memory, scheduling, and shell or file tools.",
+          "source": "https://microclaw.org"
+        },
+        {
+          "text": "In MicroClaw Code, Ctrl+B moves a running command to the background and `/jobs` manages background work; `/rewind` takes the conversation back along with the files; sub-agents get their own model (`model.roles.subagent`) and can run as project agents with a `tools` list; and `permissions.reviewer: approve` lets the approval reviewer approve calls it rates SAFE.",
+          "source": "https://github.com/microclaw/microclaw#readme"
+        },
+        {
+          "text": "**MicroClaw Code** (`mccode`) is a coding agent for [Zed](https://zed.dev) and the terminal that works directly in your repository and verifies its edits with your project's own checks.",
+          "source": "https://github.com/microclaw/microclaw#readme"
+        }
+      ],
+      "computadora": [
+        {
+          "text": "Agents, Skills, events, and controls Local and authenticated remote Workers No Server, channel, or desktop UI dependency Add to your Rust project cargo add microclaw-sdk --features full Copy Start integrating → 0 2 For developers MicroClaw Code For coding in your own repositories A coding agent for Zed's Agent Panel and your terminal.",
+          "source": "https://microclaw.org"
+        },
+        {
+          "text": "**MicroClaw Code** (`mccode`) is a coding agent for [Zed](https://zed.dev) and the terminal that works directly in your repository and verifies its edits with your project's own checks.",
+          "source": "https://github.com/microclaw/microclaw#readme"
+        },
+        {
+          "text": "```json \"agent_servers\": { \"MicroClaw Code\": { \"type\": \"custom\", \"command\": \"/path/to/mccode\", \"args\": [\"acp\"] } } ``` Or run it in the terminal: `cd path/to/your/repo && mccode`.",
+          "source": "https://microclaw.org"
+        }
+      ],
+      "memoria": [
+        {
+          "text": "It is designed for work that lasts longer than one request: multi-step tool use, resumable sessions, durable delivery, persistent memory, scheduled tasks, and governed extensions all run in the same runtime.",
+          "source": "https://github.com/microclaw/microclaw#readme"
+        },
+        {
+          "text": "Resume session state and load relevant memory, skills, and runtime context.",
+          "source": "https://github.com/microclaw/microclaw#readme"
+        },
+        {
+          "text": "**`microclaw-sdk`** lets other Rust applications run the same channel-independent Agent Engine, tools, policy, memory, skills, and runtime events.",
+          "source": "https://github.com/microclaw/microclaw#readme"
+        }
+      ],
+      "rutinas": [
+        {
+          "text": "Scheduler + Background Tasks Recurring and one-shot tasks run through the same runtime.",
+          "source": "https://microclaw.org"
+        },
+        {
+          "text": "Download it free ↗ Get started in Zed → 0 3 Always on MicroClaw Server For services, channels, and automation Run a durable agent service for chat channels, Web and agent APIs, schedules, and background work.",
+          "source": "https://microclaw.org"
+        },
+        {
+          "text": "**MicroClaw Server** (`microclaw`) runs continuously for chat channels, Web, APIs, scheduling, and automation.",
+          "source": "https://github.com/microclaw/microclaw#readme"
+        }
+      ],
+      "apps": [
+        {
+          "text": "## Community and contributing Questions and ideas are welcome on [Discord](https://discord.gg/eGzEaP6TzR) and [Reddit](https://www.reddit.com/r/microclaw/).",
+          "source": "https://microclaw.org"
+        },
+        {
+          "text": "One embeddable Rust agent core for Server, MicroClaw Code, and your own apps.",
+          "source": "https://microclaw.org"
+        },
+        {
+          "text": "Embeddable Rust SDK Server, Code, and third-party apps use the same Agent Engine through stable run contracts.",
+          "source": "https://microclaw.org"
+        }
+      ],
+      "coordinacion": [
+        {
+          "text": "Bounded Subagents A Main Agent can delegate observable, cancellable work to bounded native or ACP workers.",
+          "source": "https://microclaw.org"
+        },
+        {
+          "text": "Server + Code Embeddable SDK SQLite Persistence 0 1 Build with it Rust SDK For Rust product and platform teams Embed the complete Agent Engine—or only its stable lifecycle contracts—inside your own application.",
+          "source": "https://microclaw.org"
+        },
+        {
+          "text": "Use MicroClaw for real workloads From individual operators to platform teams, one runtime covers multiple paths.",
+          "source": "https://microclaw.org"
+        },
+        {
+          "text": "External coding agents you manage from the chat: each run on its own git branch, the agent's permission mode set by MicroClaw, several agents at once, ordered merges with tests, and runs that survive a restart.",
+          "source": "https://github.com/microclaw/microclaw/releases/tag/v1.6.0"
+        }
+      ],
+      "aprobaciones": [
+        {
+          "text": "In MicroClaw Code, Ctrl+B moves a running command to the background and `/jobs` manages background work; `/rewind` takes the conversation back along with the files; sub-agents get their own model (`model.roles.subagent`) and can run as project agents with a `tools` list; and `permissions.reviewer: approve` lets the approval reviewer approve calls it rates SAFE.",
+          "source": "https://github.com/microclaw/microclaw#readme"
+        },
+        {
+          "text": "Recommended in Zed: diffs, approval cards, modes, and models Full-screen terminal UI and scriptable -p mode Automatic build, lint, and test verification Install, then add it to Zed curl -fsSL https://microclaw.org/install-mccode.sh | bash && mccode setup Copy No Zed yet?",
+          "source": "https://microclaw.org"
+        },
+        {
+          "text": "- **A coding agent that checks its work.** MicroClaw Code edits your repository with reviewable diffs and approvals, then runs your project's build and lint checks and hands failures back to the agent.",
+          "source": "https://github.com/microclaw/microclaw#readme"
+        },
+        {
+          "text": "with default each file write and each command with side effects comes to the chat as a permission request.",
+          "source": "https://github.com/microclaw/microclaw/releases/tag/v1.6.0"
+        },
+        {
+          "text": "live tests of Telegram and Discord in a real client: private chat, first-chat onboarding, commands, approval buttons, group mentions and file sending all work on both",
+          "source": "https://github.com/microclaw/microclaw/releases/tag/v1.8.1"
+        }
+      ],
+      "desatendido": [
+        {
+          "text": "Use MicroClaw as an always-on Server, as a coding agent in Zed or your terminal, or as an SDK inside your own Rust product.",
+          "source": "https://microclaw.org"
+        },
+        {
+          "text": "Download it free ↗ Get started in Zed → 0 3 Always on MicroClaw Server For services, channels, and automation Run a durable agent service for chat channels, Web and agent APIs, schedules, and background work.",
+          "source": "https://microclaw.org"
+        },
+        {
+          "text": "Scheduler + Background Tasks Recurring and one-shot tasks run through the same runtime.",
+          "source": "https://microclaw.org"
+        }
+      ]
+    },
+    "release_highlight": "v1.0.0–v1.8.7 (24 releases): lanzamiento estable 1.0 con Server + Rust SDK (/api/v1), gestión multi-agente ACP en ramas git con merges ordenados, botones y prompts de aprobación en Telegram/Discord/Slack, memoria unificada SQLite/Postgres+pgvector, agenda proactiva gobernada, nuevo setup interactivo y parches RUSTSEC.",
+    "release_impact": "Salta a 80.90 S (+10.05) y ADN 86 (+22): activa Coordinación (Equipo 55→84) y Aprobaciones (Confianza 55→86); suben Capacidad 70→78, Autonomía 68→76, Producto 66→74 y Computadora 75→78.",
+    "judged_day": "2026-12-10"
   },
   "orkas-ai-orkas": {
     "category": "teams",
@@ -691,8 +1008,19 @@
       ]
     },
     "note": "README: proyectos con memoria, 16 especialistas, un Commander que delega y automatizaciones programadas. Es local-first; no hay evidencia de operar apps GUI ni aprobaciones formales.",
-    "release_highlight": "v2026.11.16: Content workbench, líneas de tiempo de vídeo, etiquetas Orkas·Voice y herramientas mejoradas de imágenes RAW, PDF y Office.",
-    "release_impact": "Se mantiene en 79.60 A: mejoras creativas y multimedia sin cambios en aprobaciones ni ejecución desatendida."
+    "release_highlight": "v2026.11.26–v2026.12.11 (3 releases): gestión local de conectores y agentes CLI reanudables, mejoras de timeline de video/audio local y estabilidad de agentes del Marketplace.",
+    "release_impact": "Sube a 79.90 A (+0.30): Capacidad 84→85 y Producto 59→60; sigue en Tier A al faltar aprobaciones y ejecución desatendida.",
+    "dimensions": {
+      "capacidad": 85,
+      "autonomia": 82,
+      "computadora": 89,
+      "memoria": 90,
+      "rutinas": 90,
+      "equipo": 90,
+      "confianza": 55,
+      "producto": 60
+    },
+    "judged_day": "2026-12-10"
   },
   "agentvivekkumar-dontbemichael": {
     "category": "teams",
@@ -707,17 +1035,18 @@
     ],
     "note": "Revisión previa + README: oficina de agentes de escritorio con identidad, memoria, computadora y coordinación; aprobaciones.",
     "dimensions": {
-      "capacidad": 62,
-      "autonomia": 55,
+      "capacidad": 67,
+      "autonomia": 60,
       "computadora": 67,
       "memoria": 90,
       "rutinas": 55,
       "equipo": 90,
       "confianza": 90,
-      "producto": 50
+      "producto": 57
     },
-    "release_highlight": "v0.4.3 (y v0.4.2): soporte para gestionar varios negocios separados en el mismo equipo y adjuntos de archivos visibles en tarjetas de aprobación.",
-    "release_impact": "Sube a 67.60 B (+0.45): Producto 47→50 por soporte multi-negocio y mejoras en tarjetas de aprobación."
+    "release_highlight": "v0.4.4–v0.5.8 (15 releases): Google Calendar y Drive con permisos granulares por miembro (Off/Read-only/Can change), enlaces Google Meet, control de aprobación para invitados externos, nuevos modelos y mayor resiliencia en Windows.",
+    "release_impact": "Sube a 70.15 A (+2.55): Producto 50→57, Capacidad 62→67 y Autonomía 55→60; asciende a Tier A.",
+    "judged_day": "2026-12-10"
   },
   "sentelabsai-openexecutive": {
     "category": "teams",
@@ -746,14 +1075,14 @@
       "desatendido": true
     },
     "dimensions": {
-      "capacidad": 82,
-      "autonomia": 78,
-      "computadora": 62,
-      "memoria": 84,
+      "capacidad": 84,
+      "autonomia": 80,
+      "computadora": 66,
+      "memoria": 86,
       "rutinas": 82,
       "equipo": 90,
       "confianza": 90,
-      "producto": 70
+      "producto": 73
     },
     "summary": "Equipo ejecutivo open source (ahora bajo ForeactLabs) con una voz unificada, memoria episódica en SQLite, scheduler integrado, aprobaciones por montos/reglas, extensión de Chrome para operar webs e integraciones con Slack, Google Chat, Email, Google Workspace, Microsoft 365 y MCP.",
     "weaknesses": [
@@ -883,8 +1212,9 @@
         }
       ]
     },
-    "release_highlight": "v0.7.7 (y v0.7.4–v0.7.6): navegador del usuario desde extensión Chrome, aprobación directa en chat/Slack/Google Chat con \"Or tell me\", página Schedule y workflows en segundo plano.",
-    "release_impact": "Sube a 78.40 A (+7.35, ADN 32→82): Memoria, Rutinas, Apps reales y Desatendido pasan a ON con evidencia del README y releases v0.7.5–v0.7.7."
+    "release_highlight": "v0.7.8–v0.8.5 (7 releases): puerta única de delegación con entrenamiento, tarjetas de alerta con Undo y conversación directa, hand-over de navegador en segundo plano, compartición de artefactos, páginas de memoria por tema, resúmenes semanales y respuestas en tópicos de Telegram.",
+    "release_impact": "Sube a 80.35 S (+1.95): Computadora 62→66, Producto 70→73, Capacidad 82→84, Autonomía 78→80 y Memoria 84→86.",
+    "judged_day": "2026-12-10"
   },
   "rowboatlabs-rowboat": {
     "category": "teams",
@@ -909,21 +1239,21 @@
       "identidad": true,
       "computadora": false,
       "memoria": true,
-      "rutinas": false,
+      "rutinas": true,
       "apps": false,
       "coordinacion": true,
       "aprobaciones": true,
       "desatendido": false
     },
     "dimensions": {
-      "capacidad": 80,
-      "autonomia": 68,
+      "capacidad": 82,
+      "autonomia": 74,
       "computadora": 60,
       "memoria": 90,
-      "rutinas": 60,
-      "equipo": 82,
+      "rutinas": 78,
+      "equipo": 86,
       "confianza": 78,
-      "producto": 76
+      "producto": 78
     },
     "strengths": [
       "Equipos de AI coworkers en Spaces: agentes hosted o locales con rol, personalidad y espacio compartido",
@@ -943,6 +1273,66 @@
           "source": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.0.9"
         }
       ],
+      "computadora": [
+        {
+          "text": "It indexes your work into a living knowledge graph and uses that to get work done: email client, notes, browser, code mode, meeting note taker, and workspaces for different projects.",
+          "source": "https://github.com/rowboatlabs/rowboat#readme"
+        },
+        {
+          "text": "--- ## The Rowboat desktop app The desktop app is a personal AI assistant that runs on your machine and joins your spaces as you.",
+          "source": "https://www.rowboatlabs.com"
+        },
+        {
+          "text": "They can connect to tools, search the web, use the browser and write code using Claude Code or Codex.",
+          "source": "https://github.com/rowboatlabs/rowboat#readme"
+        }
+      ],
+      "memoria": [
+        {
+          "text": "Rowboat maintains **long-lived knowledge** instead: - context accumulates over time - relationships are explicit and inspectable - notes are editable by you, not hidden inside a model - everything lives on your machine as plain Markdown The result is memory that compounds, rather than retrieval that starts cold every time.",
+          "source": "https://www.rowboatlabs.com"
+        },
+        {
+          "text": "It indexes your work into a living knowledge graph and uses that to get work done: email client, notes, browser, code mode, meeting note taker, and workspaces for different projects.",
+          "source": "https://github.com/rowboatlabs/rowboat#readme"
+        },
+        {
+          "text": "Type `@rowboat` in a space and your Rowboat works with your context on your machine, then brings the result back to the room as you.",
+          "source": "https://github.com/rowboatlabs/rowboat#readme"
+        }
+      ],
+      "rutinas": [
+        {
+          "text": "</td> <td width=\"60%\"> <img width=\"1512\" height=\"948\" alt=\"Email screenshot\" src=\"assets/readme-dark/email.png\" /> </td> </tr> <tr> <td width=\"40%\" valign=\"middle\"> <h3>Background agents</h3> You can set up background agents that run on events like new email or on schedule like every day at 8am.",
+          "source": "https://www.rowboatlabs.com"
+        },
+        {
+          "text": "That means you can plug in (for example) search, databases, CRMs, support tools, and automations - or your own internal tools.",
+          "source": "https://github.com/rowboatlabs/rowboat#readme"
+        },
+        {
+          "text": "</td> <td width=\"60%\"> <img width=\"1512\" height=\"951\" alt=\"Background agents screenshot\" src=\"assets/readme-dark/background-agents.png\" /> </td> </tr> <tr> <td width=\"40%\" valign=\"middle\"> <h3>Built-in Browser</h3> Rowboat includes a browser that lets you and assistant collaborate on web tasks.",
+          "source": "https://www.rowboatlabs.com"
+        },
+        {
+          "text": "Agents that run the space: every space gets its own agent. Spaces gain tasks, an org chart with teams, autonomous mode, and a calendar. Super agents can set up new agents end to end in chat. Connections: connect an app to a space and get its updates there.",
+          "source": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.4"
+        }
+      ],
+      "apps": [
+        {
+          "text": "</td> <td width=\"60%\"> <img width=\"1512\" height=\"949\" alt=\"Apps screenshot\" src=\"assets/readme-dark/apps.png\" /> </td> </tr> <tr> <td width=\"40%\" valign=\"middle\"> <h3>Integrations</h3> Includes one-click integrations to most popular products.",
+          "source": "https://www.rowboatlabs.com"
+        },
+        {
+          "text": "</td> <td width=\"60%\"> <img width=\"1512\" height=\"949\" alt=\"Code mode screenshot\" src=\"assets/readme-dark/code-mode.png\" /> </td> </tr> <tr> <td width=\"40%\" valign=\"middle\"> <h3>Apps</h3> You can build your own work surfaces inside Rowboat — they get access to all the tools and integrations, and you can share them with other people.",
+          "source": "https://www.rowboatlabs.com"
+        },
+        {
+          "text": "It is open source, in this repo at [`apps/harbor`](apps/harbor), and it is what Rowboat's hosted servers run.",
+          "source": "https://github.com/rowboatlabs/rowboat#readme"
+        }
+      ],
       "coordinacion": [
         {
           "text": "Managed agents gain Composio integrations for connected services, and super agents can create other agents to delegate work to, with permission prompts on by default.",
@@ -954,10 +1344,21 @@
           "text": "Choose who can ask each agent for help, follow its progress, and handle approvals in the conversation.",
           "source": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.0.9"
         }
+      ],
+      "desatendido": [
+        {
+          "text": "</td> <td width=\"60%\"> <img width=\"1512\" height=\"948\" alt=\"Email screenshot\" src=\"assets/readme-dark/email.png\" /> </td> </tr> <tr> <td width=\"40%\" valign=\"middle\"> <h3>Background agents</h3> You can set up background agents that run on events like new email or on schedule like every day at 8am.",
+          "source": "https://www.rowboatlabs.com"
+        },
+        {
+          "text": "</td> <td width=\"60%\"> <img width=\"1512\" height=\"951\" alt=\"Background agents screenshot\" src=\"assets/readme-dark/background-agents.png\" /> </td> </tr> <tr> <td width=\"40%\" valign=\"middle\"> <h3>Built-in Browser</h3> Rowboat includes a browser that lets you and assistant collaborate on web tasks.",
+          "source": "https://www.rowboatlabs.com"
+        }
       ]
     },
-    "release_highlight": "v1.0.9: Spaces con AI teammates, roles, agentes hosted y aprobaciones; superagentes y Composio.",
-    "release_impact": "Sube a Tier A (+8.05): Equipo 55→82 y Confianza 55→78; Identidad, Coordinación y Aprobaciones pasan a ON. Computadora sigue en falso."
+    "release_highlight": "v1.1.0–v1.1.4 (5 releases): regreso de organizaciones, Spaces operados por agentes con tareas, organigrama de equipos, modo autónomo, calendario y conexiones de apps con eventos en vivo.",
+    "release_impact": "Sube a 77.30 A (+3.70) y ADN 58 (+16): activa Rutinas (60→78), Autonomía 68→74, Equipo 82→86, Capacidad 80→82 y Producto 76→78.",
+    "judged_day": "2026-12-10"
   },
   "agentscope-ai-qwenpaw": {
     "category": "teams",
@@ -1125,8 +1526,9 @@
         }
       ]
     },
-    "release_highlight": "v2.3.1-beta.1 (y v2.3.0/post1): aprobación obligatoria para envíos de correo/HTTP/uploads en shell, seguimiento de cron, plugins de terceros y modelos locales Piccolo.",
-    "release_impact": "Sube a Tier A (+12.35, ADN 28→100): Memoria, Rutinas, Apps, Coordinación, Aprobaciones y Desatendido pasan a ON con evidencia verificada."
+    "release_highlight": "v2.3.1-beta.2: correcciones de manejo de errores RPC en plugins, consola y coroutines en rama beta.",
+    "release_impact": "Sin cambio de puntaje (78.05 A): parche de estabilidad sobre la línea 2.3.1-beta.",
+    "judged_day": "2026-12-10"
   },
   "netease-youdao-lobsterai": {
     "category": "general",
@@ -1141,17 +1543,129 @@
     ],
     "note": "Revisión previa + README: agente de escritorio construido sobre OpenClaw que ejecuta tareas reales en tu computadora. Sin evidencia de equipo o rutinas.",
     "dimensions": {
-      "capacidad": 78,
-      "autonomia": 74,
-      "computadora": 55,
-      "memoria": 60,
-      "rutinas": 55,
-      "equipo": 55,
-      "confianza": 55,
-      "producto": 61
+      "capacidad": 82,
+      "autonomia": 77,
+      "computadora": 60,
+      "memoria": 78,
+      "rutinas": 58,
+      "equipo": 78,
+      "confianza": 74,
+      "producto": 68
     },
-    "release_highlight": "2026.11.20 (y 2026.11.16): contexto seleccionable hasta 1M tokens, edición de mensajes con historial de versiones, lectura en voz alta, búsqueda full-text y asistente PPT.",
-    "release_impact": "Sube a 62.70 B (+0.60): Capacidad 76→78 y Producto 59→61."
+    "release_highlight": "2026.11.27–2026.12.3 (3 releases): migración completa de motor desde OpenClaw a DeepSeek Harness (DSH, 106 PRs), colaboración y delegación entre agentes especialistas, control remoto móvil con aprobaciones, marketplace de conectores y restauración de todos los canales IM (WeCom/Weixin/Feishu/DingTalk/QQ/Telegram/Discord/POPO).",
+    "release_impact": "Salta a 71.85 A (+9.15) y ADN 46 (+32): activa Memoria, Coordinación y Aprobaciones tras la migración a DSH; suben Equipo 55→78, Memoria 60→78, Confianza 55→74, Producto 61→68, Computadora 55→60 y Capacidad 78→82.",
+    "pillars": {
+      "identidad": false,
+      "computadora": false,
+      "memoria": true,
+      "rutinas": false,
+      "apps": true,
+      "coordinacion": true,
+      "aprobaciones": true,
+      "desatendido": false
+    },
+    "evidence": {
+      "identidad": [
+        {
+          "text": "Multi-instance platforms can route each bot to a different agent.",
+          "source": "https://github.com/netease-youdao/LobsterAI#readme"
+        },
+        {
+          "text": "| | **Library** | Every file your agents create, collected in one place across sessions, both local and shared.",
+          "source": "https://lobsterai.youdao.com"
+        },
+        {
+          "text": "<div align=\"center\"> <img src=\"public/logo.png\" alt=\"LobsterAI logo\" width=\"88\" /> # LobsterAI **The open-source desktop AI agent that does real work on your computer.** Describe a task in plain language.",
+          "source": "https://lobsterai.youdao.com"
+        }
+      ],
+      "computadora": [
+        {
+          "text": "<div align=\"center\"> <img src=\"public/logo.png\" alt=\"LobsterAI logo\" width=\"88\" /> # LobsterAI **The open-source desktop AI agent that does real work on your computer.** Describe a task in plain language.",
+          "source": "https://lobsterai.youdao.com"
+        },
+        {
+          "text": "| | **Computer use** | Let the agent operate desktop apps on Windows x64 and macOS 13 or later.",
+          "source": "https://lobsterai.youdao.com"
+        },
+        {
+          "text": "LobsterAI reads your files, runs tools, drives a browser,<br/> edits Office documents, and hands back finished work — at your desk or from your phone.",
+          "source": "https://lobsterai.youdao.com"
+        }
+      ],
+      "memoria": [
+        {
+          "text": "| | **Memory and Dreaming** | Durable memory files, plus optional scheduled \"Dreaming\" runs that consolidate what the agent learned, so preferences carry across sessions.",
+          "source": "https://lobsterai.youdao.com"
+        },
+        {
+          "text": "- The renderer is sandboxed with context isolation and talks to the main process only through the preload IPC bridge.",
+          "source": "https://github.com/netease-youdao/LobsterAI#readme"
+        },
+        {
+          "text": "Agent memory and runtime state live alongside it under `openclaw/`.",
+          "source": "https://github.com/netease-youdao/LobsterAI#readme"
+        },
+        {
+          "text": "This release moves the agent engine from OpenClaw to DeepSeek Harness (DSH) — 106 PRs... Sessions, experts, memory, IM channels, media generation, office editing and plugins were all rebuilt on the new engine.",
+          "source": "https://github.com/netease-youdao/LobsterAI/releases/tag/2026.11.27"
+        }
+      ],
+      "rutinas": [
+        {
+          "text": "**Go further.** Install kits from **Kits · Skills · Connectors**, set up recurring work in **Scheduled Tasks**, or connect a chat app under **Settings → IM Bot**.",
+          "source": "https://github.com/netease-youdao/LobsterAI#readme"
+        },
+        {
+          "text": "- **It keeps working when you step away.** Schedule recurring jobs, or message your desktop agent from WeChat, Feishu, DingTalk, Telegram, and more.",
+          "source": "https://github.com/netease-youdao/LobsterAI#readme"
+        },
+        {
+          "text": "| | **Skills** | Built-in skills for documents, spreadsheets, slides, PDFs, web search, browser automation, image and video generation, stock research, writing, email, and more.",
+          "source": "https://lobsterai.youdao.com"
+        }
+      ],
+      "apps": [
+        {
+          "text": "| | **IM channels** | WeChat, WeCom, DingTalk, Feishu/Lark, QQ, NetEase IM, NetEase Bee, POPO, Telegram, Discord, and email.",
+          "source": "https://lobsterai.youdao.com"
+        },
+        {
+          "text": "- **It keeps working when you step away.** Schedule recurring jobs, or message your desktop agent from WeChat, Feishu, DingTalk, Telegram, and more.",
+          "source": "https://github.com/netease-youdao/LobsterAI#readme"
+        },
+        {
+          "text": "| | **Computer use** | Let the agent operate desktop apps on Windows x64 and macOS 13 or later.",
+          "source": "https://lobsterai.youdao.com"
+        }
+      ],
+      "coordinacion": [
+        {
+          "text": "Agents that work together — cross-agent collaboration and specialist delegation let the main agent hand off subtasks to dedicated specialists (#3137)",
+          "source": "https://github.com/netease-youdao/LobsterAI/releases/tag/2026.11.27"
+        }
+      ],
+      "aprobaciones": [
+        {
+          "text": "**Give it a task.** Pick a working folder, describe what you want, and approve actions as it works.",
+          "source": "https://github.com/netease-youdao/LobsterAI#readme"
+        },
+        {
+          "text": "It owns sessions, messages, permissions, artifacts, agents, and IM bindings, and stores them locally in SQLite.",
+          "source": "https://github.com/netease-youdao/LobsterAI#readme"
+        },
+        {
+          "text": "- File operations, shell commands, and network access are permission-gated, and the agent asks before it acts.",
+          "source": "https://github.com/netease-youdao/LobsterAI#readme"
+        },
+        {
+          "text": "Mobile remote control runs on the DSH runtime, so phone sessions behave like desktop ones — subagent activations, job settlement, and approvals for paid media generation all survive the trip.",
+          "source": "https://github.com/netease-youdao/LobsterAI/releases/tag/2026.12.3"
+        }
+      ],
+      "desatendido": []
+    },
+    "judged_day": "2026-12-10"
   },
   "gcwing-openbitfun": {
     "category": "general",
@@ -1181,14 +1695,14 @@
       "desatendido": true
     },
     "dimensions": {
-      "capacidad": 78,
+      "capacidad": 80,
       "autonomia": 72,
       "computadora": 81,
       "memoria": 80,
       "rutinas": 76,
       "equipo": 55,
       "confianza": 78,
-      "producto": 64
+      "producto": 67
     },
     "evidence": {
       "identidad": [
@@ -1287,8 +1801,9 @@
         }
       ]
     },
-    "release_highlight": "v1.0.12 (y v1.0.11): aprobación de herramientas basada en modelo, recuperación remota con Telegram/Feishu/WeChat, workbench LaTeX/PDF, cron y transporte WebSocket.",
-    "release_impact": "Sube a Tier A (+7.90, ADN 32→78): Memoria, Rutinas, Aprobaciones y Desatendido pasan a ON."
+    "release_highlight": "v1.0.13 y beta pública v2.0.0-beta.1–beta.3: nueva generación 2.0 con superficies UI unificadas e instalador firmado para Windows.",
+    "release_impact": "Sube a 73.90 A (+0.75): Capacidad 78→80 y Producto 64→67 por el inicio de la beta pública 2.0.",
+    "judged_day": "2026-12-10"
   },
   "makecindy-cindy": {
     "category": "teams",
@@ -1318,18 +1833,18 @@
       "rutinas": true,
       "apps": true,
       "coordinacion": true,
-      "aprobaciones": false,
+      "aprobaciones": true,
       "desatendido": true
     },
     "dimensions": {
-      "capacidad": 78,
-      "autonomia": 74,
-      "computadora": 82,
-      "memoria": 82,
-      "rutinas": 82,
-      "equipo": 82,
-      "confianza": 60,
-      "producto": 68
+      "capacidad": 82,
+      "autonomia": 78,
+      "computadora": 84,
+      "memoria": 88,
+      "rutinas": 86,
+      "equipo": 88,
+      "confianza": 80,
+      "producto": 75
     },
     "summary": "Agente y equipo de compañeros open source multiplataforma (macOS, Windows, Linux, iOS y Android) con escritorio remoto desde móvil, hosts en la nube, Lead/Workers colaborativos en grupo, memoria sincronizada, automatizaciones por evento/horario y motor de plugins.",
     "weaknesses": [
@@ -1454,6 +1969,14 @@
         {
           "text": "Install a connection, inspect its permissions and authorize your account.",
           "source": "https://cindy.app"
+        },
+        {
+          "text": "记忆改为账号级… 访客轮次写入记忆前会先征求你的确认… 跨电脑任务改为本机直接校验授权",
+          "source": "https://github.com/makecindy/cindy/releases/tag/v0.1.170"
+        },
+        {
+          "text": "语音审批摘要不再把直连工具参数发送给外部语音服务",
+          "source": "https://github.com/makecindy/cindy/releases/tag/v0.1.163-beta"
         }
       ],
       "desatendido": [
@@ -1467,8 +1990,9 @@
         }
       ]
     },
-    "release_highlight": "v0.1.144 (y v0.1.141–v0.1.143): colaboración multi-agente Lead/Workers, bandeja de tareas, hosts cloud/Linux, motor de plugins compartido y reconexión móvil en <2s.",
-    "release_impact": "Sube a Tier A (+12.15, ADN 32→90): Identidad, Memoria, Rutinas, Coordinación y Desatendido pasan a ON; Producto 52→68."
+    "release_highlight": "v0.1.145–v0.1.173-beta (28 releases): vista de orquestación de equipos, memoria a nivel de cuenta con recibos editables y confirmación antes de escritura de invitados, bots IM (Feishu/Lark/Discord/Telegram) y Cloud Cindy con rutinas, voz en tiempo real + CarPlay, pools de cuentas OpenAI/enrutamiento inteligente y escritorio Linux completo.",
+    "release_impact": "Sube a 82.05 S (+6.15) y completa ADN 100/100 (8/8): activa Aprobaciones (Confianza 60→80), Producto 68→75, Memoria 82→88, Equipo 82→88, Capacidad 78→82, Autonomía 74→78 y Rutinas 82→86.",
+    "judged_day": "2026-12-10"
   },
   "rome-os-rome": {
     "category": "general",
@@ -1487,17 +2011,133 @@
     ],
     "note": "Revisión previa + README: agente personal que vive en un entorno persistente, con memoria y ejecución. Sin evidencia de trabajo desatendido.",
     "dimensions": {
-      "capacidad": 73,
-      "autonomia": 67,
-      "computadora": 75,
+      "capacidad": 80,
+      "autonomia": 73,
+      "computadora": 82,
       "memoria": 90,
       "rutinas": 55,
       "equipo": 55,
-      "confianza": 55,
-      "producto": 56
+      "confianza": 82,
+      "producto": 66
     },
-    "release_highlight": "v1.1.222 (y v1.1.218–v1.1.220 + iOS 1.0.0 TestFlight): conversaciones de voz por WebSocket, cliente iOS, selector AI Tools con cambio de proveedor e integraciones Slack/Discord.",
-    "release_impact": "Sube a 66.15 B (+1.35): Capacidad 70→73 y Producto 50→56 por voz en tiempo real y cliente iOS."
+    "release_highlight": "v1.1.223–v1.1.259, desktop-v1.2.0–v1.2.3 y builds iOS 1.0 RC (83 releases): Computer Use nativo en la app de Mac con aprobaciones por chat en Core, voz continua entre páginas y pantalla bloqueada en iOS, conector Gmail y App Store RC.",
+    "release_impact": "Salta a 73.35 A (+7.20) y ADN 62 (+24): activa Apps reales y Aprobaciones (Confianza 55→82), Producto 56→66, Capacidad 73→80, Computadora 75→82 y Autonomía 67→73.",
+    "pillars": {
+      "identidad": true,
+      "computadora": true,
+      "memoria": true,
+      "rutinas": false,
+      "apps": true,
+      "coordinacion": false,
+      "aprobaciones": true,
+      "desatendido": false
+    },
+    "evidence": {
+      "identidad": [
+        {
+          "text": "## How Rome compares Rome sits where two product waves meet: persistent agents and personal software.",
+          "source": "https://romeos.cc"
+        },
+        {
+          "text": "Grok Bot compounds hosted bot state and skills, and Muse compounds personal context and artifacts.",
+          "source": "https://romeos.cc"
+        },
+        {
+          "text": "The personal software platforms share Rome's thesis that software should be built per person.",
+          "source": "https://romeos.cc"
+        }
+      ],
+      "computadora": [
+        {
+          "text": "And Hermes offers one general interface to the agent (chat clients, a desktop app, the terminal), while Rome grows a purpose-built app for each repeated workload.",
+          "source": "https://romeos.cc"
+        },
+        {
+          "text": "**[Grok Bot](https://docs.x.ai/grok-bot/overview)** gives persistent bots a shared cloud computer.",
+          "source": "https://romeos.cc"
+        },
+        {
+          "text": "**Manus** delegates a goal to an agent on a persistent cloud computer: files stay, installed tools stay, and scheduled jobs, long-running bots, and databases can live on the machine.",
+          "source": "https://romeos.cc"
+        }
+      ],
+      "memoria": [
+        {
+          "text": "Repeated work deserves a place of its own: an inbox that remembers what was triaged, a code review loop you can inspect, a price tracker that keeps watching, or a morning brief that arrives on schedule.",
+          "source": "https://romeos.cc"
+        },
+        {
+          "text": "” Ray @zoolsher What makes Rome special Private & trusted You decide what Rome can access, connect, and remember.",
+          "source": "https://romeos.cc"
+        },
+        {
+          "text": "Rome scales the other axis, the environment: the tools, workflows, memory, and interfaces an agent works within ([why this matters](VISION.md)).",
+          "source": "https://github.com/rome-os/rome#readme"
+        }
+      ],
+      "rutinas": [
+        {
+          "text": "Its [skills and routines](https://docs.x.ai/grok-bot/skills-routines-and-automations) support repeated work.",
+          "source": "https://romeos.cc"
+        },
+        {
+          "text": "Rome also works as an open source alternative to [Grok Bot and Meta's Muse](#how-rome-compares) for persistent agents, scheduled tasks, and custom apps.",
+          "source": "https://romeos.cc"
+        },
+        {
+          "text": "Ask follow-up questions and summarize what we should improve.”</td> </tr> </table> Rome can handle one-off tasks, scheduled work, long-running follow-through, and purpose-built app experiences without forcing everything into one chat window.",
+          "source": "https://romeos.cc"
+        }
+      ],
+      "apps": [
+        {
+          "text": "Rome also works as an open source alternative to [Grok Bot and Meta's Muse](#how-rome-compares) for persistent agents, scheduled tasks, and custom apps.",
+          "source": "https://romeos.cc"
+        },
+        {
+          "text": "## Rome Apps **Rome App is the new way to interact with your agent.** Chat is a good place to ask for something once.",
+          "source": "https://romeos.cc"
+        },
+        {
+          "text": "The app is that capability's human interface: apps organize human interaction; capabilities organize agent action.",
+          "source": "https://romeos.cc"
+        },
+        {
+          "text": "desktop: run Computer Use inside the Mac app (#3233) · connector: follow new Gmail through Rome's Google connection (#3232)",
+          "source": "https://github.com/rome-os/rome/releases/tag/v1.1.259"
+        }
+      ],
+      "coordinacion": [
+        {
+          "text": "**Manus** delegates a goal to an agent on a persistent cloud computer: files stay, installed tools stay, and scheduled jobs, long-running bots, and databases can live on the machine.",
+          "source": "https://romeos.cc"
+        },
+        {
+          "text": "Rome is a guardrailed environment where human and agent collaborate, and the collaboration compounds.",
+          "source": "https://github.com/rome-os/rome#readme"
+        }
+      ],
+      "aprobaciones": [
+        {
+          "text": "A Rome action is a building block: agents, apps, and interfaces all call it, and it can pause for approval.",
+          "source": "https://romeos.cc"
+        },
+        {
+          "text": "An action is a building block rather than a loose script: agents, routines, and app interfaces all call the same one, it can pause for approval, and every run is recorded.",
+          "source": "https://romeos.cc"
+        },
+        {
+          "text": "[Join the preview →](https://romeos.cc/login) The Mac app signs in to Rome Cloud, opens your Rome in its window, and connects the Mac as a device your Rome can run programs on.",
+          "source": "https://romeos.cc"
+        },
+        {
+          "text": "feat(computer-use): enforce per-chat Mac approvals in Core (#3100) · scope a Mac approval to the asking chat (#3073)",
+          "source": "https://github.com/rome-os/rome/releases/tag/desktop-v1.2.3"
+        }
+      ],
+      "desatendido": []
+    },
+    "judged_day": "2026-12-10"
   },
   "zhayujie-cowagent": {
     "category": "personal",
@@ -1513,7 +2153,20 @@
       "Discord",
       "Web"
     ],
-    "note": "Revisión previa + README: asistente personal con canales de mensajería, memoria, skills y soporte multiagente. Sin evidencia de computadora GUI."
+    "note": "Revisión previa + README: asistente personal con canales de mensajería, memoria, skills y soporte multiagente. Sin evidencia de computadora GUI.",
+    "dimensions": {
+      "capacidad": 70,
+      "autonomia": 58,
+      "computadora": 55,
+      "memoria": 90,
+      "rutinas": 55,
+      "equipo": 90,
+      "confianza": 55,
+      "producto": 80
+    },
+    "release_highlight": "2.3.0: nueva app móvil nativa para iOS, Android y HarmonyOS (ejecución local en el teléfono o conexión remota a CowAgent en escritorio/servidor).",
+    "release_impact": "Sube a 68.45 B (+0.45): Producto 77→80 por la llegada de la app móvil nativa.",
+    "judged_day": "2026-12-10"
   },
   "ryder-sun-meldwork": {
     "category": "teams",
@@ -1525,7 +2178,9 @@
     "channels": [
       "Chat"
     ],
-    "note": "Revisión previa + README: app de escritorio local-first donde varios agentes trabajan juntos. Sin evidencia de rutinas o apps GUI."
+    "note": "Revisión previa + README: app de escritorio local-first donde varios agentes trabajan juntos. Sin evidencia de rutinas o apps GUI.",
+    "release_impact": "Revisión 2026-12-10: sin nuevas releases desde Meldwork-V1.0.9 (2026-11-02); se mantiene sin cambios.",
+    "judged_day": "2026-12-10"
   },
   "777genius-agent-teams-ai": {
     "category": "teams",
@@ -1539,7 +2194,20 @@
     "channels": [
       "Chat"
     ],
-    "note": "Revisión previa + README: app de escritorio para montar equipos de agentes con roles y un líder. Sin evidencia de rutinas o computadora completa."
+    "note": "Revisión previa + README: app de escritorio para montar equipos de agentes con roles y un líder. Sin evidencia de rutinas o computadora completa.",
+    "dimensions": {
+      "capacidad": 73,
+      "autonomia": 60,
+      "computadora": 55,
+      "memoria": 60,
+      "rutinas": 55,
+      "equipo": 90,
+      "confianza": 55,
+      "producto": 61
+    },
+    "release_highlight": "v2.19.0: nueva página Attention para ver tareas y mensajes sin leer de todos los equipos + plantillas de equipo importables/exportables.",
+    "release_impact": "Sube a 63.35 B (+0.30): Producto 59→61.",
+    "judged_day": "2026-12-10"
   },
   "fei2411-ds-bot": {
     "category": "teams",
@@ -1573,14 +2241,14 @@
       "desatendido": false
     },
     "dimensions": {
-      "capacidad": 72,
-      "autonomia": 66,
-      "computadora": 76,
-      "memoria": 84,
+      "capacidad": 76,
+      "autonomia": 70,
+      "computadora": 79,
+      "memoria": 86,
       "rutinas": 55,
       "equipo": 90,
       "confianza": 78,
-      "producto": 64
+      "producto": 68
     },
     "summary": "App de escritorio y Android open source sobre DeepSeek Harness (Fei-Craft/DS-Bot) para crear bots y chats grupales con memoria, navegador aislado por bot, computer use, tareas asíncronas en segundo plano, 25+ CLIs locales (incluido Antigravity), aprobaciones e integración IM.",
     "weaknesses": [
@@ -1710,8 +2378,9 @@
         }
       ]
     },
-    "release_highlight": "v0.3.10 (y v0.3.8–v0.3.9): tareas asíncronas en segundo plano (task_start/stop), Antigravity + 24 CLIs con MCP stdio, consola Settings con búsqueda ⌘K y app Android.",
-    "release_impact": "Sube a Tier A (+11.45, ADN 40→74): Memoria, Apps reales y Aprobaciones pasan a ON; Capacidad 62→72, Autonomía 54→66 y Producto 50→64."
+    "release_highlight": "v0.4.0–v0.4.9 (+alphas 0.4.10): selector unificado de modelos y CLI locales con chequeo de cuotas, acceso remoto vía Tailscale/SSH/relay, archivo estructurado de historial (read_own_chat), múltiples carpetas de proyecto por bot/grupo y acciones rápidas en bandeja del sistema.",
+    "release_impact": "Sube a 74.85 A (+2.45): Capacidad 72→76, Autonomía 66→70, Producto 64→68, Computadora 76→79 y Memoria 84→86.",
+    "judged_day": "2026-12-10"
   },
   "ai-timon-timon": {
     "category": "teams",
@@ -1740,14 +2409,14 @@
       "desatendido": true
     },
     "dimensions": {
-      "capacidad": 68,
-      "autonomia": 68,
-      "computadora": 72,
+      "capacidad": 76,
+      "autonomia": 74,
+      "computadora": 82,
       "memoria": 82,
       "rutinas": 84,
       "equipo": 90,
       "confianza": 90,
-      "producto": 46
+      "producto": 56
     },
     "weaknesses": [
       "Proyecto joven (725 estrellas) con historial corto frente a alternativas consolidadas",
@@ -1831,8 +2500,9 @@
         }
       ]
     },
-    "release_highlight": "v0.1.9 (y v0.1.8): soporte Google Antigravity (agy) con tarjetas Allow/Deny, grabaciones de navegador con pausa humana, actualizaciones in-app, modo Free sin licencia y mejoras en Windows.",
-    "release_impact": "Sube a Tier A (+13.65, ADN 42→100): Computadora, Memoria, Rutinas y Apps pasan a ON; Producto 29→46 (sigue siendo proyecto joven)."
+    "release_highlight": "v0.1.10–v0.1.15 (6 releases): Computer Use nativo en escritorio con control visible y parada inmediata, Remote Computer Use + panel lateral en Chrome, lienzo visual de agentes (organigrama/círculo/línea), diálogo de permisos de carpetas y arranque/updates mucho más rápidos en Windows.",
+    "release_impact": "Sube a 77.80 A (+5.10): Computadora 72→82, Producto 46→56, Capacidad 68→76 y Autonomía 68→74 al incorporar Computer Use local/remoto y extensión Chrome.",
+    "judged_day": "2026-12-10"
   },
   "nousresearch-hermes-agent": {
     "category": "general",
@@ -1908,17 +2578,18 @@
     },
     "note": "README: memoria persistente, skills que se auto-mejoran, cron, subagentes, backends de terminal, navegador cloud y aprobación de comandos.",
     "dimensions": {
-      "capacidad": 80,
-      "autonomia": 75,
-      "computadora": 85,
+      "capacidad": 83,
+      "autonomia": 78,
+      "computadora": 86,
       "memoria": 90,
       "rutinas": 90,
       "equipo": 90,
       "confianza": 90,
-      "producto": 79
+      "producto": 83
     },
-    "release_highlight": "v0.23.3 estable (y canary 2026-11-23): consolida ~370 PRs y 1,657 commits para CLI, Desktop (macOS/Windows MSIX), Microsoft Store, Docker y Hermes Cloud.",
-    "release_impact": "Sube a 83.85 S (+0.30): Producto 77→79 por la consolidación estable multiplataforma v0.23.3."
+    "release_highlight": "v0.23.4–v0.23.6 → v1.0.0 estable (y RCs v1.0.1): hito 1.0 con >1.150 PRs acumulados, instaladores nativos Hermes Desktop (Windows/macOS/Linux + Microsoft Store) y arquitectura de plugins desacoplada.",
+    "release_impact": "Sube a 85.50 S (+1.65): Producto 79→83, Capacidad 80→83, Autonomía 75→78 y Computadora 85→86 al consolidar la versión estable v1.0.0.",
+    "judged_day": "2026-12-10"
   },
   "androoagi-starnet": {
     "category": "teams",
@@ -2073,8 +2744,9 @@
         }
       ]
     },
-    "release_highlight": "v0.15.4 (y v0.15.3): nuevo dashboard, endurecimiento de permisos con confirmación para accesos permanentes y rutinas más limpias en el listado de sesiones.",
-    "release_impact": "Sube a 77.45 A (+6.45, ADN 60→86): Rutinas 55→82 y Confianza 55→82; ambos pilares pasan a ON."
+    "release_highlight": "v0.15.5 y v0.16.0: nuevos instaladores publicados para Windows (x64) y macOS (ARM64/x64) sin changelog funcional en la release.",
+    "release_impact": "Sin cambio de puntaje (77.45 A): mantiene ritmo de lanzamientos binarios.",
+    "judged_day": "2026-12-10"
   },
   "agentes-chat": {
     "category": "teams",
@@ -2106,14 +2778,14 @@
       "desatendido": true
     },
     "dimensions": {
-      "capacidad": 83,
-      "autonomia": 80,
-      "computadora": 87,
+      "capacidad": 86,
+      "autonomia": 82,
+      "computadora": 88,
       "memoria": 90,
       "rutinas": 90,
-      "equipo": 90,
-      "confianza": 90,
-      "producto": 74
+      "equipo": 92,
+      "confianza": 93,
+      "producto": 80
     },
     "strengths": [
       "Slack open source con agentes como miembros de canales y DMs, no un bot lateral",
@@ -2178,8 +2850,9 @@
       ]
     },
     "note": "README y web oficial: Slack open source con agentes miembros del workspace, computadora y navegador propios, rutinas, memoria, MCP/Composio, aprobaciones y apps web/escritorio/móvil. Proyecto creado el 2026-11-09; se puntúa como beta abierta.",
-    "release_highlight": "iOS 0.1.6 / Android 0.1.10: apps móviles activas, anotaciones en archivos con pines y visibilidad en vivo cuando un agente consulta a otro.",
-    "release_impact": "Se mantiene en 84.60 S: avances de acabado móvil y colaboración en beta abierta sin cambios de pilares."
+    "release_highlight": "v0.1.11–v0.1.29, desktop-v0.8.15–v0.9.12 e ios-v0.1.24 (38+ releases): confirmaciones por PIN en WhatsApp, permisos por cuenta AI y allowlist MCP por agente, modo read-only de Lodi, slides/canvases/documentos nativos, Tailscale integrado en una sola ventana, speech-helper local, cuadernos de agente y tarjetas de ubicación.",
+    "release_impact": "Sube a 86.90 S (+2.30): Producto 74→80, Capacidad 83→86, Confianza 90→93, Autonomía 80→82, Equipo 90→92 y Computadora 87→88.",
+    "judged_day": "2026-12-10"
   },
   "clawboo": {
     "category": "teams",
@@ -2283,8 +2956,9 @@
       ]
     },
     "note": "README: estudio de equipos de agentes con Boo Zero como jefe, varios runtimes, memoria compartida, rutinas, conectores y aprobaciones. La computadora es el entorno local; no hay VM aislada por agente.",
-    "release_highlight": "0.9.1 (y 0.8.0–0.9.0): aislamiento por usuario de sistema operativo en Linux (perfil de navegador, display y procesos propios por agente) y dashboard rediseñado.",
-    "release_impact": "Sube a Tier S (+1.50): Computadora 70→78 y Producto 68→70 por aislamiento real por usuario OS en Linux."
+    "release_highlight": "clawboo@0.9.2: envío idempotente en chats 1:1 (POST /api/agents/:agentId/chat) para puentes, scripts y apps externas.",
+    "release_impact": "Sin cambio de puntaje (81.00 S): mejora de interoperabilidad en chat API.",
+    "judged_day": "2026-12-10"
   },
   "rerun-build": {
     "category": "teams",
@@ -2313,14 +2987,14 @@
       "desatendido": true
     },
     "dimensions": {
-      "capacidad": 83,
-      "autonomia": 82,
-      "computadora": 88,
+      "capacidad": 85,
+      "autonomia": 83,
+      "computadora": 89,
       "memoria": 90,
       "rutinas": 90,
-      "equipo": 90,
-      "confianza": 90,
-      "producto": 76
+      "equipo": 92,
+      "confianza": 94,
+      "producto": 81
     },
     "strengths": [
       "Chief of Staff que contrata y coordina coworkers",
@@ -2385,8 +3059,9 @@
       ]
     },
     "note": "README: Chief of Staff que crea y coordina coworkers con memoria, skills, computadora propia, rutinas, integraciones y aprobaciones. Self-hosting con Docker, Node y Supabase.",
-    "release_highlight": "v0.22.3 (y v0.21–v0.22): Vault compartido con múltiples cuentas por app (LinkedIn/WhatsApp Pro, MCP), Chief of Staff respondiendo tarjetas en espera y pip en Boxes.",
-    "release_impact": "Sube a 85.35 S (+0.45): Capacidad 82→83 y Producto 74→76 por Vault multi-cuenta y mejoras del Chief of Staff."
+    "release_highlight": "v0.23.0–v0.36.0 (33 releases): audit log de workspace para acciones sensibles, presets de capacidades y modo readOnly por coworker, passkeys, organizaciones y white-label de dominios, navegador in-app, edición MCP in-place, Responses API e instrucciones propias al Chief of Staff.",
+    "release_impact": "Sube a 87.30 S (+1.95): Confianza 90→94, Producto 76→81, Capacidad 83→85, Equipo 90→92, Autonomía 82→83 y Computadora 88→89.",
+    "judged_day": "2026-12-10"
   },
   "cludegods": {
     "category": "personal",
@@ -2479,7 +3154,8 @@
     },
     "note": "README: toolkit macOS sobre Claude Code y VoiceMode con workers always-on, voz, computer use, memoria, horarios, Spaces, Slack y aprobaciones por clic. No hay evidencia de coordinación entre workers.",
     "release_highlight": "0.5.0: instalación en una línea, voz guiada y plantillas de workers.",
-    "release_impact": "Nuevo en el ranking: 73.20 A. 7/8 pilares; sin coordinación entre workers y solo macOS."
+    "release_impact": "Revisión 2026-12-10: sin nuevas releases desde v0.5.0 (2026-11-02); se mantiene sin cambios.",
+    "judged_day": "2026-12-10"
   },
   "cubebot": {
     "category": "teams",
@@ -2506,14 +3182,14 @@
       "desatendido": true
     },
     "dimensions": {
-      "capacidad": 84,
-      "autonomia": 78,
+      "capacidad": 86,
+      "autonomia": 80,
       "computadora": 92,
       "memoria": 90,
       "rutinas": 90,
       "equipo": 90,
-      "confianza": 90,
-      "producto": 65
+      "confianza": 93,
+      "producto": 70
     },
     "strengths": [
       "Aislamiento fuerte: KVM o contenedor por agente",
@@ -2582,8 +3258,9 @@
       ]
     },
     "note": "README: plataforma self-hosted con agentes persistentes, sandbox KVM/contenedor, salas, equipos, orquestador, rutinas, conectores, voz, grants y auditoría. Instalación técnica con Docker o Kubernetes.",
-    "release_highlight": "v0.5.3 (y v0.4–v0.5): solicitudes de sala ejecutadas como equipo con agente líder, tarjetas de pago en Vault, coding harness, conector Devin y trazabilidad por respuesta.",
-    "release_impact": "Sube a 83.85 S (+0.75): Capacidad 82→84 y Producto 62→65 por el salto v0.2→v0.5 en equipo, trazas y conectores."
+    "release_highlight": "v0.5.4–v0.8.0 (12 releases): watchdog administrativo para trabajo riesgoso, monitoreo de sandboxes/pods, roles/grupos RBAC y seguridad de cuenta, 9 conectores nuevos + Ollama/OpenAI-compatible y estabilidad en ejecuciones largas con telemetría de caché.",
+    "release_impact": "Sube a 85.50 S (+1.65): Producto 65→70, Confianza 90→93, Capacidad 84→86 y Autonomía 78→80.",
+    "judged_day": "2026-12-10"
   },
   "rakazo": {
     "category": "teams",
@@ -2615,14 +3292,14 @@
       "desatendido": true
     },
     "dimensions": {
-      "capacidad": 84,
-      "autonomia": 80,
-      "computadora": 87,
-      "memoria": 90,
+      "capacidad": 86,
+      "autonomia": 82,
+      "computadora": 88,
+      "memoria": 92,
       "rutinas": 90,
-      "equipo": 88,
-      "confianza": 94,
-      "producto": 81
+      "equipo": 90,
+      "confianza": 96,
+      "producto": 84
     },
     "strengths": [
       "Bots persistentes con computadora, navegador y escritorio",
@@ -2696,8 +3373,9 @@
       ]
     },
     "note": "README y web: bots persistentes con computadora/navegador, grupos, delegación, rutinas, memoria, integraciones y aprobaciones. Self-hosting con Docker; apps web, escritorio y móvil.",
-    "release_highlight": "v0.15.0 (y v0.12–v0.14): Auto Review anti-prompt-injection, bots en reuniones con transcripción, adjuntos Word/PowerPoint, rutinas en tu Mac/PC y Android OTA.",
-    "release_impact": "Sube a 86.00 S (+1.00): Confianza 90→94, Capacidad 82→84 y Producto 79→81 por endurecimiento de aprobaciones y bots de reuniones."
+    "release_highlight": "v0.16.0–v0.25.0 (12 releases, +Rakazo Exact macOS alpha): 10 releases consecutivas de endurecimiento de seguridad (redacción de secretos en memoria, bloqueo SSRF, Postgres post-cuántico X25519MLKEM768 + age 1.3.2, parches Vite/DOMPurify/Engine.IO, validación MCP y ownership de tickets) + anotación visual sobre imágenes en lightbox.",
+    "release_impact": "Sube a 87.80 S (+1.80): Confianza 94→96, Capacidad 84→86, Autonomía 80→82, Computadora 87→88, Memoria 90→92, Equipo 88→90 y Producto 81→84.",
+    "judged_day": "2026-12-10"
   },
   "nightly-labs-openbot": {
     "category": "teams",
@@ -2705,8 +3383,8 @@
     "licenseType": "Source-available",
     "pricing": "freemium",
     "priceLabel": "Gratis personal · Pago business",
-    "priceNote": "Uso personal / no comercial: €0 en tu equipo o servidor (+ tus modelos). Uso laboral / business: requiere licencia comercial de pago — Starter €10/mes (1 usuario), Team €25/mes (2 usuarios, +€10.80/extra hasta 10) o Enterprise (>10); promoción gratis solo hasta el 1 dic 2026. Servidor gestionado opcional: €30–€100/mes.",
-    "licenseWarning": "Punto negativo — Licencia source-available (PolyForm Noncommercial 1.0.0, no es open source OSI): gratuito (€0) solo para uso personal, estudio o proyectos sin ánimo de lucro. Usarlo en el trabajo o en empresa requiere licencia comercial paga (Starter €10/mes 1 usuario, Team €25/mes 2 usuarios, o Enterprise; gratis solo en promoción hasta 2026-12-01). Solo versiones ≤ 0.1.11 siguen bajo Apache-2.0.",
+    "priceNote": "Uso personal / no comercial: €0 en tu equipo o servidor (+ tus modelos). Uso laboral / business: licencia comercial activa de pago — Starter €10/mes (1 usuario, 50 créditos/mes; €7.20 anual con servidor), Team €25/mes (2 usuarios, +€10.80/extra hasta 25, 150 créditos/mes) o Enterprise (>25 usuarios). Servidor gestionado opcional: €30–€100/mes.",
+    "licenseWarning": "Punto negativo — Licencia source-available (PolyForm Noncommercial 1.0.0, no es open source OSI): gratuito (€0) solo para uso personal, estudio o fines no comerciales. La promoción gratuita laboral venció el 2026-12-01: usar OpenBot en el trabajo o en empresa exige licencia comercial de pago activa (Starter €10/mes 1 usuario, Team €25/mes 2 usuarios + €10.80/extra, o Enterprise >25). Solo versiones ≤ 0.1.11 siguen bajo Apache-2.0.",
     "tagline": "Equipo de agentes persistentes local o 24/7; gratis personal, de pago para empresas.",
     "summary": "Espacio de trabajo multiagente (macOS, Windows, Linux, web, iOS y Android) con servidor always-on en VPS/Docker, workspaces persistentes, navegador embebido, Computer Use (cua-driver), rutinas, memoria, canales compartidos e importador directo desde Grok Bot sobre Codex, Claude Code, Grok CLI, Gemini, OpenCode, Cursor, Hermes y más. Ojo: su código es source-available (PolyForm Noncommercial 1.0.0) — gratis solo para uso personal/no comercial y de pago para uso laboral o empresarial.",
     "setup": "easy",
@@ -2747,14 +3425,14 @@
       "desatendido": true
     },
     "dimensions": {
-      "capacidad": 83,
-      "autonomia": 80,
-      "computadora": 86,
+      "capacidad": 85,
+      "autonomia": 81,
+      "computadora": 87,
       "memoria": 86,
       "rutinas": 86,
       "equipo": 90,
       "confianza": 48,
-      "producto": 70
+      "producto": 69
     },
     "evidence": {
       "identidad": [
@@ -2837,14 +3515,15 @@
       "Canales compartidos con delegación explícita, transferencia de archivos, modo multiplayer personas + agentes y ritmo de lanzamientos casi diario (v0.77.0, 10102 estrellas)."
     ],
     "weaknesses": [
-      "Licencia restrictiva (PolyForm Noncommercial 1.0.0, source-available — no open source OSI): es gratis (€0) únicamente para uso personal o sin ánimo de lucro; para uso en el trabajo o empresas exige licencia comercial de pago (Starter €10/mes 1 usuario, Team €25/mes 2 usuarios + €10.80/extra, o Enterprise; gratis solo en promo hasta 2026-12-01) y exige CLA para contribuir.",
+      "Licencia restrictiva (PolyForm Noncommercial 1.0.0, source-available — no open source OSI): es gratis (€0) únicamente para uso personal o sin ánimo de lucro; vencida la promoción del 2026-12-01, su uso en el trabajo o empresas exige licencia comercial activa (Starter €10/mes 1 usuario, Team €25/mes 2 usuarios + €10.80/extra hasta 25, o Enterprise) y exige CLA para contribuir.",
       "Sin aprobaciones previas por decisión explícita de diseño: los agentes ejecutan con danger-full-access y approvalPolicy: never sin pedir confirmación por acción irreversible ('Full local access is an explicit current product decision, not a security boundary').",
-      "Volumen muy alto de issues abiertos (4369) y cadencia de cambios casi diaria (v0.77.0 en 3 meses), lo que incrementa la fricción operativa.",
+      "Volumen muy alto de issues abiertos y cadencia de cambios casi diaria, lo que incrementa la fricción operativa.",
       "Los planes/APIs de modelos corren aparte y el servidor gestionado cuesta €30–€100/mes si no lo autoalojas."
     ],
     "comparison": "Es uno de los clones más cercanos en experiencia a Grok Bot (hasta incluye importador directo de agentes desde Grok Bot, canales, rutinas, memoria, navegador y servidor 24/7), pero queda por debajo del listón y de líderes 100% open source por dos puntos negativos claros: renuncia a aprobaciones previas (approvalPolicy: never) y su licencia PolyForm Noncommercial cobra por uso business/comercial.",
     "note": "README, LICENSE y openbot.run/pricing: 7/8 pilares (ADN 90) con servidor always-on, navegador embebido, cua-driver, canales, rutinas, memoria e importador de Grok Bot. Dos penalizaciones explícitas: (1) Confianza 48 por danger-full-access / approvalPolicy: never; (2) Producto 70 por licencia source-available PolyForm Noncommercial 1.0.0 (gratis personal €0; uso laboral/business requiere licencia paga Starter €10/mes o Team €25/mes).",
-    "release_highlight": "v0.77.0 (y apps móviles iOS/Android 1.4.13): steering en mitad de ejecución de herramientas para Claude, voz cloud multiidioma, recuperación de pestañas colgadas en el navegador embebido, fixes MCP y workflows/rutinas + memoria de subagentes (v0.74.0–v0.76.1).",
-    "release_impact": "Alta en el ranking con 78.85 A (ADN 90, 7/8 pilares). Penalizado en Confianza (48) por correr sin aprobaciones y en Producto (70) por licencia source-available PolyForm Noncommercial 1.0.0 (gratis personal, pago para uso business)."
+    "release_highlight": "v0.78.0–v0.88.0 (18 releases, +Android 1.4.14–1.4.15 y runtime Sunshine/Moonlight): agentes WhatsApp con API key, cuentas Codex por API key, integración Bitwarden CLI y mayor estabilidad multi-host.",
+    "release_impact": "Sube a 79.30 A (+0.45 neto): Capacidad 83→85, Autonomía 80→81 y Computadora 86→87, pero baja Producto 70→69 al vencer la promo laboral del 1 dic 2026 (licencia business ya de pago) y mantiene Confianza 48 por approvalPolicy: never.",
+    "judged_day": "2026-12-10"
   }
 }

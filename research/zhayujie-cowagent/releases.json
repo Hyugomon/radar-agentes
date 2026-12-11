@@ -1,8 +1,16 @@
 {
   "repo": "zhayujie/CowAgent",
   "source": "releases.atom",
-  "checked_at": "2026-11-23",
+  "checked_at": "2026-12-10",
   "entries": [
+    {
+      "tag": "2.3.0",
+      "title": "2.3.0",
+      "date": "2026-11-26",
+      "url": "https://github.com/zhayujie/CowAgent/releases/tag/2.3.0",
+      "pre": false,
+      "note": "🌐 English | 中文 📱 Mobile App CowAgent now has a mobile app for iOS, Android, and HarmonyOS, on both phones and tablets. The app works in two ways: run the Agent directly on your phone, or connect to CowAgent on a computer or server. The app is in public beta. On iOS, install it through TestFlight; on Android, download the APK directly; on HarmonyOS, install it through the invitation test in Huawei AppGallery. The official release is coming to app stores soon. Scan the code on the download page to install. Give it a try, and share issues or suggestions through GitHub Issues . Run on your phone : the app includes the full Agent core, so no computer or server is needed. Once a model is configured, chat, skills, memory, the knowledge base, and scheduled tasks are all available, with data stored locally on the phone. Connect to other devices : scan a pairing QR code to connect to CowAgent on"
+    },
     {
       "tag": "2.2.2",
       "title": "2.2.2",
@@ -74,14 +82,6 @@
       "url": "https://github.com/zhayujie/CowAgent/releases/tag/2.1.4",
       "pre": false,
       "note": "🌐 English | 中文 🖥 Desktop Client Following the desktop client launched in the previous release, this version further improves browser capabilities, system compatibility, and overall experience: Browser tool support : the client bundles browser capabilities and prefers reusing the system's installed Chrome / Edge, with optimized browser startup and access performance. UI polish : refined visuals and interactions for the chat view, message bubbles, tool-call steps, and channel pages. Windows code signing : Windows installers are now code-signed, reducing security warnings during installation. Windows 7/8 support : added client support for legacy systems such as Windows 7/8, covering more environments. Knowledge base link fix : fixed in-document links in the desktop knowledge base that failed to navigate. Password login : the desktop client supports setting a login password, and fixes an i"
-    },
-    {
-      "tag": "2.1.3",
-      "title": "2.1.3",
-      "date": "2026-07-08",
-      "url": "https://github.com/zhayujie/CowAgent/releases/tag/2.1.3",
-      "pre": false,
-      "note": "🌐 English | 中文 🖥 Desktop Client Introducing the CowAgent Desktop client for macOS and Windows — your local super AI assistant, truly ready to use out of the box. Download: CowAgent Desktop Highlights: Out of the box : the full Agent runtime is bundled — launch right after install, no need to set up Python or other dependencies Full chat experience : streaming replies, session management, tool-call step display, Markdown rendering, plus sending and previewing images / videos / files Visual management : configuration, models, knowledge base, scheduled tasks, skills, and memory pages mirror the Web console, all manageable in the native UI Channel onboarding : connect messaging channels by scanning a QR code right inside the app Auto update : automatic version checks and one-click updates, with download speed optimized across regions Native experience : first-run onboarding, follows the sy"
     }
   ]
 }

@@ -5,9 +5,9 @@
 - **Licencia**: MIT
 - **Tipo de licencia**: Open source · **Uso / Precio**: Gratis
 - **Lenguaje**: Rust
-- **Estrellas**: 1032 · **Forks**: 109
-- **Último push**: 2026-11-22T12:43:43Z · **Última release**: 2026-11-15
-- **Revisado**: 2026-11-23 · **Confianza**: 62/100
+- **Estrellas**: 1042 · **Forks**: 112
+- **Último push**: 2026-12-10T23:53:45Z · **Última release**: 2026-12-07
+- **Revisado**: 2026-12-10 · **Confianza**: 62/100
 - **Tipo**: agent · **Categoría**: general
 
 ## Qué es
@@ -22,12 +22,23 @@ Revisión previa + README: identidad, runtime persistente, rutinas y trabajo des
 
 ## Release revisada
 
-- **Tag**: [v0.6.0](https://github.com/opencrabs/opencrabs/releases/tag/v0.6.0)
-- **Fecha**: 2026-11-15 (hace 8 días)
-- **Estado**: reciente · **Releases en 90 días**: 10
-- **Revisado**: 2026-11-23 · **Fuente**: releases.atom
+- **Tag**: [v0.6.2](https://github.com/opencrabs/opencrabs/releases/tag/v0.6.2)
+- **Fecha**: 2026-12-07 (hace 3 días)
+- **Estado**: activo · **Releases en 90 días**: 10
+- **Revisado**: 2026-12-10 · **Fuente**: releases.atom
 
-> 925 commits since v0.5.15, 6 contributors. 654 files changed, +127,903 / -5,765 lines. ✨ Features 79facf2a5 The theme modal picks the window's font ( ctrl+shift+t or /theme ) : the card that chooses the four themes now carries a Font row under them, listing the families the machine actually has installed with System (default) at the top. A click applies to the whole window and saves at once to [gui] font , the same way a theme card does, and esc closes the list before it closes the modal. Nothing is bundled: no font bytes, no licence files. The window paints in the family you name and the system supplies the glyphs it does not have, so every script the platform font covers still renders, and
+**Qué trae**: v0.6.1 y v0.6.2 (1.029 commits): comunicación crab-a-crab end-to-end (a2a:manage, WebSocket/SSE), tarjetas de aprobación remota de herramientas, mensajes de voz end-to-end con Kokoro-82M local, tareas en segundo plano detenibles y parches RustSec.
+
+**Impacto en la ficha**: Salta a 77.05 A (+8.75) y ADN 76 (+22): activa Coordinación (Equipo 55→82) y Aprobaciones (Confianza 55→84); suben Producto 59→68, Capacidad 72→78, Autonomía 74→77 y Computadora 77→80.
+
+> 226 commits since v0.6.1, 6 contributors. 219 files changed, +22,937 / -3,028 lines. This release wires crabs to crabs end to end: the desktop app switches between the local crab and a paired one, streams a session's live events over WebSocket and SSE, writes sessions remotely behind a2a:manage , and answers remote tool approvals on a card above the composer. Custom providers join the GUI models picker, the composer footer grows clickable chips, documents paint mermaid diagrams, and Kokoro-82M finishes the local voice wizard. Linux desktop installs get native decorations and maximized geometry back, installers refuse partial archives, and two RustSec advisories are bumped away. The macOS des
+
+## Historial de versiones revisadas (2026-11-23 → 2026-12-10)
+
+- **Base previa**: `v0.6.0` · **Nuevas versiones revisadas**: 2
+
+- [`v0.6.2`](https://github.com/opencrabs/opencrabs/releases/tag/v0.6.2) (2026-12-07) — 226 commits since v0.6.1, 6 contributors. 219 files changed, +22,937 / -3,028 lines. This release wires crabs to crabs end to end: the desktop app switches between the local crab and a paired one, streams a session's live events ove...
+- [`v0.6.1`](https://github.com/opencrabs/opencrabs/releases/tag/v0.6.1) (2026-11-28) — 803 commits since v0.6.0, 7 contributors. 462 files changed, +75,330 / -15,520 lines. This release teaches the window to talk and listen: voice messages land end to end in the desktop app, the Seeker grows a calculator and a liquid...
 
 ## Evidencia de la investigación
 
@@ -56,15 +67,17 @@ Revisión previa + README: identidad, runtime persistente, rutinas y trabajo des
   - “**Deny-by-default access model (all channels):** if neither `allowed_users` (nor `allowed_phones`/`allowed_roles`) nor `bot_owner` is configured, the bot refuses all interactions — unconfigured installs are locked down by default on Telegram, Discord, Slack, and WhatsApp alike.” — https://github.com/opencrabs/opencrabs#readme
   - “Works in the TUI **and** every connected channel (Telegram, Discord, Slack, WhatsApp).” — https://github.com/opencrabs/opencrabs#readme
 
-### ❌ Coordinación
+### ✅ Coordinación
   - “Includes multi-agent debate (Bee Colony) with confidence-weighted consensus.” — https://github.com/opencrabs/opencrabs#readme
   - “#### Multi-Agent Orchestration OpenCrabs supports spawning specialized sub-agents that run autonomously in isolated sessions.” — https://opencrabs.com
   - “Auto-detects VPS environments and disables local embeddings | | **Dynamic Brain System** | System brain assembled from workspace MD files (SOUL, USER, AGENTS, TOOLS, MEMORY) — all editable live between turns | | **Multi-Agent Orchestration** | Spawn typed child agents (General, Explore, Plan, Code, Research) for parallel task execution.” — https://opencrabs.com
+  - “This release wires crabs to crabs end to end: the desktop app switches between the local crab and a paired one, streams a session's live events over WebSocket and SSE, writes sessions remotely behind a2a:manage” — https://github.com/opencrabs/opencrabs/releases/tag/v0.6.2
 
-### ❌ Aprobaciones
+### ✅ Aprobaciones
   - “Already unattended under the default `approval_policy`; `--auto-approve` / `--yolo` only when the policy is `ask`.” — https://github.com/opencrabs/opencrabs#readme
   - “| | **Owner-gated approvals** | Tool-approval and YOLO buttons re-check that the tapper is the owner on every channel, so a group member cannot approve a pending tool or flip the instance to unattended mode.” — https://opencrabs.com
   - “max_concurrent = 4 # tools per turn that may run in parallel (auto-approved batches only; 1 = fully sequential) plan_require_approval = true # true (default): a plan stays Editing until a human approves it (plan-card # button, /execute, reaction consent) or the agent approves under a # user-granted in-session autonomy.” — https://opencrabs.com
+  - “and answers remote tool approvals on a card above the composer.” — https://github.com/opencrabs/opencrabs/releases/tag/v0.6.2
 
 ### ✅ Desatendido
   - “A background instance holding the profile is shut down on start, exactly as the terminal already preempts the daemon, and the transcript names the process it took over.” — https://github.com/opencrabs/opencrabs#readme
@@ -73,16 +86,16 @@ Revisión previa + README: identidad, runtime persistente, rutinas y trabajo des
 
 ## Puntuación
 
-Grok Score: **68.3** · Tier **B** · ADN **54**
+Grok Score: **77.05** · Tier **A** · ADN **76**
 
-- **capacidad**: 72/100
-- **autonomia**: 74/100
-- **computadora**: 77/100
+- **capacidad**: 78/100
+- **autonomia**: 77/100
+- **computadora**: 80/100
 - **memoria**: 60/100
 - **rutinas**: 90/100
-- **equipo**: 55/100
-- **confianza**: 55/100
-- **producto**: 59/100
+- **equipo**: 82/100
+- **confianza**: 84/100
+- **producto**: 68/100
 
 ## Fortalezas
 
@@ -96,7 +109,7 @@ Grok Score: **68.3** · Tier **B** · ADN **54**
 
 - Las promesas de 'self-improving', 'recursive self-improvement' y 'self-healing' no se sostienen con evidencia en el expediente y suenan a marketing
 - No tiene la pieza clave del listón: computadora persistente en la nube ni computer-use que inicie sesión en tus apps reales; opera sobre el entorno local donde lo despliegues
-- Proyecto joven y de un solo autor: v0.5.x pre-1.0, 90 issues abiertos para 1,032 estrellas y sin ecosistema de plugins ni integraciones verificadas
+- Proyecto joven y de un solo autor: v0.5.x pre-1.0, 90 issues abiertos para 1,042 estrellas y sin ecosistema de plugins ni integraciones verificadas
 - No consta un sistema de aprobaciones antes de acciones irreversibles ni sandbox fuerte, justo lo que exige un agente 'fully autonomous' en producción
 - Etiquetado ambiguo (harness, orchestration-framework, agentic-framework) que confunde su propuesta frente a frameworks reales y complica la comparación
 
@@ -106,10 +119,10 @@ Está por debajo de los referentes tipo Grok Bot (sin computadora persistente en
 
 ## Fuentes consultadas
 
-- [Repositorio GitHub](https://github.com/opencrabs/opencrabs) · consultado 2026-11-23
-- [Web oficial](https://opencrabs.com) · consultado 2026-11-23
-- [README](https://github.com/opencrabs/opencrabs#readme) · consultado 2026-11-23
-- [Releases](https://github.com/opencrabs/opencrabs/releases) · consultado 2026-11-23
+- [Repositorio GitHub](https://github.com/opencrabs/opencrabs) · consultado 2026-12-10
+- [Web oficial](https://opencrabs.com) · consultado 2026-12-10
+- [README](https://github.com/opencrabs/opencrabs#readme) · consultado 2026-12-10
+- [Releases](https://github.com/opencrabs/opencrabs/releases) · consultado 2026-12-10
 
 ---
 

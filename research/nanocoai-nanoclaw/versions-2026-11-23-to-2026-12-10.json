@@ -1,0 +1,14 @@
+{
+  "slug": "nanocoai-nanoclaw",
+  "full_name": "nanocoai/nanoclaw",
+  "repo": "https://github.com/nanocoai/nanoclaw",
+  "from_date": "2026-11-23",
+  "to_date": "2026-12-10",
+  "baseline_tag": "v2026.11.0",
+  "baseline_date": "2026-11-21",
+  "latest_tag": "v2026.11.0",
+  "latest_date": "2026-11-21",
+  "count": 0,
+  "source": "releases.atom",
+  "versions": []
+}

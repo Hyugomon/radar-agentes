@@ -1,8 +1,32 @@
 {
   "repo": "Orkas-AI/Orkas",
   "source": "releases.atom",
-  "checked_at": "2026-11-23",
+  "checked_at": "2026-12-10",
   "entries": [
+    {
+      "tag": "v2026.12.11",
+      "title": "Orkas 2026.12.11",
+      "date": "2026-12-10",
+      "url": "https://github.com/Orkas-AI/Orkas/releases/tag/v2026.12.11",
+      "pre": false,
+      "note": "v2026.12.11 Download Download Orkas Highlights Keep using bundled Agents in existing projects after a Marketplace update and restart. Get immediate feedback when assigning a new or existing project to-do to a disabled Agent. Edit existing to-dos or clear their assignment after the assigned Agent is disabled. Full changelog Compare v2026.12.10...v2026.12.11"
+    },
+    {
+      "tag": "v2026.12.10",
+      "title": "Orkas 2026.12.10",
+      "date": "2026-12-10",
+      "url": "https://github.com/Orkas-AI/Orkas/releases/tag/v2026.12.10",
+      "pre": false,
+      "note": "v2026.12.10 Download Download Orkas Highlights Manage connector activity on your device, review updates, and turn a card into a task. Use more local CLI agents from Orkas and resume their work with the original task and conversation context. Recover interrupted Agent assignments and keep files that were already delivered. Improvements Verify interactive HTML at the requested viewport after completing the steps you specify. Work with projects, to-dos, and the task browser with clearer state and more reliable previews. Check Excel formulas after appending a row and preserve editable charts and styles in PowerPoint. Fixes Reject edits to delegated tasks that have already ended instead of reporting a successful change. Preserve expected audio, captions, and file delivery when revising videos. Full changelog Compare v2026.11.26...v2026.12.10"
+    },
+    {
+      "tag": "v2026.11.26",
+      "title": "Orkas 2026.11.26",
+      "date": "2026-11-26",
+      "url": "https://github.com/Orkas-AI/Orkas/releases/tag/v2026.11.26",
+      "pre": false,
+      "note": "v2026.11.26 Download Download Orkas Highlights Create and refine videos with clearer timeline controls, more predictable audio mixing, and better delivery of exported files. Work with local speech and audio using improved voice generation, recorded clips, and audio enhancement. Resume interrupted work with clearer conversation history, project context, and task recovery. Improvements Move between projects, task shortcuts, and conversations with more consistent task status and desktop notifications. Upload folders in the built-in browser and access downloaded files from the conversation. Fixes Preserve document contents and previews when reviewing or correcting Word, Excel, and PowerPoint files. Preserve session history and recover file delivery when external CLI agents encounter interruptions. Full changelog Compare v2026.11.16...v2026.11.26"
+    },
     {
       "tag": "v2026.11.16",
       "title": "Orkas 2026.11.16",
@@ -58,30 +82,6 @@
       "url": "https://github.com/Orkas-AI/Orkas/releases/tag/v2026.9.11",
       "pre": false,
       "note": "v2026.9.11 Download installers macOS Apple Silicon : Orkas-mac-arm64.dmg macOS Intel : Orkas-mac-x64.dmg Windows x64 : Orkas-Setup.exe Highlights Organize project to-dos and queued work with the task board, updated task details, and clearer sidebar status. Connect more services with guided setup, task-scoped permissions, and API Key access for credit-based connectors. Browse inside Orkas with tabs, persistent sign-ins, and improved browser recovery after restarting. Improvements Respond to local coding-agent questions and cancel pending input without losing the surrounding task. Use updated built-in workflows for Office documents, visual content, and website analysis. Fixes Recover conversation history without duplicate replies, and preserve newer drafts while earlier messages are being sent. Keep search results working after a restart and restore missing download addresses for built-in "
-    },
-    {
-      "tag": "v2026.8.29",
-      "title": "Orkas 2026.8.29",
-      "date": "2026-08-29",
-      "url": "https://github.com/Orkas-AI/Orkas/releases/tag/v2026.8.29",
-      "pre": false,
-      "note": "v2026.8.29 Download installers macOS Apple Silicon : Orkas-mac-arm64.dmg macOS Intel : Orkas-mac-x64.dmg Windows x64 : Orkas-Setup.exe Highlights Improved Commander reliability across app navigation, file handling, project recipients, and built-in Agents and Skills. Added complete Linux source dependency support and hardened source startup across native runtime checks. Made Codex and local CLI execution more resilient to stalled streams, startup differences, parallel tool results, and native file output formats. Fixed chat handoff and history state, sidebar navigation, video cache recovery, and Office and Whisper fallback behavior. Stabilized Windows runtime path handling, bounded UTF-8 reads, subprocess fixtures, and non-model verification. Full changelog Compare v2026.8.25...v2026.8.29"
-    },
-    {
-      "tag": "v2026.8.25",
-      "title": "Orkas 2026.8.25",
-      "date": "2026-08-25",
-      "url": "https://github.com/Orkas-AI/Orkas/releases/tag/v2026.8.25",
-      "pre": false,
-      "note": "v2026.8.25 Download installers macOS Apple Silicon : Orkas-mac-arm64.dmg macOS Intel : Orkas-mac-x64.dmg Windows x64 : Orkas-Setup.exe What's Changed fix(file-tools): keep file revisions alive across model rounds by @CloudTianTian in #26 fix(core-agent): keep retry display attempts monotonic by @CloudTianTian in #21 fix(saved-apps): sort by save time by @CloudTianTian in #22 fix(library): accept IPC status snapshots by @CloudTianTian in #35 fix(tools): align edit freshness recovery guidance by @CloudTianTian in #34 fix(connectors): hash encrypted grant log fingerprints by @IgnoreMeBut in #36 fix(core-agent): preserve recoverable tool stalls by @CloudTianTian in #37 fix(chat): render linked images inline by @IgnoreMeBut in #39 fix(logging): redact structured error paths safely by @CloudTianTian in #41 Sync release 1.6.6 open-source updates by @Orkas-AI in #42 Full Changelog : v2026.8.11.."
-    },
-    {
-      "tag": "v2026.8.11",
-      "title": "Orkas 2026.8.11",
-      "date": "2026-08-16",
-      "url": "https://github.com/Orkas-AI/Orkas/releases/tag/v2026.8.11",
-      "pre": false,
-      "note": "v2026.8.11 Download installers macOS Apple Silicon : Orkas-mac-arm64.dmg macOS Intel : Orkas-mac-x64.dmg Windows x64 : Orkas-Setup.exe Changes since v2026.7.29 v2026.8.11 Merge pull request #25 from BlueSkyID666/codex/sync-release-1.6.5-tests Sync Orkas release 1.6.5"
     }
   ]
 }

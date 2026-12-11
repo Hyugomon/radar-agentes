@@ -1,14 +1,14 @@
 {
   "full_name": "ai-timon/timon",
   "html_url": "https://github.com/ai-timon/timon",
-  "description": "Timon is an Agentic Workstation who let you orchestrates all your AI agents in the same place",
+  "description": "Timon is an Agentic Workstation that lets you orchestrate all your AI agents in the same place",
   "homepage": "https://timon-ai.com",
   "license": "AGPL-3.0",
   "language": "TypeScript",
-  "stars": 725,
-  "forks": 90,
-  "open_issues": 49,
-  "pushed_at": "2026-11-23T18:58:25Z",
+  "stars": 964,
+  "forks": 120,
+  "open_issues": 86,
+  "pushed_at": "2026-12-10T18:07:08Z",
   "created_at": "2026-11-06T17:30:24Z",
   "topics": [
     "ai-agents",
@@ -28,5 +28,5 @@
   ],
   "archived": false,
   "api_status": 200,
-  "fetched_at": "2026-11-23"
+  "fetched_at": "2026-12-10"
 }

@@ -5,9 +5,9 @@
 - **Licencia**: MIT
 - **Tipo de licencia**: Open source · **Uso / Precio**: Gratis
 - **Lenguaje**: JavaScript
-- **Estrellas**: 1921 · **Forks**: 393
-- **Último push**: 2026-11-19T22:09:17Z · **Última release**: 2026-11-20
-- **Revisado**: 2026-11-23 · **Confianza**: 72/100
+- **Estrellas**: 2050 · **Forks**: 426
+- **Último push**: 2026-12-09T05:57:33Z · **Última release**: 2026-12-09
+- **Revisado**: 2026-12-10 · **Confianza**: 72/100
 - **Tipo**: agent · **Categoría**: teams
 
 ## Qué es
@@ -22,16 +22,23 @@ Revisión v0.15.3–v0.15.4 y README actual: documenta cron schedules/rutinas, t
 
 ## Release revisada
 
-- **Tag**: [v0.15.4](https://github.com/androoAGI/starnet/releases/tag/v0.15.4)
-- **Fecha**: 2026-11-20 (hace 3 días)
+- **Tag**: [v0.16.0](https://github.com/androoAGI/starnet/releases/tag/v0.16.0)
+- **Fecha**: 2026-12-09 (hace 1 días)
 - **Estado**: activo · **Releases en 90 días**: 10
-- **Revisado**: 2026-11-23 · **Fuente**: releases.atom
+- **Revisado**: 2026-12-10 · **Fuente**: releases.atom
 
-**Qué trae**: v0.15.4 (y v0.15.3): nuevo dashboard, endurecimiento de permisos con confirmación para accesos permanentes y rutinas más limpias en el listado de sesiones.
+**Qué trae**: v0.15.5 y v0.16.0: nuevos instaladores publicados para Windows (x64) y macOS (ARM64/x64) sin changelog funcional en la release.
 
-**Impacto en la ficha**: Sube a 77.45 A (+6.45, ADN 60→86): Rutinas 55→82 y Confianza 55→82; ambos pilares pasan a ON.
+**Impacto en la ficha**: Sin cambio de puntaje (77.45 A): mantiene ritmo de lanzamientos binarios.
 
-> Download Platform Installer Windows (x64) StarNet_0.15.4_x64-setup.exe macOS (Apple Silicon) StarNet_0.15.4_aarch64.dmg macOS (Intel) StarNet_0.15.4_x64.dmg These downloads are mirrored byte-for-byte from the validated StarNet distribution release. Already running StarNet? Update from inside the app; your crew, sessions, keys, and station remain in place. StarNet v0.15.4 Full Power no longer asks. In 0.15.3 an agent on Full Access asked before every command once its chat had read a web page, an email or a connector result, and the update itself switched Full Access off for every agent. This release takes both back. It also fixes a context meter that could lock a model out of new chats. Befor
+> Download Platform Installer Windows (x64) StarNet_0.16.0_x64-setup.exe macOS (Apple Silicon) StarNet_0.16.0_aarch64.dmg macOS (Intel) StarNet_0.16.0_x64.dmg These downloads are mirrored byte-for-byte from the validated StarNet distribution release. Already running StarNet? Update from inside the app; your crew, sessions, keys, and station remain in place. StarNet v0.16.0 This update makes StarNet easier to find your way around: SETTINGS, ABOUT YOU, the FIELD MANUAL and the dossier are now short lists of cards, and SETTINGS › USAGE shows a calendar of what your agents used. A new COMMS session opens on your active quest, agents can draw pictures in their replies, and your phone can send and s
+
+## Historial de versiones revisadas (2026-11-23 → 2026-12-10)
+
+- **Base previa**: `v0.15.4` · **Nuevas versiones revisadas**: 2
+
+- [`v0.16.0`](https://github.com/androoAGI/starnet/releases/tag/v0.16.0) (2026-12-09) — Download Platform Installer Windows (x64) StarNet_0.16.0_x64-setup.exe macOS (Apple Silicon) StarNet_0.16.0_aarch64.dmg macOS (Intel) StarNet_0.16.0_x64.dmg These downloads are mirrored byte-for-byte from the validated StarNet distr...
+- [`v0.15.5`](https://github.com/androoAGI/starnet/releases/tag/v0.15.5) (2026-11-30) — Download Platform Installer Windows (x64) StarNet_0.15.5_x64-setup.exe macOS (Apple Silicon) StarNet_0.15.5_aarch64.dmg macOS (Intel) StarNet_0.15.5_x64.dmg These downloads are mirrored byte-for-byte from the validated StarNet distr...
 
 ## Evidencia de la investigación
 
@@ -107,10 +114,10 @@ Es un pariente indie y local-first del equipo de bots de Grok Bot: comparte la a
 
 ## Fuentes consultadas
 
-- [Repositorio GitHub](https://github.com/androoAGI/starnet) · consultado 2026-11-23
-- [Web oficial](https://github.com/androoAGI/starnet-releases/releases/latest) · consultado 2026-11-23
-- [README](https://github.com/androoAGI/starnet#readme) · consultado 2026-11-23
-- [Releases](https://github.com/androoAGI/starnet/releases) · consultado 2026-11-23
+- [Repositorio GitHub](https://github.com/androoAGI/starnet) · consultado 2026-12-10
+- [Web oficial](https://github.com/androoAGI/starnet-releases/releases/latest) · consultado 2026-12-10
+- [README](https://github.com/androoAGI/starnet#readme) · consultado 2026-12-10
+- [Releases](https://github.com/androoAGI/starnet/releases) · consultado 2026-12-10
 
 ---
 
