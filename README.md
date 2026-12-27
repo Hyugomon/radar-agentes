@@ -188,10 +188,22 @@ Coolify. Cuando exista el dominio, basta cambiarlo en Coolify y volver a despleg
 - Datos en InsForge (Postgres + PostgREST), con fallback al snapshot `data/agents.json`.
 - Hosting: Coolify en el VPS, build con `Dockerfile`, Node 24.
 
-## Deploy
+## Despliegue de cambios de código
+
+Para actualizar las fichas basta con la publicación en InsForge. Cuando cambie la aplicación,
+comprueba la compilación y sube los cambios a la rama de producción.
 
 ```bash
+npm run build
 git push origin main
-# y, si el webhook no dispara:
-# GET /api/v1/deploy?uuid=qounqlrwueb9zixwhjw5bpb8 en Coolify
+```
+
+Si Coolify no inicia el despliegue, comprueba antes la cola de la aplicación `radar-agentes`
+y solicita un despliegue con [POST /api/v1/deploy](https://coolify.io/docs/api/endpoints/deployments/deploy-by-tag-or-uuid)
+para el UUID `qounqlrwueb9zixwhjw5bpb8`. Verifica que la revisión activa sea la esperada.
+
+Tras publicar una revisión completa se pueden comprobar la API y los dossiers contra los archivos locales.
+
+```bash
+npm run check:agents -- --url=https://radar-agentes.72.60.159.20.sslip.io
 ```
