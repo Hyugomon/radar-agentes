@@ -2,21 +2,72 @@
   {
     "label": "Repositorio GitHub",
     "url": "https://github.com/makecindy/cindy",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Web oficial",
-    "url": "https://cindy.app",
-    "accessedAt": "2026-12-10"
+    "label": "README de la revisión",
+    "url": "https://github.com/makecindy/cindy/blob/891d0c32db986dea3be2464b5f0f79a43566e1c5/README.md",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "README",
-    "url": "https://github.com/makecindy/cindy#readme",
-    "accessedAt": "2026-12-10"
+    "label": "Licencia publicada",
+    "url": "https://github.com/makecindy/cindy/blob/891d0c32db986dea3be2464b5f0f79a43566e1c5/LICENSE",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Releases",
+    "label": "Publicaciones en GitHub",
     "url": "https://github.com/makecindy/cindy/releases",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/makecindy/cindy/commit/5aab60d8784497481d3b88e44f8ca55cdf7fbe8f",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación v0.1.209-beta",
+    "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.209-beta",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Última estable localizada",
+    "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.206",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "scheduler.ts · L598",
+    "url": "https://github.com/makecindy/cindy/blob/891d0c32db986dea3be2464b5f0f79a43566e1c5/apps/host/src/agent/scheduler.ts#L598",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "pi-subagent-runner.ts · L41",
+    "url": "https://github.com/makecindy/cindy/blob/891d0c32db986dea3be2464b5f0f79a43566e1c5/apps/host/src/agent/pi-subagent-runner.ts#L41",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "TaskInbox.tsx · L83",
+    "url": "https://github.com/makecindy/cindy/blob/891d0c32db986dea3be2464b5f0f79a43566e1c5/apps/desktop/src/renderer/features/cc-agent/sidebar/TaskInbox.tsx#L83",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "computer-driver-compat.ts · L53",
+    "url": "https://github.com/makecindy/cindy/blob/891d0c32db986dea3be2464b5f0f79a43566e1c5/apps/desktop/src/main/mcp-integrations/computer-driver-compat.ts#L53",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "memory.ts · L36",
+    "url": "https://github.com/makecindy/cindy/blob/891d0c32db986dea3be2464b5f0f79a43566e1c5/apps/host/src/agent/memory.ts#L36",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Reporte en GitHub #26526",
+    "url": "https://github.com/makecindy/cindy/issues/26526",
+    "kind": "issue",
+    "accessedAt": "2026-12-26"
   }
 ]

@@ -1,87 +1,105 @@
 {
   "repo": "nanocoai/nanoclaw",
-  "source": "releases.atom",
-  "checked_at": "2026-12-10",
+  "source": "GitHub REST",
+  "checked_at": "2026-12-26",
   "entries": [
     {
+      "tag": "v2026.12.0-beta.1",
+      "date": "2026-12-23",
+      "pre": true,
+      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.12.0-beta.1",
+      "published_at": "2026-12-23T14:56:11Z"
+    },
+    {
       "tag": "v2026.11.0",
-      "title": "v2026.11.0",
-      "date": "2026-11-21",
-      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.11.0",
+      "date": "2026-11-20",
       "pre": false,
-      "note": "NanoClaw 2026.11.0 is the new stable release, so /update-nanoclaw on the default stable channel now offers it. 🦐 It covers everything since 2026.10.0 and was tested on the beta channel through nine pre-releases. Five changes you'll notice first: Each agent gets only the keys you give it. OneCLI moves to 1.45, where new agent groups get only their model key and other keys go to the groups you choose. OneCLI's database also gets its own password, which closes a critical security hole (see Security below). On OneCLI installs, both need a step from you. ( #4094 , #4439 ) Agents can create other agents from templates. Ask for one in chat, or pick one from ncl templates list or the public library. ( #4112 ) Cursor is an agent provider. Run /add-cursor , or pick Cursor in setup, and your agents run on Cursor's Agent SDK. ( #4107 ) Cards can show KPI fields, a table and charts. Agents put them "
+      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.11.0",
+      "published_at": "2026-11-20T18:45:10Z"
     },
     {
       "tag": "v2026.11.0-rc.3",
-      "title": "v2026.11.0-rc.3",
       "date": "2026-11-19",
-      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.11.0-rc.3",
       "pre": true,
-      "note": "NanoClaw 2026.11.0-rc.3 is the third release candidate of 2026.11.0: the build we expect to ship as stable unless testing finds a problem, so no more betas come before it. The November release takes the place of 2026.10.1, which never becomes a stable release; its two release candidates stay published, and everything they brought is in this entry. Installs on the beta channel get this release candidate; stable stays on 2026.10.0 until 2026.11.0 is published. Since 2026.11.0-rc.2, setup on Linux turns on systemd lingering without a polkit prompt, setup shows the provider image rebuild in its progress window, Codex sign-in no longer needs the Codex CLI installed, Slack agent DMs show suggested prompts, /add-onecli tells you when OneCLI's database still accepts the default password, and ~/.onecli can no longer be mounted into an agent container. Since 2026.11.0-rc.1, Codex groups signed in "
+      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.11.0-rc.3",
+      "published_at": "2026-11-19T19:48:23Z"
     },
     {
       "tag": "v2026.11.0-rc.2",
-      "title": "v2026.11.0-rc.2",
       "date": "2026-11-18",
-      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.11.0-rc.2",
       "pre": true,
-      "note": "NanoClaw 2026.11.0-rc.2 is the second release candidate of 2026.11.0: the build we expect to ship as stable unless testing finds a problem, so no more betas come before it. The November release takes the place of 2026.10.1, which never becomes a stable release; its two release candidates stay published, and everything they brought is in this entry. Installs on the beta channel get this release candidate; stable stays on 2026.10.0 until 2026.11.0 is published. Since 2026.11.0-rc.1, Codex groups signed in with ChatGPT can use GPT-6.2 Astra and GPT-6.2 Sol, setup on Arch can install jq on a system that has never synced its package lists, /update-nanoclaw typechecks agent-runner changes on hosts without Bun, ncl groups config add-mount refuses folders NanoClaw keeps for itself, skill-apply and the OneCLI and Iron Proxy scripts start from checkouts whose path contains a space or a symlink, Co"
+      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.11.0-rc.2",
+      "published_at": "2026-11-18T18:57:27Z"
     },
     {
       "tag": "v2026.11.0-rc.1",
-      "title": "v2026.11.0-rc.1",
       "date": "2026-11-17",
-      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.11.0-rc.1",
       "pre": true,
-      "note": "NanoClaw 2026.11.0-rc.1 is the first release candidate of 2026.11.0: the build we expect to ship as stable unless testing finds a problem, so no more betas come before it. The November release takes the place of 2026.10.1, which never becomes a stable release; its two release candidates stay published, and everything they brought is in this entry. Installs on the beta channel get this release candidate; stable stays on 2026.10.0 until 2026.11.0 is published. Since 2026.11.0-beta.4, OneCLI installs give OneCLI's database its own password with one command (see below), groups that installed extra packages move to the new agent image on their own, setup asks the hardened-image question again after a sign-in that did not finish and names the real cause when Node or npm is broken, a long reply that fails part-way resumes at the part that failed instead of starting over, /update-skills refreshe"
+      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.11.0-rc.1",
+      "published_at": "2026-11-17T18:20:39Z"
     },
     {
       "tag": "v2026.11.0-beta.4",
-      "title": "v2026.11.0-beta.4",
       "date": "2026-11-16",
-      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.11.0-beta.4",
       "pre": true,
-      "note": "NanoClaw 2026.11.0-beta.4 is the fourth beta of 2026.11.0: an early test build, so expect rough edges. The November release takes the place of 2026.10.1, which never becomes a stable release; its two release candidates stay published, and everything they brought is in this entry. Installs on the beta channel get this beta; stable stays on 2026.10.0 until 2026.11.0 is published. Since 2026.11.0-beta.3, fetching the pre-built image works again after a Node upgrade, the WhatsApp link step stops at once when WhatsApp refuses the connection and tells a finished pairing from a requested code, setup keeps using the Node version it checked, Claude agents start fresh when their saved conversation is gone, and a long Slack reply cut through an emoji now posts. Since 2026.11.0-beta.2, gateway approval cards mark anything they shorten, an approval card changes only after NanoClaw accepts the click, "
+      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.11.0-beta.4",
+      "published_at": "2026-11-16T23:54:41Z"
     },
     {
       "tag": "v2026.11.0-beta.3",
-      "title": "v2026.11.0-beta.3",
       "date": "2026-11-14",
-      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.11.0-beta.3",
       "pre": true,
-      "note": "NanoClaw 2026.11.0-beta.3 is the third beta of 2026.11.0: an early test build, so expect rough edges. The November release takes the place of 2026.10.1, which never becomes a stable release; its two release candidates stay published, and everything they brought is in this entry. Installs on the beta channel get this beta; stable stays on 2026.10.0 until 2026.11.0 is published. Since 2026.11.0-beta.2, gateway approval cards mark anything they shorten, an approval card changes only after NanoClaw accepts the click, long Slack replies are sent as several messages, and installs that set NANOCLAW_INSTALL_ID use it in the shell scripts and the installed service. Since 2026.11.0-beta.1, locally built agent images move to Claude Code 2.1.321 and Agent SDK 0.3.321, the first pair that knows Claude Fable 5.2, /update-nanoclaw no longer stops on a lockfile conflict at the first update of a default "
+      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.11.0-beta.3",
+      "published_at": "2026-11-14T17:57:04Z"
     },
     {
       "tag": "v2026.11.0-beta.2",
-      "title": "v2026.11.0-beta.2",
       "date": "2026-11-12",
-      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.11.0-beta.2",
       "pre": true,
-      "note": "NanoClaw 2026.11.0-beta.2 is the second beta of 2026.11.0: an early test build, so expect rough edges. The November release takes the place of 2026.10.1, which never becomes a stable release; its two release candidates stay published, and everything they brought is in this entry. Installs on the beta channel get this beta; stable stays on 2026.10.0 until 2026.11.0 is published. Since 2026.11.0-beta.1, locally built agent images move to Claude Code 2.1.321 and Agent SDK 0.3.321, the first pair that knows Claude Fable 5.2, /update-nanoclaw no longer stops on a lockfile conflict at the first update of a default install, setup installs jq when it's missing so channel setup works on WSL and minimal Ubuntu images, setup restarts NanoClaw after it installs a provider, mention-sticky threads no longer wake the agent for chatter it was never mentioned in, answered question cards keep their questi"
+      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.11.0-beta.2",
+      "published_at": "2026-11-12T15:18:23Z"
     },
     {
       "tag": "v2026.11.0-beta.1",
-      "title": "v2026.11.0-beta.1",
       "date": "2026-11-09",
-      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.11.0-beta.1",
       "pre": true,
-      "note": "NanoClaw 2026.11.0-beta.1 is the first beta of 2026.11.0: an early test build, so expect rough edges. The November release takes the place of 2026.10.1, which never becomes a stable release; its two release candidates stay published, and everything they brought is in this entry. Installs on the beta channel get this beta; stable stays on 2026.10.0 until 2026.11.0 is published. Since 2026.10.1-rc.2, a stuck channel send no longer silences a conversation, agents can put KPI fields, a table and charts in cards, setup on Linux and WSL asks for your password in the open before it installs Node or Docker, setup on Linux reaches Docker right after it adds you to the docker group, setup names the NanoClaw account a machine is signed in to and lets you switch it, Discord server messages that @mention someone reach the agent, agent reactions reach Telegram, Mattermost recovers by itself from a sho"
+      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.11.0-beta.1",
+      "published_at": "2026-11-09T12:00:44Z"
     },
     {
       "tag": "v2026.10.1-rc.2",
-      "title": "v2026.10.1-rc.2",
       "date": "2026-10-22",
-      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.10.1-rc.2",
       "pre": true,
-      "note": "NanoClaw 2026.10.1-rc.2 is the second release candidate for 2026.10.1. Installs on the beta channel get this candidate; stable stays on 2026.10.0 until 2026.10.1 is published. Since 2026.10.1-rc.1 it moves OneCLI to 1.45, where new agent groups get only their model key and other keys go to the groups you choose, makes the webhook server listen only on this machine by default, applies egress lockdown to agents that were already running, asks for Node's October 2026 security releases, and lets Claude agents read PDFs; Google Chat now checks that its webhooks come from your app. It also lets agents create other agents from templates, adds Cursor as an agent provider, and moves locally built agent images to Claude Code 2.1.296 with Claude Haiku 5.5. Setup waits for a slow first reply and says when that reply failed, approval cards appear in the thread you are waiting in, and fewer agent runs"
+      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.10.1-rc.2",
+      "published_at": "2026-10-22T15:48:44Z"
     },
     {
       "tag": "v2026.10.1-rc.1",
-      "title": "v2026.10.1-rc.1",
       "date": "2026-10-20",
-      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.10.1-rc.1",
       "pre": true,
-      "note": "NanoClaw 2026.10.1-rc.1 is the first release candidate for 2026.10.1. Installs on the beta channel get this candidate; stable stays on 2026.10.0 until 2026.10.1 is published. It lets agents create other agents from templates, adds Cursor as an agent provider, and moves locally built agent images to Claude Code 2.1.296 with Claude Haiku 5.5. Setup waits for a slow first reply and says when that reply failed, approval cards appear in the thread you are waiting in, and fewer agent runs fail on Docker Desktop. Chat SDK channels move to 4.41.1, and Iron Proxy installs that signed Codex in with ChatGPT must sign in again, so check the section below before you update. ⚠️ Before you update [BREAKING] Chat SDK channels move to adapter 4.41.1, which fixes Telegram messages with links that were never delivered. Affected: installs where grep -o '\"@chat-adapter/[a-z]*\"' package.json prints anything ("
+      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.10.1-rc.1",
+      "published_at": "2026-10-20T16:50:09Z"
+    },
+    {
+      "tag": "v2026.10.0",
+      "date": "2026-10-09",
+      "pre": false,
+      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.10.0",
+      "published_at": "2026-10-09T11:26:13Z"
+    },
+    {
+      "tag": "v2026.10.0-rc.2",
+      "date": "2026-10-05",
+      "pre": true,
+      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.10.0-rc.2",
+      "published_at": "2026-10-05T11:05:40Z"
+    },
+    {
+      "tag": "v2026.10.0-rc.1",
+      "date": "2026-10-04",
+      "pre": true,
+      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.10.0-rc.1",
+      "published_at": "2026-10-04T15:55:10Z"
     }
   ]
 }

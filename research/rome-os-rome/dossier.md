@@ -5,201 +5,166 @@
 - **Licencia**: MIT
 - **Tipo de licencia**: Open source · **Uso / Precio**: Gratis
 - **Lenguaje**: TypeScript
-- **Estrellas**: 1108 · **Forks**: 74
-- **Último push**: 2026-12-10T23:47:31Z · **Última release**: 2026-12-10
-- **Revisado**: 2026-12-10 · **Confianza**: 62/100
+- **Estrellas**: 1204 · **Forks**: 85
+- **Último push**: 2026-12-26T22:28:12Z · **Última release**: 2026-12-25
+- **Revisado**: 2026-12-26 · **Confianza**: 70/100
 - **Tipo**: agent · **Categoría**: general
 
 ## Qué es
 
 Rome es un agente personal de código abierto (agent OS) que vive en un entorno persistente, ejecuta tareas programadas, orquesta agentes recursivos y puede lanzar programas en tu Mac, presentándose como alternativa open source a Grok Bot y Meta's Muse. Está pensado para usuarios que quieren un agente propio en la nube de Rome o autoalojado, no para desarrolladores que construyen agentes desde cero.
 
-> Un agent OS persistente.
-
-## Nota de verificación
-
-Revisión previa + README: agente personal que vive en un entorno persistente, con memoria y ejecución. Sin evidencia de trabajo desatendido.
+> Agentes persistentes con perfiles, rutinas y aplicaciones.
 
 ## Release revisada
 
-- **Tag**: [v1.1.259](https://github.com/rome-os/rome/releases/tag/v1.1.259)
-- **Fecha**: 2026-12-10 (hace 0 días)
-- **Estado**: activo · **Releases en 90 días**: 10
-- **Revisado**: 2026-12-10 · **Fuente**: releases.atom
+- **Tag**: [v1.1.288](https://github.com/rome-os/rome/releases/tag/v1.1.288)
+- **Fecha**: 2026-12-25 (hace 1 días)
+- **Estado**: activo · **Releases en 90 días**: 234
+- **Revisado**: 2026-12-26 · **Fuente**: GitHub Releases (REST)
 
-**Qué trae**: v1.1.223–v1.1.259, desktop-v1.2.0–v1.2.3 y builds iOS 1.0 RC (83 releases): Computer Use nativo en la app de Mac con aprobaciones por chat en Core, voz continua entre páginas y pantalla bloqueada en iOS, conector Gmail y App Store RC.
+**Qué trae**: El motor añade varias conexiones de Slack y Shopify y reduce imágenes grandes. También se publicó Android 1.0.2, un cliente distinto.
 
-**Impacto en la ficha**: Salta a 73.35 A (+7.20) y ADN 62 (+24): activa Apps reales y Aprobaciones (Confianza 55→82), Producto 56→66, Capacidad 73→80, Computadora 75→82 y Autonomía 67→73.
+**Impacto en la ficha**: Recalificación de 73.35 a 81.70 (+8.35). Incluye el cambio de criterio y la evidencia disponible.
 
-> The Rome runtime image yunfanye/rome:1.1.259 , built from cca06ca . Rome Cloud offers it to instances on its own. To run it yourself, pull yunfanye/rome:1.1.259 . Changes since v1.1.258 New desktop: run Computer Use inside the Mac app ( #3233 ) connector: follow new Gmail through Rome's Google connection ( #3232 ) concierge: say which task took a follow-up ( #3231 ) web: choose a platform when linking a device ( #3228 ) Fixes node: separate remote access controls ( #3234 ) web: load a newer Rome into pages left open across an upgrade ( #3196 ) computer-use: stop clicks from raising background windows ( #3222 ) Full changelog: v1.1.258...v1.1.259
+## Historial de versiones revisadas (2026-12-10 → 2026-12-26)
 
-## Historial de versiones revisadas (2026-11-23 → 2026-12-10)
+- **Base previa**: `v1.1.259` · **Publicaciones detectadas**: 46
 
-- **Base previa**: `v1.1.222` · **Nuevas versiones revisadas**: 83
+- [`android-v1.0.2`](https://github.com/rome-os/rome/releases/tag/android-v1.0.2) (2026-12-26)
+- [`v1.1.288`](https://github.com/rome-os/rome/releases/tag/v1.1.288) (2026-12-25)
+- [`v1.1.287`](https://github.com/rome-os/rome/releases/tag/v1.1.287) (2026-12-25)
+- [`desktop-v1.2.9`](https://github.com/rome-os/rome/releases/tag/desktop-v1.2.9) (2026-12-24)
+- [`v1.1.286`](https://github.com/rome-os/rome/releases/tag/v1.1.286) (2026-12-24)
+- [`v1.1.285`](https://github.com/rome-os/rome/releases/tag/v1.1.285) (2026-12-24)
+- [`ios-v1.0.0-202612231924`](https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612231924) (2026-12-23, pre-release)
+- [`v1.1.284`](https://github.com/rome-os/rome/releases/tag/v1.1.284) (2026-12-23)
+- [`ios-v1.0.0-202612222121`](https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612222121) (2026-12-22, pre-release)
+- [`v1.1.283`](https://github.com/rome-os/rome/releases/tag/v1.1.283) (2026-12-22)
+- [`v1.1.282`](https://github.com/rome-os/rome/releases/tag/v1.1.282) (2026-12-22)
+- [`v1.1.281`](https://github.com/rome-os/rome/releases/tag/v1.1.281) (2026-12-22)
+- [`v1.1.280`](https://github.com/rome-os/rome/releases/tag/v1.1.280) (2026-12-21)
+- [`ios-v1.0.0-202612210851`](https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612210851) (2026-12-21, pre-release)
+- [`v1.1.279`](https://github.com/rome-os/rome/releases/tag/v1.1.279) (2026-12-21)
+- [`android-v1.0.1`](https://github.com/rome-os/rome/releases/tag/android-v1.0.1) (2026-12-20)
+- [`ios-v1.0.0-202612190509`](https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612190509) (2026-12-19, pre-release)
+- [`v1.1.277`](https://github.com/rome-os/rome/releases/tag/v1.1.277) (2026-12-18)
+- [`v1.1.276`](https://github.com/rome-os/rome/releases/tag/v1.1.276) (2026-12-18)
+- [`ios-v1.0.0-202612171652`](https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612171652) (2026-12-17, pre-release)
+- [`v1.1.275`](https://github.com/rome-os/rome/releases/tag/v1.1.275) (2026-12-17)
+- [`desktop-v1.2.8`](https://github.com/rome-os/rome/releases/tag/desktop-v1.2.8) (2026-12-17)
+- [`v1.1.274`](https://github.com/rome-os/rome/releases/tag/v1.1.274) (2026-12-17)
+- [`android-v1.0.0`](https://github.com/rome-os/rome/releases/tag/android-v1.0.0) (2026-12-16)
+- [`v1.1.273`](https://github.com/rome-os/rome/releases/tag/v1.1.273) (2026-12-16)
+- [`v1.1.272`](https://github.com/rome-os/rome/releases/tag/v1.1.272) (2026-12-16)
+- [`ios-v1.0.0-202612151821`](https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612151821) (2026-12-15, pre-release)
+- [`v1.1.271`](https://github.com/rome-os/rome/releases/tag/v1.1.271) (2026-12-15)
+- [`ios-v1.0.0-202612150535`](https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612150535) (2026-12-15, pre-release)
+- [`desktop-v1.2.7`](https://github.com/rome-os/rome/releases/tag/desktop-v1.2.7) (2026-12-15)
+- [`ios-v1.0.0-202612150320`](https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612150320) (2026-12-15, pre-release)
+- [`v1.1.270`](https://github.com/rome-os/rome/releases/tag/v1.1.270) (2026-12-14)
+- [`v1.1.269`](https://github.com/rome-os/rome/releases/tag/v1.1.269) (2026-12-14)
+- [`v1.1.268`](https://github.com/rome-os/rome/releases/tag/v1.1.268) (2026-12-14)
+- [`desktop-v1.2.6`](https://github.com/rome-os/rome/releases/tag/desktop-v1.2.6) (2026-12-14)
+- [`v1.1.267`](https://github.com/rome-os/rome/releases/tag/v1.1.267) (2026-12-14)
+- [`v1.1.266`](https://github.com/rome-os/rome/releases/tag/v1.1.266) (2026-12-14)
+- [`ios-v1.0.0-202612131742`](https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612131742) (2026-12-13, pre-release)
+- [`desktop-v1.2.5`](https://github.com/rome-os/rome/releases/tag/desktop-v1.2.5) (2026-12-13)
+- [`v1.1.265`](https://github.com/rome-os/rome/releases/tag/v1.1.265) (2026-12-13)
+- [`v1.1.264`](https://github.com/rome-os/rome/releases/tag/v1.1.264) (2026-12-13)
+- [`ios-v1.0.0-202612120802`](https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612120802) (2026-12-12, pre-release)
+- [`v1.1.263`](https://github.com/rome-os/rome/releases/tag/v1.1.263) (2026-12-12)
+- [`v1.1.262`](https://github.com/rome-os/rome/releases/tag/v1.1.262) (2026-12-12)
+- [`v1.1.261`](https://github.com/rome-os/rome/releases/tag/v1.1.261) (2026-12-11)
+- [`v1.1.260`](https://github.com/rome-os/rome/releases/tag/v1.1.260) (2026-12-11)
 
-- [`v1.1.259`](https://github.com/rome-os/rome/releases/tag/v1.1.259) (2026-12-10) — The Rome runtime image `yunfanye/rome:1.1.259`, built from cca06ca. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.259`. ## Changes since v1.1.258 ### New - **desktop:** run Computer Use in...
-- [`v1.1.258`](https://github.com/rome-os/rome/releases/tag/v1.1.258) (2026-12-10) — The Rome runtime image `yunfanye/rome:1.1.258`, built from 15a6de9. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.258`. ## Changes since v1.1.257 ### New - **concierge:** keep briefs to wh...
-- [`v1.1.257`](https://github.com/rome-os/rome/releases/tag/v1.1.257) (2026-12-09) — The Rome runtime image `yunfanye/rome:1.1.257`, built from 21c6d73. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.257`. ## Changes since v1.1.256 ### Breaking changes - **computer-use:** k...
-- [`v1.1.256`](https://github.com/rome-os/rome/releases/tag/v1.1.256) (2026-12-08) — The Rome runtime image `yunfanye/rome:1.1.256`, built from cd34507. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.256`. ## Changes since v1.1.255 ### New - **web:** move AI Tools to the to...
-- [`v1.1.255`](https://github.com/rome-os/rome/releases/tag/v1.1.255) (2026-12-08) — The Rome runtime image `yunfanye/rome:1.1.255`, built from 61ea707. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.255`. ## Changes since v1.1.254 ### New - **connections:** show Discord as...
-- [`ios-v1.0.0-202612080646`](https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612080646) (2026-12-08, pre-release) — TestFlight build 202612080646 (1.0.0), archived from e2802cf0c (main). App Store release candidate. ### New - An "App Review sign-in" link under the sign-in buttons opens Rome Cloud's review sign-in (email and password) for the App...
-- [`v1.1.254`](https://github.com/rome-os/rome/releases/tag/v1.1.254) (2026-12-07) — The Rome runtime image `yunfanye/rome:1.1.254`, built from cef5ce7. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.254`. ## Changes since v1.1.253 ### New - **web:** use ScrollArea for the...
-- [`v1.1.253`](https://github.com/rome-os/rome/releases/tag/v1.1.253) (2026-12-07) — The Rome runtime image `yunfanye/rome:1.1.253`, built from 5b17ef1. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.253`. ## Changes since v1.1.252 ### New - **connections:** offer the GitHu...
-- [`v1.1.252`](https://github.com/rome-os/rome/releases/tag/v1.1.252) (2026-12-07) — The Rome runtime image `yunfanye/rome:1.1.252`, built from 6df3973. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.252`. ## Changes since v1.1.251 ### New - **connections:** show GitHub as...
-- [`ios-v1.0.0-202612070808`](https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612070808) (2026-12-07, pre-release) — TestFlight build 202612070808 (1.0.0), archived from b69fac9e6 (main). Internal and external testing. ### New - Settings regrouped into Rome, General, Data & Privacy and About, with plain icons. Voice gets its own page: microphone,...
-- [`v1.1.251`](https://github.com/rome-os/rome/releases/tag/v1.1.251) (2026-12-06) — The Rome runtime image `yunfanye/rome:1.1.251`, built from b1d85e9. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.251`. ## Changes since v1.1.250 ### New - **web:** go on to GitHub's insta...
-- [`v1.1.250`](https://github.com/rome-os/rome/releases/tag/v1.1.250) (2026-12-06) — The Rome runtime image `yunfanye/rome:1.1.250`, built from 633b90a. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.250`. ## Changes since v1.1.249 ### New - **web:** show which repositories...
-- [`v1.1.249`](https://github.com/rome-os/rome/releases/tag/v1.1.249) (2026-12-06) — The Rome runtime image `yunfanye/rome:1.1.249`, built from e74edff. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.249`. ## Changes since v1.1.248 ### New - **web:** go on to pick repositor...
-- [`v1.1.248`](https://github.com/rome-os/rome/releases/tag/v1.1.248) (2026-12-06) — The Rome runtime image `yunfanye/rome:1.1.248`, built from bf7a694. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.248`. ## Changes since v1.1.247 ### Fixes - **connections:** show what a G...
-- [`v1.1.247`](https://github.com/rome-os/rome/releases/tag/v1.1.247) (2026-12-06) — The Rome runtime image `yunfanye/rome:1.1.247`, built from 73ce263. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.247`. ## Changes since v1.1.246 ### New - **chat:** show sent pictures out...
-- [`desktop-v1.2.3`](https://github.com/rome-os/rome/releases/tag/desktop-v1.2.3) (2026-12-06) — Signed and notarized Rome for Apple silicon Macs. Installed apps update on their own; download the DMG for a new install and check it with `shasum -a 256 -c SHA256SUMS`. ## Changes since 1.2.2 - feat(computer-use): enforce per-chat...
-- [`ios-v1.0.0-202612060952`](https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612060952) (2026-12-06, pre-release) — TestFlight build 202612060952 (1.0.0), archived from 8bb9bc620 (main). Internal and external testing. ### New - Sign in with Google, Microsoft or Apple, as on the web (#3021, #3019); delete the account from Settings, with privacy li...
-- [`v1.1.246`](https://github.com/rome-os/rome/releases/tag/v1.1.246) (2026-12-05) — The Rome runtime image `yunfanye/rome:1.1.246`, built from 22c375d. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.246`. ## Changes since v1.1.245 ### New - **connections:** connect GitHub...
-- [`v1.1.245`](https://github.com/rome-os/rome/releases/tag/v1.1.245) (2026-12-05) — The Rome runtime image `yunfanye/rome:1.1.245`, built from 5ca1ed9. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.245`. ## Changes since v1.1.244 ### New - **team:** connect a Slack accoun...
-- [`node-v0.1.19`](https://github.com/rome-os/rome/releases/tag/node-v0.1.19) (2026-12-05) — ## [0.1.19](https://github.com/rome-os/rome/compare/node-v0.1.18...node-v0.1.19) (2026-12-05) ### Bug Fixes * **computer-use:** gate permission probes behind opt-in ([#3051](https://github.com/rome-os/rome/issues/3051)) ([5fe65f1](h...
-- [`node-core-v0.1.16`](https://github.com/rome-os/rome/releases/tag/node-core-v0.1.16) (2026-12-05) — ## [0.1.16](https://github.com/rome-os/rome/compare/node-core-v0.1.15...node-core-v0.1.16) (2026-12-05) ### Features * **computer-use:** name the asking chat in the Mac consent prompt ([#3072](https://github.com/rome-os/rome/issues/...
-- [`node-core-darwin-arm64-v0.1.16`](https://github.com/rome-os/rome/releases/tag/node-core-darwin-arm64-v0.1.16) (2026-12-05) — ## [0.1.16](https://github.com/rome-os/rome/compare/node-core-darwin-arm64-v0.1.15...node-core-darwin-arm64-v0.1.16) (2026-12-05) ### Miscellaneous Chores * **node-core-darwin-arm64:** Synchronize node-core versions
-- [`app-runtime-v0.11.10`](https://github.com/rome-os/rome/releases/tag/app-runtime-v0.11.10) (2026-12-05) — ## [0.11.10](https://github.com/rome-os/rome/compare/app-runtime-v0.11.9...app-runtime-v0.11.10) (2026-12-05) ### Features * **chat:** update approval cards live instead of polling them ([#3069](https://github.com/rome-os/rome/issue...
-- [`v1.1.244`](https://github.com/rome-os/rome/releases/tag/v1.1.244) (2026-12-04) — The Rome runtime image `yunfanye/rome:1.1.244`, built from 54a78ac. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.244`. ## Changes since v1.1.243 ### Fixes - **dream:** dream every two day...
-- [`v1.1.243`](https://github.com/rome-os/rome/releases/tag/v1.1.243) (2026-12-04) — The Rome runtime image `yunfanye/rome:1.1.243`, built from 16c3bb2. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.243`. ## Changes since v1.1.242 ### New - **web:** show this computer's st...
-- [`v1.1.242`](https://github.com/rome-os/rome/releases/tag/v1.1.242) (2026-12-04) — The Rome runtime image `yunfanye/rome:1.1.242`, built from 3ac7c58. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.242`. ## Changes since v1.1.241 ### New - **discord:** let Rome's own Disc...
-- [`node-v0.1.18`](https://github.com/rome-os/rome/releases/tag/node-v0.1.18) (2026-12-04) — ## [0.1.18](https://github.com/rome-os/rome/compare/node-v0.1.17...node-v0.1.18) (2026-12-04) ### Dependencies * The following workspace dependencies were updated * dependencies * @rome-os/node-core bumped to 0.1.15
-- [`node-core-v0.1.15`](https://github.com/rome-os/rome/releases/tag/node-core-v0.1.15) (2026-12-04) — ## [0.1.15](https://github.com/rome-os/rome/compare/node-core-v0.1.14...node-core-v0.1.15) (2026-12-04) ### Features * **computer-use:** show the virtual cursor for Accessibility actions ([#2998](https://github.com/rome-os/rome/issu...
-- [`node-core-darwin-arm64-v0.1.15`](https://github.com/rome-os/rome/releases/tag/node-core-darwin-arm64-v0.1.15) (2026-12-04) — ## [0.1.15](https://github.com/rome-os/rome/compare/node-core-darwin-arm64-v0.1.14...node-core-darwin-arm64-v0.1.15) (2026-12-04) ### Miscellaneous Chores * **node-core-darwin-arm64:** Synchronize node-core versions
-- [`v1.1.241`](https://github.com/rome-os/rome/releases/tag/v1.1.241) (2026-12-03) — The Rome runtime image `yunfanye/rome:1.1.241`, built from 5f9b851. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.241`. ## Changes since v1.1.240 No changes to what the image runs. **Full...
-- [`v1.1.240`](https://github.com/rome-os/rome/releases/tag/v1.1.240) (2026-12-03) — The Rome runtime image `yunfanye/rome:1.1.240`, built from 5f9b851. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.240`. ## Changes since v1.1.239 ### New - **discord:** let the discord CLI...
-- [`v1.1.239`](https://github.com/rome-os/rome/releases/tag/v1.1.239) (2026-12-03) — The Rome runtime image `yunfanye/rome:1.1.239`, built from 7091941. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.239`. ## Changes since v1.1.238 ### New - **team:** connect your Discord a...
-- [`v1.1.238`](https://github.com/rome-os/rome/releases/tag/v1.1.238) (2026-12-03) — The Rome runtime image `yunfanye/rome:1.1.238`, built from 56a2c99. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.238`. ## Changes since v1.1.237 ### New - let the folder picker create fol...
-- [`node-v0.1.17`](https://github.com/rome-os/rome/releases/tag/node-v0.1.17) (2026-12-03) — ## [0.1.17](https://github.com/rome-os/rome/compare/node-v0.1.16...node-v0.1.17) (2026-12-03) ### Dependencies * The following workspace dependencies were updated * dependencies * @rome-os/node-core bumped to 0.1.14
-- [`node-core-v0.1.14`](https://github.com/rome-os/rome/releases/tag/node-core-v0.1.14) (2026-12-03) — ## [0.1.14](https://github.com/rome-os/rome/compare/node-core-v0.1.13...node-core-v0.1.14) (2026-12-03) ### Features * **computer-use:** verify Rome Cloud origin in consent ([#2969](https://github.com/rome-os/rome/issues/2969)) ([7d...
-- [`node-core-darwin-arm64-v0.1.14`](https://github.com/rome-os/rome/releases/tag/node-core-darwin-arm64-v0.1.14) (2026-12-03) — ## [0.1.14](https://github.com/rome-os/rome/compare/node-core-darwin-arm64-v0.1.13...node-core-darwin-arm64-v0.1.14) (2026-12-03) ### Miscellaneous Chores * **node-core-darwin-arm64:** Synchronize node-core versions
-- [`desktop-v1.2.2`](https://github.com/rome-os/rome/releases/tag/desktop-v1.2.2) (2026-12-03) — Signed and notarized Rome for Apple silicon Macs. Installed apps update on their own; download the DMG for a new install and check it with `shasum -a 256 -c SHA256SUMS`. ## Changes since 1.2.1 - feat(computer-use): verify Rome Cloud...
-- [`ios-v1.0.0-202612031949`](https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612031949) (2026-12-03, pre-release) — TestFlight build 202612031949 (1.0.0), archived from 1a2d39468 (main, no minimum bump). ### New - A voice conversation keeps going across chats and pages, with a line to go back or end it, and typing works during it (#2988). - A new...
-- [`ios-v1.0.0-202612030104`](https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612030104) (2026-12-03, pre-release) — TestFlight build 202612030104 (1.0.0), archived from 141a1e012 (main 56a2c991d plus the minimum bump). ### New - Cards, Outputs and voice conversation catch up with the web: routine cards turn on in the app, vault approvals open on...
-- [`v1.1.237`](https://github.com/rome-os/rome/releases/tag/v1.1.237) (2026-12-02) — The Rome runtime image `yunfanye/rome:1.1.237`, built from 159fec6. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.237`. ## Changes since v1.1.236 ### New - **web:** keep each chat's whole...
-- [`v1.1.236`](https://github.com/rome-os/rome/releases/tag/v1.1.236) (2026-12-02) — The Rome runtime image `yunfanye/rome:1.1.236`, built from 26fc032. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.236`. ## Changes since v1.1.235 ### New - **voice:** name slow work in one...
-- [`node-v0.1.16`](https://github.com/rome-os/rome/releases/tag/node-v0.1.16) (2026-12-02) — ## [0.1.16](https://github.com/rome-os/rome/compare/node-v0.1.15...node-v0.1.16) (2026-12-02) ### Features * let the folder picker create folders and projects ([#2981](https://github.com/rome-os/rome/issues/2981)) ([3bf7894](https:/...
-- [`node-v0.1.15`](https://github.com/rome-os/rome/releases/tag/node-v0.1.15) (2026-12-02) — ## [0.1.15](https://github.com/rome-os/rome/compare/node-v0.1.14...node-v0.1.15) (2026-12-02) ### Dependencies * The following workspace dependencies were updated * dependencies * @rome-os/node-core bumped to 0.1.12
-- [`node-v0.1.14`](https://github.com/rome-os/rome/releases/tag/node-v0.1.14) (2026-12-02) — ## [0.1.14](https://github.com/rome-os/rome/compare/node-v0.1.13...node-v0.1.14) (2026-12-02) ### Dependencies * The following workspace dependencies were updated * dependencies * @rome-os/node-core bumped to 0.1.11
-- [`node-core-v0.1.13`](https://github.com/rome-os/rome/releases/tag/node-core-v0.1.13) (2026-12-02) — ## [0.1.13](https://github.com/rome-os/rome/compare/node-core-v0.1.12...node-core-v0.1.13) (2026-12-02) ### Features * let the folder picker create folders and projects ([#2981](https://github.com/rome-os/rome/issues/2981)) ([3bf789...
-- [`node-core-v0.1.12`](https://github.com/rome-os/rome/releases/tag/node-core-v0.1.12) (2026-12-02) — ## [0.1.12](https://github.com/rome-os/rome/compare/node-core-v0.1.11...node-core-v0.1.12) (2026-12-02) ### Features * **computer-use:** animate cursor for pointer actions ([#2966](https://github.com/rome-os/rome/issues/2966)) ([209...
-- [`node-core-v0.1.11`](https://github.com/rome-os/rome/releases/tag/node-core-v0.1.11) (2026-12-02) — ## [0.1.11](https://github.com/rome-os/rome/compare/node-core-v0.1.10...node-core-v0.1.11) (2026-12-02) ### Bug Fixes * **computer-use:** allow dragging undocked permission guide ([#2961](https://github.com/rome-os/rome/issues/2961)...
-- [`node-core-darwin-arm64-v0.1.13`](https://github.com/rome-os/rome/releases/tag/node-core-darwin-arm64-v0.1.13) (2026-12-02) — ## [0.1.13](https://github.com/rome-os/rome/compare/node-core-darwin-arm64-v0.1.12...node-core-darwin-arm64-v0.1.13) (2026-12-02) ### Miscellaneous Chores * **node-core-darwin-arm64:** Synchronize node-core versions
-- [`node-core-darwin-arm64-v0.1.12`](https://github.com/rome-os/rome/releases/tag/node-core-darwin-arm64-v0.1.12) (2026-12-02) — ## [0.1.12](https://github.com/rome-os/rome/compare/node-core-darwin-arm64-v0.1.11...node-core-darwin-arm64-v0.1.12) (2026-12-02) ### Miscellaneous Chores * **node-core-darwin-arm64:** Synchronize node-core versions
-- [`node-core-darwin-arm64-v0.1.11`](https://github.com/rome-os/rome/releases/tag/node-core-darwin-arm64-v0.1.11) (2026-12-02) — ## [0.1.11](https://github.com/rome-os/rome/compare/node-core-darwin-arm64-v0.1.10...node-core-darwin-arm64-v0.1.11) (2026-12-02) ### Miscellaneous Chores * **node-core-darwin-arm64:** Synchronize node-core versions
-- [`v1.1.235`](https://github.com/rome-os/rome/releases/tag/v1.1.235) (2026-12-01) — The Rome runtime image `yunfanye/rome:1.1.235`, built from 0c1efe5. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.235`. ## Changes since v1.1.234 ### New - **core:** start topic chat tasks...
-- [`v1.1.234`](https://github.com/rome-os/rome/releases/tag/v1.1.234) (2026-12-01) — The Rome runtime image `yunfanye/rome:1.1.234`, built from 57138be. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.234`. ## Changes since v1.1.233 ### New - **core:** forward a task's answe...
-- [`v1.1.233`](https://github.com/rome-os/rome/releases/tag/v1.1.233) (2026-11-30) — The Rome runtime image `yunfanye/rome:1.1.233`, built from 6b02abb. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.233`. ## Changes since v1.1.232 ### New - **discord-app:** name who asked...
-- [`v1.1.232`](https://github.com/rome-os/rome/releases/tag/v1.1.232) (2026-11-30) — The Rome runtime image `yunfanye/rome:1.1.232`, built from 7b6abe5. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.232`. ## Changes since v1.1.231 ### New - **app-runtime:** deprecate the c...
-- [`v1.1.231`](https://github.com/rome-os/rome/releases/tag/v1.1.231) (2026-11-30) — The Rome runtime image `yunfanye/rome:1.1.231`, built from 4bfbcd3. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.231`. ## Changes since v1.1.230 ### New - **webchat:** archive idle traces...
-- [`app-runtime-v0.11.9`](https://github.com/rome-os/rome/releases/tag/app-runtime-v0.11.9) (2026-11-30) — ## [0.11.9](https://github.com/rome-os/rome/compare/app-runtime-v0.11.8...app-runtime-v0.11.9) (2026-11-30) ### Features * **app-runtime:** deprecate the channel-message hook and count its uses ([#2904](https://github.com/rome-os/ro...
-- [`ios-v1.0.0-202611300637`](https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202611300637) (2026-11-30, pre-release) — TestFlight build 202611300637, archived from 07346226b (main, no minimum bump). - In the drawer, Older and Archived match the size of the Topic chats header, without a leading icon, and their chats sit indented under them (#2906). A...
-- [`ios-v1.0.0-202611300220`](https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202611300220) (2026-11-30, pre-release) — TestFlight build 202611300220, archived from 4f7806a63 (main, no minimum bump). - GIFs animate when opened in the photo viewer; SVG images in Chat show as a link with the file name; Outputs names keep their extension (#2877). - Olde...
-- [`node-v0.1.13`](https://github.com/rome-os/rome/releases/tag/node-v0.1.13) (2026-11-29) — ## [0.1.13](https://github.com/rome-os/rome/compare/node-v0.1.12...node-v0.1.13) (2026-11-29) ### Features * **computer-use:** support async consent auto-resume and post-approval PermissionFlow ([#2874](https://github.com/rome-os/ro...
-- [`node-core-v0.1.10`](https://github.com/rome-os/rome/releases/tag/node-core-v0.1.10) (2026-11-29) — ## [0.1.10](https://github.com/rome-os/rome/compare/node-core-v0.1.9...node-core-v0.1.10) (2026-11-29) ### Features * **computer-use:** support async consent auto-resume and post-approval PermissionFlow ([#2874](https://github.com/r...
-- [`node-core-darwin-arm64-v0.1.10`](https://github.com/rome-os/rome/releases/tag/node-core-darwin-arm64-v0.1.10) (2026-11-29) — ## [0.1.10](https://github.com/rome-os/rome/compare/node-core-darwin-arm64-v0.1.9...node-core-darwin-arm64-v0.1.10) (2026-11-29) ### Miscellaneous Chores * **node-core-darwin-arm64:** Synchronize node-core versions
-- [`app-runtime-v0.11.8`](https://github.com/rome-os/rome/releases/tag/app-runtime-v0.11.8) (2026-11-29) — ## [0.11.8](https://github.com/rome-os/rome/compare/app-runtime-v0.11.7...app-runtime-v0.11.8) (2026-11-29) ### Features * **connections:** expand Feishu app operations and connection access UI ([#2793](https://github.com/rome-os/ro...
-- [`ios-v1.0.0-202611280605`](https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202611280605) (2026-11-28, pre-release) — TestFlight build 202611280605, archived from d3de5d981 (main 48d61e606 plus the minimum bump in #2876). - Chat links and Outputs open files the same way: video and audio play full screen while they stream, pictures open in the photo...
-- [`v1.1.230`](https://github.com/rome-os/rome/releases/tag/v1.1.230) (2026-11-27) — The Rome runtime image `yunfanye/rome:1.1.230`, built from 36d5e70. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.230`. ## Changes since v1.1.229 ### Breaking changes - delete People and i...
-- [`ui-v0.3.14`](https://github.com/rome-os/rome/releases/tag/ui-v0.3.14) (2026-11-27) — ## [0.3.14](https://github.com/rome-os/rome/compare/ui-v0.3.13...ui-v0.3.14) (2026-11-27) ### Features * **ui:** add compact sizing for inline card buttons ([#2398](https://github.com/rome-os/rome/issues/2398)) ([c55e597](https://gi...
-- [`rome-web-components-v0.1.30`](https://github.com/rome-os/rome/releases/tag/rome-web-components-v0.1.30) (2026-11-27) — ## [0.1.30](https://github.com/rome-os/rome/compare/rome-web-components-v0.1.29...rome-web-components-v0.1.30) (2026-11-27) ### Dependencies * The following workspace dependencies were updated * dependencies * @rome-os/ui bumped to...
-- [`node-v0.1.12`](https://github.com/rome-os/rome/releases/tag/node-v0.1.12) (2026-11-27) — ## [0.1.12](https://github.com/rome-os/rome/compare/node-v0.1.11...node-v0.1.12) (2026-11-27) ### Features * **node-core:** serve window control on full macOS hosts ([#2767](https://github.com/rome-os/rome/issues/2767)) ([6dc564f](h...
-- [`node-core-v0.1.9`](https://github.com/rome-os/rome/releases/tag/node-core-v0.1.9) (2026-11-27) — ## [0.1.9](https://github.com/rome-os/rome/compare/node-core-v0.1.8...node-core-v0.1.9) (2026-11-27) ### Features * **node-core:** bridge the Computer Use helper ([#2719](https://github.com/rome-os/rome/issues/2719)) ([1604fc9](http...
-- [`node-core-darwin-arm64-v0.1.9`](https://github.com/rome-os/rome/releases/tag/node-core-darwin-arm64-v0.1.9) (2026-11-27) — ## 0.1.9 (2026-11-27) ### Features * **rome-node:** bundle macOS computer-use in node builds ([#2566](https://github.com/rome-os/rome/issues/2566)) ([16ecc98](https://github.com/rome-os/rome/commit/16ecc98dd3f5f2dc879da309f4a9b7bc1f...
-- [`libs-v0.0.5`](https://github.com/rome-os/rome/releases/tag/libs-v0.0.5) (2026-11-27) — ## [0.0.5](https://github.com/rome-os/rome/compare/libs-v0.0.4...libs-v0.0.5) (2026-11-27) ### Bug Fixes * **desktop:** sign in to a Rome shared with your account ([#2816](https://github.com/rome-os/rome/issues/2816)) ([13ebd17](htt...
-- [`app-web-sdk-v0.4.2`](https://github.com/rome-os/rome/releases/tag/app-web-sdk-v0.4.2) (2026-11-27) — ## [0.4.2](https://github.com/rome-os/rome/compare/app-web-sdk-v0.4.1...app-web-sdk-v0.4.2) (2026-11-27) ### ⚠ BREAKING CHANGES * delete People and its app SDK ports ([#2844](https://github.com/rome-os/rome/issues/2844)) ### Feature...
-- [`app-runtime-v0.11.7`](https://github.com/rome-os/rome/releases/tag/app-runtime-v0.11.7) (2026-11-27) — ## [0.11.7](https://github.com/rome-os/rome/compare/app-runtime-v0.11.6...app-runtime-v0.11.7) (2026-11-27) ### ⚠ BREAKING CHANGES * delete People and its app SDK ports ([#2844](https://github.com/rome-os/rome/issues/2844)) * **core...
-- [`v1.1.229`](https://github.com/rome-os/rome/releases/tag/v1.1.229) (2026-11-26) — The Rome runtime image `yunfanye/rome:1.1.229`, built from 32dcca3. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.229`. ## Changes since v1.1.228 ### New - **desktop:** open a Rome app wit...
-- [`v1.1.228`](https://github.com/rome-os/rome/releases/tag/v1.1.228) (2026-11-26) — The Rome runtime image `yunfanye/rome:1.1.228`, built from 80f4b9a. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.228`. ## Changes since v1.1.227 ### Breaking changes - remove the WeChat b...
-- [`v1.1.227`](https://github.com/rome-os/rome/releases/tag/v1.1.227) (2026-11-26) — The Rome runtime image `yunfanye/rome:1.1.227`, built from 585c33e. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.227`. ## Changes since v1.1.226 ### New - **rome-node:** bundle the macOS...
-- [`desktop-v1.2.1`](https://github.com/rome-os/rome/releases/tag/desktop-v1.2.1) (2026-11-27) — Signed and notarized Rome for Apple silicon Macs. Installed apps update on their own; download the DMG for a new install and check it with `shasum -a 256 -c SHA256SUMS`. ## Changes since 1.2.0 - feat(desktop): open a Rome app with t...
-- [`desktop-v1.2.0`](https://github.com/rome-os/rome/releases/tag/desktop-v1.2.0) (2026-11-26) — Signed and notarized Rome for Apple silicon Macs. Installed apps update on their own; download the DMG for a new install and check it with `shasum -a 256 -c SHA256SUMS`. ## Changes since 1.1.0 - feat(desktop): add an app to the Desk...
-- [`ios-v1.0.0-202611260451`](https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202611260451) (2026-11-26, pre-release) — TestFlight build 202611260451, archived from 21e75240b (main 2ee999aa3 plus the minimum bump to 1.1.226). - Voice conversation in Chat and topic chats (#2640), kept going with the screen locked (#2691) and shown on the Lock Screen (...
-- [`v1.1.226`](https://github.com/rome-os/rome/releases/tag/v1.1.226) (2026-11-25) — The Rome runtime image `yunfanye/rome:1.1.226`, built from bcf16f1. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.226`. ## Changes since v1.1.225 ### New - **concierge:** serve a Concierge...
-- [`v1.1.225`](https://github.com/rome-os/rome/releases/tag/v1.1.225) (2026-11-25) — The Rome runtime image `yunfanye/rome:1.1.225`, built from 8d7880b. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.225`. ## Changes since v1.1.224 ### New - **core:** count a phone's voice...
-- [`v1.1.224`](https://github.com/rome-os/rome/releases/tag/v1.1.224) (2026-11-25) — The Rome runtime image `yunfanye/rome:1.1.224`, built from b536c2a. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.224`. ## Changes since v1.1.223 ### Fixes - look actions up by full ID onl...
-- [`v1.1.223`](https://github.com/rome-os/rome/releases/tag/v1.1.223) (2026-11-24) — The Rome runtime image `yunfanye/rome:1.1.223`, built from a47cbc0. Rome Cloud offers it to instances on its own. To run it yourself, pull `yunfanye/rome:1.1.223`. ## Changes since v1.1.222 ### New - **core:** let agents see every r...
-- [`ios-v1.0.0-202611240536`](https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202611240536) (2026-11-24, pre-release) — Internal TestFlight build 202611240536 (1.0.0), archived from 87a88bc4e: main aae31d103 plus the minimum bump. ## New - Tap a quote to open its reply chain (#2574) ## Fixes - The Archived sheet dims instead of blurring, and closes w...
+## Revisión de código y uso
 
-## Evidencia de la investigación
+Código examinado en [v1.1.288 · a4b53b3d](https://github.com/rome-os/rome/commit/a4b53b3decf186526bea4c8118b1fe976614f6c7) del 2026-12-25.
+La nota anterior del 2026-12-10 fue **73.35**. La nueva es **81.70**. El cambio incluye la revisión de criterios.
+
+| Dimensión | Antes | Ahora | Qué se comprobó |
+|---|---:|---:|---|
+| Autonomía | 73 | **79** | Marca como interrumpidas las rutinas que estaban en curso y señala resultados inciertos al reiniciar. No presupone que pueda repetirlas. [Código · L30](https://github.com/rome-os/rome/blob/a4b53b3decf186526bea4c8118b1fe976614f6c7/packages/core/src/apps/actions/restart-recovery.ts#L30) |
+| Bots y equipo | 55 | **80** | Verifica que la sesión a reanudar pertenezca al proyecto y relaciona la llamada con el registro del padre. [Código · L85](https://github.com/rome-os/rome/blob/a4b53b3decf186526bea4c8118b1fe976614f6c7/packages/core/src/agent/domain/subagent.ts#L85) |
+| Interfaz | 66 | **79** | Actualiza la tarjeta del chat para reflejar si se concedió el permiso y si la acción se está ejecutando. [Código · L100](https://github.com/rome-os/rome/blob/a4b53b3decf186526bea4c8118b1fe976614f6c7/packages/core/src/webchat/approval-cards.ts#L100) |
+| Uso de PC | 82 | **81** | Conecta con una sesión de navegador por CDP y guarda conexiones a equipos. El control del escritorio depende del servicio asociado. [Código · L159](https://github.com/rome-os/rome/blob/a4b53b3decf186526bea4c8118b1fe976614f6c7/packages/app-runtime-sdk/src/browser.ts#L159) |
+
+## Experiencias y reportes públicos
+
+- [Colaborador en GitHub #4247](https://github.com/rome-os/rome/issues/4247) (2026-12-25, abierto al corte). Un contribuidor informó de bloqueos por imágenes grandes en Rome Cloud. Las notas de 1.1.288 incluyen la reducción de imágenes y la apertura de otro hilo.
+
+No se identificó una reseña externa de uso suficientemente concreta. La valoración se apoya en el código y la evidencia disponible.
+
+## Evidencia por pilar
 
 ### ✅ Identidad
-  - “## How Rome compares Rome sits where two product waves meet: persistent agents and personal software.” — https://romeos.cc
-  - “Grok Bot compounds hosted bot state and skills, and Muse compounds personal context and artifacts.” — https://romeos.cc
-  - “The personal software platforms share Rome's thesis that software should be built per person.” — https://romeos.cc
+  - [Los perfiles organizan agentes persistentes por proyecto.](https://github.com/rome-os/rome/blob/a4b53b3decf186526bea4c8118b1fe976614f6c7/README.md)
 
 ### ✅ Computadora propia
-  - “And Hermes offers one general interface to the agent (chat clients, a desktop app, the terminal), while Rome grows a purpose-built app for each repeated workload.” — https://romeos.cc
-  - “**[Grok Bot](https://docs.x.ai/grok-bot/overview)** gives persistent bots a shared cloud computer.” — https://romeos.cc
-  - “**Manus** delegates a goal to an agent on a persistent cloud computer: files stay, installed tools stay, and scheduled jobs, long-running bots, and databases can live on the machine.” — https://romeos.cc
+  - [Conecta con una sesión de navegador por CDP y guarda conexiones a equipos. El control del escritorio depende del servicio asociado.](https://github.com/rome-os/rome/blob/a4b53b3decf186526bea4c8118b1fe976614f6c7/packages/app-runtime-sdk/src/browser.ts#L159)
 
 ### ✅ Memoria
-  - “Repeated work deserves a place of its own: an inbox that remembers what was triaged, a code review loop you can inspect, a price tracker that keeps watching, or a morning brief that arrives on schedule.” — https://romeos.cc
-  - “” Ray @zoolsher What makes Rome special Private & trusted You decide what Rome can access, connect, and remember.” — https://romeos.cc
-  - “Rome scales the other axis, the environment: the tools, workflows, memory, and interfaces an agent works within ([why this matters](VISION.md)).” — https://github.com/rome-os/rome#readme
+  - [Perfiles con memoria separada por carpeta](https://github.com/rome-os/rome/blob/a4b53b3decf186526bea4c8118b1fe976614f6c7/packages/core/src/profile-memory.ts#L112)
 
-### ❌ Rutinas
-  - “Its [skills and routines](https://docs.x.ai/grok-bot/skills-routines-and-automations) support repeated work.” — https://romeos.cc
-  - “Rome also works as an open source alternative to [Grok Bot and Meta's Muse](#how-rome-compares) for persistent agents, scheduled tasks, and custom apps.” — https://romeos.cc
-  - “Ask follow-up questions and summarize what we should improve.”</td> </tr> </table> Rome can handle one-off tasks, scheduled work, long-running follow-through, and purpose-built app experiences without forcing everything into one chat window.” — https://romeos.cc
+### ✅ Rutinas
+  - [Rutinas por evento y horario](https://github.com/rome-os/rome/blob/a4b53b3decf186526bea4c8118b1fe976614f6c7/packages/core/src/api/routes/routines.ts#L169)
 
 ### ✅ Apps reales
-  - “Rome also works as an open source alternative to [Grok Bot and Meta's Muse](#how-rome-compares) for persistent agents, scheduled tasks, and custom apps.” — https://romeos.cc
-  - “## Rome Apps **Rome App is the new way to interact with your agent.** Chat is a good place to ask for something once.” — https://romeos.cc
-  - “The app is that capability's human interface: apps organize human interaction; capabilities organize agent action.” — https://romeos.cc
-  - “desktop: run Computer Use inside the Mac app (#3233) · connector: follow new Gmail through Rome's Google connection (#3232)” — https://github.com/rome-os/rome/releases/tag/v1.1.259
+  - [Conecta con una sesión de navegador por CDP y guarda conexiones a equipos. El control del escritorio depende del servicio asociado.](https://github.com/rome-os/rome/blob/a4b53b3decf186526bea4c8118b1fe976614f6c7/packages/app-runtime-sdk/src/browser.ts#L159)
 
-### ❌ Coordinación
-  - “**Manus** delegates a goal to an agent on a persistent cloud computer: files stay, installed tools stay, and scheduled jobs, long-running bots, and databases can live on the machine.” — https://romeos.cc
-  - “Rome is a guardrailed environment where human and agent collaborate, and the collaboration compounds.” — https://github.com/rome-os/rome#readme
+### ✅ Coordinación
+  - [Verifica que la sesión a reanudar pertenezca al proyecto y relaciona la llamada con el registro del padre.](https://github.com/rome-os/rome/blob/a4b53b3decf186526bea4c8118b1fe976614f6c7/packages/core/src/agent/domain/subagent.ts#L85)
 
 ### ✅ Aprobaciones
-  - “A Rome action is a building block: agents, apps, and interfaces all call it, and it can pause for approval.” — https://romeos.cc
-  - “An action is a building block rather than a loose script: agents, routines, and app interfaces all call the same one, it can pause for approval, and every run is recorded.” — https://romeos.cc
-  - “[Join the preview →](https://romeos.cc/login) The Mac app signs in to Rome Cloud, opens your Rome in its window, and connects the Mac as a device your Rome can run programs on.” — https://romeos.cc
-  - “feat(computer-use): enforce per-chat Mac approvals in Core (#3100) · scope a Mac approval to the asking chat (#3073)” — https://github.com/rome-os/rome/releases/tag/desktop-v1.2.3
+  - [Seguimiento de la decisión y la ejecución](https://github.com/rome-os/rome/blob/a4b53b3decf186526bea4c8118b1fe976614f6c7/packages/core/src/webchat/approval-cards.ts#L100)
 
-### ❌ Desatendido
-  - Sin evidencia directa en el README/web revisada.
+### ✅ Desatendido
+  - [Marca como interrumpidas las rutinas que estaban en curso y señala resultados inciertos al reiniciar. No presupone que pueda repetirlas.](https://github.com/rome-os/rome/blob/a4b53b3decf186526bea4c8118b1fe976614f6c7/packages/core/src/apps/actions/restart-recovery.ts#L30)
 
 ## Puntuación
 
-Grok Score: **73.35** · Tier **A** · ADN **62**
+Grok Score: **81.7** · Tier **S** · ADN **100**
 
-- **capacidad**: 80/100
-- **autonomia**: 73/100
-- **computadora**: 82/100
-- **memoria**: 90/100
-- **rutinas**: 55/100
-- **equipo**: 55/100
-- **confianza**: 82/100
-- **producto**: 66/100
+- **Capacidad** · 85/100
+- **Autonomía** · 79/100
+- **Uso de PC** · 81/100
+- **Memoria** · 85/100
+- **Rutinas** · 84/100
+- **Bots y equipo** · 80/100
+- **Control y permisos** · 82/100
+- **Interfaz** · 79/100
 
 ## Fortalezas
 
-- Tesis diferencial clara: escalar el entorno (herramientas, memoria, SOPs) en vez del modelo, con capacidades compuestas que persisten entre interacciones.
-- Agente persistente con tareas programadas, apps propias y ejecución de programas en el dispositivo del usuario, no un chat con herramientas.
-- Ritmo de ingeniería alto: CI, documentación, Discord, app de Mac y unos 50 releases en 90 días bajo licencia MIT.
-- Se posiciona explícitamente como alternativa open source a Grok Bot y Muse, con cloud privado por usuario.
+- Integra memoria de perfil, delegación y rutinas en un entorno persistente.
 
 ## Lo que le falta / riesgos
 
-- Pre-1.0 y sin historial: nació en agosto de 2026, versiones 0.1.x/0.11.x y Rome Cloud todavía en preview.
-- 291 issues abiertos para 1,108 estrellas: backlog desproporcionado y señal de producto aún inestable.
-- El expediente no aporta evidencia de aprobaciones, benchmarks, tests de extremo a extremo ni casos reales de producción.
-- La frontera con un harness es difusa ('guardrailed environment', 'agents build their own harnesses'): el README no deja claro qué queda listo sin programar ni integrar.
+- Algunos cortes requieren verificar el resultado antes de continuar en un hilo nuevo.
 
-## Comparación con el listón
+## Perfil, rutinas y control
 
-Juega en la categoría de agentes personales persistentes que lideran Grok Bot y Muse, pero con 2,5 meses de vida y versión 0.1.x está muy por detrás en madurez y adopción (1,108 estrellas frente a cientos de miles de los referentes).
+Perfiles con memoria separada por carpeta. Rutinas por evento y horario. Seguimiento de la decisión y la ejecución.
 
 ## Fuentes consultadas
 
-- [Repositorio GitHub](https://github.com/rome-os/rome) · consultado 2026-12-10
-- [Web oficial](https://romeos.cc) · consultado 2026-12-10
-- [README](https://github.com/rome-os/rome#readme) · consultado 2026-12-10
-- [Releases](https://github.com/rome-os/rome/releases) · consultado 2026-12-10
+- [Repositorio GitHub](https://github.com/rome-os/rome) · consultado 2026-12-26
+- [README de la revisión](https://github.com/rome-os/rome/blob/a4b53b3decf186526bea4c8118b1fe976614f6c7/README.md) · consultado 2026-12-26
+- [Licencia publicada](https://github.com/rome-os/rome/blob/a4b53b3decf186526bea4c8118b1fe976614f6c7/LICENSE) · consultado 2026-12-26
+- [Publicaciones en GitHub](https://github.com/rome-os/rome/releases) · consultado 2026-12-26
+- [Rama principal al corte](https://github.com/rome-os/rome/commit/910f329fa96e6f8ac8f54e751253c41d24d7121e) · consultado 2026-12-26
+- [Cliente Android 1.0.2](https://github.com/rome-os/rome/releases/tag/android-v1.0.2) · consultado 2026-12-26
+- [Publicación v1.1.288](https://github.com/rome-os/rome/releases/tag/v1.1.288) · consultado 2026-12-26
+- [restart-recovery.ts · L30](https://github.com/rome-os/rome/blob/a4b53b3decf186526bea4c8118b1fe976614f6c7/packages/core/src/apps/actions/restart-recovery.ts#L30) · consultado 2026-12-26
+- [subagent.ts · L85](https://github.com/rome-os/rome/blob/a4b53b3decf186526bea4c8118b1fe976614f6c7/packages/core/src/agent/domain/subagent.ts#L85) · consultado 2026-12-26
+- [approval-cards.ts · L100](https://github.com/rome-os/rome/blob/a4b53b3decf186526bea4c8118b1fe976614f6c7/packages/core/src/webchat/approval-cards.ts#L100) · consultado 2026-12-26
+- [browser.ts · L159](https://github.com/rome-os/rome/blob/a4b53b3decf186526bea4c8118b1fe976614f6c7/packages/app-runtime-sdk/src/browser.ts#L159) · consultado 2026-12-26
+- [routines.ts · L169](https://github.com/rome-os/rome/blob/a4b53b3decf186526bea4c8118b1fe976614f6c7/packages/core/src/api/routes/routines.ts#L169) · consultado 2026-12-26
+- [computer-use.ts · L181](https://github.com/rome-os/rome/blob/a4b53b3decf186526bea4c8118b1fe976614f6c7/packages/core/src/desktops/computer-use.ts#L181) · consultado 2026-12-26
+- [profile-memory.ts · L112](https://github.com/rome-os/rome/blob/a4b53b3decf186526bea4c8118b1fe976614f6c7/packages/core/src/profile-memory.ts#L112) · consultado 2026-12-26
+- [Colaborador en GitHub #4247](https://github.com/rome-os/rome/issues/4247) · consultado 2026-12-26
 
 ---
 
-_Investigación documental: README del repositorio, web oficial, releases y snapshot previo del pipeline. No se instaló ni se probó el producto en una tarea real. Las citas son literales de las fuentes enlazadas._
+_Revisión editorial estática de una muestra de código, documentación y experiencias públicas. Los hallazgos están resumidos. No se instalaron los agentes ni se midió una tasa de éxito._

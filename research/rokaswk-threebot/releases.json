@@ -1,87 +1,742 @@
 {
   "repo": "swk-tools/threebot",
-  "source": "releases.atom",
-  "checked_at": "2026-12-10",
+  "source": "GitHub REST",
+  "checked_at": "2026-12-26",
   "entries": [
     {
-      "tag": "v0.1.45",
-      "title": "Threebot 0.1.45",
-      "date": "2026-12-10",
-      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.45",
+      "tag": "v0.1.67-nightly.20261226.46",
+      "date": "2026-12-26",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.67-nightly.20261226.46",
+      "published_at": "2026-12-26T20:02:24Z"
+    },
+    {
+      "tag": "v0.1.67-nightly.20261226.44",
+      "date": "2026-12-26",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.67-nightly.20261226.44",
+      "published_at": "2026-12-26T09:17:18Z"
+    },
+    {
+      "tag": "v0.1.66",
+      "date": "2026-12-26",
       "pre": false,
-      "note": "v0.1.45 · 2 changes from 1 contributor Pick a model and its effort in one click. The chat composer now shows the current model, effort, and Fast state right under the input. Open it, hover a model, and click one of its signal-style effort bars to switch both at once (or use arrow keys). Effort and permissions are smooth sliders (Supervised → Full access), Fast is a one-click toggle (including Codex's Fast tier), everything else stays under All options, and side-chat changes stay scoped to that chat. Plus 1 more change. Full changelog What's Changed feat(web): pick model and effort in one click from the composer by @n1stal in #302 release: Threebot v0.1.45 by @n1stal in #312 Full Changelog : v0.1.44...v0.1.45"
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.66",
+      "published_at": "2026-12-26T09:10:29Z"
+    },
+    {
+      "tag": "v0.1.66-nightly.20261226.43",
+      "date": "2026-12-26",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.66-nightly.20261226.43",
+      "published_at": "2026-12-26T04:48:13Z"
+    },
+    {
+      "tag": "v0.1.66-nightly.20261225.42",
+      "date": "2026-12-25",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.66-nightly.20261225.42",
+      "published_at": "2026-12-25T21:12:35Z"
+    },
+    {
+      "tag": "v0.1.66-nightly.20261225.41",
+      "date": "2026-12-25",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.66-nightly.20261225.41",
+      "published_at": "2026-12-25T15:35:03Z"
+    },
+    {
+      "tag": "v0.1.66-nightly.20261225.40",
+      "date": "2026-12-25",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.66-nightly.20261225.40",
+      "published_at": "2026-12-25T08:45:37Z"
+    },
+    {
+      "tag": "v0.1.65",
+      "date": "2026-12-25",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.65",
+      "published_at": "2026-12-25T08:39:25Z"
+    },
+    {
+      "tag": "v0.1.65-nightly.20261225.39",
+      "date": "2026-12-25",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.65-nightly.20261225.39",
+      "published_at": "2026-12-25T04:50:30Z"
+    },
+    {
+      "tag": "v0.1.65-nightly.20261224.38",
+      "date": "2026-12-24",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.65-nightly.20261224.38",
+      "published_at": "2026-12-24T21:18:17Z"
+    },
+    {
+      "tag": "v0.1.65-nightly.20261224.37",
+      "date": "2026-12-24",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.65-nightly.20261224.37",
+      "published_at": "2026-12-24T15:41:54Z"
+    },
+    {
+      "tag": "v0.1.65-nightly.20261224.36",
+      "date": "2026-12-24",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.65-nightly.20261224.36",
+      "published_at": "2026-12-24T08:53:03Z"
+    },
+    {
+      "tag": "v0.1.64",
+      "date": "2026-12-24",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.64",
+      "published_at": "2026-12-24T08:36:47Z"
+    },
+    {
+      "tag": "v0.1.64-nightly.20261224.35",
+      "date": "2026-12-24",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.64-nightly.20261224.35",
+      "published_at": "2026-12-24T05:44:48Z"
+    },
+    {
+      "tag": "v0.1.64-nightly.20261223.34",
+      "date": "2026-12-24",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.64-nightly.20261223.34",
+      "published_at": "2026-12-24T00:11:41Z"
+    },
+    {
+      "tag": "v0.1.64-nightly.20261223.33",
+      "date": "2026-12-23",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.64-nightly.20261223.33",
+      "published_at": "2026-12-23T18:54:11Z"
+    },
+    {
+      "tag": "v0.1.64-nightly.20261223.32",
+      "date": "2026-12-23",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.64-nightly.20261223.32",
+      "published_at": "2026-12-23T11:27:36Z"
+    },
+    {
+      "tag": "v0.1.64-nightly.20261223.31",
+      "date": "2026-12-23",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.64-nightly.20261223.31",
+      "published_at": "2026-12-23T00:23:45Z"
+    },
+    {
+      "tag": "v0.1.64-nightly.20261222.30",
+      "date": "2026-12-22",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.64-nightly.20261222.30",
+      "published_at": "2026-12-22T19:04:03Z"
+    },
+    {
+      "tag": "v0.1.64-nightly.20261222.28",
+      "date": "2026-12-22",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.64-nightly.20261222.28",
+      "published_at": "2026-12-22T02:11:41Z"
+    },
+    {
+      "tag": "v0.1.64-nightly.20261221.27",
+      "date": "2026-12-21",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.64-nightly.20261221.27",
+      "published_at": "2026-12-21T17:50:27Z"
+    },
+    {
+      "tag": "v0.1.63",
+      "date": "2026-12-21",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.63",
+      "published_at": "2026-12-21T09:35:50Z"
+    },
+    {
+      "tag": "v0.1.63-nightly.20261221.26",
+      "date": "2026-12-21",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.63-nightly.20261221.26",
+      "published_at": "2026-12-21T04:18:56Z"
+    },
+    {
+      "tag": "v0.1.63-nightly.20261220.25",
+      "date": "2026-12-20",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.63-nightly.20261220.25",
+      "published_at": "2026-12-20T23:19:47Z"
+    },
+    {
+      "tag": "v0.1.63-nightly.20261220.24",
+      "date": "2026-12-20",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.63-nightly.20261220.24",
+      "published_at": "2026-12-20T17:05:33Z"
+    },
+    {
+      "tag": "v0.1.63-nightly.20261220.23",
+      "date": "2026-12-20",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.63-nightly.20261220.23",
+      "published_at": "2026-12-20T10:07:31Z"
+    },
+    {
+      "tag": "v0.1.62",
+      "date": "2026-12-20",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.62",
+      "published_at": "2026-12-20T09:35:44Z"
+    },
+    {
+      "tag": "v0.1.62-nightly.20261219.21",
+      "date": "2026-12-19",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.62-nightly.20261219.21",
+      "published_at": "2026-12-19T23:01:42Z"
+    },
+    {
+      "tag": "v0.1.62-nightly.20261219.20",
+      "date": "2026-12-19",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.62-nightly.20261219.20",
+      "published_at": "2026-12-19T16:48:18Z"
+    },
+    {
+      "tag": "v0.1.62-nightly.20261219.19",
+      "date": "2026-12-19",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.62-nightly.20261219.19",
+      "published_at": "2026-12-19T10:09:08Z"
+    },
+    {
+      "tag": "v0.1.61",
+      "date": "2026-12-19",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.61",
+      "published_at": "2026-12-19T09:22:27Z"
+    },
+    {
+      "tag": "v0.1.61-nightly.20261219.18",
+      "date": "2026-12-19",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.61-nightly.20261219.18",
+      "published_at": "2026-12-19T04:11:07Z"
+    },
+    {
+      "tag": "v0.1.61-nightly.20261218.16",
+      "date": "2026-12-18",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.61-nightly.20261218.16",
+      "published_at": "2026-12-18T17:39:55Z"
+    },
+    {
+      "tag": "v0.1.61-nightly.20261218.15",
+      "date": "2026-12-18",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.61-nightly.20261218.15",
+      "published_at": "2026-12-18T10:40:02Z"
+    },
+    {
+      "tag": "v0.1.60",
+      "date": "2026-12-18",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.60",
+      "published_at": "2026-12-18T09:14:02Z"
+    },
+    {
+      "tag": "v0.1.60-nightly.20261218.14",
+      "date": "2026-12-18",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.60-nightly.20261218.14",
+      "published_at": "2026-12-18T04:11:57Z"
+    },
+    {
+      "tag": "v0.1.60-nightly.20261217.13",
+      "date": "2026-12-17",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.60-nightly.20261217.13",
+      "published_at": "2026-12-17T23:34:37Z"
+    },
+    {
+      "tag": "v0.1.60-nightly.20261217.12",
+      "date": "2026-12-17",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.60-nightly.20261217.12",
+      "published_at": "2026-12-17T17:54:49Z"
+    },
+    {
+      "tag": "v0.1.60-nightly.20261217.11",
+      "date": "2026-12-17",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.60-nightly.20261217.11",
+      "published_at": "2026-12-17T11:00:03Z"
+    },
+    {
+      "tag": "v0.1.59",
+      "date": "2026-12-17",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.59",
+      "published_at": "2026-12-17T09:04:04Z"
+    },
+    {
+      "tag": "v0.1.59-nightly.20261217.10",
+      "date": "2026-12-17",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.59-nightly.20261217.10",
+      "published_at": "2026-12-17T01:31:24Z"
+    },
+    {
+      "tag": "v0.1.59-nightly.20261216.9",
+      "date": "2026-12-16",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.59-nightly.20261216.9",
+      "published_at": "2026-12-16T18:53:50Z"
+    },
+    {
+      "tag": "v0.1.58",
+      "date": "2026-12-16",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.58",
+      "published_at": "2026-12-16T08:32:55Z"
+    },
+    {
+      "tag": "v0.1.58-nightly.20261216.8",
+      "date": "2026-12-16",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.58-nightly.20261216.8",
+      "published_at": "2026-12-16T07:50:27Z"
+    },
+    {
+      "tag": "v0.1.58-nightly.20261215.7",
+      "date": "2026-12-15",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.58-nightly.20261215.7",
+      "published_at": "2026-12-15T12:44:08Z"
+    },
+    {
+      "tag": "v0.1.57",
+      "date": "2026-12-15",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.57",
+      "published_at": "2026-12-15T09:09:21Z"
+    },
+    {
+      "tag": "v0.1.57-nightly.20261214.6",
+      "date": "2026-12-14",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.57-nightly.20261214.6",
+      "published_at": "2026-12-14T12:47:24Z"
+    },
+    {
+      "tag": "v0.1.56",
+      "date": "2026-12-14",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.56",
+      "published_at": "2026-12-14T08:11:13Z"
+    },
+    {
+      "tag": "v0.1.56-nightly.20261213.5",
+      "date": "2026-12-13",
+      "pre": true,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.56-nightly.20261213.5",
+      "published_at": "2026-12-13T23:57:47Z"
+    },
+    {
+      "tag": "v0.1.55",
+      "date": "2026-12-13",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.55",
+      "published_at": "2026-12-13T06:44:19Z"
+    },
+    {
+      "tag": "v0.1.54",
+      "date": "2026-12-13",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.54",
+      "published_at": "2026-12-13T06:07:51Z"
+    },
+    {
+      "tag": "v0.1.53",
+      "date": "2026-12-12",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.53",
+      "published_at": "2026-12-12T23:48:32Z"
+    },
+    {
+      "tag": "v0.1.52",
+      "date": "2026-12-12",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.52",
+      "published_at": "2026-12-12T22:19:59Z"
+    },
+    {
+      "tag": "v0.1.51",
+      "date": "2026-12-12",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.51",
+      "published_at": "2026-12-12T20:55:04Z"
+    },
+    {
+      "tag": "v0.1.50",
+      "date": "2026-12-12",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.50",
+      "published_at": "2026-12-12T20:02:48Z"
+    },
+    {
+      "tag": "v0.1.49",
+      "date": "2026-12-11",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.49",
+      "published_at": "2026-12-11T13:38:04Z"
+    },
+    {
+      "tag": "v0.1.48",
+      "date": "2026-12-11",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.48",
+      "published_at": "2026-12-11T11:56:08Z"
+    },
+    {
+      "tag": "v0.1.47",
+      "date": "2026-12-11",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.47",
+      "published_at": "2026-12-11T10:02:21Z"
+    },
+    {
+      "tag": "v0.1.46",
+      "date": "2026-12-11",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.46",
+      "published_at": "2026-12-11T00:20:07Z"
+    },
+    {
+      "tag": "v0.1.45",
+      "date": "2026-12-10",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.45",
+      "published_at": "2026-12-10T23:47:29Z"
     },
     {
       "tag": "v0.1.44",
-      "title": "Threebot 0.1.44",
       "date": "2026-12-10",
-      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.44",
       "pre": false,
-      "note": "v0.1.44 · 6 changes from 1 contributor One-click verified Windows updates. Windows .exe installs can now update in-app with SHA-256 verification against SHA256SUMS-windows and a clean detached installer launch, alongside quiet sidebar footer update indicators for Windows and source checkouts. Native browser shortcuts preserved. Global shortcuts ( Cmd+1..9 , Cmd+N , Cmd+, , Cmd+B , Cmd+K ) now default to App window only so regular browser tabs keep their native behavior, with a 3-way control ( App window only / Always / Off ) in Settings → General across all 8 locales — thanks to @Popcornnnnnnnn for reporting #297 . Smoother first run &amp; value-timed nudges. Empty Bots now show three clickable starter prompts, What's New stays silent on brand-new installs, a one-time post-first-reply hint introduces Phone QR and daily routines, and a quiet GitHub Star sidebar card appears only after rea"
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.44",
+      "published_at": "2026-12-10T21:07:18Z"
     },
     {
       "tag": "v0.1.43",
-      "title": "Threebot 0.1.43",
       "date": "2026-12-10",
-      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.43",
       "pre": false,
-      "note": "v0.1.43 · 2 changes from 1 contributor Unified Settings layout on desktop &amp; mobile. Shared one clean Settings navigation across screens with the real Usage limits pane on desktop, Privacy folded into General, Language and Speech reachable on phones, This computer merged into Machines, and the mobile Back button hidden on desktop. Quieter usage stats &amp; GitHub star asks. Moved the optional anonymous usage-stats opt-in (off by default) and GitHub Star link into the final step of initial setup, and replaced the launch popup for existing installs with a quiet one-time sidebar card that never stacks with the Star card. Cleaner chat, context meter &amp; mobile polish. Removed IDE /compact prompts and raw XML from the context meter, fixed false empty-reply cards on tool-only turns and stuck verification bars, fixed mobile chat header overlap and non-English details toggling, made Setting"
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.43",
+      "published_at": "2026-12-10T14:35:27Z"
     },
     {
       "tag": "v0.1.42",
-      "title": "Threebot 0.1.42",
       "date": "2026-12-10",
-      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.42",
       "pre": false,
-      "note": "v0.1.42 · 8 changes from 2 contributors Skills sync across harnesses. Bots now keep skills in a canonical .bot/skills/ folder that projects cleanly to Claude, Codex, Antigravity, and Pi. Streamlined Settings → Appearance. Cleaned up Appearance to match T3 Code with one unified theme and color picker, a Browse or import themes… dialog, compact typography, and a CSS editor dialog. Cleaner Bot chat &amp; unified New Bot templates. Hid T3-Code-style tool-call bars by default (opt-in in Settings), fixed stuck plan checklists, moved linked PR pills to Details, and unified New Bot onto the template store. Public catalog directory &amp; 18 brand logos. Launched threebot.dev/catalog/ with community submissions, 18 dark-mode-legible connector brand SVGs across the web and app, and mobile nav links. Zero-friction install &amp; 1–3 step first run. Upgraded install.sh and install.ps1 with automatic P"
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.42",
+      "published_at": "2026-12-10T14:10:56Z"
     },
     {
       "tag": "v0.1.41",
-      "title": "Threebot 0.1.41",
       "date": "2026-12-10",
-      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.41",
       "pre": false,
-      "note": "v0.1.41 · 31 changes from 2 contributors Themes &amp; customization. Added a T3-parity theme engine with Open VSX browsing, VS Code JSONC import, typography controls, and sanitized custom CSS. 8 languages &amp; live visualizations. Shipped zero-dependency i18n in 8 languages plus interactive HTML renders, Mermaid/table PNG export, code preview, and image annotation. First-run wizard, catalog &amp; importers. Added a guided 5-step setup with automatic T3 Code install, a unified MCP connector and Bot template store, and OpenClaw/Kinbot importers. Usage dashboard &amp; What's New. Added a Usage Dashboard combining T3 provider limits with per-Bot and per-source views, plus context meter, /compact , turn recovery, budgets, and in-app What's New. Smoother streaming, voice &amp; mobile. Improved Markdown streaming with grouped tool calls, TTS Listen read-aloud, custom Whisper STT, upload queue,"
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.41",
+      "published_at": "2026-12-10T11:49:50Z"
     },
     {
       "tag": "v0.1.40",
-      "title": "Threebot 0.1.40",
       "date": "2026-12-09",
-      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.40",
       "pre": false,
-      "note": "v0.1.40 · 9 changes from 2 contributors Native Bot skills inspector. Bot Details › Skills now gives each Bot a dedicated skills page with cross-harness visibility and .pi/skills export/import parity, thanks to @cristianbdev . Searchable Bot memory. Bots now have a local, read-only memory_search MCP tool to query their own memory notes without loading everything up front, thanks to @cristianbdev . Memory snapshot limits and budget warnings. The Memory tab now shows session snapshot limits and warns when memory is truncated so you know what your Bot actually sees, thanks to @cristianbdev . Inline routine editing and progress notes. Edit a routine's title, instruction, and schedule right inside Routine Detail, and view or safely clear its progress note, thanks to @cristianbdev . MCP harness compatibility. MCP servers now clearly show harness compatibility across Pi, Antigravity, and unknown"
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.40",
+      "published_at": "2026-12-09T09:30:05Z"
     },
     {
       "tag": "v0.1.39",
-      "title": "Threebot 0.1.39",
       "date": "2026-12-09",
-      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.39",
       "pre": false,
-      "note": "v0.1.39 · 2 changes from 1 contributor Every MCP server shows its logo. MCP settings, sign-in banners and dialogs, the copy-from-machine list and chat sign-in cards now show each server's real logo, with a clean glyph when there isn't one. Logos for hosted servers too. When T3 Code has no icon for a remote MCP server such as Gmail, Drive, Notion or Linear, Threebot looks up the product's own logo itself, safely: public sites only, every address and redirect checked, no cookies or credentials, and cached on this machine. Plus 1 more change. Full changelog What's Changed Show every MCP server's real logo, with a safe local fallback when T3 Code has none by @n1stal in #251 Release v0.1.39 by @n1stal in #252 Full Changelog : v0.1.38...v0.1.39"
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.39",
+      "published_at": "2026-12-09T01:23:03Z"
     },
     {
       "tag": "v0.1.38",
-      "title": "Threebot 0.1.38",
       "date": "2026-12-08",
-      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.38",
       "pre": false,
-      "note": "v0.1.38 · 3 changes from 1 contributor Every T3 Code card, answered here. When an agent asks to link a machine, move its thread to another machine or send a feedback report, Threebot shows the card and answers it with T3 Code's own actions, and a waiting card counts in Needs you, the dots, the badge and push notifications. T3 Code's full timeline. Context compactions, forks, threads a Bot started, context handoffs and background notices now show in the chat, like T3 Code shows them. Nothing goes invisible. A request or item newer than this Threebot still shows what it is, counts as waiting when it needs you, and opens in T3 Code to answer. T3 Thread Groups. Where T3 Code has Thread groups turned on, Work and a Bot's thread card group threads the way T3 Code does, across projects and machines; older T3 Code is detected and left as it was. Plus 1 more change. Full changelog What's Changed "
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.38",
+      "published_at": "2026-12-08T20:34:29Z"
     },
     {
       "tag": "v0.1.37",
-      "title": "Threebot 0.1.37",
       "date": "2026-12-08",
-      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.37",
       "pre": false,
-      "note": "v0.1.37 · 11 changes from 3 contributors Faster everywhere. Threebot starts with a third less code, installs offline 28% smaller, serves the Bot list from memory with compressed API replies, and streams chats with one render per frame so switching Bots feels instant. Needs you inbox. Work is now an inbox of what's waiting on you, so you can triage every Bot's questions and approvals in one glance. A real command palette. Cmd+K is keyboard-first: jump to what needs you, run quick actions, or type > for commands. Native on phones. Swipe back from the screen edge, the chat stays above the keyboard, and a push notification opens the exact question it's about. Animated Petdex avatars. Bots can wear animated Petdex pets, picked from a searchable list with credit and licence and saved locally, proposed and first built by @barolinecrewer . Sharper image viewer and audio cards. Zoom and pan image"
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.37",
+      "published_at": "2026-12-08T09:08:13Z"
     },
     {
       "tag": "v0.1.36",
-      "title": "Threebot 0.1.36",
       "date": "2026-12-07",
-      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.36",
       "pre": false,
-      "note": "v0.1.36 · 18 changes from 2 contributors Machines that work together. Threebot installs on your machines link up, hand threads to each other and fail over when one goes offline. Export and import Bots. Move a Bot to another install as a single ZIP file. Share to a Bot. On phones, share a link, text or file from any app straight to a Bot. Reply to part of a message. Quote a selection, and tap a reply to jump to the original. Quieter routines. Routines with nothing to report pass silently, and a watchdog catches stuck threads. Tidier chats. Reports from other threads collapse to one line, and notification dots mean something. Safer MCP setup. New MCP servers are checked before they're saved. Plus 11 more changes. Full changelog What's Changed Collapse reports from launched, delegated and remote threads into one line in a Bot's chat by @n1stal in #214 Serve the landing page at threebot.dev "
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.36",
+      "published_at": "2026-12-07T10:28:50Z"
+    },
+    {
+      "tag": "v0.1.35",
+      "date": "2026-12-06",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.35",
+      "published_at": "2026-12-06T08:52:40Z"
+    },
+    {
+      "tag": "v0.1.34",
+      "date": "2026-12-05",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.34",
+      "published_at": "2026-12-05T08:14:04Z"
+    },
+    {
+      "tag": "v0.1.33",
+      "date": "2026-12-05",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.33",
+      "published_at": "2026-12-05T01:41:34Z"
+    },
+    {
+      "tag": "v0.1.32",
+      "date": "2026-12-05",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.32",
+      "published_at": "2026-12-05T00:29:54Z"
+    },
+    {
+      "tag": "v0.1.31",
+      "date": "2026-12-05",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.31",
+      "published_at": "2026-12-05T00:06:21Z"
+    },
+    {
+      "tag": "v0.1.30",
+      "date": "2026-12-04",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.30",
+      "published_at": "2026-12-04T22:22:58Z"
+    },
+    {
+      "tag": "v0.1.29",
+      "date": "2026-12-04",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.29",
+      "published_at": "2026-12-04T12:21:59Z"
+    },
+    {
+      "tag": "v0.1.28",
+      "date": "2026-12-04",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.28",
+      "published_at": "2026-12-04T11:21:07Z"
+    },
+    {
+      "tag": "v0.1.27",
+      "date": "2026-12-03",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.27",
+      "published_at": "2026-12-03T12:20:42Z"
+    },
+    {
+      "tag": "v0.1.26",
+      "date": "2026-12-03",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.26",
+      "published_at": "2026-12-03T10:19:52Z"
+    },
+    {
+      "tag": "v0.1.25",
+      "date": "2026-12-03",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.25",
+      "published_at": "2026-12-03T04:19:01Z"
+    },
+    {
+      "tag": "v0.1.24",
+      "date": "2026-12-02",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.24",
+      "published_at": "2026-12-02T20:17:14Z"
+    },
+    {
+      "tag": "v0.1.23",
+      "date": "2026-12-02",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.23",
+      "published_at": "2026-12-02T10:19:55Z"
+    },
+    {
+      "tag": "v0.1.22",
+      "date": "2026-12-02",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.22",
+      "published_at": "2026-12-02T07:37:38Z"
+    },
+    {
+      "tag": "v0.1.21",
+      "date": "2026-12-01",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.21",
+      "published_at": "2026-12-01T07:26:37Z"
+    },
+    {
+      "tag": "v0.1.20",
+      "date": "2026-11-29",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.20",
+      "published_at": "2026-11-29T10:22:35Z"
+    },
+    {
+      "tag": "v0.1.19",
+      "date": "2026-11-29",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.19",
+      "published_at": "2026-11-29T04:24:36Z"
+    },
+    {
+      "tag": "v0.1.18",
+      "date": "2026-11-28",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.18",
+      "published_at": "2026-11-28T23:11:45Z"
+    },
+    {
+      "tag": "v0.1.17",
+      "date": "2026-11-27",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.17",
+      "published_at": "2026-11-27T22:00:48Z"
+    },
+    {
+      "tag": "v0.1.16",
+      "date": "2026-11-25",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.16",
+      "published_at": "2026-11-25T14:45:07Z"
+    },
+    {
+      "tag": "v0.1.15",
+      "date": "2026-11-21",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.15",
+      "published_at": "2026-11-21T17:15:42Z"
+    },
+    {
+      "tag": "v0.1.14",
+      "date": "2026-11-18",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.14",
+      "published_at": "2026-11-18T10:03:17Z"
+    },
+    {
+      "tag": "v0.1.13",
+      "date": "2026-11-18",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.13",
+      "published_at": "2026-11-18T01:37:41Z"
+    },
+    {
+      "tag": "v0.1.12",
+      "date": "2026-11-17",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.12",
+      "published_at": "2026-11-17T07:35:33Z"
+    },
+    {
+      "tag": "v0.1.11",
+      "date": "2026-11-17",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.11",
+      "published_at": "2026-11-17T04:24:15Z"
+    },
+    {
+      "tag": "v0.1.10",
+      "date": "2026-11-16",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.10",
+      "published_at": "2026-11-16T11:26:53Z"
+    },
+    {
+      "tag": "v0.1.9",
+      "date": "2026-11-15",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.9",
+      "published_at": "2026-11-15T08:50:28Z"
+    },
+    {
+      "tag": "v0.1.8",
+      "date": "2026-11-14",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.8",
+      "published_at": "2026-11-14T23:59:10Z"
+    },
+    {
+      "tag": "v0.1.7",
+      "date": "2026-11-14",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.7",
+      "published_at": "2026-11-14T20:37:07Z"
+    },
+    {
+      "tag": "v0.1.6",
+      "date": "2026-11-11",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.6",
+      "published_at": "2026-11-11T11:25:03Z"
+    },
+    {
+      "tag": "v0.1.5",
+      "date": "2026-11-07",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.5",
+      "published_at": "2026-11-07T00:33:01Z"
+    },
+    {
+      "tag": "v0.1.4",
+      "date": "2026-11-06",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.4",
+      "published_at": "2026-11-06T20:37:28Z"
+    },
+    {
+      "tag": "v0.1.3",
+      "date": "2026-11-06",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.3",
+      "published_at": "2026-11-06T17:35:15Z"
+    },
+    {
+      "tag": "v0.1.2",
+      "date": "2026-11-06",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.2",
+      "published_at": "2026-11-06T06:35:53Z"
+    },
+    {
+      "tag": "v0.1.1",
+      "date": "2026-11-05",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.1",
+      "published_at": "2026-11-05T22:59:28Z"
+    },
+    {
+      "tag": "v0.1.0",
+      "date": "2026-11-05",
+      "pre": false,
+      "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.0",
+      "published_at": "2026-11-05T20:57:09Z"
     }
   ]
 }

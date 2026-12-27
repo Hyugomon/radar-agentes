@@ -1,0 +1,80 @@
+[
+  {
+    "label": "Repositorio GitHub",
+    "url": "https://github.com/Vexillon-ai/MIRA",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "README de la revisión",
+    "url": "https://github.com/Vexillon-ai/MIRA/blob/999bbe4263e760abfd34c79020672da36232c79b/README.md",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Licencia publicada",
+    "url": "https://github.com/Vexillon-ai/MIRA/blob/999bbe4263e760abfd34c79020672da36232c79b/LICENSE",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicaciones en GitHub",
+    "url": "https://github.com/Vexillon-ai/MIRA/releases",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/Vexillon-ai/MIRA/commit/999bbe4263e760abfd34c79020672da36232c79b",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación v0.401.1",
+    "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.401.1",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "scheduler.rs · L352",
+    "url": "https://github.com/Vexillon-ai/MIRA/blob/999bbe4263e760abfd34c79020672da36232c79b/src/companion/scheduler.rs#L352",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "orchestrator.rs · L174",
+    "url": "https://github.com/Vexillon-ai/MIRA/blob/999bbe4263e760abfd34c79020672da36232c79b/src/agent/orchestrator.rs#L174",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "ConversationsPage.tsx · L145",
+    "url": "https://github.com/Vexillon-ai/MIRA/blob/999bbe4263e760abfd34c79020672da36232c79b/web/src/pages/ConversationsPage.tsx#L145",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "browser.rs · L222",
+    "url": "https://github.com/Vexillon-ai/MIRA/blob/999bbe4263e760abfd34c79020672da36232c79b/src/mcp/browser.rs#L222",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "memory.rs · L334",
+    "url": "https://github.com/Vexillon-ai/MIRA/blob/999bbe4263e760abfd34c79020672da36232c79b/src/server/handlers/memory.rs#L334",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "approvals.rs · L274",
+    "url": "https://github.com/Vexillon-ai/MIRA/blob/999bbe4263e760abfd34c79020672da36232c79b/src/tools/approvals.rs#L274",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "embedding_refresh.rs · L26",
+    "url": "https://github.com/Vexillon-ai/MIRA/blob/999bbe4263e760abfd34c79020672da36232c79b/src/automations/heartbeats/embedding_refresh.rs#L26",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Reporte en GitHub #18",
+    "url": "https://github.com/Vexillon-ai/MIRA/issues/18",
+    "kind": "issue",
+    "accessedAt": "2026-12-26"
+  }
+]

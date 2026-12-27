@@ -1,87 +1,350 @@
 {
   "repo": "NousResearch/hermes-agent",
-  "source": "releases.atom",
-  "checked_at": "2026-12-10",
+  "source": "GitHub REST",
+  "checked_at": "2026-12-26",
   "entries": [
     {
-      "tag": "rc.3-v1.0.1",
-      "title": "rc.3-v1.0.1",
-      "date": "2026-12-10",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.3-v1.0.1",
+      "tag": "canary.20261226T205946Z-v1.1.1",
+      "date": "2026-12-26",
       "pre": true,
-      "note": "{\"attempt\":3,\"autopublish\":false,\"claimEpoch\":1796943210,\"commit\":\"14…"
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261226T205946Z-v1.1.1",
+      "published_at": "2026-12-26T21:33:59Z"
     },
     {
-      "tag": "rc.2-v1.0.1",
-      "title": "rc.2-v1.0.1",
-      "date": "2026-12-10",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.2-v1.0.1",
+      "tag": "canary.20261226T064437Z-v1.1.1",
+      "date": "2026-12-26",
       "pre": true,
-      "note": "{\"attempt\":2,\"autopublish\":false,\"claimEpoch\":1796932634,\"commit\":\"3c…"
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261226T064437Z-v1.1.1",
+      "published_at": "2026-12-26T07:38:18Z"
     },
     {
-      "tag": "rc.1-v1.0.1",
-      "title": "rc.1-v1.0.1",
-      "date": "2026-12-10",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.0.1",
+      "tag": "canary.20261225T064627Z-v1.1.1",
+      "date": "2026-12-25",
       "pre": true,
-      "note": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1796929428,\"commit\":\"86…"
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261225T064627Z-v1.1.1",
+      "published_at": "2026-12-25T07:36:02Z"
     },
     {
-      "tag": "canary.20261210T143256Z-v1.0.0",
-      "title": "canary.20261210T143256Z-v1.0.0",
-      "date": "2026-12-10",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261210T143256Z-v1.0.0",
+      "tag": "canary.20261224T205128Z-v1.1.1",
+      "date": "2026-12-24",
       "pre": true,
-      "note": "{\"commit\":\"4c6662f74a760d05691beb7841f7ef631c93a397\",\"kind\":\"canary\",…"
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261224T205128Z-v1.1.1",
+      "published_at": "2026-12-24T21:26:07Z"
     },
     {
-      "tag": "canary.20261210T065530Z-v1.0.0",
-      "title": "Hermes Agent canary canary.20261210T065530Z-v1.0.0",
-      "date": "2026-12-10",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261210T065530Z-v1.0.0",
-      "pre": true,
-      "note": "Hermes Agent v1.0.0+canary.20261210T065530Z (canary.20261210T065530Z-v1.0.0) Release Date: December 10, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and updates) Native install/chat smoke Download availability is independent of smoke status. Each result covers all native legs in that format group. Diagnostic Linux AppImage install/chat smokes run independently of the required table below; unsigned Store envelopes are not install-smoked. No-upload dry tags have no download handoff and are not smoke-qualified. Packages Smoke status macOS DMG + ZIP (arm64) Passed Windows MSIX (arm64) Passed Windows MSIX (x64) Passed ✨ Features Desktop): select Stable, Canary, or Main channel for Webapp and remote hosts ( 97c68e51 ) — @BearHuddlest"
+      "tag": "v1.1.1",
+      "date": "2026-12-24",
+      "pre": false,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1",
+      "published_at": "2026-12-24T20:49:16Z"
     },
     {
-      "tag": "canary.20261210T022429Z-v1.0.0",
-      "title": "Hermes Agent canary canary.20261210T022429Z-v1.0.0",
-      "date": "2026-12-10",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261210T022429Z-v1.0.0",
+      "tag": "canary.20261224T064601Z-v1.1.0",
+      "date": "2026-12-24",
       "pre": true,
-      "note": "Hermes Agent v1.0.0+canary.20261210T022429Z (canary.20261210T022429Z-v1.0.0) Release Date: December 10, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and updates) Native install/chat smoke Download availability is independent of smoke status. Each result covers all native legs in that format group. Diagnostic Linux AppImage install/chat smokes run independently of the required table below; unsigned Store envelopes are not install-smoked. No-upload dry tags have no download handoff and are not smoke-qualified. Packages Smoke status macOS DMG + ZIP (arm64) Passed Windows MSIX (arm64) Passed Windows MSIX (x64) Passed ✨ Features Desktop): Portal quality pass + full Settings › Machines &amp; Hermes Market toolbar cleanups (HADESK-624"
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261224T064601Z-v1.1.0",
+      "published_at": "2026-12-24T07:22:15Z"
     },
     {
-      "tag": "abandoned-rc.2-v1.0.1",
-      "title": "abandoned-rc.2-v1.0.1",
-      "date": "2026-12-10",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/abandoned-rc.2-v1.0.1",
+      "tag": "canary.20261223T203905Z-v1.1.0",
+      "date": "2026-12-23",
       "pre": true,
-      "note": "{\"attempt\":2,\"attemptRef\":\"rc.2-v1.0.1\",\"schema\":1,\"version\":\"1.0.1\"}"
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261223T203905Z-v1.1.0",
+      "published_at": "2026-12-23T21:26:28Z"
     },
     {
-      "tag": "abandoned-rc.1-v1.0.1",
-      "title": "abandoned-rc.1-v1.0.1",
-      "date": "2026-12-10",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/abandoned-rc.1-v1.0.1",
-      "pre": true,
-      "note": "{\"attempt\":1,\"attemptRef\":\"rc.1-v1.0.1\",\"schema\":1,\"version\":\"1.0.1\"}"
+      "tag": "v1.1.0",
+      "date": "2026-12-23",
+      "pre": false,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
+      "published_at": "2026-12-23T20:36:48Z"
     },
     {
-      "tag": "canary.20261209T065445Z-v1.0.0",
-      "title": "Hermes Agent canary canary.20261209T065445Z-v1.0.0",
-      "date": "2026-12-09",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261209T065445Z-v1.0.0",
+      "tag": "canary.20261222T064612Z-v1.0.8",
+      "date": "2026-12-22",
       "pre": true,
-      "note": "Hermes Agent v1.0.0+canary.20261209T065445Z (canary.20261209T065445Z-v1.0.0) Release Date: December 09, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and updates) Native install/chat smoke Download availability is independent of smoke status. Each result covers all native legs in that format group. Diagnostic Linux AppImage install/chat smokes run independently of the required table below; unsigned Store envelopes are not install-smoked. No-upload dry tags have no download handoff and are not smoke-qualified. Packages Smoke status macOS DMG + ZIP (arm64) Passed Windows MSIX (arm64) Passed Windows MSIX (x64) Passed ✨ Features Docs): replace Docusaurus with Fumadocs and Next.js ( fc535da4 ) — @austinpickett 🔧 Improvements Update)"
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261222T064612Z-v1.0.8",
+      "published_at": "2026-12-22T07:29:09Z"
     },
     {
-      "tag": "canary.20261209T001517Z-v1.0.0",
-      "title": "canary.20261209T001517Z-v1.0.0",
-      "date": "2026-12-09",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261209T001517Z-v1.0.0",
+      "tag": "canary.20261221T065238Z-v1.0.8",
+      "date": "2026-12-21",
       "pre": true,
-      "note": "{\"commit\":\"98dab3df4529f7da30e57fbebdc1688ac8edcea8\",\"kind\":\"canary\",…"
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261221T065238Z-v1.0.8",
+      "published_at": "2026-12-21T07:32:23Z"
+    },
+    {
+      "tag": "canary.20261220T080916Z-v1.0.8",
+      "date": "2026-12-20",
+      "pre": true,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261220T080916Z-v1.0.8",
+      "published_at": "2026-12-20T08:46:22Z"
+    },
+    {
+      "tag": "v1.0.8",
+      "date": "2026-12-20",
+      "pre": false,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8",
+      "published_at": "2026-12-20T08:07:16Z"
+    },
+    {
+      "tag": "canary.20261220T064359Z-v1.0.7",
+      "date": "2026-12-20",
+      "pre": true,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261220T064359Z-v1.0.7",
+      "published_at": "2026-12-20T07:23:31Z"
+    },
+    {
+      "tag": "canary.20261219T064340Z-v1.0.7",
+      "date": "2026-12-19",
+      "pre": true,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261219T064340Z-v1.0.7",
+      "published_at": "2026-12-19T07:24:10Z"
+    },
+    {
+      "tag": "canary.20261218T064609Z-v1.0.6",
+      "date": "2026-12-18",
+      "pre": true,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261218T064609Z-v1.0.6",
+      "published_at": "2026-12-18T07:22:18Z"
+    },
+    {
+      "tag": "v1.0.7",
+      "date": "2026-12-18",
+      "pre": false,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.7",
+      "published_at": "2026-12-18T07:05:25Z"
+    },
+    {
+      "tag": "canary.20261217T064500Z-v1.0.6",
+      "date": "2026-12-17",
+      "pre": true,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261217T064500Z-v1.0.6",
+      "published_at": "2026-12-17T07:22:00Z"
+    },
+    {
+      "tag": "canary.20261216T232433Z-v1.0.6",
+      "date": "2026-12-17",
+      "pre": true,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261216T232433Z-v1.0.6",
+      "published_at": "2026-12-17T00:03:51Z"
+    },
+    {
+      "tag": "v1.0.6",
+      "date": "2026-12-16",
+      "pre": false,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.6",
+      "published_at": "2026-12-16T23:03:13Z"
+    },
+    {
+      "tag": "v1.0.5",
+      "date": "2026-12-16",
+      "pre": false,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.5",
+      "published_at": "2026-12-16T13:28:21Z"
+    },
+    {
+      "tag": "canary.20261216T064443Z-v1.0.4",
+      "date": "2026-12-16",
+      "pre": true,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261216T064443Z-v1.0.4",
+      "published_at": "2026-12-16T07:25:08Z"
+    },
+    {
+      "tag": "canary.20261215T065603Z-v1.0.4",
+      "date": "2026-12-15",
+      "pre": true,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261215T065603Z-v1.0.4",
+      "published_at": "2026-12-15T07:36:33Z"
+    },
+    {
+      "tag": "canary.20261214T150348Z-v1.0.4",
+      "date": "2026-12-14",
+      "pre": true,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261214T150348Z-v1.0.4",
+      "published_at": "2026-12-14T16:06:20Z"
+    },
+    {
+      "tag": "v1.0.4",
+      "date": "2026-12-14",
+      "pre": false,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.4",
+      "published_at": "2026-12-14T15:00:28Z"
+    },
+    {
+      "tag": "canary.20261214T070524Z-v1.0.3",
+      "date": "2026-12-14",
+      "pre": true,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261214T070524Z-v1.0.3",
+      "published_at": "2026-12-14T07:49:15Z"
+    },
+    {
+      "tag": "canary.20261213T065224Z-v1.0.3",
+      "date": "2026-12-13",
+      "pre": true,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261213T065224Z-v1.0.3",
+      "published_at": "2026-12-13T07:29:29Z"
+    },
+    {
+      "tag": "canary.20261212T203744Z-v1.0.3",
+      "date": "2026-12-12",
+      "pre": true,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261212T203744Z-v1.0.3",
+      "published_at": "2026-12-12T21:13:44Z"
+    },
+    {
+      "tag": "v1.0.3",
+      "date": "2026-12-12",
+      "pre": false,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3",
+      "published_at": "2026-12-12T20:35:40Z"
+    },
+    {
+      "tag": "canary.20261212T065149Z-v1.0.2",
+      "date": "2026-12-12",
+      "pre": true,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261212T065149Z-v1.0.2",
+      "published_at": "2026-12-12T07:26:52Z"
+    },
+    {
+      "tag": "v1.0.2",
+      "date": "2026-12-11",
+      "pre": false,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.2",
+      "published_at": "2026-12-11T08:05:57Z"
+    },
+    {
+      "tag": "v1.0.1",
+      "date": "2026-12-11",
+      "pre": false,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.1",
+      "published_at": "2026-12-11T00:41:13Z"
+    },
+    {
+      "tag": "v1.0.0",
+      "date": "2026-12-08",
+      "pre": false,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+      "published_at": "2026-12-08T12:23:18Z"
+    },
+    {
+      "tag": "v0.23.6",
+      "date": "2026-12-02",
+      "pre": false,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6",
+      "published_at": "2026-12-02T05:35:59Z"
+    },
+    {
+      "tag": "v0.23.5",
+      "date": "2026-11-28",
+      "pre": false,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5",
+      "published_at": "2026-11-28T03:20:13Z"
+    },
+    {
+      "tag": "v0.23.4",
+      "date": "2026-11-24",
+      "pre": false,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.4",
+      "published_at": "2026-11-24T08:17:06Z"
+    },
+    {
+      "tag": "v0.23.3",
+      "date": "2026-11-20",
+      "pre": false,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.3",
+      "published_at": "2026-11-20T00:34:38Z"
+    },
+    {
+      "tag": "v0.23.2",
+      "date": "2026-11-16",
+      "pre": false,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.2",
+      "published_at": "2026-11-16T20:59:18Z"
+    },
+    {
+      "tag": "v0.23.1",
+      "date": "2026-11-10",
+      "pre": false,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.1",
+      "published_at": "2026-11-10T01:42:15Z"
+    },
+    {
+      "tag": "v0.23.0",
+      "date": "2026-11-05",
+      "pre": false,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.0",
+      "published_at": "2026-11-05T21:32:33Z"
+    },
+    {
+      "tag": "v0.22.7",
+      "date": "2026-11-03",
+      "pre": false,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.7",
+      "published_at": "2026-11-03T21:53:16Z"
+    },
+    {
+      "tag": "v0.22.6",
+      "date": "2026-11-02",
+      "pre": false,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.6",
+      "published_at": "2026-11-02T17:18:36Z"
+    },
+    {
+      "tag": "v0.22.5",
+      "date": "2026-10-23",
+      "pre": false,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.5",
+      "published_at": "2026-10-23T05:28:45Z"
+    },
+    {
+      "tag": "v0.22.4",
+      "date": "2026-10-21",
+      "pre": false,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.4",
+      "published_at": "2026-10-21T18:49:24Z"
+    },
+    {
+      "tag": "v0.22.3",
+      "date": "2026-10-21",
+      "pre": false,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.3",
+      "published_at": "2026-10-21T12:21:11Z"
+    },
+    {
+      "tag": "v0.22.2",
+      "date": "2026-10-15",
+      "pre": false,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.2",
+      "published_at": "2026-10-15T08:21:32Z"
+    },
+    {
+      "tag": "v0.22.1",
+      "date": "2026-10-14",
+      "pre": false,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.1",
+      "published_at": "2026-10-14T23:59:24Z"
+    },
+    {
+      "tag": "v0.22.0",
+      "date": "2026-10-14",
+      "pre": false,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.0",
+      "published_at": "2026-10-14T03:21:46Z"
+    },
+    {
+      "tag": "v0.21.7",
+      "date": "2026-10-12",
+      "pre": false,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.21.7",
+      "published_at": "2026-10-12T05:53:41Z"
+    },
+    {
+      "tag": "v0.21.6",
+      "date": "2026-10-08",
+      "pre": false,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.21.6",
+      "published_at": "2026-10-08T11:51:57Z"
     }
   ]
 }

@@ -1,0 +1,80 @@
+[
+  {
+    "label": "Repositorio GitHub",
+    "url": "https://github.com/alexsergivan/kwant",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "README de la revisión",
+    "url": "https://github.com/alexsergivan/kwant/blob/d766bf69d4812575f8cf7ba6ccaab89323c7d1d7/README.md",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Licencia publicada",
+    "url": "https://github.com/alexsergivan/kwant/blob/d766bf69d4812575f8cf7ba6ccaab89323c7d1d7/LICENSE",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicaciones en GitHub",
+    "url": "https://github.com/alexsergivan/kwant/releases",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/alexsergivan/kwant/commit/d65ddf8cfe953ff37ebd6615871304e1697425a1",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación mac-v0.12.42",
+    "url": "https://github.com/alexsergivan/kwant/releases/tag/mac-v0.12.42",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "scheduler.rs · L1496",
+    "url": "https://github.com/alexsergivan/kwant/blob/d766bf69d4812575f8cf7ba6ccaab89323c7d1d7/src/server/scheduler.rs#L1496",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "delegation.rs · L373",
+    "url": "https://github.com/alexsergivan/kwant/blob/d766bf69d4812575f8cf7ba6ccaab89323c7d1d7/src/server/delegation.rs#L373",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "approvals.ts · L98",
+    "url": "https://github.com/alexsergivan/kwant/blob/d766bf69d4812575f8cf7ba6ccaab89323c7d1d7/frontend/src/approvals.ts#L98",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "computer.rs · L287",
+    "url": "https://github.com/alexsergivan/kwant/blob/d766bf69d4812575f8cf7ba6ccaab89323c7d1d7/src/server/computer.rs#L287",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "browser_input.rs · L340",
+    "url": "https://github.com/alexsergivan/kwant/blob/d766bf69d4812575f8cf7ba6ccaab89323c7d1d7/src/server/browser_input.rs#L340",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "memory_tidy.rs · L210",
+    "url": "https://github.com/alexsergivan/kwant/blob/d766bf69d4812575f8cf7ba6ccaab89323c7d1d7/src/server/memory_tidy.rs#L210",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "DEV · caso publicado",
+    "url": "https://dev.to/ale_ukr/i-hit-grok-bots-usage-wall-two-mornings-in-a-row-so-i-moved-the-routine-onto-a-self-hosted-team-52jg",
+    "kind": "context",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Colaborador en GitHub #1622",
+    "url": "https://github.com/alexsergivan/kwant/issues/1622",
+    "kind": "contributor",
+    "accessedAt": "2026-12-26"
+  }
+]

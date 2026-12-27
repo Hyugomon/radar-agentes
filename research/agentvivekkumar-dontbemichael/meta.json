@@ -5,10 +5,10 @@
   "homepage": "https://dontbemichael.com",
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 1381,
-  "forks": 584,
-  "open_issues": 139,
-  "pushed_at": "2026-12-10T23:38:59Z",
+  "stars": 1593,
+  "forks": 629,
+  "open_issues": 156,
+  "pushed_at": "2026-12-26T19:15:24Z",
   "created_at": "2026-09-15T03:39:15Z",
   "topics": [
     "agentic",
@@ -34,5 +34,7 @@
   ],
   "archived": false,
   "api_status": 200,
-  "fetched_at": "2026-12-10"
+  "fetched_at": "2026-12-26",
+  "default_branch": "main",
+  "head": "29686a0cc06434385bd5b23f5a6e45b949d0e7d3"
 }

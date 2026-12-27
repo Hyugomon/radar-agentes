@@ -2,21 +2,79 @@
   {
     "label": "Repositorio GitHub",
     "url": "https://github.com/netease-youdao/LobsterAI",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Web oficial",
-    "url": "https://lobsterai.youdao.com",
-    "accessedAt": "2026-12-10"
+    "label": "README de la revisión",
+    "url": "https://github.com/netease-youdao/LobsterAI/blob/87c83fba5bd7ee2711b323f5580934651270f7dc/README.md",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "README",
-    "url": "https://github.com/netease-youdao/LobsterAI#readme",
-    "accessedAt": "2026-12-10"
+    "label": "Licencia publicada",
+    "url": "https://github.com/netease-youdao/LobsterAI/blob/87c83fba5bd7ee2711b323f5580934651270f7dc/LICENSE",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Releases",
+    "label": "Publicaciones en GitHub",
     "url": "https://github.com/netease-youdao/LobsterAI/releases",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/netease-youdao/LobsterAI/commit/9b71ed3698bf740acd9dd4c624d41ef552f075ff",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación 2026.12.22",
+    "url": "https://github.com/netease-youdao/LobsterAI/releases/tag/2026.12.22",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "nativeQuestionRecovery.ts · L31",
+    "url": "https://github.com/netease-youdao/LobsterAI/blob/87c83fba5bd7ee2711b323f5580934651270f7dc/src/renderer/services/nativeQuestionRecovery.ts#L31",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "subagentRunStore.ts · L165",
+    "url": "https://github.com/netease-youdao/LobsterAI/blob/87c83fba5bd7ee2711b323f5580934651270f7dc/src/main/subagentRunStore.ts#L165",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "ScheduleChat.swift · L326",
+    "url": "https://github.com/netease-youdao/LobsterAI/blob/87c83fba5bd7ee2711b323f5580934651270f7dc/apps/ios/LobsterAI/Cloud/ScheduleChat.swift#L326",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "computerUseMcpServer.ts · L1026",
+    "url": "https://github.com/netease-youdao/LobsterAI/blob/87c83fba5bd7ee2711b323f5580934651270f7dc/src/main/computerUse/computerUseMcpServer.ts#L1026",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "approvalDecisionService.ts · L611",
+    "url": "https://github.com/netease-youdao/LobsterAI/blob/87c83fba5bd7ee2711b323f5580934651270f7dc/src/main/libs/agentEngine/approvalDecisionService.ts#L611",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "computerUseRuntime.ts · L533",
+    "url": "https://github.com/netease-youdao/LobsterAI/blob/87c83fba5bd7ee2711b323f5580934651270f7dc/src/main/computerUse/computerUseRuntime.ts#L533",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Reporte en GitHub #3594",
+    "url": "https://github.com/netease-youdao/LobsterAI/issues/3594",
+    "kind": "issue",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "dshDelegatedMemoryRecorder.ts · L128",
+    "url": "https://github.com/netease-youdao/LobsterAI/blob/87c83fba5bd7ee2711b323f5580934651270f7dc/src/main/libs/dsh/dshDelegatedMemoryRecorder.ts#L128",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
   }
 ]

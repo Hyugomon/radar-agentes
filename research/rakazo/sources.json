@@ -2,21 +2,85 @@
   {
     "label": "Repositorio GitHub",
     "url": "https://github.com/elie222/rakazo",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Web oficial",
-    "url": "https://rakazo.com",
-    "accessedAt": "2026-12-10"
+    "label": "README de la revisión",
+    "url": "https://github.com/elie222/rakazo/blob/a8377575f57d0f881803ca7944241062fc5d121f/README.md",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "README",
-    "url": "https://github.com/elie222/rakazo#readme",
-    "accessedAt": "2026-12-10"
+    "label": "Licencia publicada",
+    "url": "https://github.com/elie222/rakazo/blob/a8377575f57d0f881803ca7944241062fc5d121f/LICENSE",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Releases",
+    "label": "Publicaciones en GitHub",
     "url": "https://github.com/elie222/rakazo/releases",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/elie222/rakazo/commit/26d364918be33c61adf031cb39bf476384ac9e43",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación v0.44.1",
+    "url": "https://github.com/elie222/rakazo/releases/tag/v0.44.1",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "auto-review.ts · L603",
+    "url": "https://github.com/elie222/rakazo/blob/a8377575f57d0f881803ca7944241062fc5d121f/packages/adapters/src/approvals/auto-review.ts#L603",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "bot-messages.ts · L255",
+    "url": "https://github.com/elie222/rakazo/blob/a8377575f57d0f881803ca7944241062fc5d121f/packages/adapters/src/messaging/bot-messages.ts#L255",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "routine-run-history.tsx · L61",
+    "url": "https://github.com/elie222/rakazo/blob/a8377575f57d0f881803ca7944241062fc5d121f/apps/mobile/components/routines/routine-run-history.tsx#L61",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "computer.ts · L237",
+    "url": "https://github.com/elie222/rakazo/blob/a8377575f57d0f881803ca7944241062fc5d121f/apps/api/src/routes/computer.ts#L237",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "user-computer-tools.ts · L17",
+    "url": "https://github.com/elie222/rakazo/blob/a8377575f57d0f881803ca7944241062fc5d121f/packages/adapters/src/computers/host/user-computer-tools.ts#L17",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "routines.ts · L267",
+    "url": "https://github.com/elie222/rakazo/blob/a8377575f57d0f881803ca7944241062fc5d121f/apps/api/src/routines/routines.ts#L267",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Reddit",
+    "url": "https://www.reddit.com/r/AIToolTalks/comments/1yu8457/is_openai_better_than_rakazo/",
+    "kind": "review",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Reporte en GitHub #10914",
+    "url": "https://github.com/elie222/rakazo/issues/10914",
+    "kind": "issue",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "memory.ts · L94",
+    "url": "https://github.com/elie222/rakazo/blob/a8377575f57d0f881803ca7944241062fc5d121f/apps/api/src/routes/memory.ts#L94",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
   }
 ]

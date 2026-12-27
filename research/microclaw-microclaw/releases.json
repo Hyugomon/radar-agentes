@@ -1,87 +1,364 @@
 {
   "repo": "microclaw/microclaw",
-  "source": "releases.atom",
-  "checked_at": "2026-12-10",
+  "source": "GitHub REST",
+  "checked_at": "2026-12-26",
   "entries": [
     {
       "tag": "v1.8.7",
-      "title": "v1.8.7",
       "date": "2026-12-10",
-      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.8.7",
       "pre": false,
-      "note": "A security patch for new serde_json advisories, with one contributed provider. Security serde_json 1.0.157 (from 1.0.151) for RUSTSEC-2026-0649, RUSTSEC-2026-0650 and RUSTSEC-2026-0659. The most serious one: parsing a JSON value from untrusted input could overflow the stack. MicroClaw parses JSON from outside (webhook channel messages, model responses, tool results). serde moves to 1.0.230 because 1.0.229 was yanked. Added AI/ML API as a provider preset ( llm_provider: aimlapi , OpenAI-compatible, AIMLAPI_API_KEY detected by setup) and as a web_search backend ( web_search.backend: aimlapi with web_search.aimlapi_api_key ). Search requests go only to tools.aimlapi.com , and redirects to any other host are refused so the key is never sent elsewhere. Contributed in #587 . Full changelog : v1.8.6...v1.8.7"
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.8.7",
+      "published_at": "2026-12-10T22:37:37Z"
     },
     {
       "tag": "v1.8.6",
-      "title": "v1.8.6",
       "date": "2026-12-05",
-      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.8.6",
       "pre": false,
-      "note": "A patch for a turn that ended with \"Error: run ended without a terminal result\", found in a real Telegram chat on the day 1.8.5 came out. Fixed Editing a file with Chinese text could end the whole turn. edit_file looked for further matches one byte after each match it found. When the text to replace started with a multi-byte character (any Chinese character, for example), that position fell inside the character and the server thread panicked; the chat got \"Error: run ended without a terminal result\", the edit was not made, and a message sent meanwhile was never answered. The search now continues after the whole match. A bug inside one tool ended the turn. A panic in any tool now comes back to the model as a tool_panicked tool error, so the turn goes on and the model can try another way. Weekly scheduled tasks could land on the wrong day. The cron library behind schedule_task counts weekd"
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.8.6",
+      "published_at": "2026-12-05T22:34:03Z"
     },
     {
       "tag": "v1.8.5",
-      "title": "v1.8.5",
       "date": "2026-12-05",
-      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.8.5",
       "pre": false,
-      "note": "A patch for scheduled tasks that duplicated themselves, found on a daily task after one day of use. (1.8.4 was not released.) Fixed A scheduled task could schedule a second copy of itself. While a task runs its status is running , and the chat's task list (the list_scheduled_tasks tool, /status , dreaming) only showed active and paused tasks. A run that looked at the list therefore saw \"no scheduled tasks\", concluded its own task had failed or was gone, created a replacement and told the user so; from the next day the chat got everything twice. A running task is now listed, marked as in progress and as staying scheduled. A task paused or cancelled during its own run came back. The end of the run set the task to active again whatever had happened meanwhile. A pause or cancel made during the run now stays. Resuming a running task could start it twice. resume_scheduled_task made a running t"
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.8.5",
+      "published_at": "2026-12-05T19:10:16Z"
     },
     {
       "tag": "v1.8.3",
-      "title": "v1.8.3",
       "date": "2026-12-05",
-      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.8.3",
       "pre": false,
-      "note": "A patch for replies that went missing or were shown as delivered when they were not, found while using the bot on Telegram for a day, and for the related gaps a review of the same paths turned up. Fixed A reply could be lost after send_message . When the agent sent a first message with the send_message tool and put the rest of its answer in the final reply, the final reply was dropped on every chat channel (and not stored on Web): any send_message call with text counted as \"the answer was delivered\". The final reply is now held back only when it repeats the text send_message already sent. Telegram: a message sent while a turn was running waited for that turn. The bot handled one update per chat at a time, so /stop did not stop a running task, the \"still working on the previous message\" notice never appeared, and a follow-up was not folded into the running turn; each was only seen after t"
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.8.3",
+      "published_at": "2026-12-05T09:42:21Z"
     },
     {
       "tag": "v1.8.2",
-      "title": "v1.8.2",
       "date": "2026-12-04",
-      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.8.2",
       "pre": false,
-      "note": "A patch from checking every documentation page against the code: where the two disagreed and the code was wrong, the code is fixed here. Changed Slack: channel messages that do not mention the bot are stored. They are still not answered, and their files are not downloaded. Before, Slack was the one channel that dropped them, so the bot saw none of the earlier channel talk when it was mentioned later. Discord and Slack: allowed_channels no longer drops direct messages. The list limits which server channels the bot listens in; a direct message is not a channel and always reaches the bot. If you relied on the list to keep people from messaging the bot directly, set operators for the channel (high-risk tools are then refused for everyone else). bash runs for up to 120 s by default, as intended. The stock default_tool_timeout_secs (30) overrode the longer built-in timeouts of bash (120), the "
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.8.2",
+      "published_at": "2026-12-04T09:41:37Z"
     },
     {
       "tag": "v1.8.1",
-      "title": "v1.8.1",
       "date": "2026-12-04",
-      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.8.1",
       "pre": false,
-      "note": "A patch from live tests of Telegram and Discord in a real client: private chat, first-chat onboarding, commands, approval buttons, group mentions and file sending all work on both; one bug turned up. Fixed A reply could be lost when the bot also sent a file. Asked for an answer and a file in one message (\"say who you are, then send me hello.txt\"), the bot sent the file and nothing else: the final reply was held back as a duplicate of the send_message call that carried the file. Only a send_message call that carries text counts as the answer now; after a file-only call the final reply is shown. Found in a live Telegram group test. Full changelog : v1.8.0...v1.8.1"
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.8.1",
+      "published_at": "2026-12-04T07:28:48Z"
     },
     {
       "tag": "v1.8.0",
-      "title": "v1.8.0",
       "date": "2026-12-04",
-      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.8.0",
       "pre": false,
-      "note": "The Feishu / Lark channel is removed, and a live test of Slack fixed file sending, approval prompts and setup's token checks. MicroClaw now talks to Telegram, Discord, Slack, the Web console and the generic webhook channel. Removed The Feishu / Lark channel ( channels.feishu ) is gone. Nobody on the project could test it against a live Feishu tenant any more, and an adapter that is not tested breaks without anyone noticing. MicroClaw now talks to Telegram, Discord, Slack, the Web console and the generic webhook channel itself; every other platform connects through the webhook channel and a bridge you run. What happens on upgrade: a config that still has a channels.feishu section does not load. microclaw start and microclaw config check print the reason, and microclaw upgrade --dry-run prints the channels.webhook.accounts.feishu block to start from (secrets are named, never printed). Dele"
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.8.0",
+      "published_at": "2026-12-04T05:23:57Z"
     },
     {
       "tag": "v1.7.1",
-      "title": "v1.7.1",
       "date": "2026-12-04",
-      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.7.1",
       "pre": false,
-      "note": "A patch from running the new setup against a real Discord bot. Added Setup checks a Discord bot beyond its token: it warns when Message Content Intent is off (Discord would refuse the connection), prints the invite link when the bot is in no server yet, and looks up the owner's user id so the account's name is shown and a mistyped id is asked again. microclaw setup --yes --discord-token-env turns Discord on without questions, with the same checks. Fixed The startup log line of a channel whose config has no bot name no longer ends in as @ . Setup: Chinese messages use a full-width colon before the bot and owner names, and the owner question reads naturally."
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.7.1",
+      "published_at": "2026-12-04T00:27:32Z"
     },
     {
       "tag": "v1.7.0",
-      "title": "v1.7.0",
       "date": "2026-12-03",
-      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.7.0",
       "pre": false,
-      "note": "microclaw setup rebuilt: a few questions asked one at a time, each answer checked against the real service, and a second run that edits what is there. The full-screen form is gone. Changed microclaw setup is a conversation: it asks which model to use and where you want to chat, and nothing else on the quick path. A provider whose API key is already in the environment is offered first. Every question shows a default or the current value; Enter accepts it, Esc goes back one question, Ctrl-C quits without saving. Questions and messages are in English or Chinese ( --lang , or picked on the first run). Live checks while you answer: the model gets one small request and setup shows what the provider answered; a failure can be fixed on the spot (type the key again, change the model, or save anyway). Telegram, Discord, Slack and Feishu credentials are checked with the platform, and the bot's name"
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.7.0",
+      "published_at": "2026-12-03T19:57:15Z"
     },
     {
       "tag": "v1.6.0",
-      "title": "v1.6.0",
       "date": "2026-12-03",
-      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.6.0",
       "pre": false,
-      "note": "External coding agents you manage from the chat: each run on its own git branch, the agent's permission mode set by MicroClaw, several agents at once, ordered merges with tests, and runs that survive a restart. Tested with Claude Code. This release contains what the roadmap had split into 1.6 and 1.7. Added Permission mode per ACP target: subagents.acp.targets. .permission_mode is set on every new session with ACP session/set_mode . Without it Claude Code starts in auto and writes without asking; with default each file write and each command with side effects comes to the chat as a permission request. A mode the agent does not offer stops the run before it starts and the error lists the offered modes. doctor and the config self-check warn about a target without one. One git worktree per run: a target with repo gives every run its own worktree under /worktrees/ and its own branch microcla"
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.6.0",
+      "published_at": "2026-12-03T18:28:57Z"
+    },
+    {
+      "tag": "v1.5.0",
+      "date": "2026-12-03",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.5.0",
+      "published_at": "2026-12-03T10:26:01Z"
+    },
+    {
+      "tag": "v1.4.1",
+      "date": "2026-12-03",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.4.1",
+      "published_at": "2026-12-03T09:07:55Z"
+    },
+    {
+      "tag": "v1.4.0",
+      "date": "2026-12-03",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.4.0",
+      "published_at": "2026-12-03T06:59:03Z"
+    },
+    {
+      "tag": "v1.3.0",
+      "date": "2026-12-02",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.3.0",
+      "published_at": "2026-12-02T20:18:23Z"
+    },
+    {
+      "tag": "v1.2.6",
+      "date": "2026-12-02",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.2.6",
+      "published_at": "2026-12-02T04:02:40Z"
+    },
+    {
+      "tag": "v1.2.5",
+      "date": "2026-12-01",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.2.5",
+      "published_at": "2026-12-01T21:24:48Z"
+    },
+    {
+      "tag": "v1.2.3",
+      "date": "2026-12-01",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.2.3",
+      "published_at": "2026-12-01T18:12:09Z"
+    },
+    {
+      "tag": "v1.2.2",
+      "date": "2026-12-01",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.2.2",
+      "published_at": "2026-12-01T17:43:14Z"
+    },
+    {
+      "tag": "v1.2.1",
+      "date": "2026-12-01",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.2.1",
+      "published_at": "2026-12-01T07:56:57Z"
+    },
+    {
+      "tag": "v1.2.0",
+      "date": "2026-12-01",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.2.0",
+      "published_at": "2026-12-01T04:54:37Z"
+    },
+    {
+      "tag": "v1.1.2",
+      "date": "2026-11-30",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.1.2",
+      "published_at": "2026-11-30T15:52:09Z"
+    },
+    {
+      "tag": "v1.1.1",
+      "date": "2026-11-30",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.1.1",
+      "published_at": "2026-11-30T11:19:38Z"
+    },
+    {
+      "tag": "v1.1.0",
+      "date": "2026-11-30",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.1.0",
+      "published_at": "2026-11-30T08:58:03Z"
+    },
+    {
+      "tag": "v1.0.0",
+      "date": "2026-11-29",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v1.0.0",
+      "published_at": "2026-11-29T23:55:19Z"
+    },
+    {
+      "tag": "v0.31.0",
+      "date": "2026-11-13",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v0.31.0",
+      "published_at": "2026-11-13T00:32:11Z"
+    },
+    {
+      "tag": "v0.30.2",
+      "date": "2026-11-12",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v0.30.2",
+      "published_at": "2026-11-12T23:37:14Z"
+    },
+    {
+      "tag": "v0.30.0",
+      "date": "2026-11-12",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v0.30.0",
+      "published_at": "2026-11-12T06:28:29Z"
+    },
+    {
+      "tag": "v0.29.1",
+      "date": "2026-11-11",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v0.29.1",
+      "published_at": "2026-11-11T09:14:04Z"
+    },
+    {
+      "tag": "v0.29.0",
+      "date": "2026-11-10",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v0.29.0",
+      "published_at": "2026-11-10T20:23:26Z"
+    },
+    {
+      "tag": "v0.28.0",
+      "date": "2026-11-09",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v0.28.0",
+      "published_at": "2026-11-09T23:19:42Z"
+    },
+    {
+      "tag": "v0.27.1",
+      "date": "2026-11-09",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v0.27.1",
+      "published_at": "2026-11-09T10:05:39Z"
+    },
+    {
+      "tag": "v0.27.0",
+      "date": "2026-11-08",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v0.27.0",
+      "published_at": "2026-11-08T00:06:33Z"
+    },
+    {
+      "tag": "v0.26.0",
+      "date": "2026-11-07",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v0.26.0",
+      "published_at": "2026-11-07T00:31:55Z"
+    },
+    {
+      "tag": "v0.25.0",
+      "date": "2026-11-06",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v0.25.0",
+      "published_at": "2026-11-06T19:51:51Z"
+    },
+    {
+      "tag": "v0.23.1",
+      "date": "2026-11-05",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v0.23.1",
+      "published_at": "2026-11-05T17:27:09Z"
+    },
+    {
+      "tag": "v0.23.0",
+      "date": "2026-11-05",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v0.23.0",
+      "published_at": "2026-11-05T06:12:26Z"
+    },
+    {
+      "tag": "v0.20.0",
+      "date": "2026-11-04",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v0.20.0",
+      "published_at": "2026-11-04T19:57:08Z"
+    },
+    {
+      "tag": "sdk-v0.11.1",
+      "date": "2026-10-27",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/sdk-v0.11.1",
+      "published_at": "2026-10-27T03:09:02Z"
+    },
+    {
+      "tag": "v0.11.1",
+      "date": "2026-10-27",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v0.11.1",
+      "published_at": "2026-10-27T03:08:13Z"
+    },
+    {
+      "tag": "v0.11.0",
+      "date": "2026-10-25",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v0.11.0",
+      "published_at": "2026-10-25T23:28:32Z"
+    },
+    {
+      "tag": "sdk-v0.11.0",
+      "date": "2026-10-25",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/sdk-v0.11.0",
+      "published_at": "2026-10-25T21:33:54Z"
+    },
+    {
+      "tag": "v0.10.1",
+      "date": "2026-10-24",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v0.10.1",
+      "published_at": "2026-10-24T06:54:06Z"
+    },
+    {
+      "tag": "sdk-v0.10.1",
+      "date": "2026-10-24",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/sdk-v0.10.1",
+      "published_at": "2026-10-24T05:27:26Z"
+    },
+    {
+      "tag": "v0.10.0",
+      "date": "2026-10-18",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v0.10.0",
+      "published_at": "2026-10-18T16:09:03Z"
+    },
+    {
+      "tag": "sdk-v0.10.0",
+      "date": "2026-10-18",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/sdk-v0.10.0",
+      "published_at": "2026-10-18T15:02:40Z"
+    },
+    {
+      "tag": "sdk-v0.9.0",
+      "date": "2026-10-07",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/sdk-v0.9.0",
+      "published_at": "2026-10-07T19:46:13Z"
+    },
+    {
+      "tag": "v0.9.0",
+      "date": "2026-10-07",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v0.9.0",
+      "published_at": "2026-10-07T19:45:32Z"
+    },
+    {
+      "tag": "v0.8.0",
+      "date": "2026-10-05",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v0.8.0",
+      "published_at": "2026-10-05T16:16:32Z"
+    },
+    {
+      "tag": "sdk-v0.8.0",
+      "date": "2026-10-05",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/sdk-v0.8.0",
+      "published_at": "2026-10-05T15:28:47Z"
+    },
+    {
+      "tag": "sdk-v0.7.0",
+      "date": "2026-09-29",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/sdk-v0.7.0",
+      "published_at": "2026-09-29T07:30:36Z"
+    },
+    {
+      "tag": "v0.7.0",
+      "date": "2026-09-29",
+      "pre": false,
+      "url": "https://github.com/microclaw/microclaw/releases/tag/v0.7.0",
+      "published_at": "2026-09-29T06:18:19Z"
     }
   ]
 }

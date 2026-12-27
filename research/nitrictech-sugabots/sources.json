@@ -1,0 +1,74 @@
+[
+  {
+    "label": "Repositorio GitHub",
+    "url": "https://github.com/nitrictech/sugabots",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "README de la revisión",
+    "url": "https://github.com/nitrictech/sugabots/blob/a565b1df824231e177102787769e148d6a4b1191/README.md",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Licencia publicada",
+    "url": "https://github.com/nitrictech/sugabots/blob/a565b1df824231e177102787769e148d6a4b1191/LICENSE.md",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicaciones en GitHub",
+    "url": "https://github.com/nitrictech/sugabots/releases",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/nitrictech/sugabots/commit/a565b1df824231e177102787769e148d6a4b1191",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación v0.5.0",
+    "url": "https://github.com/nitrictech/sugabots/releases/tag/v0.5.0",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "scheduler.ts · L123",
+    "url": "https://github.com/nitrictech/sugabots/blob/a565b1df824231e177102787769e148d6a4b1191/packages/server/src/scheduler/scheduler.ts#L123",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "reaches-bot.ts · L37",
+    "url": "https://github.com/nitrictech/sugabots/blob/a565b1df824231e177102787769e148d6a4b1191/packages/core/src/proofs/reaches-bot.ts#L37",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "ApprovalPage.tsx · L93",
+    "url": "https://github.com/nitrictech/sugabots/blob/a565b1df824231e177102787769e148d6a4b1191/packages/web/src/screens/ApprovalPage.tsx#L93",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "computers.ts · L414",
+    "url": "https://github.com/nitrictech/sugabots/blob/a565b1df824231e177102787769e148d6a4b1191/packages/core/src/computers/computers.ts#L414",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "pending-approval.ts · L23",
+    "url": "https://github.com/nitrictech/sugabots/blob/a565b1df824231e177102787769e148d6a4b1191/packages/core/src/chats/turns/tool-calls/pending-approval.ts#L23",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "computer-disk.ts · L66",
+    "url": "https://github.com/nitrictech/sugabots/blob/a565b1df824231e177102787769e148d6a4b1191/packages/core/src/computers/computer-disk.ts#L66",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Reporte en GitHub #471",
+    "url": "https://github.com/nitrictech/sugabots/issues/471",
+    "kind": "issue",
+    "accessedAt": "2026-12-26"
+  }
+]

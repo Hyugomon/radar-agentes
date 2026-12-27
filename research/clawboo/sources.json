@@ -2,21 +2,73 @@
   {
     "label": "Repositorio GitHub",
     "url": "https://github.com/clawboo/clawboo",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Web oficial",
-    "url": "https://www.claw.boo",
-    "accessedAt": "2026-12-10"
+    "label": "README de la revisión",
+    "url": "https://github.com/clawboo/clawboo/blob/9e0c87d27daf61ba16a2bf11fbee54742cc3f50d/README.md",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "README",
-    "url": "https://github.com/clawboo/clawboo#readme",
-    "accessedAt": "2026-12-10"
+    "label": "Licencia publicada",
+    "url": "https://github.com/clawboo/clawboo/blob/9e0c87d27daf61ba16a2bf11fbee54742cc3f50d/LICENSE",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Releases",
+    "label": "Publicaciones en GitHub",
     "url": "https://github.com/clawboo/clawboo/releases",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/clawboo/clawboo/commit/9e0c87d27daf61ba16a2bf11fbee54742cc3f50d",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación clawboo@0.9.2",
+    "url": "https://github.com/clawboo/clawboo/releases/tag/clawboo%400.9.2",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "approvalReaper.ts · L55",
+    "url": "https://github.com/clawboo/clawboo/blob/9e0c87d27daf61ba16a2bf11fbee54742cc3f50d/apps/web/server/lib/approvalReaper.ts#L55",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "handOffCycle.ts · L39",
+    "url": "https://github.com/clawboo/clawboo/blob/9e0c87d27daf61ba16a2bf11fbee54742cc3f50d/packages/board-core/src/handOffCycle.ts#L39",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "ToolApprovalCard.tsx · L95",
+    "url": "https://github.com/clawboo/clawboo/blob/9e0c87d27daf61ba16a2bf11fbee54742cc3f50d/apps/web/src/features/approvals/ToolApprovalCard.tsx#L95",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "computer.ts · L457",
+    "url": "https://github.com/clawboo/clawboo/blob/9e0c87d27daf61ba16a2bf11fbee54742cc3f50d/apps/web/server/api/computer.ts#L457",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "schedules.ts · L283",
+    "url": "https://github.com/clawboo/clawboo/blob/9e0c87d27daf61ba16a2bf11fbee54742cc3f50d/apps/web/server/api/schedules.ts#L283",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Colaborador en GitHub #95",
+    "url": "https://github.com/clawboo/clawboo/issues/95",
+    "kind": "contributor",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "memory.ts · L115",
+    "url": "https://github.com/clawboo/clawboo/blob/9e0c87d27daf61ba16a2bf11fbee54742cc3f50d/apps/web/server/api/memory.ts#L115",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
   }
 ]

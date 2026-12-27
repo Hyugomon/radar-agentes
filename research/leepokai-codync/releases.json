@@ -1,87 +1,917 @@
 {
   "repo": "leepokai/Codync",
-  "source": "releases.atom",
-  "checked_at": "2026-12-10",
+  "source": "GitHub REST",
+  "checked_at": "2026-12-26",
   "entries": [
     {
-      "tag": "v2.60.0",
-      "title": "v2.60.0",
-      "date": "2026-12-10",
-      "url": "https://github.com/leepokai/Codync/releases/tag/v2.60.0",
+      "tag": "v2.64.3",
+      "date": "2026-12-18",
       "pre": false,
-      "note": "Release 2.60.0 (main is at 2.59.1). MCP servers per login : Extensions › Login profiles gets a read-only MCP servers card for Claude Code and Codex. Pick a login to see the account connectors it brings and how the shared setup stands (connected, needs auth, failed), on iPhone, Android, desktop and the terminal UI. /side on more agents : side questions no longer need a Claude Code bot. Any agent that can be held read only answers without changing anything; one that can't says so. Summarize long chats for more agents : the setting now shows for every agent that reports its context window, not only Claude Code and Codex. While a fallback runs, the model panel on desktop, iPhone and Android shows the bot's Permissions, Fast mode and Summarize long chats read-only instead of hiding them. Antigravity : runs on your installed agy (1.5.5 or later) for its full model list, with the registry build"
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.64.3",
+      "published_at": "2026-12-18T03:21:32Z"
+    },
+    {
+      "tag": "v2.64.0",
+      "date": "2026-12-16",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.64.0",
+      "published_at": "2026-12-16T08:19:49Z"
+    },
+    {
+      "tag": "v2.63.0",
+      "date": "2026-12-15",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.63.0",
+      "published_at": "2026-12-15T05:29:50Z"
+    },
+    {
+      "tag": "v2.60.0",
+      "date": "2026-12-10",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.60.0",
+      "published_at": "2026-12-10T11:20:18Z"
     },
     {
       "tag": "v2.59.1",
-      "title": "v2.59.1",
       "date": "2026-12-09",
-      "url": "https://github.com/leepokai/Codync/releases/tag/v2.59.1",
       "pre": false,
-      "note": "Release 2.59.1 (main is at 2.58.3). Stop is instant : Stop on a Claude Code bot ends the turn as soon as Claude Code reports it stopped, instead of after the host's 15-second kill, also when the message was still queued. Stop on a Codex bot ends the turn at once and also ends the shell command that turn was running ( openai/codex#42717 ). Edit a queued message : each message waiting above the message box has an Edit button on every client. It goes back into the box with its files, quote and pasted text, ready to change and send again. On the desktop and in the terminal UI, up arrow in an empty box brings back the last waiting message. Doubao as an agent : a bot can run Doubao CLI 2.38 or later (Apple silicon Macs, 64-bit Windows and Linux), shown with its color portrait. Agent pictures : Settings › Appearance chooses between the bot's icon with its agent's logo in the corner (the default"
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.59.1",
+      "published_at": "2026-12-09T06:50:14Z"
     },
     {
       "tag": "v2.58.3",
-      "title": "v2.58.3",
       "date": "2026-12-07",
-      "url": "https://github.com/leepokai/Codync/releases/tag/v2.58.3",
       "pre": false,
-      "note": "Release 2.58.3 (main is at 2.58.2). Memory you can manage : memory is edited in the apps (the ⋯ on each MEMORY.md line edits, deletes, shows its source message or moves it into a note; notes can be created, renamed, edited or rolled back), and what you delete stays forgotten. Memory now keeps the work in topic folders (feedback, decisions, reference) with no 20-note cap. What's about you as a person lives only in About you, shared by all bots, behind a per-bot Remember things about you switch; you're asked before both Codync's and the agent's own memory are on. Import from Claude Code brings in the notes Claude Code keeps for the bot's folder. Dreaming : picks its own agent, login and model (the bot's own by default, the cheapest model unless you choose), with its quiet time and message count adjustable; a failing dream says so on the Dreams tab. Plan threads : a bot sees and talks to it"
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.58.3",
+      "published_at": "2026-12-07T19:02:48Z"
     },
     {
       "tag": "v2.58.2",
-      "title": "v2.58.2",
       "date": "2026-12-06",
-      "url": "https://github.com/leepokai/Codync/releases/tag/v2.58.2",
       "pre": false,
-      "note": "Release 2.58.2 (main is at 2.57.2). Plan threads : type /plan and a topic in a bot's chat (or Plan in the + menu) and the bot plans the work with you in a thread of its own, read only, with every version of the plan kept in Codync; only Start working (or /start) opens the thread that carries it out. Plans are listed under their own group in Threads. Post-quantum encryption : the phone ↔ computer channel, queued mailbox messages and push text now use X-Wing key exchange; remote screen and voice calls use DTLS 1.3 with X25519MLKEM768; the host, SSH and Android TLS prefer post-quantum key exchange too. Paired computers keep their pairing; computers need Codync 2.58.1 or newer. Groups : a bot's chat in a group is another chat of the bot's, with the same tools and rules; members start their own tasks from a group decision (Started: … lines, From group in the bot's work), reports come back to "
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.58.2",
+      "published_at": "2026-12-06T21:55:19Z"
     },
     {
       "tag": "v2.57.2",
-      "title": "v2.57.2",
       "date": "2026-12-03",
-      "url": "https://github.com/leepokai/Codync/releases/tag/v2.57.2",
       "pre": false,
-      "note": "Release 2.57.2 (main is at 2.56.0). Agent fallback : when a bot or thread runs on a fallback agent because of a usage limit, the model button by the message box shows the agent, login and model in use, says why, and offers Switch back; a pick there becomes the bot's own agent. When every agent is out of usage, the message goes out again once a limit resets (cancellable). Adding a fallback suggests your other logins of the same agent first. Permissions are one setting : the agent's own mode (Claude Code's Bypass permissions, Codex's Full access…), picked in the model panel. In a bypass-type mode, Codync's own actions (a dev server, changing a bot) no longer ask on a card. Rewind a chat : long-press one of your messages and Rewind to here; its text returns to the message box and the bot carries on from there, optionally with the bot's folder as it was then. Esc twice stops a turn on the de"
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.57.2",
+      "published_at": "2026-12-03T18:55:53Z"
     },
     {
       "tag": "v2.56.0",
-      "title": "v2.56.0",
       "date": "2026-12-01",
-      "url": "https://github.com/leepokai/Codync/releases/tag/v2.56.0",
       "pre": false,
-      "note": "Release 2.56.0 (main is at 2.55.0). Bots keep working through a host restart : a turn running when the host stops (an update, a reinstall, a restart) goes on in the same agent and the next host carries on with it; a crash still resumes the turn, with no agent left behind. Long turns and thread tasks survive repeated restarts too. Notifications : new things show as one small dot instead of a number: white for a new reply or a finished thread you started, amber when something waits for your approval or answer, a soft coral red when a thread you started failed or stopped. Only threads you start notify you; a bot's own work shows just its status. Seen on one device is seen on all, and the app icon's number counts only what waits for you ( #707 ). Threads : a thread's header shows a context ring (tokens used, the agent account's plan usage), Try again, and a ⋯ menu with Rename, Details, Stop,"
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.56.0",
+      "published_at": "2026-12-01T12:43:38Z"
     },
     {
       "tag": "v2.55.0",
-      "title": "v2.55.0",
       "date": "2026-11-30",
-      "url": "https://github.com/leepokai/Codync/releases/tag/v2.55.0",
       "pre": false,
-      "note": "Release 2.55.0 (main is at 2.54.0). Threads keep working in the background : in a thread, what Claude Code runs in the background (a command, a workflow, a monitor) shows in a capsule above the message box, and the task stays in progress until that work finishes; then Claude Code picks it up and its last reply is the task's report. Stopping or losing a thread's agent ends its background work, and a dev server no longer holds a task open. Threads : pick a new thread's folder (a project, the bot's own folder or any folder) and its model and effort, and switch a running thread's model ( #688 ); a thread's GitHub pull request shows in its header and row as GitHub's icon colored by state, and opens with a tap ( #696 , #704 ); Threads at once can be Unlimited ( #679 ); a bot's background work stays within its Threads at once ( #695 ); every computer's threads without a bot sit in one No bot gr"
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.55.0",
+      "published_at": "2026-11-30T12:38:20Z"
     },
     {
       "tag": "v2.54.0",
-      "title": "v2.54.0",
       "date": "2026-11-27",
-      "url": "https://github.com/leepokai/Codync/releases/tag/v2.54.0",
       "pre": false,
-      "note": "Release 2.54.0 (main is at 2.53.0). Bots, projects and threads : a bot now lives in its own folder (its chat, routines and files) and works on its projects: add a project, make one the default or remove it, and pick a worktree mode for a git project (off, side by side or always), with shared folders such as node_modules linked into each new worktree and files listed in .worktreeinclude copied in. A bot names the place of each task it hands out and can ask a running thread a question. A bot that worked in a project moves to its own folder, with that project as its first. Changing a bot's folder carries the conversation over. Threads : start a thread without a bot, on an agent and computer of your choice, with files and pictures attached; a thread you start runs at once, outside the bot's queue, from its task alone. Threads are kept until you delete them: older ones load at the end of Thre"
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.54.0",
+      "published_at": "2026-11-27T01:28:58Z"
     },
     {
       "tag": "v2.53.0",
-      "title": "v2.53.0",
       "date": "2026-11-22",
-      "url": "https://github.com/leepokai/Codync/releases/tag/v2.53.0",
       "pre": false,
-      "note": "Release 2.53.0 (main is at 2.52.0). Also carries 2.52.1, which never reached main . Subagents in the transcript : when a Claude Code bot uses subagents, each subagent's steps now sit indented under the step that started it, in the unfolded working steps, Full conversation and a task's thread, on desktop, iPhone, Android and the terminal UI. That step shows the subagent's type, the tokens it used and how long it took, or that it runs in the background. Android : opening a long chat for the first time lands on its newest message instead of earlier ones. Bots messaging bots : a queued message_bot request now always reaches its recipient or tells its sender why it ended, including after a host restart or cancellation ( #534 , #543 ). A reply relayed back to a busy bot is kept whole and arrives exactly once, even when the host restarts in between. Desktop : unfolding the working steps of a lo"
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.53.0",
+      "published_at": "2026-11-22T20:59:50Z"
     },
     {
       "tag": "v2.52.0",
-      "title": "v2.52.0",
       "date": "2026-11-22",
-      "url": "https://github.com/leepokai/Codync/releases/tag/v2.52.0",
       "pre": false,
-      "note": "Release 2.52.0 (main is at 2.51.0). Agents' own questions : some agents, such as Hermes, ask questions mid-reply (ACP elicitation). These now wait for you on the chat's choice card instead of Approve automatically picking their first option ( #522 ). Advisor mode : a bot's Agent settings (desktop, iPhone, Android) can let the chat plan and hand work on while its threads run on another agent, model or login profile, with fallbacks of their own. Threads and tasks : a thread waiting for your approval or choice gives its place up so the next task can start; what you add in the chat about a task under way is passed on to its thread; messages to a thread can carry photos and files; a bot can look back at its tasks up to 30 days; a watchdog catches stuck tasks and a hung host. codync-agent : finding, installing and starting agents now lives in its own crate, codync-agent 0.1.0 (replaces codync-"
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.52.0",
+      "published_at": "2026-11-22T05:23:41Z"
+    },
+    {
+      "tag": "v2.51.0",
+      "date": "2026-11-20",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.51.0",
+      "published_at": "2026-11-20T07:22:47Z"
+    },
+    {
+      "tag": "v2.50.0",
+      "date": "2026-11-19",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.50.0",
+      "published_at": "2026-11-19T06:43:37Z"
+    },
+    {
+      "tag": "v2.49.3",
+      "date": "2026-11-18",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.49.3",
+      "published_at": "2026-11-18T21:46:57Z"
+    },
+    {
+      "tag": "v2.49.1",
+      "date": "2026-11-17",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.49.1",
+      "published_at": "2026-11-17T05:02:45Z"
+    },
+    {
+      "tag": "v2.47.0",
+      "date": "2026-11-14",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.47.0",
+      "published_at": "2026-11-14T16:11:44Z"
+    },
+    {
+      "tag": "v2.46.1",
+      "date": "2026-11-13",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.46.1",
+      "published_at": "2026-11-13T11:25:05Z"
+    },
+    {
+      "tag": "v2.46.0",
+      "date": "2026-11-12",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.46.0",
+      "published_at": "2026-11-12T22:57:28Z"
+    },
+    {
+      "tag": "v2.45.1",
+      "date": "2026-11-12",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.45.1",
+      "published_at": "2026-11-12T18:48:26Z"
+    },
+    {
+      "tag": "v2.44.1",
+      "date": "2026-11-11",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.44.1",
+      "published_at": "2026-11-11T06:31:13Z"
+    },
+    {
+      "tag": "v2.43.2",
+      "date": "2026-11-10",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.43.2",
+      "published_at": "2026-11-10T08:43:06Z"
+    },
+    {
+      "tag": "v2.43.1",
+      "date": "2026-11-09",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.43.1",
+      "published_at": "2026-11-09T20:31:28Z"
+    },
+    {
+      "tag": "v2.42.2",
+      "date": "2026-11-09",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.42.2",
+      "published_at": "2026-11-09T04:05:15Z"
+    },
+    {
+      "tag": "v2.42.1",
+      "date": "2026-11-08",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.42.1",
+      "published_at": "2026-11-08T06:55:15Z"
+    },
+    {
+      "tag": "v2.42.0",
+      "date": "2026-11-08",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.42.0",
+      "published_at": "2026-11-08T04:02:48Z"
+    },
+    {
+      "tag": "v2.41.1",
+      "date": "2026-11-07",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.41.1",
+      "published_at": "2026-11-07T11:46:43Z"
+    },
+    {
+      "tag": "v2.41.0",
+      "date": "2026-11-07",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.41.0",
+      "published_at": "2026-11-07T09:57:50Z"
+    },
+    {
+      "tag": "v2.40.3",
+      "date": "2026-11-06",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.40.3",
+      "published_at": "2026-11-06T18:25:19Z"
+    },
+    {
+      "tag": "v2.40.2",
+      "date": "2026-11-06",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.40.2",
+      "published_at": "2026-11-06T15:38:03Z"
+    },
+    {
+      "tag": "v2.40.1",
+      "date": "2026-11-06",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.40.1",
+      "published_at": "2026-11-06T07:02:27Z"
+    },
+    {
+      "tag": "v2.40.0",
+      "date": "2026-11-06",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.40.0",
+      "published_at": "2026-11-06T05:32:09Z"
+    },
+    {
+      "tag": "v2.39.1",
+      "date": "2026-11-05",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.39.1",
+      "published_at": "2026-11-05T06:28:50Z"
+    },
+    {
+      "tag": "v2.39.0",
+      "date": "2026-11-04",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.39.0",
+      "published_at": "2026-11-04T17:13:35Z"
+    },
+    {
+      "tag": "v2.38.0",
+      "date": "2026-11-03",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.38.0",
+      "published_at": "2026-11-03T13:13:28Z"
+    },
+    {
+      "tag": "v2.37.0",
+      "date": "2026-11-02",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.37.0",
+      "published_at": "2026-11-02T22:17:55Z"
+    },
+    {
+      "tag": "v2.36.1",
+      "date": "2026-11-02",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.36.1",
+      "published_at": "2026-11-02T17:19:24Z"
+    },
+    {
+      "tag": "v2.36.0",
+      "date": "2026-11-02",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.36.0",
+      "published_at": "2026-11-02T13:57:53Z"
+    },
+    {
+      "tag": "v2.34.2",
+      "date": "2026-11-01",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.34.2",
+      "published_at": "2026-11-01T10:12:30Z"
+    },
+    {
+      "tag": "v2.34.1",
+      "date": "2026-11-01",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.34.1",
+      "published_at": "2026-11-01T04:36:14Z"
+    },
+    {
+      "tag": "v2.34.0",
+      "date": "2026-10-31",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.34.0",
+      "published_at": "2026-10-31T21:43:10Z"
+    },
+    {
+      "tag": "v2.33.6",
+      "date": "2026-10-31",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.33.6",
+      "published_at": "2026-10-31T10:53:04Z"
+    },
+    {
+      "tag": "v2.33.5",
+      "date": "2026-10-31",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.33.5",
+      "published_at": "2026-10-31T09:24:17Z"
+    },
+    {
+      "tag": "v2.33.4",
+      "date": "2026-10-31",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.33.4",
+      "published_at": "2026-10-31T04:21:07Z"
+    },
+    {
+      "tag": "v2.33.3",
+      "date": "2026-10-31",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.33.3",
+      "published_at": "2026-10-31T03:23:03Z"
+    },
+    {
+      "tag": "v2.33.2",
+      "date": "2026-10-30",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.33.2",
+      "published_at": "2026-10-30T20:03:01Z"
+    },
+    {
+      "tag": "v2.33.1",
+      "date": "2026-10-30",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.33.1",
+      "published_at": "2026-10-30T09:27:35Z"
+    },
+    {
+      "tag": "v2.33.0",
+      "date": "2026-10-30",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.33.0",
+      "published_at": "2026-10-30T05:30:57Z"
+    },
+    {
+      "tag": "v2.32.0",
+      "date": "2026-10-29",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.32.0",
+      "published_at": "2026-10-29T16:56:02Z"
+    },
+    {
+      "tag": "v2.31.2",
+      "date": "2026-10-28",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.31.2",
+      "published_at": "2026-10-28T17:06:29Z"
+    },
+    {
+      "tag": "v2.31.1",
+      "date": "2026-10-28",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.31.1",
+      "published_at": "2026-10-28T13:09:46Z"
+    },
+    {
+      "tag": "v2.31.0",
+      "date": "2026-10-27",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.31.0",
+      "published_at": "2026-10-27T18:51:34Z"
+    },
+    {
+      "tag": "v2.30.0",
+      "date": "2026-10-27",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.30.0",
+      "published_at": "2026-10-27T10:43:09Z"
+    },
+    {
+      "tag": "v2.29.0",
+      "date": "2026-10-26",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.29.0",
+      "published_at": "2026-10-26T19:10:19Z"
+    },
+    {
+      "tag": "v2.28.0",
+      "date": "2026-10-26",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.28.0",
+      "published_at": "2026-10-26T04:37:01Z"
+    },
+    {
+      "tag": "v2.27.0",
+      "date": "2026-10-25",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.27.0",
+      "published_at": "2026-10-25T19:05:00Z"
+    },
+    {
+      "tag": "v2.26.2",
+      "date": "2026-10-25",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.26.2",
+      "published_at": "2026-10-25T13:40:54Z"
+    },
+    {
+      "tag": "v2.26.1",
+      "date": "2026-10-25",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.26.1",
+      "published_at": "2026-10-25T06:51:52Z"
+    },
+    {
+      "tag": "v2.26.0",
+      "date": "2026-10-25",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.26.0",
+      "published_at": "2026-10-25T05:37:49Z"
+    },
+    {
+      "tag": "v2.25.0",
+      "date": "2026-10-24",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.25.0",
+      "published_at": "2026-10-24T23:58:04Z"
+    },
+    {
+      "tag": "v2.24.0",
+      "date": "2026-10-23",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.24.0",
+      "published_at": "2026-10-23T15:26:10Z"
+    },
+    {
+      "tag": "v2.23.1",
+      "date": "2026-10-23",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.23.1",
+      "published_at": "2026-10-23T06:04:30Z"
+    },
+    {
+      "tag": "v2.23.0",
+      "date": "2026-10-22",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.23.0",
+      "published_at": "2026-10-22T19:12:12Z"
+    },
+    {
+      "tag": "v2.22.2",
+      "date": "2026-10-22",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.22.2",
+      "published_at": "2026-10-22T18:30:15Z"
+    },
+    {
+      "tag": "v2.22.1",
+      "date": "2026-10-22",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.22.1",
+      "published_at": "2026-10-22T18:05:38Z"
+    },
+    {
+      "tag": "v2.22.0",
+      "date": "2026-10-22",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.22.0",
+      "published_at": "2026-10-22T16:42:46Z"
+    },
+    {
+      "tag": "v2.21.0",
+      "date": "2026-10-21",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.21.0",
+      "published_at": "2026-10-21T13:22:42Z"
+    },
+    {
+      "tag": "v2.20.4",
+      "date": "2026-10-20",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.20.4",
+      "published_at": "2026-10-20T18:16:54Z"
+    },
+    {
+      "tag": "v2.20.3",
+      "date": "2026-10-20",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.20.3",
+      "published_at": "2026-10-20T13:15:35Z"
+    },
+    {
+      "tag": "v2.20.2",
+      "date": "2026-10-20",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.20.2",
+      "published_at": "2026-10-20T09:11:43Z"
+    },
+    {
+      "tag": "v2.20.1",
+      "date": "2026-10-20",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.20.1",
+      "published_at": "2026-10-20T08:01:35Z"
+    },
+    {
+      "tag": "v2.20.0",
+      "date": "2026-10-19",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.20.0",
+      "published_at": "2026-10-19T16:56:11Z"
+    },
+    {
+      "tag": "v2.19.3",
+      "date": "2026-10-19",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.19.3",
+      "published_at": "2026-10-19T12:21:06Z"
+    },
+    {
+      "tag": "v2.19.2",
+      "date": "2026-10-19",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.19.2",
+      "published_at": "2026-10-19T09:39:27Z"
+    },
+    {
+      "tag": "v2.19.1",
+      "date": "2026-10-18",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.19.1",
+      "published_at": "2026-10-18T19:53:28Z"
+    },
+    {
+      "tag": "v2.19.0",
+      "date": "2026-10-18",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.19.0",
+      "published_at": "2026-10-18T18:52:36Z"
+    },
+    {
+      "tag": "v2.18.1",
+      "date": "2026-10-18",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.18.1",
+      "published_at": "2026-10-18T17:11:07Z"
+    },
+    {
+      "tag": "v2.18.0",
+      "date": "2026-10-18",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.18.0",
+      "published_at": "2026-10-18T09:48:03Z"
+    },
+    {
+      "tag": "v2.17.5",
+      "date": "2026-10-17",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.17.5",
+      "published_at": "2026-10-17T10:24:19Z"
+    },
+    {
+      "tag": "v2.17.4",
+      "date": "2026-10-16",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.17.4",
+      "published_at": "2026-10-16T14:25:12Z"
+    },
+    {
+      "tag": "v2.17.3",
+      "date": "2026-10-16",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.17.3",
+      "published_at": "2026-10-16T13:02:44Z"
+    },
+    {
+      "tag": "v2.17.2",
+      "date": "2026-10-16",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.17.2",
+      "published_at": "2026-10-16T12:12:39Z"
+    },
+    {
+      "tag": "v2.17.1",
+      "date": "2026-10-15",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.17.1",
+      "published_at": "2026-10-15T10:58:36Z"
+    },
+    {
+      "tag": "v2.17.0",
+      "date": "2026-10-15",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.17.0",
+      "published_at": "2026-10-15T08:29:10Z"
+    },
+    {
+      "tag": "v2.16.2",
+      "date": "2026-10-14",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.16.2",
+      "published_at": "2026-10-14T15:49:41Z"
+    },
+    {
+      "tag": "v2.16.1",
+      "date": "2026-10-14",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.16.1",
+      "published_at": "2026-10-14T15:19:39Z"
+    },
+    {
+      "tag": "v2.16.0",
+      "date": "2026-10-14",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.16.0",
+      "published_at": "2026-10-14T11:05:33Z"
+    },
+    {
+      "tag": "v2.15.2",
+      "date": "2026-10-13",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.15.2",
+      "published_at": "2026-10-13T17:36:50Z"
+    },
+    {
+      "tag": "v2.15.1",
+      "date": "2026-10-13",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.15.1",
+      "published_at": "2026-10-13T14:42:39Z"
+    },
+    {
+      "tag": "v2.15.0",
+      "date": "2026-10-13",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.15.0",
+      "published_at": "2026-10-13T12:38:47Z"
+    },
+    {
+      "tag": "v2.14.1",
+      "date": "2026-10-12",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.14.1",
+      "published_at": "2026-10-12T14:19:23Z"
+    },
+    {
+      "tag": "v2.14.0",
+      "date": "2026-10-11",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.14.0",
+      "published_at": "2026-10-11T08:45:32Z"
+    },
+    {
+      "tag": "v2.13.2",
+      "date": "2026-10-10",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.13.2",
+      "published_at": "2026-10-10T16:41:50Z"
+    },
+    {
+      "tag": "v2.13.1",
+      "date": "2026-10-10",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.13.1",
+      "published_at": "2026-10-10T15:16:49Z"
+    },
+    {
+      "tag": "v2.13.0",
+      "date": "2026-10-10",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.13.0",
+      "published_at": "2026-10-10T09:46:09Z"
+    },
+    {
+      "tag": "v2.12.1",
+      "date": "2026-10-10",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.12.1",
+      "published_at": "2026-10-10T08:25:44Z"
+    },
+    {
+      "tag": "v2.12.0",
+      "date": "2026-10-09",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.12.0",
+      "published_at": "2026-10-09T20:41:26Z"
+    },
+    {
+      "tag": "v2.11.3",
+      "date": "2026-10-09",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.11.3",
+      "published_at": "2026-10-09T15:48:33Z"
+    },
+    {
+      "tag": "v2.11.2",
+      "date": "2026-10-08",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.11.2",
+      "published_at": "2026-10-08T17:33:21Z"
+    },
+    {
+      "tag": "v2.11.1",
+      "date": "2026-10-08",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.11.1",
+      "published_at": "2026-10-08T10:31:55Z"
+    },
+    {
+      "tag": "v2.11.0",
+      "date": "2026-10-08",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.11.0",
+      "published_at": "2026-10-08T07:21:28Z"
+    },
+    {
+      "tag": "v2.10.0",
+      "date": "2026-10-07",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.10.0",
+      "published_at": "2026-10-07T19:08:43Z"
+    },
+    {
+      "tag": "v2.9.2",
+      "date": "2026-10-07",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.9.2",
+      "published_at": "2026-10-07T16:07:14Z"
+    },
+    {
+      "tag": "v2.9.1",
+      "date": "2026-10-07",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.9.1",
+      "published_at": "2026-10-07T08:20:05Z"
+    },
+    {
+      "tag": "v2.9.0",
+      "date": "2026-10-06",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.9.0",
+      "published_at": "2026-10-06T19:21:56Z"
+    },
+    {
+      "tag": "v2.8.1",
+      "date": "2026-10-06",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.8.1",
+      "published_at": "2026-10-06T18:26:05Z"
+    },
+    {
+      "tag": "v2.8.0",
+      "date": "2026-10-06",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.8.0",
+      "published_at": "2026-10-06T17:32:20Z"
+    },
+    {
+      "tag": "v2.7.4",
+      "date": "2026-10-06",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.7.4",
+      "published_at": "2026-10-06T08:35:56Z"
+    },
+    {
+      "tag": "v2.7.3",
+      "date": "2026-10-06",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.7.3",
+      "published_at": "2026-10-06T07:37:51Z"
+    },
+    {
+      "tag": "v2.7.2",
+      "date": "2026-10-05",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.7.2",
+      "published_at": "2026-10-05T18:58:49Z"
+    },
+    {
+      "tag": "v2.7.1",
+      "date": "2026-10-05",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.7.1",
+      "published_at": "2026-10-05T17:04:33Z"
+    },
+    {
+      "tag": "v2.7.0",
+      "date": "2026-10-05",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.7.0",
+      "published_at": "2026-10-05T14:45:53Z"
+    },
+    {
+      "tag": "v2.6.4",
+      "date": "2026-10-04",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.6.4",
+      "published_at": "2026-10-04T19:20:40Z"
+    },
+    {
+      "tag": "v2.6.3",
+      "date": "2026-10-04",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.6.3",
+      "published_at": "2026-10-04T19:04:43Z"
+    },
+    {
+      "tag": "v2.6.2",
+      "date": "2026-10-04",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.6.2",
+      "published_at": "2026-10-04T13:27:33Z"
+    },
+    {
+      "tag": "v2.6.1",
+      "date": "2026-10-04",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.6.1",
+      "published_at": "2026-10-04T07:46:37Z"
+    },
+    {
+      "tag": "v2.6.0",
+      "date": "2026-10-04",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.6.0",
+      "published_at": "2026-10-04T07:03:38Z"
+    },
+    {
+      "tag": "v2.5.1",
+      "date": "2026-10-03",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.5.1",
+      "published_at": "2026-10-03T15:53:11Z"
+    },
+    {
+      "tag": "v2.5.0",
+      "date": "2026-10-03",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.5.0",
+      "published_at": "2026-10-03T15:06:03Z"
+    },
+    {
+      "tag": "v2.4.4",
+      "date": "2026-10-03",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.4.4",
+      "published_at": "2026-10-03T14:24:35Z"
+    },
+    {
+      "tag": "v2.4.3",
+      "date": "2026-10-03",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.4.3",
+      "published_at": "2026-10-03T13:49:44Z"
+    },
+    {
+      "tag": "v2.4.2",
+      "date": "2026-10-03",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.4.2",
+      "published_at": "2026-10-03T13:39:25Z"
+    },
+    {
+      "tag": "v2.4.1",
+      "date": "2026-10-03",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.4.1",
+      "published_at": "2026-10-03T13:17:02Z"
+    },
+    {
+      "tag": "v2.4.0",
+      "date": "2026-10-03",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.4.0",
+      "published_at": "2026-10-03T12:53:46Z"
+    },
+    {
+      "tag": "v2.3.1",
+      "date": "2026-10-03",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.3.1",
+      "published_at": "2026-10-03T09:20:09Z"
+    },
+    {
+      "tag": "v2.3.0",
+      "date": "2026-10-02",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.3.0",
+      "published_at": "2026-10-02T18:39:12Z"
+    },
+    {
+      "tag": "v2.2.3",
+      "date": "2026-10-02",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.2.3",
+      "published_at": "2026-10-02T05:46:35Z"
+    },
+    {
+      "tag": "v2.2.2",
+      "date": "2026-10-02",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.2.2",
+      "published_at": "2026-10-02T04:58:27Z"
+    },
+    {
+      "tag": "v2.2.1",
+      "date": "2026-09-28",
+      "pre": false,
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.2.1",
+      "published_at": "2026-09-28T18:01:31Z"
     }
   ]
 }

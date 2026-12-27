@@ -5,7 +5,7 @@
         <span class="brand__mark">◎</span>
         <span>
           Radar de Agentes IA
-          <small>solo open source · 2026</small>
+          <small>código público · 2026</small>
         </span>
       </NuxtLink>
 

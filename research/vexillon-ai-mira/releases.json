@@ -1,0 +1,245 @@
+{
+  "repo": "Vexillon-ai/MIRA",
+  "source": "GitHub REST",
+  "checked_at": "2026-12-26",
+  "entries": [
+    {
+      "tag": "v0.401.1",
+      "date": "2026-12-26",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.401.1",
+      "published_at": "2026-12-26T14:07:55Z"
+    },
+    {
+      "tag": "v0.400.4",
+      "date": "2026-12-21",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.400.4",
+      "published_at": "2026-12-21T14:38:58Z"
+    },
+    {
+      "tag": "v0.397.0",
+      "date": "2026-11-28",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.397.0",
+      "published_at": "2026-11-28T10:44:57Z"
+    },
+    {
+      "tag": "v0.396.1",
+      "date": "2026-11-28",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.396.1",
+      "published_at": "2026-11-28T05:42:50Z"
+    },
+    {
+      "tag": "deps-onnxruntime-v1.20.1",
+      "date": "2026-11-27",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/deps-onnxruntime-v1.20.1",
+      "published_at": "2026-11-27T13:08:35Z"
+    },
+    {
+      "tag": "v0.395.4",
+      "date": "2026-11-27",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.395.4",
+      "published_at": "2026-11-27T12:54:58Z"
+    },
+    {
+      "tag": "v0.394.0",
+      "date": "2026-11-19",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.394.0",
+      "published_at": "2026-11-19T06:58:12Z"
+    },
+    {
+      "tag": "v0.393.0",
+      "date": "2026-11-17",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.393.0",
+      "published_at": "2026-11-17T14:35:45Z"
+    },
+    {
+      "tag": "v0.389.1",
+      "date": "2026-11-15",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.389.1",
+      "published_at": "2026-11-15T03:03:23Z"
+    },
+    {
+      "tag": "v0.388.0",
+      "date": "2026-11-11",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.388.0",
+      "published_at": "2026-11-11T11:15:18Z"
+    },
+    {
+      "tag": "v0.359.3",
+      "date": "2026-10-27",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.359.3",
+      "published_at": "2026-10-27T07:24:45Z"
+    },
+    {
+      "tag": "v0.359.2",
+      "date": "2026-10-26",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.359.2",
+      "published_at": "2026-10-26T14:22:25Z"
+    },
+    {
+      "tag": "v0.359.1",
+      "date": "2026-10-26",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.359.1",
+      "published_at": "2026-10-26T14:22:23Z"
+    },
+    {
+      "tag": "v0.359.0",
+      "date": "2026-10-22",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.359.0",
+      "published_at": "2026-10-22T12:32:02Z"
+    },
+    {
+      "tag": "v0.358.0",
+      "date": "2026-10-22",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.358.0",
+      "published_at": "2026-10-22T12:32:00Z"
+    },
+    {
+      "tag": "v0.357.1",
+      "date": "2026-10-20",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.357.1",
+      "published_at": "2026-10-20T08:53:27Z"
+    },
+    {
+      "tag": "v0.357.0",
+      "date": "2026-10-19",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.357.0",
+      "published_at": "2026-10-19T21:49:51Z"
+    },
+    {
+      "tag": "v0.356.2",
+      "date": "2026-10-15",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.356.2",
+      "published_at": "2026-10-15T22:31:47Z"
+    },
+    {
+      "tag": "v0.356.1",
+      "date": "2026-10-15",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.356.1",
+      "published_at": "2026-10-15T22:31:45Z"
+    },
+    {
+      "tag": "v0.356.0",
+      "date": "2026-10-15",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.356.0",
+      "published_at": "2026-10-15T11:44:06Z"
+    },
+    {
+      "tag": "v0.355.1",
+      "date": "2026-10-15",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.355.1",
+      "published_at": "2026-10-15T07:21:54Z"
+    },
+    {
+      "tag": "v0.355.0",
+      "date": "2026-10-15",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.355.0",
+      "published_at": "2026-10-15T07:21:52Z"
+    },
+    {
+      "tag": "v0.354.0",
+      "date": "2026-10-15",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.354.0",
+      "published_at": "2026-10-15T07:21:50Z"
+    },
+    {
+      "tag": "v0.353.0",
+      "date": "2026-10-14",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.353.0",
+      "published_at": "2026-10-14T13:42:05Z"
+    },
+    {
+      "tag": "v0.352.0",
+      "date": "2026-10-12",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.352.0",
+      "published_at": "2026-10-12T02:24:33Z"
+    },
+    {
+      "tag": "v0.351.6",
+      "date": "2026-10-11",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.351.6",
+      "published_at": "2026-10-11T23:41:35Z"
+    },
+    {
+      "tag": "v0.351.5",
+      "date": "2026-10-11",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.351.5",
+      "published_at": "2026-10-11T21:27:21Z"
+    },
+    {
+      "tag": "v0.351.4",
+      "date": "2026-10-11",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.351.4",
+      "published_at": "2026-10-11T09:13:02Z"
+    },
+    {
+      "tag": "v0.351.3",
+      "date": "2026-10-11",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.351.3",
+      "published_at": "2026-10-11T00:57:47Z"
+    },
+    {
+      "tag": "v0.351.2",
+      "date": "2026-10-10",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.351.2",
+      "published_at": "2026-10-10T10:57:25Z"
+    },
+    {
+      "tag": "v0.351.1",
+      "date": "2026-10-05",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.351.1",
+      "published_at": "2026-10-05T23:28:06Z"
+    },
+    {
+      "tag": "v0.351.0",
+      "date": "2026-10-05",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.351.0",
+      "published_at": "2026-10-05T19:43:11Z"
+    },
+    {
+      "tag": "v0.350.5",
+      "date": "2026-10-05",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.350.5",
+      "published_at": "2026-10-05T09:42:39Z"
+    },
+    {
+      "tag": "v0.350.4",
+      "date": "2026-10-03",
+      "pre": true,
+      "url": "https://github.com/Vexillon-ai/MIRA/releases/tag/v0.350.4",
+      "published_at": "2026-10-03T09:33:00Z"
+    }
+  ]
+}

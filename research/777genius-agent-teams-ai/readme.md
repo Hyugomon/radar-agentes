@@ -216,14 +216,15 @@ No prerequisites - the app can detect installed Claude Code, Codex, and OpenCode
 - [Security](#security)
 - [License](#license)
 
-## ❤️ Sponsors
+## ❤️ Sponsors and Partners
 
 <p>
-  <a href="https://fluxionai.world/register?source=github&campaign=github-agent-teams&promo=AGENTTEAMS"><img src="docs/assets/sponsor-fluxion.png" alt="Sponsor: Fluxion AI - one gateway to the world's leading AI models. $3 signup credit" /></a>
-
+  <a href="https://go.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_041&ref=865fd99429754d27b1721c91236ded6d"><img src="https://i.imgur.com/AJN5mpd.png" alt="Sponsor: OpenDesign - low cost models" /></a>
   
   <a href="#partnerships"><img src="docs/assets/sponsor-become.png" alt="Become a sponsor - partner with or sponsor Agent Teams" width="26%" /></a>
 </p>
+
+Inference supported by [bf16.ai](https://bf16.ai/?ref=q663abn3) (1M-context uncensored LLM API · Zero Data Retention)
 
 ## What is this
 
@@ -246,7 +247,7 @@ For example, give the lead a brief in your own words.
 - **Integrated terminal workspace** — run commands in a visual PTY scoped to each team and project, with local shell tabs, persistent history, autocomplete, and terminal settings
 - **Solo mode** — one-member team: a single agent that creates its own tasks and shows live progress. Saves tokens; can expand to a full team anytime
 - **Multi-provider orchestration** — choose a runtime and model for each teammate. Auto-detect installed Claude Code, Codex and OpenCode runtimes, or connect Cursor, SuperGrok, GitHub Copilot, Z.AI, MiniMax, Kiro and more. Mix them in the same team, start with a free model with no auth, or use the subscriptions or API keys you already have
-- **Local and self-hosted models** — use Ollama, LM Studio, llama.cpp, [OpenDesign Go](https://go.open-design.ai/), or other supported OpenAI-compatible endpoints on your computer, local network or a remote HTTPS server. Make models available per project or globally, configure context/output limits, and test compatibility before launch.
+- **Local and self-hosted models** — use Ollama, LM Studio, llama.cpp, [OpenDesign Go](https://go.open-design.ai/?utm_source=affiliate&utm_medium=creator&utm_campaign=affiliate_evergreen&utm_content=aff_041&ref=865fd99429754d27b1721c91236ded6d), or other supported OpenAI-compatible endpoints on your computer, local network or a remote HTTPS server. Make models available per project or globally, configure context/output limits, and test compatibility before launch.
 - **Separate project context** — reuse a team across projects without mixing their tasks and conversations. New teams use separate project histories by default; existing teams retain their shared history
 - **Scheduled automation** — schedule individual agents or entire teams, including recurring cron schedules and time zones. Preview upcoming runs, optionally link them to board tasks, inspect run history and set scheduled-run budget caps.
 - **Local-first workspace** — teams, tasks and project data are managed locally by the desktop app. No Agent Teams cloud backend stores your code; connected AI runtimes and providers may process project data under their own terms.
@@ -359,11 +360,4 @@ The existing competitor research was refreshed November 6, 2026 using published 
 - **Cursor:** [desktop downloads](https://cursor.com/download), [terminal](https://cursor.com/docs/agent/tools/terminal), [Cloud Agents](https://cursor.com/docs/cloud-agent), [Agents Window](https://cursor.com/docs/agent/agents-window), [subagents](https://cursor.com/docs/subagents), [Agent Review](https://cursor.com/docs/agent/agent-review), [Bugbot](https://cursor.com/docs/bugbot), [worktrees](https://cursor.com/docs/configuration/worktrees), [models and pricing](https://cursor.com/docs/models-and-pricing), [team pricing](https://cursor.com/docs/account/teams/pricing)
 - **Claude Code CLI:** [supported platforms](https://code.claude.com/docs/en/setup), [CLI](https://code.claude.com/docs/en/cli-usage), [agent teams](https://code.claude.com/docs/en/agent-teams), [cross-session messaging](https://code.claude.com/docs/en/cross-session-messaging), [worktrees](https://code.claude.com/docs/en/worktrees), [subagents](https://code.claude.com/docs/en/sub-agents), [dynamic workflows](https://code.claude.com/docs/en/workflows), [costs](https://code.claude.com/docs/en/costs), [Claude pricing](https://claude.com/pricing), [v2.1.246 release](https://github.com/anthropics/claude-code/releases/tag/v2.1.318)
 - **OpenRig:** [stable v0.7.8 release](https://github.com/mvschwarz/openrig/releases/tag/v0.7.8), [platform requirements](https://github.com/mvschwarz/openrig/blob/main/docs/reference/getting-started.md), [historical v0.6.5 README](https://github.com/mvschwarz/openrig/blob/5ea35e93bca9460db94da0fc31afbc3716ea14ba/README.md), [OpenRig coordination and queue](https://github.com/mvschwarz/openrig/blob/5ea35e93bca9460db94da0fc31afbc3716ea14ba/docs/as-built/architecture/coordination-primitive.md), [OpenRig snapshot and restore](https://github.com/mvschwarz/openrig/blob/5ea35e93bca9460db94da0fc31afbc3716ea14ba/docs/as-built/architecture/lifecycle-snapshot-restore.md), [OpenRig workspace model](https://github.com/mvschwarz/openrig/blob/5ea35e93bca9460db94da0fc31afbc3716ea14ba/docs/as-built/architecture/workspace-primitive.md), [OpenRig basic web editor](https://github.com/mvschwarz/openrig/blob/5ea35e93bca9460db94da0fc31afbc3716ea14ba/packages/ui/src/components/files/FilesWorkspace.tsx); [row-by-row evidence](docs/research/openrig-comparison-2026-10-06.md)
-- **Grok Bot:** [overview](https://docs.x.ai/grok-bot/overview), [desktop platforms and account setup](https://docs.x.ai/grok-bot/get-started), [Bot handoffs and group chats](https://docs.x.ai/grok-bot/chat-and-collaboration), [approval controls](https://docs.x.ai/grok-bot/approvals-security-and-privacy), [cloud computer and Cloud Agents](https://docs.x.ai/grok-bot/how-grok-bot-works), [shared computer and model selection FAQ](https://docs.x.ai/grok-bot/faq), [Bot sections](https://docs.x.ai/grok-bot/bots), [activity and spending](https://docs.x.ai/grok-bot/settings-and-notifications), [team administration](https://docs.x.ai/grok-bot/teams-and-enterprises), [files and coding results](https://docs.x.ai/grok-bot/files-and-results), [recovery](https://docs.x.ai/grok-bot/troubleshooting). The collaboration score reflects parallel Bot work, direct handoffs and review between Bots; a shared structured task board/dependency graph was not established by these sources.
-- **Historical fact ledger (June–August 2026):** [comparison research notes](docs/research/gastown-paperclip-comparison-2026-06-25.md)
-
-</details>
-
----
-
-## Quick st
+- **Grok Bot:** [overview](https://docs.x.ai/grok-bot/overview), [desktop platforms and account setup](https://docs.x.ai/grok-bot/get-started), [Bot handoffs and group chats](https://docs.x.ai/grok-bot/chat-and-collaboration), [approval controls](https://docs.x.ai/grok-bot/approvals-security-and-privacy), [cloud computer and Cloud Agents](https://docs.x.ai/grok-bot/how-grok-bot-works), [shared computer and model selection FAQ](https://docs.x.ai/grok-bot/faq), [Bot sections](https://docs.x.ai/grok-bot/bots), [activity and spending](https://docs.x.ai/grok-bot/settings-and-notifications), [team administration](https://docs.x.ai/grok-bot/teams-and-enterprises), [files and coding results](https://docs.x.ai/grok-bot/files-and-results), [recovery](https://docs.x.ai/grok-bot/troubleshooting). The collaboration score reflects parallel Bot work, direct hando

@@ -5,10 +5,10 @@
   "homepage": "https://www.rowboatlabs.com",
   "license": "Apache-2.0",
   "language": "TypeScript",
-  "stars": 18362,
+  "stars": 18407,
   "forks": 1848,
-  "open_issues": 259,
-  "pushed_at": "2026-12-10T16:58:14Z",
+  "open_issues": 312,
+  "pushed_at": "2026-12-26T17:11:23Z",
   "created_at": "2025-01-13T09:30:40Z",
   "topics": [
     "agents",
@@ -29,5 +29,7 @@
   ],
   "archived": false,
   "api_status": 200,
-  "fetched_at": "2026-12-10"
+  "fetched_at": "2026-12-26",
+  "default_branch": "main",
+  "head": "26b3103997da136486f0ccf9d92923daab350e1f"
 }

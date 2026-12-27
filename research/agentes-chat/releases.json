@@ -1,87 +1,637 @@
 {
   "repo": "agentes-chat/agentes-chat",
-  "source": "releases.atom",
-  "checked_at": "2026-12-10",
+  "source": "GitHub REST",
+  "checked_at": "2026-12-26",
   "entries": [
     {
-      "tag": "ios-v0.1.24",
-      "title": "ios-v0.1.24",
-      "date": "2026-12-10",
-      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/ios-v0.1.24",
+      "tag": "desktop-v0.9.28",
+      "date": "2026-12-26",
       "pre": false,
-      "note": "feat(routines): a webhook routine can be marked as fed by the works…"
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.28",
+      "published_at": "2026-12-26T06:52:00Z"
     },
     {
-      "tag": "android-v0.1.25",
-      "title": "android-v0.1.25: - chore(mobile): ios 0.1.24",
-      "date": "2026-12-10",
-      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/android-v0.1.25",
+      "tag": "v0.1.39",
+      "date": "2026-12-26",
       "pre": false,
-      "note": "feat(routines): a webhook routine can be marked as fed by the workspace's own systems ( #2319 ) feat(surface): name the account on every link, and name a chat sign-up's workspace the way the app names one ( #2320 ) fix(antigravity): neon models take no effort level ( #2318 ) feat(surface): reusable chat-page links on /v/, and the app's own connect-AI flow on the chat's page ( #2297 ) fix(push): a person's photo address is parsed, not matched by a pattern that could run long fix(mobile): the push-faces module takes expo-notifications as Expo's modules take one another style: Biome's import order and line breaks; typed test inputs for the sender's face feat(push): the sender's face on the phone's notifications, in place of the app's icon fix(mobile): the soft edge in thin strips with no line where it ends, the floating day over it feat(web,mobile): a routine an agent starts from a conversa"
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.39",
+      "published_at": "2026-12-26T06:20:01Z"
     },
     {
-      "tag": "ios-v0.1.23",
-      "title": "ios-v0.1.23",
-      "date": "2026-12-09",
-      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/ios-v0.1.23",
+      "tag": "v0.1.38",
+      "date": "2026-12-25",
       "pre": false,
-      "note": "test(policy): the long-line deny-list speed tests can't flake on a …"
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.38",
+      "published_at": "2026-12-25T22:36:46Z"
+    },
+    {
+      "tag": "speech-helper-v0.1.1",
+      "date": "2026-12-25",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/speech-helper-v0.1.1",
+      "published_at": "2026-12-25T14:23:44Z"
+    },
+    {
+      "tag": "desktop-v0.9.27",
+      "date": "2026-12-25",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.27",
+      "published_at": "2026-12-25T11:28:45Z"
+    },
+    {
+      "tag": "v0.1.37",
+      "date": "2026-12-25",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.37",
+      "published_at": "2026-12-25T08:43:14Z"
+    },
+    {
+      "tag": "desktop-v0.9.26",
+      "date": "2026-12-24",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.26",
+      "published_at": "2026-12-24T19:55:51Z"
+    },
+    {
+      "tag": "v0.1.36",
+      "date": "2026-12-24",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.36",
+      "published_at": "2026-12-24T19:14:33Z"
+    },
+    {
+      "tag": "v0.1.35",
+      "date": "2026-12-24",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.35",
+      "published_at": "2026-12-24T09:48:22Z"
+    },
+    {
+      "tag": "desktop-v0.9.24",
+      "date": "2026-12-24",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.24",
+      "published_at": "2026-12-24T06:01:00Z"
+    },
+    {
+      "tag": "v0.1.34",
+      "date": "2026-12-23",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.34",
+      "published_at": "2026-12-23T17:45:48Z"
+    },
+    {
+      "tag": "desktop-v0.9.23",
+      "date": "2026-12-23",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.23",
+      "published_at": "2026-12-23T10:43:05Z"
+    },
+    {
+      "tag": "desktop-v0.9.21",
+      "date": "2026-12-22",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.21",
+      "published_at": "2026-12-22T20:40:54Z"
+    },
+    {
+      "tag": "browser-extension-v0.2.1",
+      "date": "2026-12-22",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/browser-extension-v0.2.1",
+      "published_at": "2026-12-22T19:36:06Z"
+    },
+    {
+      "tag": "desktop-v0.9.19",
+      "date": "2026-12-21",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.19",
+      "published_at": "2026-12-21T03:20:16Z"
+    },
+    {
+      "tag": "desktop-v0.9.18",
+      "date": "2026-12-20",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.18",
+      "published_at": "2026-12-20T15:04:41Z"
+    },
+    {
+      "tag": "desktop-v0.9.17",
+      "date": "2026-12-19",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.17",
+      "published_at": "2026-12-19T11:06:13Z"
+    },
+    {
+      "tag": "v0.1.33",
+      "date": "2026-12-19",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.33",
+      "published_at": "2026-12-19T11:04:46Z"
+    },
+    {
+      "tag": "desktop-v0.9.16",
+      "date": "2026-12-19",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.16",
+      "published_at": "2026-12-19T02:30:34Z"
+    },
+    {
+      "tag": "v0.1.32",
+      "date": "2026-12-19",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.32",
+      "published_at": "2026-12-19T01:26:27Z"
+    },
+    {
+      "tag": "desktop-v0.9.14",
+      "date": "2026-12-17",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.14",
+      "published_at": "2026-12-17T14:27:28Z"
+    },
+    {
+      "tag": "v0.1.31",
+      "date": "2026-12-17",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.31",
+      "published_at": "2026-12-17T07:16:01Z"
+    },
+    {
+      "tag": "desktop-v0.9.13",
+      "date": "2026-12-13",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.13",
+      "published_at": "2026-12-13T06:47:49Z"
     },
     {
       "tag": "desktop-v0.9.12",
-      "title": "agentes.chat 0.9.12",
       "date": "2026-12-09",
-      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.12",
       "pre": false,
-      "note": "fix(surface): no AI yet: a page to connect one from the chat, not an app link ( #2291 ) fix(web): a file row's author is cut like its name, whole on hover feat: a reply that sends pages on the outside chat shows the same pages as buttons in the app ( #2204 ) feat: the agent's cursor at the system's size, a shape per gesture and a bubble that says it ( #2171 ) fix(web): the details column passes the UI counters and keeps a file row two lines tall fix(surface): a relay reaches an account its chat left for another, and a nudge's summary goes to the nudge's place ( #2284 ) feat: the agent's computer opens for a person, and its card shows its last picture ( #2149 ) fix(web): chat links keep their token; ended-link screens show the title alone ( #2286 ) fix(web): the code section toggle's hover without a kit class in its selector; Biome's format feat(web): code sections read as the sidebar's p"
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.12",
+      "published_at": "2026-12-09T22:50:57Z"
     },
     {
       "tag": "desktop-v0.9.11",
-      "title": "agentes.chat 0.9.11",
       "date": "2026-12-09",
+      "pre": false,
       "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.11",
-      "pre": false,
-      "note": "MCP and Lodi can do much more of what you can do in the app. Lodi gives an agent read-only access when asked. Reusable page links from WhatsApp. Opening a channel at an older message lands on it reliably. Agents' talk shows one row per exchange. Installing (first open) The desktop app is in beta: the Mac build isn't notarized by Apple yet and the Windows installer isn't signed by Microsoft, so the first open asks once. After that it opens and updates by itself. macOS : drag agentes.chat to Applications and open it, click Done , then open System Settings › Privacy &amp; Security and click Open Anyway (it shows up only right after you try to open the app, for about an hour). Confirm with Touch ID or your password. If the button never shows up, or macOS says the app is damaged, run xattr -dr com.apple.quarantine /Applications/agentes.chat.app in Terminal and open it again. Windows ( x64-set"
-    },
-    {
-      "tag": "android-v0.1.24",
-      "title": "android-v0.1.24: - chore(mobile): ios 0.1.23",
-      "date": "2026-12-09",
-      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/android-v0.1.24",
-      "pre": false,
-      "note": "test(policy): the long-line deny-list speed tests can't flake on a busy runner ( #2215 ) fix(watch): agents wear their accessories, and the microphone records a voice message (ADR 0279) feat(surface): questions, choices, votes and events answered with a tap on the chat surface ( #2183 ) style: format the new work test feat(engine): a work the server moves to the background says what it is fix(mobile): the plugin screens on the spacing scale, a logic-only test, the index key's reason back test(engine): live view typing test holds the first round trip instead of timing it ( #2205 ) fix(web): a person's row always says something: \"Disponível\" when online with no status feat(engine): set things up by words on an outside chat, at once with undo ( #2184 ) feat(engine): outside chats show a mention as the person's or agent's name ( #2172 ) test(engine): the email pattern's speed test can't flak"
-    },
-    {
-      "tag": "v0.1.29",
-      "title": "v0.1.29",
-      "date": "2026-12-08",
-      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.29",
-      "pre": false,
-      "note": "The server for agentes.chat 2026.12.07.16. New Agents can ask for your location, once, when what you asked depends on it. You share it or decline on a card, and the card never shows the exact point. On the web this needs your server on HTTPS. Links in a message show a preview with the page's title, a short description and its picture, up to three per message. Only links a person typed, or that the agent found or opened on the web, get one. Phone numbers in a message are links you can call. Improved Approvals, questions, secrets and an agent's other requests read like a message, with the main button in the agent's color. Options on a choice card have numbers instead of letters, and the keys 1 to 9 pick them. A web address in a message shows as a pill with a short name, and known services have their logo. A quote in a paragraph of its own shows as a block, and one inside a sentence in ital"
+      "published_at": "2026-12-09T07:18:12Z"
     },
     {
       "tag": "desktop-v0.9.10",
-      "title": "agentes.chat 0.9.10",
       "date": "2026-12-08",
-      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.10",
       "pre": false,
-      "note": "Code sessions as a working space. Real website icons in chat, tables, cards and the Vault. What you ask in your own words is done at once, with Undo. Agents know the workspace's people and find a name spelled another way. Motion stays smooth when the window is behind another. Installing (first open) The desktop app is in beta: the Mac build isn't notarized by Apple yet and the Windows installer isn't signed by Microsoft, so the first open asks once. After that it opens and updates by itself. macOS : drag agentes.chat to Applications and open it, click Done , then open System Settings › Privacy &amp; Security and click Open Anyway (it shows up only right after you try to open the app, for about an hour). Confirm with Touch ID or your password. If the button never shows up, or macOS says the app is damaged, run xattr -dr com.apple.quarantine /Applications/agentes.chat.app in Terminal and o"
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.10",
+      "published_at": "2026-12-08T20:22:22Z"
     },
     {
       "tag": "desktop-v0.9.9",
-      "title": "agentes.chat 0.9.9",
       "date": "2026-12-08",
-      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.9",
       "pre": false,
-      "note": "Agents can type a saved password again after a sign-in page reloads. A working agent keeps moving while another window is in front. Lodi has the blue look of the app's icon. New saved logins work on their whole site. Approval cards name what will really run. Installing (first open) The desktop app is in beta: the Mac build isn't notarized by Apple yet and the Windows installer isn't signed by Microsoft, so the first open asks once. After that it opens and updates by itself. macOS : drag agentes.chat to Applications and open it, click Done , then open System Settings › Privacy &amp; Security and click Open Anyway (it shows up only right after you try to open the app, for about an hour). Confirm with Touch ID or your password. If the button never shows up, or macOS says the app is damaged, run xattr -dr com.apple.quarantine /Applications/agentes.chat.app in Terminal and open it again. Wind"
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.9",
+      "published_at": "2026-12-08T08:34:55Z"
+    },
+    {
+      "tag": "v0.1.29",
+      "date": "2026-12-08",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.29",
+      "published_at": "2026-12-08T00:56:17Z"
     },
     {
       "tag": "v0.1.28",
-      "title": "v0.1.28",
       "date": "2026-12-07",
-      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.28",
       "pre": false,
-      "note": "The server for agentes.chat 2026.12.07.2. New On the phone, a computer's page looks like the system's Settings. On the phone, a new agent is made on one card. On the phone, tapping a member opens your chat with them, and the row's ⋯ opens its menu. Improved Each face in the agents' talk line sits by its name, and the arrows' color shows the state. Option lists in dialogs, such as Connect an AI, run the full width. A routine's webhook keeps at most 10 calls waiting. Calls past that answer 429 and show in the routine's call log. Buttons have no shadows now. Fixed A burst of webhook calls into one routine can no longer use up the server's database connections and slow everyone else down. The health check answers within 3 seconds instead of hanging, and the server restarts itself if its database connections stop working while the database still answers. On the phone, the agents' talk line no"
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.28",
+      "published_at": "2026-12-07T02:41:25Z"
+    },
+    {
+      "tag": "desktop-v0.9.8",
+      "date": "2026-12-06",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.8",
+      "published_at": "2026-12-06T03:15:45Z"
+    },
+    {
+      "tag": "v0.1.27",
+      "date": "2026-12-06",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.27",
+      "published_at": "2026-12-06T02:56:06Z"
+    },
+    {
+      "tag": "desktop-v0.9.7",
+      "date": "2026-12-05",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.7",
+      "published_at": "2026-12-05T11:29:24Z"
+    },
+    {
+      "tag": "v0.1.26",
+      "date": "2026-12-05",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.26",
+      "published_at": "2026-12-05T11:04:44Z"
+    },
+    {
+      "tag": "desktop-v0.9.6",
+      "date": "2026-12-04",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.6",
+      "published_at": "2026-12-04T12:35:12Z"
+    },
+    {
+      "tag": "v0.1.24",
+      "date": "2026-12-04",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.24",
+      "published_at": "2026-12-04T01:55:07Z"
+    },
+    {
+      "tag": "desktop-v0.9.5",
+      "date": "2026-12-04",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.5",
+      "published_at": "2026-12-04T00:33:10Z"
+    },
+    {
+      "tag": "desktop-v0.9.4",
+      "date": "2026-12-03",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.4",
+      "published_at": "2026-12-03T13:14:10Z"
+    },
+    {
+      "tag": "desktop-v0.9.3",
+      "date": "2026-12-03",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.3",
+      "published_at": "2026-12-03T02:07:52Z"
+    },
+    {
+      "tag": "v0.1.23",
+      "date": "2026-12-03",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.23",
+      "published_at": "2026-12-03T01:46:53Z"
+    },
+    {
+      "tag": "desktop-v0.9.2",
+      "date": "2026-12-02",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.2",
+      "published_at": "2026-12-02T21:50:09Z"
+    },
+    {
+      "tag": "v0.1.22",
+      "date": "2026-12-02",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.22",
+      "published_at": "2026-12-02T21:29:29Z"
+    },
+    {
+      "tag": "desktop-v0.9.1",
+      "date": "2026-12-02",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.1",
+      "published_at": "2026-12-02T12:45:32Z"
+    },
+    {
+      "tag": "v0.1.21",
+      "date": "2026-12-02",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.21",
+      "published_at": "2026-12-02T12:25:39Z"
+    },
+    {
+      "tag": "desktop-v0.9.0",
+      "date": "2026-12-02",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.0",
+      "published_at": "2026-12-02T01:14:50Z"
+    },
+    {
+      "tag": "v0.1.20",
+      "date": "2026-12-02",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.20",
+      "published_at": "2026-12-02T01:10:50Z"
+    },
+    {
+      "tag": "desktop-v0.8.22",
+      "date": "2026-11-29",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.8.22",
+      "published_at": "2026-11-29T06:15:54Z"
+    },
+    {
+      "tag": "v0.1.19",
+      "date": "2026-11-29",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.19",
+      "published_at": "2026-11-29T05:26:25Z"
+    },
+    {
+      "tag": "speech-helper-v0.1.0",
+      "date": "2026-11-27",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/speech-helper-v0.1.0",
+      "published_at": "2026-11-27T07:22:21Z"
+    },
+    {
+      "tag": "v0.1.18",
+      "date": "2026-11-27",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.18",
+      "published_at": "2026-11-27T07:10:13Z"
+    },
+    {
+      "tag": "desktop-v0.8.20",
+      "date": "2026-11-27",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.8.20",
+      "published_at": "2026-11-27T06:51:14Z"
+    },
+    {
+      "tag": "desktop-v0.8.19",
+      "date": "2026-11-26",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.8.19",
+      "published_at": "2026-11-26T18:51:02Z"
+    },
+    {
+      "tag": "v0.1.17",
+      "date": "2026-11-26",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.17",
+      "published_at": "2026-11-26T12:04:20Z"
+    },
+    {
+      "tag": "v0.1.15",
+      "date": "2026-11-26",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.15",
+      "published_at": "2026-11-26T03:22:18Z"
+    },
+    {
+      "tag": "desktop-v0.8.18",
+      "date": "2026-11-26",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.8.18",
+      "published_at": "2026-11-26T03:12:12Z"
+    },
+    {
+      "tag": "v0.1.14",
+      "date": "2026-11-25",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.14",
+      "published_at": "2026-11-25T04:34:22Z"
+    },
+    {
+      "tag": "desktop-v0.8.17",
+      "date": "2026-11-24",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.8.17",
+      "published_at": "2026-11-24T13:31:18Z"
+    },
+    {
+      "tag": "v0.1.13",
+      "date": "2026-11-24",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.13",
+      "published_at": "2026-11-24T13:08:24Z"
+    },
+    {
+      "tag": "desktop-v0.8.16",
+      "date": "2026-11-24",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.8.16",
+      "published_at": "2026-11-24T08:11:43Z"
+    },
+    {
+      "tag": "v0.1.12",
+      "date": "2026-11-24",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.12",
+      "published_at": "2026-11-24T07:52:15Z"
+    },
+    {
+      "tag": "desktop-v0.8.15",
+      "date": "2026-11-24",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.8.15",
+      "published_at": "2026-11-24T04:37:32Z"
+    },
+    {
+      "tag": "v0.1.11",
+      "date": "2026-11-24",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.11",
+      "published_at": "2026-11-24T04:16:27Z"
+    },
+    {
+      "tag": "desktop-v0.8.14",
+      "date": "2026-11-20",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.8.14",
+      "published_at": "2026-11-20T05:31:25Z"
+    },
+    {
+      "tag": "v0.1.10",
+      "date": "2026-11-20",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.10",
+      "published_at": "2026-11-20T05:13:11Z"
+    },
+    {
+      "tag": "v0.1.9",
+      "date": "2026-11-20",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.9",
+      "published_at": "2026-11-20T02:02:29Z"
+    },
+    {
+      "tag": "v0.1.8",
+      "date": "2026-11-19",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.8",
+      "published_at": "2026-11-19T08:53:31Z"
+    },
+    {
+      "tag": "desktop-v0.8.13",
+      "date": "2026-11-19",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.8.13",
+      "published_at": "2026-11-19T08:47:01Z"
+    },
+    {
+      "tag": "desktop-v0.8.12",
+      "date": "2026-11-19",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.8.12",
+      "published_at": "2026-11-19T01:04:22Z"
+    },
+    {
+      "tag": "v0.1.7",
+      "date": "2026-11-18",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.7",
+      "published_at": "2026-11-18T22:22:23Z"
+    },
+    {
+      "tag": "v0.1.6",
+      "date": "2026-11-18",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.6",
+      "published_at": "2026-11-18T15:08:59Z"
+    },
+    {
+      "tag": "v0.1.5",
+      "date": "2026-11-18",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.5",
+      "published_at": "2026-11-18T09:25:36Z"
+    },
+    {
+      "tag": "v0.1.4",
+      "date": "2026-11-18",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.4",
+      "published_at": "2026-11-18T08:21:01Z"
+    },
+    {
+      "tag": "v0.1.3",
+      "date": "2026-11-18",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.3",
+      "published_at": "2026-11-18T05:44:28Z"
+    },
+    {
+      "tag": "desktop-v0.8.11",
+      "date": "2026-11-16",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.8.11",
+      "published_at": "2026-11-16T13:01:34Z"
+    },
+    {
+      "tag": "desktop-v0.8.10",
+      "date": "2026-11-15",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.8.10",
+      "published_at": "2026-11-15T17:16:13Z"
+    },
+    {
+      "tag": "v0.1.2",
+      "date": "2026-11-15",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.2",
+      "published_at": "2026-11-15T17:08:41Z"
+    },
+    {
+      "tag": "desktop-v0.8.8",
+      "date": "2026-11-14",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.8.8",
+      "published_at": "2026-11-14T23:04:11Z"
+    },
+    {
+      "tag": "desktop-v0.8.7",
+      "date": "2026-11-14",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.8.7",
+      "published_at": "2026-11-14T22:03:34Z"
+    },
+    {
+      "tag": "desktop-v0.8.5",
+      "date": "2026-11-13",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.8.5",
+      "published_at": "2026-11-13T13:41:21Z"
+    },
+    {
+      "tag": "desktop-v0.8.4",
+      "date": "2026-11-12",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.8.4",
+      "published_at": "2026-11-12T18:17:41Z"
+    },
+    {
+      "tag": "desktop-v0.8.3",
+      "date": "2026-11-12",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.8.3",
+      "published_at": "2026-11-12T13:06:53Z"
+    },
+    {
+      "tag": "desktop-v0.8.2",
+      "date": "2026-11-12",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.8.2",
+      "published_at": "2026-11-12T09:49:38Z"
+    },
+    {
+      "tag": "desktop-v0.8.1",
+      "date": "2026-11-12",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.8.1",
+      "published_at": "2026-11-12T07:34:44Z"
+    },
+    {
+      "tag": "desktop-v0.8.0",
+      "date": "2026-11-12",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.8.0",
+      "published_at": "2026-11-12T04:54:58Z"
+    },
+    {
+      "tag": "desktop-v0.7.6",
+      "date": "2026-11-12",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.7.6",
+      "published_at": "2026-11-12T04:38:04Z"
+    },
+    {
+      "tag": "desktop-v0.7.5",
+      "date": "2026-11-12",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.7.5",
+      "published_at": "2026-11-12T03:55:03Z"
+    },
+    {
+      "tag": "desktop-v0.7.4",
+      "date": "2026-11-12",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.7.4",
+      "published_at": "2026-11-12T03:20:53Z"
+    },
+    {
+      "tag": "desktop-v0.7.1",
+      "date": "2026-11-11",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.7.1",
+      "published_at": "2026-11-11T23:13:31Z"
+    },
+    {
+      "tag": "desktop-v0.7.0",
+      "date": "2026-11-11",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.7.0",
+      "published_at": "2026-11-11T21:30:10Z"
+    },
+    {
+      "tag": "desktop-v0.6.1",
+      "date": "2026-11-10",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.6.1",
+      "published_at": "2026-11-10T21:58:17Z"
+    },
+    {
+      "tag": "desktop-v0.6.0",
+      "date": "2026-11-10",
+      "pre": false,
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.6.0",
+      "published_at": "2026-11-10T20:46:40Z"
     }
   ]
 }

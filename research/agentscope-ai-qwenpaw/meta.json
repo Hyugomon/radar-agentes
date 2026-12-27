@@ -5,10 +5,10 @@
   "homepage": "http://qwenpaw.agentscope.io/",
   "license": "Apache-2.0",
   "language": "Python",
-  "stars": 38682,
-  "forks": 3358,
-  "open_issues": 1262,
-  "pushed_at": "2026-12-10T12:34:22Z",
+  "stars": 38763,
+  "forks": 3387,
+  "open_issues": 1326,
+  "pushed_at": "2026-12-25T08:35:23Z",
   "created_at": "2026-02-24T03:42:56Z",
   "topics": [
     "agent",
@@ -30,5 +30,7 @@
   ],
   "archived": false,
   "api_status": 200,
-  "fetched_at": "2026-12-10"
+  "fetched_at": "2026-12-26",
+  "default_branch": "main",
+  "head": "1810938888e16c0362632ad46ef8753db2788974"
 }

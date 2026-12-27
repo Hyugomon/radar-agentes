@@ -2,21 +2,85 @@
   {
     "label": "Repositorio GitHub",
     "url": "https://github.com/milind-soni/OpenMausBot",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Web oficial",
-    "url": "https://www.mausbot.com/",
-    "accessedAt": "2026-12-10"
+    "label": "README de la revisión",
+    "url": "https://github.com/milind-soni/OpenMausBot/blob/b218b09c8f87b1c7e8222853cc6ece6afaf73777/README.md",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "README",
-    "url": "https://github.com/milind-soni/OpenMausBot#readme",
-    "accessedAt": "2026-12-10"
+    "label": "Licencia publicada",
+    "url": "https://github.com/milind-soni/OpenMausBot/blob/b218b09c8f87b1c7e8222853cc6ece6afaf73777/LICENSE",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Releases",
+    "label": "Publicaciones en GitHub",
     "url": "https://github.com/milind-soni/OpenMausBot/releases",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/milind-soni/OpenMausBot/commit/2675e0924c994bad325e47bd765f7c76b667eb25",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación v0.1.221",
+    "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.221",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "routine-recovery.ts · L271",
+    "url": "https://github.com/milind-soni/OpenMausBot/blob/b218b09c8f87b1c7e8222853cc6ece6afaf73777/server/routine-recovery.ts#L271",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "handoff.ts · L49",
+    "url": "https://github.com/milind-soni/OpenMausBot/blob/b218b09c8f87b1c7e8222853cc6ece6afaf73777/server/board/handoff.ts#L49",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "ApprovalCard.tsx · L192",
+    "url": "https://github.com/milind-soni/OpenMausBot/blob/b218b09c8f87b1c7e8222853cc6ece6afaf73777/src/components/ApprovalCard.tsx#L192",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "local-computer.ts · L54",
+    "url": "https://github.com/milind-soni/OpenMausBot/blob/b218b09c8f87b1c7e8222853cc6ece6afaf73777/server/local-computer.ts#L54",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "auto-approve.ts · L144",
+    "url": "https://github.com/milind-soni/OpenMausBot/blob/b218b09c8f87b1c7e8222853cc6ece6afaf73777/server/auto-approve.ts#L144",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "resume-recovery.ts · L38",
+    "url": "https://github.com/milind-soni/OpenMausBot/blob/b218b09c8f87b1c7e8222853cc6ece6afaf73777/server/resume-recovery.ts#L38",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Reddit",
+    "url": "https://www.reddit.com/r/GrokBot/comments/1xqs54p/openmausbot_cautiously_optimistic/",
+    "kind": "review",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Reporte en GitHub #10901",
+    "url": "https://github.com/milind-soni/OpenMausBot/issues/10901",
+    "kind": "issue",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "team-memory.ts · L384",
+    "url": "https://github.com/milind-soni/OpenMausBot/blob/b218b09c8f87b1c7e8222853cc6ece6afaf73777/server/team-memory.ts#L384",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
   }
 ]

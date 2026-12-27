@@ -4,7 +4,7 @@
     <h1 style="font-size: clamp(32px, 4vw, 46px); margin: 16px 0 10px">Ponlos cara a cara</h1>
     <p class="muted" style="font-size: 16px; max-width: 720px">
       {{ mode === 'agents'
-        ? 'Elige dos repos open source y deja que se peleen dimensión por dimensión. Gana el que más Grok Score tiene; si empatan, decide el ADN y luego la dimensión de producto.'
+        ? 'Elige dos agentes y deja que se peleen dimensión por dimensión. Gana el que más Grok Score tiene; si empatan, decide el ADN y luego la nota de interfaz.'
         : 'Elige dos ADEs y compara sus dimensiones: harnesses, paralelismo, orquestación, revisión, remoto y móvil. Nada de mezclar agentes con ADEs.' }}
     </p>
 
@@ -104,7 +104,7 @@
 </template>
 
 <script setup lang="ts">
-const { data: agentsData } = await useFetch('/api/agents')
+const { data: agentsData, refresh } = await useFetch('/api/agents')
 const { data: adesData } = await useFetch('/api/ades')
 if (!agentsData.value || !adesData.value) throw createError({ statusCode: 502, statusMessage: 'Sin datos' })
 
@@ -112,17 +112,17 @@ const route = useRoute()
 const router = useRouter()
 const { download } = usePoster()
 
-const agentMeta = (agentsData.value as any).meta
+const agentMeta = computed(() => (agentsData.value as any).meta)
 const adeMeta = (adesData.value as any).meta
 
-const agentItems = ((agentsData.value as any).groups.ready || []).map((a: any) => ({
+const agentItems = computed(() => ((agentsData.value as any).groups.ready || []).map((a: any) => ({
   ...a,
   dimensions: a.dimensions,
-  features: agentMeta.pillars.map((p: any) => ({ key: p.key, label: p.label, on: !!a.pillars?.[p.key] })),
+  features: agentMeta.value.pillars.map((p: any) => ({ key: p.key, label: p.label, on: !!a.pillars?.[p.key] })),
   subLabel: `ADN ${Math.round(a.agency)}`,
   profileUrl: `/agente/${a.slug}`,
   kind: 'agent'
-}))
+})))
 
 const adeItems = ((adesData.value as any).groups.ready || []).map((a: any) => ({
   ...a,
@@ -146,8 +146,9 @@ const battleDone = ref(false)
 const battleKey = ref(0)
 const arenaSlot = ref<HTMLElement | null>(null)
 
-const catalog = computed(() => mode.value === 'agents' ? agentItems : adeItems)
-const meta = computed(() => mode.value === 'agents' ? agentMeta : adeMeta)
+useRadarRefresh(() => agentsData.value?.version, refresh, () => mode.value === 'agents' && !battleOpen.value)
+const catalog = computed(() => mode.value === 'agents' ? agentItems.value : adeItems)
+const meta = computed(() => mode.value === 'agents' ? agentMeta.value : adeMeta)
 const a = computed(() => catalog.value.find((x: any) => x.slug === slugA.value))
 const b = computed(() => catalog.value.find((x: any) => x.slug === slugB.value))
 const canStart = computed(() => !!a.value && !!b.value && slugA.value !== slugB.value)
@@ -156,7 +157,7 @@ const stamp = computed(() => String((mode.value === 'agents' ? agentsData.value 
 // Estado inicial en SSR para que la vista previa de personajes exista antes de hidratar.
 const initialMode: 'agents' | 'ades' = route.query.mode === 'ades' ? 'ades' : 'agents'
 mode.value = initialMode
-const initialList = initialMode === 'agents' ? agentItems : adeItems
+const initialList = initialMode === 'agents' ? agentItems.value : adeItems
 const initialA = typeof route.query.a === 'string' ? route.query.a : ''
 const initialB = typeof route.query.b === 'string' ? route.query.b : ''
 slugA.value = initialList.some(x => x.slug === initialA) ? initialA : (initialList[0]?.slug || '')
@@ -171,7 +172,7 @@ function setMode(next: 'agents' | 'ades') {
   mode.value = next
   battleOpen.value = false
   battleDone.value = false
-  const list = next === 'agents' ? agentItems : adeItems
+  const list = next === 'agents' ? agentItems.value : adeItems
   slugA.value = list[0]?.slug || ''
   slugB.value = list[1]?.slug || ''
   router.replace({ query: { mode: next } })
@@ -220,7 +221,7 @@ function downloadCard() {
 onMounted(() => {
   const queryMode = route.query.mode === 'ades' ? 'ades' : 'agents'
   mode.value = queryMode
-  const list = queryMode === 'agents' ? agentItems : adeItems
+  const list = queryMode === 'agents' ? agentItems.value : adeItems
   const queryA = route.query.a as string | undefined
   const queryB = route.query.b as string | undefined
   const retador = route.query.retador as string | undefined
@@ -228,12 +229,12 @@ onMounted(() => {
   if (queryA && list.some(x => x.slug === queryA)) slugA.value = queryA
   if (queryB && list.some(x => x.slug === queryB)) slugB.value = queryB
 
-  if (retador && agentItems.some(x => x.slug === retador)) {
+  if (retador && agentItems.value.some(x => x.slug === retador)) {
     mode.value = 'agents'
     slugA.value = retador
     if (!slugB.value) {
-      const same = agentItems.filter(x => x.slug !== retador && x.generation === agentItems.find(y => y.slug === retador)?.generation)
-      const pool = same.length ? same : agentItems.filter(x => x.slug !== retador)
+      const same = agentItems.value.filter(x => x.slug !== retador && x.generation === agentItems.value.find(y => y.slug === retador)?.generation)
+      const pool = same.length ? same : agentItems.value.filter(x => x.slug !== retador)
       slugB.value = pickRandom(pool).slug
     }
   }

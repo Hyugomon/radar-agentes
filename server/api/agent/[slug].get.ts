@@ -6,5 +6,5 @@ export default defineEventHandler(async (event) => {
   if (!agent) {
     throw createError({ statusCode: 404, statusMessage: 'Agente no encontrado' })
   }
-  return { agent, meta: radar.meta }
+  return { agent, meta: radar.meta, version: radar.version }
 })

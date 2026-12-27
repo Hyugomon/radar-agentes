@@ -1,0 +1,68 @@
+[
+  {
+    "label": "Repositorio GitHub",
+    "url": "https://github.com/mandarwagh9/botroster",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "README de la revisión",
+    "url": "https://github.com/mandarwagh9/botroster/blob/00433a618c6589f4bd24f9fbe9053aa4b61090e7/README.md",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Licencia publicada",
+    "url": "https://github.com/mandarwagh9/botroster/blob/00433a618c6589f4bd24f9fbe9053aa4b61090e7/LICENSE",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicaciones en GitHub",
+    "url": "https://github.com/mandarwagh9/botroster/releases",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/mandarwagh9/botroster/commit/00433a618c6589f4bd24f9fbe9053aa4b61090e7",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación v0.6.0",
+    "url": "https://github.com/mandarwagh9/botroster/releases/tag/v0.6.0",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "agent.rs · L588",
+    "url": "https://github.com/mandarwagh9/botroster/blob/00433a618c6589f4bd24f9fbe9053aa4b61090e7/crates/botroster-agent/src/agent.rs#L588",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "bot_tools.rs · L103",
+    "url": "https://github.com/mandarwagh9/botroster/blob/00433a618c6589f4bd24f9fbe9053aa4b61090e7/crates/botrosterd/src/bot_tools.rs#L103",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "main.js · L819",
+    "url": "https://github.com/mandarwagh9/botroster/blob/00433a618c6589f4bd24f9fbe9053aa4b61090e7/crates/botroster-app/ui/main.js#L819",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "browser.rs · L779",
+    "url": "https://github.com/mandarwagh9/botroster/blob/00433a618c6589f4bd24f9fbe9053aa4b61090e7/crates/botroster-guest/src/browser.rs#L779",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "schedule.rs · L272",
+    "url": "https://github.com/mandarwagh9/botroster/blob/00433a618c6589f4bd24f9fbe9053aa4b61090e7/crates/botroster-bots/src/schedule.rs#L272",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "approve.rs · L175",
+    "url": "https://github.com/mandarwagh9/botroster/blob/00433a618c6589f4bd24f9fbe9053aa4b61090e7/crates/botroster-cli/src/approve.rs#L175",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  }
+]

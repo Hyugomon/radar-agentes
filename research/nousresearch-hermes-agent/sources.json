@@ -2,21 +2,84 @@
   {
     "label": "Repositorio GitHub",
     "url": "https://github.com/NousResearch/hermes-agent",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Web oficial",
-    "url": "https://hermes-agent.nousresearch.com",
-    "accessedAt": "2026-12-10"
+    "label": "README de la revisión",
+    "url": "https://github.com/NousResearch/hermes-agent/blob/2b5aa1cc6f53fb1422c080a5df6e24e5a81ad208/README.md",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "README",
-    "url": "https://github.com/NousResearch/hermes-agent#readme",
-    "accessedAt": "2026-12-10"
+    "label": "Licencia publicada",
+    "url": "https://github.com/NousResearch/hermes-agent/blob/2b5aa1cc6f53fb1422c080a5df6e24e5a81ad208/LICENSE",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Releases",
+    "label": "Publicaciones en GitHub",
     "url": "https://github.com/NousResearch/hermes-agent/releases",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/NousResearch/hermes-agent/commit/03c5a0cdb689c5e3ef92aca6bb24964ca8ed01f9",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación canary.20261226T205946Z-v1.1.1",
+    "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261226T205946Z-v1.1.1",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Última estable localizada",
+    "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "turn_recovery.py · L1755",
+    "url": "https://github.com/NousResearch/hermes-agent/blob/2b5aa1cc6f53fb1422c080a5df6e24e5a81ad208/agent/turn_recovery.py#L1755",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "delegate_task_tool.py · L194",
+    "url": "https://github.com/NousResearch/hermes-agent/blob/2b5aa1cc6f53fb1422c080a5df6e24e5a81ad208/tools/delegate_task_tool.py#L194",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "approval-mode-menu.tsx · L140",
+    "url": "https://github.com/NousResearch/hermes-agent/blob/2b5aa1cc6f53fb1422c080a5df6e24e5a81ad208/apps/desktop/src/app/shell/approval-mode-menu.tsx#L140",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "cua_backend_input.py · L199",
+    "url": "https://github.com/NousResearch/hermes-agent/blob/2b5aa1cc6f53fb1422c080a5df6e24e5a81ad208/tools/computer_use/cua_backend_input.py#L199",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "scheduler.py · L3661",
+    "url": "https://github.com/NousResearch/hermes-agent/blob/2b5aa1cc6f53fb1422c080a5df6e24e5a81ad208/cron/scheduler.py#L3661",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Reddit · 30 días de uso",
+    "url": "https://www.reddit.com/r/hermesagent/comments/1tsxuqc",
+    "kind": "review",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Reporte en GitHub #176956",
+    "url": "https://github.com/NousResearch/hermes-agent/issues/176956",
+    "kind": "issue",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "memory_manager.py · L437",
+    "url": "https://github.com/NousResearch/hermes-agent/blob/2b5aa1cc6f53fb1422c080a5df6e24e5a81ad208/agent/memory_manager.py#L437",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
   }
 ]

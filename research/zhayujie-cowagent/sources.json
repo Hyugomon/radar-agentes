@@ -2,21 +2,85 @@
   {
     "label": "Repositorio GitHub",
     "url": "https://github.com/zhayujie/CowAgent",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Web oficial",
-    "url": "https://cowagent.ai",
-    "accessedAt": "2026-12-10"
+    "label": "README de la revisión",
+    "url": "https://github.com/zhayujie/CowAgent/blob/d1a2280953970264888d8aa37a89151842f01a00/README.md",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "README",
-    "url": "https://github.com/zhayujie/CowAgent#readme",
-    "accessedAt": "2026-12-10"
+    "label": "Licencia publicada",
+    "url": "https://github.com/zhayujie/CowAgent/blob/d1a2280953970264888d8aa37a89151842f01a00/LICENSE",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Releases",
+    "label": "Publicaciones en GitHub",
     "url": "https://github.com/zhayujie/CowAgent/releases",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/zhayujie/CowAgent/commit/d174b6c5be77666b5433b650ad324803958062ca",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación 2.3.1",
+    "url": "https://github.com/zhayujie/CowAgent/releases/tag/2.3.1",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "approval.py · L102",
+    "url": "https://github.com/zhayujie/CowAgent/blob/d1a2280953970264888d8aa37a89151842f01a00/agent/task/approval.py#L102",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "agent_delegate.py · L587",
+    "url": "https://github.com/zhayujie/CowAgent/blob/d1a2280953970264888d8aa37a89151842f01a00/agent/tools/agent_delegate/agent_delegate.py#L587",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "chat.py · L45",
+    "url": "https://github.com/zhayujie/CowAgent/blob/d1a2280953970264888d8aa37a89151842f01a00/channel/web/api/chat.py#L45",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "computer_tool.py · L271",
+    "url": "https://github.com/zhayujie/CowAgent/blob/d1a2280953970264888d8aa37a89151842f01a00/agent/tools/computer/computer_tool.py#L271",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "scheduler_service.py · L286",
+    "url": "https://github.com/zhayujie/CowAgent/blob/d1a2280953970264888d8aa37a89151842f01a00/agent/tools/scheduler/scheduler_service.py#L286",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "manager.py · L331",
+    "url": "https://github.com/zhayujie/CowAgent/blob/d1a2280953970264888d8aa37a89151842f01a00/agent/memory/manager.py#L331",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "computer.py · L22",
+    "url": "https://github.com/zhayujie/CowAgent/blob/d1a2280953970264888d8aa37a89151842f01a00/channel/web/api/computer.py#L22",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Reporte en GitHub #4477",
+    "url": "https://github.com/zhayujie/CowAgent/issues/4477",
+    "kind": "issue",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "manager.py · L329",
+    "url": "https://github.com/zhayujie/CowAgent/blob/d1a2280953970264888d8aa37a89151842f01a00/agent/memory/manager.py#L329",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
   }
 ]

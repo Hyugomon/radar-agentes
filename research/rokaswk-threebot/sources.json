@@ -2,21 +2,84 @@
   {
     "label": "Repositorio GitHub",
     "url": "https://github.com/swk-tools/threebot",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Web oficial",
-    "url": "https://bot.swk.tools/",
-    "accessedAt": "2026-12-10"
+    "label": "README de la revisión",
+    "url": "https://github.com/swk-tools/threebot/blob/fc3469cc990310fdc637fc93ee4fc8389c105294/README.md",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "README",
-    "url": "https://github.com/swk-tools/threebot#readme",
-    "accessedAt": "2026-12-10"
+    "label": "Licencia publicada",
+    "url": "https://github.com/swk-tools/threebot/blob/fc3469cc990310fdc637fc93ee4fc8389c105294/LICENSE",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Releases",
+    "label": "Publicaciones en GitHub",
     "url": "https://github.com/swk-tools/threebot/releases",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/swk-tools/threebot/commit/c993dc96e4fa6a7e6eac93b8bb9fec744c60ebbc",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación v0.1.67-nightly.20261226.46",
+    "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.67-nightly.20261226.46",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Última estable localizada",
+    "url": "https://github.com/swk-tools/threebot/releases/tag/v0.1.66",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "routine-handoffs.mts · L915",
+    "url": "https://github.com/swk-tools/threebot/blob/fc3469cc990310fdc637fc93ee4fc8389c105294/server/routine-handoffs.mts#L915",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "handoff.mts · L72",
+    "url": "https://github.com/swk-tools/threebot/blob/fc3469cc990310fdc637fc93ee4fc8389c105294/server/handoff.mts#L72",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Chat.tsx · L280",
+    "url": "https://github.com/swk-tools/threebot/blob/fc3469cc990310fdc637fc93ee4fc8389c105294/web/src/components/Chat.tsx#L280",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "browser-mcp.mts · L98",
+    "url": "https://github.com/swk-tools/threebot/blob/fc3469cc990310fdc637fc93ee4fc8389c105294/server/browser-mcp.mts#L98",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "memory.mts · L108",
+    "url": "https://github.com/swk-tools/threebot/blob/fc3469cc990310fdc637fc93ee4fc8389c105294/server/memory.mts#L108",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "chat-permissions.mts · L61",
+    "url": "https://github.com/swk-tools/threebot/blob/fc3469cc990310fdc637fc93ee4fc8389c105294/server/chat-permissions.mts#L61",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "sandbox.mts · L20",
+    "url": "https://github.com/swk-tools/threebot/blob/fc3469cc990310fdc637fc93ee4fc8389c105294/server/sandbox.mts#L20",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Reporte en GitHub #597",
+    "url": "https://github.com/swk-tools/threebot/issues/597",
+    "kind": "issue",
+    "accessedAt": "2026-12-26"
   }
 ]

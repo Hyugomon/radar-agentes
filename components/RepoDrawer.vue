@@ -9,10 +9,10 @@
             <span class="tier tier--lg" :class="`tier--${data.agent.tier}`">{{ data.agent.tier }}</span>
             <div>
               <h2 style="font-size: 21px; margin: 0">{{ data.agent.full_name }}</h2>
-              <div class="tiny">{{ data.agent.maker }} · {{ data.agent.catLabel }} · confianza {{ data.agent.confidence }}</div>
+              <div class="tiny">{{ data.agent.maker }} · {{ data.agent.catLabel }} · confianza editorial {{ data.agent.confidence }}</div>
             </div>
             <div style="margin-left: auto; text-align: right">
-              <div style="font-size: 24px; font-weight: 900">{{ data.agent.total.toFixed(1) }}</div>
+              <div style="font-size: 24px; font-weight: 900">{{ data.agent.total.toFixed(2) }}</div>
               <div class="tiny">Grok Score</div>
             </div>
           </div>
@@ -20,7 +20,7 @@
             <span v-if="data.agent.licenseType && data.agent.licenseType !== 'Open source'" class="tag tag--warn">⚠️ {{ data.agent.licenseType }} · {{ data.agent.priceLabel }}</span>
             <a v-if="data.agent.website" class="tag" :href="data.agent.website" target="_blank" rel="noopener">Web ↗</a>
             <a v-if="data.agent.repo" class="tag" :href="data.agent.repo" target="_blank" rel="noopener">Repo ↗</a>
-            <a v-if="data.agent.researchUrl" class="tag" :href="data.agent.researchUrl" target="_blank" rel="noopener">Dossier ↗</a>
+            <a v-if="data.agent.researchUrl" class="tag" :href="data.agent.researchUrl" target="_blank" rel="noopener">Dossier ↓</a>
             <NuxtLink class="tag" :to="`/agente/${data.agent.slug}`" @click="$emit('close')">Ficha completa →</NuxtLink>
             <NuxtLink class="tag" :to="`/versus?retador=${data.agent.slug}`" @click="$emit('close')">⚔️ Versus</NuxtLink>
           </div>
@@ -42,11 +42,20 @@ defineEmits<{ close: [] }>()
 
 const data = ref<any>(null)
 
-watch(() => props.slug, async (slug) => {
+watch(() => props.slug, async (slug, _, onCleanup) => {
   if (!slug) return
-  data.value = null
-  data.value = await $fetch(`/api/agent/${slug}`)
+  const controller = new AbortController()
+  onCleanup(() => controller.abort())
   document.body.style.overflow = 'hidden'
+  data.value = null
+  try {
+    data.value = await $fetch('/api/agent/' + slug, { signal: controller.signal })
+  } catch (error) {
+    if (!controller.signal.aborted) {
+      document.body.style.overflow = ''
+      throw error
+    }
+  }
 }, { immediate: true })
 
 watch(() => props.slug, (slug) => {

@@ -2,21 +2,73 @@
   {
     "label": "Repositorio GitHub",
     "url": "https://github.com/nano-muse/nanoMuse",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Web oficial",
-    "url": "https://nanomuse.cn/",
-    "accessedAt": "2026-12-10"
+    "label": "README de la revisión",
+    "url": "https://github.com/nano-muse/nanoMuse/blob/4c702503dbd14f5b09d0f62dce9387175c6b3f98/README.md",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "README",
-    "url": "https://github.com/nano-muse/nanoMuse#readme",
-    "accessedAt": "2026-12-10"
+    "label": "Licencia publicada",
+    "url": "https://github.com/nano-muse/nanoMuse/blob/4c702503dbd14f5b09d0f62dce9387175c6b3f98/LICENSE",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Releases",
+    "label": "Publicaciones en GitHub",
     "url": "https://github.com/nano-muse/nanoMuse/releases",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/nano-muse/nanoMuse/commit/81b6227008c29f8626936d4fb58df2207ff70c4e",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación v1.0.12",
+    "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v1.0.12",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "ScheduledAgentRunner.kt · L157",
+    "url": "https://github.com/nano-muse/nanoMuse/blob/4c702503dbd14f5b09d0f62dce9387175c6b3f98/android/src/android/app/src/main/java/com/openminis/app/scheduled/ScheduledAgentRunner.kt#L157",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "NanoMuseRemoteApproval.swift · L363",
+    "url": "https://github.com/nano-muse/nanoMuse/blob/4c702503dbd14f5b09d0f62dce9387175c6b3f98/android/src/ios/NanoMuse/NanoMuseRemoteApproval.swift#L363",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "NanoMuseRemoteApproval.swift · L265",
+    "url": "https://github.com/nano-muse/nanoMuse/blob/4c702503dbd14f5b09d0f62dce9387175c6b3f98/android/src/ios/NanoMuse/NanoMuseRemoteApproval.swift#L265",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "computer.py · L329",
+    "url": "https://github.com/nano-muse/nanoMuse/blob/4c702503dbd14f5b09d0f62dce9387175c6b3f98/nanomuse/tools/computer.py#L329",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "memory_tools.py · L151",
+    "url": "https://github.com/nano-muse/nanoMuse/blob/4c702503dbd14f5b09d0f62dce9387175c6b3f98/nanomuse/tools/memory_tools.py#L151",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Prueba local en Android · note",
+    "url": "https://note.com/xshibuxshibux/n/n0d66e8e87005?hl=en",
+    "kind": "review",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Reporte en GitHub #1109",
+    "url": "https://github.com/nano-muse/nanoMuse/issues/1109",
+    "kind": "issue",
+    "accessedAt": "2026-12-26"
   }
 ]

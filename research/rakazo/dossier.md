@@ -5,116 +5,140 @@
 - **Licencia**: Apache-2.0
 - **Tipo de licencia**: Open source · **Uso / Precio**: Gratis
 - **Lenguaje**: TypeScript
-- **Estrellas**: 11603 · **Forks**: 2082
-- **Último push**: 2026-12-10T23:12:56Z · **Última release**: 2026-12-10
-- **Revisado**: 2026-12-10 · **Confianza**: 68/100
+- **Estrellas**: 12650 · **Forks**: 2263
+- **Último push**: 2026-12-26T22:28:55Z · **Última release**: 2026-12-26
+- **Revisado**: 2026-12-26 · **Confianza**: 85/100
 - **Tipo**: agent · **Categoría**: teams
 
 ## Qué es
 
-Alternativa open source a Grok Bot con bots persistentes, memoria, rutinas, computadora y navegador, grupos y delegación, miles de integraciones y apps web, escritorio y móvil.
+Equipo autoalojable con memoria, navegador, tareas por horario o evento y aplicaciones web, móviles y de escritorio.
 
-> Tus AI teammates, en tus propios servidores.
-
-## Nota de verificación
-
-README y web: bots persistentes con computadora/navegador, grupos, delegación, rutinas, memoria, integraciones y aprobaciones. Self-hosting con Docker; apps web, escritorio y móvil.
+> Bots con rutinas y revisión automática de acciones.
 
 ## Release revisada
 
-- **Tag**: [v0.25.0](https://github.com/elie222/rakazo/releases/tag/v0.25.0)
-- **Fecha**: 2026-12-10 (hace 0 días)
-- **Estado**: activo · **Releases en 90 días**: 10
-- **Revisado**: 2026-12-10 · **Fuente**: releases.atom
+- **Tag**: [v0.44.1](https://github.com/elie222/rakazo/releases/tag/v0.44.1)
+- **Fecha**: 2026-12-26 (hace 0 días)
+- **Estado**: activo · **Releases en 90 días**: 51
+- **Revisado**: 2026-12-26 · **Fuente**: GitHub Releases (REST)
 
-**Qué trae**: v0.16.0–v0.25.0 (12 releases, +Rakazo Exact macOS alpha): 10 releases consecutivas de endurecimiento de seguridad (redacción de secretos en memoria, bloqueo SSRF, Postgres post-cuántico X25519MLKEM768 + age 1.3.2, parches Vite/DOMPurify/Engine.IO, validación MCP y ownership de tickets) + anotación visual sobre imágenes en lightbox.
+**Qué trae**: La revisión automática pide intervención humana si una tarea iniciada por terceros carece de instrucciones del propietario.
 
-**Impacto en la ficha**: Sube a 87.80 S (+1.80): Confianza 94→96, Capacidad 84→86, Autonomía 80→82, Computadora 87→88, Memoria 90→92, Equipo 88→90 y Producto 81→84.
+**Impacto en la ficha**: Recalificación de 87.80 a 86.90 (-0.90). Incluye el cambio de criterio y la evidencia disponible.
 
-> Added In the picture lightbox on web and mobile, you can draw lines, boxes, and pins on a chat picture, attach a short note to each mark, and send it so the bot edits just those places. Routines can watch a public HTTPS product page (and an optional variant) for restocks, alerting only when stock moves from unavailable to available. Sold-out product cards offer a Notify me button that drafts the watch in the composer. Bots can suggest approval rule changes (allow, ask first, block, or remove) on an interactive card in chat; nothing changes until you tap Apply now . Bots in Slack team chats can broadcast a thread reply to the parent channel, look up a direct link to a message in the current c
+## Historial de versiones revisadas (2026-12-10 → 2026-12-26)
 
-## Historial de versiones revisadas (2026-11-23 → 2026-12-10)
+- **Base previa**: `v0.25.0` · **Publicaciones detectadas**: 21
 
-- **Base previa**: `v0.15.0` · **Nuevas versiones revisadas**: 11
+- [`v0.44.1`](https://github.com/elie222/rakazo/releases/tag/v0.44.1) (2026-12-26)
+- [`v0.44.0`](https://github.com/elie222/rakazo/releases/tag/v0.44.0) (2026-12-26)
+- [`v0.43.0`](https://github.com/elie222/rakazo/releases/tag/v0.43.0) (2026-12-25)
+- [`v0.42.0`](https://github.com/elie222/rakazo/releases/tag/v0.42.0) (2026-12-24)
+- [`v0.41.0`](https://github.com/elie222/rakazo/releases/tag/v0.41.0) (2026-12-23)
+- [`v0.40.0`](https://github.com/elie222/rakazo/releases/tag/v0.40.0) (2026-12-22)
+- [`v0.39.0`](https://github.com/elie222/rakazo/releases/tag/v0.39.0) (2026-12-21)
+- [`v0.38.0`](https://github.com/elie222/rakazo/releases/tag/v0.38.0) (2026-12-20)
+- [`v0.37.0`](https://github.com/elie222/rakazo/releases/tag/v0.37.0) (2026-12-19)
+- [`v0.36.0`](https://github.com/elie222/rakazo/releases/tag/v0.36.0) (2026-12-19)
+- [`v0.35.0`](https://github.com/elie222/rakazo/releases/tag/v0.35.0) (2026-12-18)
+- [`v0.34.0`](https://github.com/elie222/rakazo/releases/tag/v0.34.0) (2026-12-18)
+- [`v0.33.0`](https://github.com/elie222/rakazo/releases/tag/v0.33.0) (2026-12-17)
+- [`v0.32.0`](https://github.com/elie222/rakazo/releases/tag/v0.32.0) (2026-12-16)
+- [`v0.31.0`](https://github.com/elie222/rakazo/releases/tag/v0.31.0) (2026-12-16)
+- [`v0.30.0`](https://github.com/elie222/rakazo/releases/tag/v0.30.0) (2026-12-14)
+- [`v0.29.0`](https://github.com/elie222/rakazo/releases/tag/v0.29.0) (2026-12-14)
+- [`v0.28.1`](https://github.com/elie222/rakazo/releases/tag/v0.28.1) (2026-12-13)
+- [`v0.28.0`](https://github.com/elie222/rakazo/releases/tag/v0.28.0) (2026-12-13)
+- [`v0.27.0`](https://github.com/elie222/rakazo/releases/tag/v0.27.0) (2026-12-12)
+- [`v0.26.0`](https://github.com/elie222/rakazo/releases/tag/v0.26.0) (2026-12-11)
 
-- [`v0.25.0`](https://github.com/elie222/rakazo/releases/tag/v0.25.0) (2026-12-10) — ### Added - In the picture lightbox on web and mobile, you can draw lines, boxes, and pins on a chat picture, attach a short note to each mark, and send it so the bot edits just those places. - Routines can watch a public HTTPS prod...
-- [`v0.24.0`](https://github.com/elie222/rakazo/releases/tag/v0.24.0) (2026-12-10) — ### Security - Restoring an archived ticket assigned to a bot wakes that bot only when the person restoring it owns the bot, so a Space member can no longer start a run as a teammate's bot. - A signed Lark webhook delivery is refuse...
-- [`v0.23.0`](https://github.com/elie222/rakazo/releases/tag/v0.23.0) (2026-12-09) — ### Security - Memory tools hide protected values, such as passwords and tokens the run knows, in the stored memory text they return: in `remember` errors and `recall_memory` and `reflect_memory` results. Memory text is hidden in fu...
-- [`v0.22.0`](https://github.com/elie222/rakazo/releases/tag/v0.22.0) (2026-12-08) — ### Security - Signing out of the mobile or desktop app no longer signs a different account out of the same browser. - MCP tool results are limited to the standard MCP result fields, so a remote MCP server can no longer pass off its...
-- [`v0.21.0`](https://github.com/elie222/rakazo/releases/tag/v0.21.0) (2026-12-08) — ### Security - Updated `DOMPurify` (3.5.0) and `Engine.IO` (6.6.13) to patched releases (`GHSA-hrxw-jjj6-2g2j`, `GHSA-c8pq-854x-25q2`). - Cross-site cookie-authenticated browser requests to `GET /api/audit-events/export` are refused...
-- [`exact-v0.1.0-alpha.5`](https://github.com/elie222/rakazo/releases/tag/exact-v0.1.0-alpha.5) (2026-12-08, pre-release) — Rakazo Exact is an alpha for Apple silicon Macs running macOS 14 or later. Open the disk image, drag Rakazo Exact to Applications, and sign in to Rakazo Cloud or an existing self-hosted server. ## What's new since alpha.4 - Search c...
-- [`v0.20.0`](https://github.com/elie222/rakazo/releases/tag/v0.20.0) (2026-12-03) — ### Security - Calls to the API URL a person saves for their own computer provider connection now check the address of every connection and refuse redirects, so a saved URL can no longer be pointed at a private address after it pass...
-- [`v0.19.0`](https://github.com/elie222/rakazo/releases/tag/v0.19.0) (2026-12-03) — ### Security - Postgres prefers the hybrid post-quantum key exchange (X25519MLKEM768) for every client that supports it, and classical clients still connect. Hosts set up with `harden-host.sh` get age 1.3.2, which can encrypt backup...
-- [`v0.18.0`](https://github.com/elie222/rakazo/releases/tag/v0.18.0) (2026-12-02) — ### Security - Only organization owners and admins can run a connection check on the organization's MCP servers. Members can still check their own servers. - Updated Vite to 8.3.7, which fixes remote code execution when the developm...
-- [`exact-v0.1.0-alpha.4`](https://github.com/elie222/rakazo/releases/tag/exact-v0.1.0-alpha.4) (2026-11-30, pre-release) — Rakazo Exact alpha for Apple silicon Macs running macOS 14 or later. Install the app from the disk image, then sign in using your Rakazo server.
-- [`v0.16.0`](https://github.com/elie222/rakazo/releases/tag/v0.16.0) (2026-11-24) — ### Security - Signed-in API requests sent by a browser from a page the deployment does not trust are now refused. Before, a page on a sibling subdomain could make a signed-in user's browser call the API. The web, desktop and mobile...
+## Revisión de código y uso
 
-## Evidencia de la investigación
+Código examinado en [v0.44.1 · a8377575](https://github.com/elie222/rakazo/commit/a8377575f57d0f881803ca7944241062fc5d121f) del 2026-12-26.
+La nota anterior del 2026-12-10 fue **87.80**. La nueva es **86.90**. El cambio incluye la revisión de criterios.
+
+| Dimensión | Antes | Ahora | Qué se comprobó |
+|---|---:|---:|---|
+| Autonomía | 82 | **85** | El revisor vuelve a intentar una decisión ilegible y escala al dueño. Evita avanzar a ciegas, aunque puede detener el trabajo. [Código · L603](https://github.com/elie222/rakazo/blob/a8377575f57d0f881803ca7944241062fc5d121f/packages/adapters/src/approvals/auto-review.ts#L603) |
+| Bots y equipo | 90 | **88** | Cuenta los saltos entre bots y distingue una devolución al remitente. Así limita bucles sin perder respuestas. [Código · L255](https://github.com/elie222/rakazo/blob/a8377575f57d0f881803ca7944241062fc5d121f/packages/adapters/src/messaging/bot-messages.ts#L255) |
+| Interfaz | 84 | **86** | El historial móvil muestra fallos y permite reintentar una rutina desde su ficha. [Código · L61](https://github.com/elie222/rakazo/blob/a8377575f57d0f881803ca7944241062fc5d121f/apps/mobile/components/routines/routine-run-history.tsx#L61) |
+| Uso de PC | 88 | **84** | Prepara la sincronización del navegador en el entorno del bot. El control del Mac del usuario tiene permisos adicionales. [Código · L237](https://github.com/elie222/rakazo/blob/a8377575f57d0f881803ca7944241062fc5d121f/apps/api/src/routes/computer.ts#L237) |
+
+## Experiencias y reportes públicos
+
+- [Reddit](https://www.reddit.com/r/AIToolTalks/comments/1yu8457/is_openai_better_than_rakazo/). Un usuario obtuvo archivos corruptos al pedir contenido multimedia. El caso no identifica el modelo ni permite atribuirle el fallo al agente.
+- [Reporte en GitHub #10914](https://github.com/elie222/rakazo/issues/10914) (2026-12-26, abierto al corte). En un Mac enlazado el bot obtenía capturas y ejecutaba comandos, pero se rechazaban clics y escritura.
+
+## Evidencia por pilar
 
 ### ✅ Identidad
-  - “Persistent AI teammates with their own memory, routines, apps, and computer.” — https://github.com/elie222/rakazo#readme
+  - [Cada bot recibe un encargo propio y se distingue del remitente.](https://github.com/elie222/rakazo/blob/a8377575f57d0f881803ca7944241062fc5d121f/packages/adapters/src/messaging/bot-messages.ts#L255)
 
 ### ✅ Computadora propia
-  - “A browser, terminal, files, and a full desktop. Watch it work, take control to sign in, and hand it back.” — https://github.com/elie222/rakazo#readme
+  - [Prepara la sincronización del navegador en el entorno del bot. El control del Mac del usuario tiene permisos adicionales.](https://github.com/elie222/rakazo/blob/a8377575f57d0f881803ca7944241062fc5d121f/apps/api/src/routes/computer.ts#L237)
 
 ### ✅ Memoria
-  - “Persistent AI teammates with their own memory, routines, apps, and computer.” — https://github.com/elie222/rakazo#readme
+  - [Lee documentos de memoria en el contexto del usuario y del bot.](https://github.com/elie222/rakazo/blob/a8377575f57d0f881803ca7944241062fc5d121f/apps/api/src/routes/memory.ts#L94)
 
 ### ✅ Rutinas
-  - “Run a bot on a schedule, from an email, or from a webhook, and see every run.” — https://github.com/elie222/rakazo#readme
+  - [Horarios, correo y webhooks](https://github.com/elie222/rakazo/blob/a8377575f57d0f881803ca7944241062fc5d121f/apps/api/src/routines/routines.ts#L267)
 
 ### ✅ Apps reales
-  - “Gmail, Slack, GitHub, Notion, Linear and thousands more, plus your own MCP servers and OpenAPI tools.” — https://github.com/elie222/rakazo#readme
+  - [Prepara la sincronización del navegador en el entorno del bot. El control del Mac del usuario tiene permisos adicionales.](https://github.com/elie222/rakazo/blob/a8377575f57d0f881803ca7944241062fc5d121f/apps/api/src/routes/computer.ts#L237)
 
 ### ✅ Coordinación
-  - “Put bots in a group and @mention them. They split the work, check each other, and report back.” — https://github.com/elie222/rakazo#readme
+  - [Cuenta los saltos entre bots y distingue una devolución al remitente. Así limita bucles sin perder respuestas.](https://github.com/elie222/rakazo/blob/a8377575f57d0f881803ca7944241062fc5d121f/packages/adapters/src/messaging/bot-messages.ts#L255)
 
 ### ✅ Aprobaciones
-  - “Decide which actions need your approval.” — https://rakazo.com
-  - “Auto Review knows when a recipient, site, payee or bank account appeared only in content the bot read, and asks before sending private data, granting access or paying that party.” — https://github.com/elie222/rakazo/releases/tag/v0.14.0
+  - [Revisión automática con escalado al dueño](https://github.com/elie222/rakazo/blob/a8377575f57d0f881803ca7944241062fc5d121f/packages/adapters/src/approvals/auto-review.ts#L603)
 
 ### ✅ Desatendido
-  - “Keeps working while your computer is off.” — https://rakazo.com
-  - “Run a bot on a schedule, from an email, or from a webhook, and see every run.” — https://github.com/elie222/rakazo#readme
+  - [El revisor vuelve a intentar una decisión ilegible y escala al dueño. Evita avanzar a ciegas, aunque puede detener el trabajo.](https://github.com/elie222/rakazo/blob/a8377575f57d0f881803ca7944241062fc5d121f/packages/adapters/src/approvals/auto-review.ts#L603)
 
 ## Puntuación
 
-Grok Score: **87.8** · Tier **S** · ADN **100**
+Grok Score: **86.9** · Tier **S** · ADN **100**
 
-- **capacidad**: 86/100
-- **autonomia**: 82/100
-- **computadora**: 88/100
-- **memoria**: 92/100
-- **rutinas**: 90/100
-- **equipo**: 90/100
-- **confianza**: 96/100
-- **producto**: 84/100
+- **Capacidad** · 89/100
+- **Autonomía** · 85/100
+- **Uso de PC** · 84/100
+- **Memoria** · 86/100
+- **Rutinas** · 89/100
+- **Bots y equipo** · 88/100
+- **Control y permisos** · 90/100
+- **Interfaz** · 86/100
 
 ## Fortalezas
 
-- Bots persistentes con computadora, navegador y escritorio
-- Grupos, delegación y subagentes
-- Rutinas, memoria, miles de apps y MCP
-- Web, escritorio, iPhone/iPad y Android
-- Auto Review contra prompt injection tras contenido externo, cifrado en reposo y bots que se unen a reuniones con transcripción
+- Destaca para encadenar encargos con supervisión.
 
 ## Lo que le falta / riesgos
 
-- Self-hosting requiere Docker y varios secretos
-- Muchas integraciones dependen de Composio/Pipedream
-- Producto en evolución con 218 issues abiertos
+- La observación de la pantalla no garantiza que el equipo acepte entradas.
 
-## Comparación con el listón
+## Perfil, rutinas y control
 
-Cubre casi todas las piezas de Grok Bot con más adopción y multiplataforma; le falta madurez operativa y evidencias públicas de escala.
+Bots con memoria e historial por hilo. Horarios, correo y webhooks. Revisión automática con escalado al dueño.
 
 ## Fuentes consultadas
 
-- [Repositorio GitHub](https://github.com/elie222/rakazo) · consultado 2026-12-10
-- [Web oficial](https://rakazo.com) · consultado 2026-12-10
-- [README](https://github.com/elie222/rakazo#readme) · consultado 2026-12-10
-- [Releases](https://github.com/elie222/rakazo/releases) · consultado 2026-12-10
+- [Repositorio GitHub](https://github.com/elie222/rakazo) · consultado 2026-12-26
+- [README de la revisión](https://github.com/elie222/rakazo/blob/a8377575f57d0f881803ca7944241062fc5d121f/README.md) · consultado 2026-12-26
+- [Licencia publicada](https://github.com/elie222/rakazo/blob/a8377575f57d0f881803ca7944241062fc5d121f/LICENSE) · consultado 2026-12-26
+- [Publicaciones en GitHub](https://github.com/elie222/rakazo/releases) · consultado 2026-12-26
+- [Rama principal al corte](https://github.com/elie222/rakazo/commit/26d364918be33c61adf031cb39bf476384ac9e43) · consultado 2026-12-26
+- [Publicación v0.44.1](https://github.com/elie222/rakazo/releases/tag/v0.44.1) · consultado 2026-12-26
+- [auto-review.ts · L603](https://github.com/elie222/rakazo/blob/a8377575f57d0f881803ca7944241062fc5d121f/packages/adapters/src/approvals/auto-review.ts#L603) · consultado 2026-12-26
+- [bot-messages.ts · L255](https://github.com/elie222/rakazo/blob/a8377575f57d0f881803ca7944241062fc5d121f/packages/adapters/src/messaging/bot-messages.ts#L255) · consultado 2026-12-26
+- [routine-run-history.tsx · L61](https://github.com/elie222/rakazo/blob/a8377575f57d0f881803ca7944241062fc5d121f/apps/mobile/components/routines/routine-run-history.tsx#L61) · consultado 2026-12-26
+- [computer.ts · L237](https://github.com/elie222/rakazo/blob/a8377575f57d0f881803ca7944241062fc5d121f/apps/api/src/routes/computer.ts#L237) · consultado 2026-12-26
+- [user-computer-tools.ts · L17](https://github.com/elie222/rakazo/blob/a8377575f57d0f881803ca7944241062fc5d121f/packages/adapters/src/computers/host/user-computer-tools.ts#L17) · consultado 2026-12-26
+- [routines.ts · L267](https://github.com/elie222/rakazo/blob/a8377575f57d0f881803ca7944241062fc5d121f/apps/api/src/routines/routines.ts#L267) · consultado 2026-12-26
+- [Reddit](https://www.reddit.com/r/AIToolTalks/comments/1yu8457/is_openai_better_than_rakazo/) · consultado 2026-12-26
+- [Reporte en GitHub #10914](https://github.com/elie222/rakazo/issues/10914) · consultado 2026-12-26
+- [memory.ts · L94](https://github.com/elie222/rakazo/blob/a8377575f57d0f881803ca7944241062fc5d121f/apps/api/src/routes/memory.ts#L94) · consultado 2026-12-26
 
 ---
 
-_Investigación documental: README del repositorio, web oficial, releases y snapshot previo del pipeline. No se instaló ni se probó el producto en una tarea real. Las citas son literales de las fuentes enlazadas._
+_Revisión editorial estática de una muestra de código, documentación y experiencias públicas. Los hallazgos están resumidos. No se instalaron los agentes ni se midió una tasa de éxito._

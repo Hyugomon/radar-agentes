@@ -1,0 +1,74 @@
+[
+  {
+    "label": "Repositorio GitHub",
+    "url": "https://github.com/CoWork-OS/CoWork-OS",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "README de la revisión",
+    "url": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Licencia publicada",
+    "url": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/LICENSE",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicaciones en GitHub",
+    "url": "https://github.com/CoWork-OS/CoWork-OS/releases",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/CoWork-OS/CoWork-OS/commit/1414700ddbf93b128ff4a4c4112acf3627b07ed8",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación v0.5.66",
+    "url": "https://github.com/CoWork-OS/CoWork-OS/releases/tag/v0.5.66",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "run-recovery.ts · L156",
+    "url": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/src/electron/agent/runtime/run-recovery.ts#L156",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "delegated-outcome.ts · L24",
+    "url": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/src/electron/agent/runtime/delegated-outcome.ts#L24",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "ComputerUseApprovalDialog.tsx · L67",
+    "url": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/src/renderer/components/ComputerUseApprovalDialog.tsx#L67",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "computer-use-tools.ts · L894",
+    "url": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/src/electron/agent/tools/computer-use-tools.ts#L894",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "bot-turn-recovery.ts · L66",
+    "url": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/src/electron/agents/bot-turn-recovery.ts#L66",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Reporte en GitHub #1350",
+    "url": "https://github.com/CoWork-OS/CoWork-OS/issues/1350",
+    "kind": "issue",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "memory-tools.ts · L488",
+    "url": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/src/electron/agent/tools/memory-tools.ts#L488",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  }
+]

@@ -1,87 +1,826 @@
 {
   "repo": "milind-soni/OpenMausBot",
-  "source": "releases.atom",
-  "checked_at": "2026-12-10",
+  "source": "GitHub REST",
+  "checked_at": "2026-12-26",
   "entries": [
     {
-      "tag": "v0.1.201",
-      "title": "OpenMausBot 0.1.201",
-      "date": "2026-12-10",
-      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.201",
+      "tag": "v0.1.221",
+      "date": "2026-12-26",
       "pre": false,
-      "note": "Before you update Rolling back: remove script routines first. This release writes the same data format as 0.1.200, so going back is safe, but 0.1.200 and older run a script routine as a plain AI routine on every tick. Connected apps on a Cloud. Clouds that re-registered with Composio after the Dec 3 service-address change kept a new, empty user. On those Clouds, reconnect the apps (or ask us to re-link them). Bots can no longer remove an app's connection. Skill Finder. Every bot's skills now live on one page, Skill Finder in the sidebar. \"Manage all skills\" in a bot's Skills settings opens it. Shorter replies. Bots now answer short and scannable by default. Operators: leave OMB_EXTENSION_IDS unset for now. Sign-in for the MausBot Chrome extension stays off until its follow-up ships. What's Changed Other changes feat(hermes): expose reasoning effort levels for the Hermes engine by @darthm"
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.221",
+      "published_at": "2026-12-26T19:38:57Z"
+    },
+    {
+      "tag": "v0.1.220",
+      "date": "2026-12-26",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.220",
+      "published_at": "2026-12-26T09:52:43Z"
+    },
+    {
+      "tag": "v0.1.219",
+      "date": "2026-12-26",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.219",
+      "published_at": "2026-12-26T02:38:29Z"
+    },
+    {
+      "tag": "v0.1.218",
+      "date": "2026-12-25",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.218",
+      "published_at": "2026-12-25T22:59:22Z"
+    },
+    {
+      "tag": "v0.1.217",
+      "date": "2026-12-25",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.217",
+      "published_at": "2026-12-25T05:19:18Z"
+    },
+    {
+      "tag": "v0.1.216",
+      "date": "2026-12-24",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.216",
+      "published_at": "2026-12-24T10:18:12Z"
+    },
+    {
+      "tag": "v0.1.215",
+      "date": "2026-12-23",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.215",
+      "published_at": "2026-12-23T00:14:52Z"
+    },
+    {
+      "tag": "v0.1.213",
+      "date": "2026-12-20",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.213",
+      "published_at": "2026-12-20T07:44:02Z"
+    },
+    {
+      "tag": "v0.1.212",
+      "date": "2026-12-19",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.212",
+      "published_at": "2026-12-19T10:31:46Z"
+    },
+    {
+      "tag": "v0.1.211",
+      "date": "2026-12-18",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.211",
+      "published_at": "2026-12-18T17:12:46Z"
+    },
+    {
+      "tag": "mausbot-sdk-v0.2.0-rc.3",
+      "date": "2026-12-18",
+      "pre": true,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/mausbot-sdk-v0.2.0-rc.3",
+      "published_at": "2026-12-18T11:23:48Z"
+    },
+    {
+      "tag": "mausbot-sdk-v0.2.0-rc.2",
+      "date": "2026-12-18",
+      "pre": true,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/mausbot-sdk-v0.2.0-rc.2",
+      "published_at": "2026-12-18T10:25:08Z"
+    },
+    {
+      "tag": "mausbot-sdk-v0.2.0-rc.1",
+      "date": "2026-12-18",
+      "pre": true,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/mausbot-sdk-v0.2.0-rc.1",
+      "published_at": "2026-12-18T10:08:49Z"
+    },
+    {
+      "tag": "v0.1.210",
+      "date": "2026-12-17",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.210",
+      "published_at": "2026-12-17T19:48:24Z"
+    },
+    {
+      "tag": "v0.1.209",
+      "date": "2026-12-16",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.209",
+      "published_at": "2026-12-16T18:45:24Z"
+    },
+    {
+      "tag": "v0.1.208",
+      "date": "2026-12-16",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.208",
+      "published_at": "2026-12-16T08:02:33Z"
+    },
+    {
+      "tag": "v0.1.207",
+      "date": "2026-12-15",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.207",
+      "published_at": "2026-12-15T19:20:51Z"
+    },
+    {
+      "tag": "v0.1.206",
+      "date": "2026-12-13",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.206",
+      "published_at": "2026-12-13T09:36:32Z"
+    },
+    {
+      "tag": "v0.1.205",
+      "date": "2026-12-12",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.205",
+      "published_at": "2026-12-12T16:51:00Z"
+    },
+    {
+      "tag": "v0.1.204",
+      "date": "2026-12-12",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.204",
+      "published_at": "2026-12-12T01:46:18Z"
+    },
+    {
+      "tag": "v0.1.203",
+      "date": "2026-12-11",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.203",
+      "published_at": "2026-12-11T19:35:29Z"
+    },
+    {
+      "tag": "v0.1.202",
+      "date": "2026-12-11",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.202",
+      "published_at": "2026-12-11T17:24:00Z"
+    },
+    {
+      "tag": "v0.1.201",
+      "date": "2026-12-10",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.201",
+      "published_at": "2026-12-10T13:05:12Z"
     },
     {
       "tag": "v0.1.200",
-      "title": "OpenMausBot 0.1.200",
       "date": "2026-12-09",
-      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.200",
       "pre": false,
-      "note": "Before you update Safe to roll back. Going back to 0.1.199 on the same data folder is safe: this release can read a newer storage format, but it still writes the one 0.1.199 reads. The bot panel is redesigned in Simple mode. It opens on Activity (threads, routines and the computer). The gear in its header opens Bot settings , a short list where each row opens its own pop-up. Requests to the model are about 1 KB larger , because bots can now install several skills at once with a single approval. What's Changed Other changes perf(claude): name each new session, so the CLI makes no title call per turn by @harsipsum in #9079 fix(avatar): hide photo crops for mascot bots and label expressions on hover by @AdityaUmale in #9115 fix(podman): --local-vm runs Local VM desktops on the rootless Podman service by @AdityaUmale in #9110 fix(sidebar): name the open card a waiting bot rests on by @Aditya"
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.200",
+      "published_at": "2026-12-09T07:28:25Z"
     },
     {
       "tag": "v0.1.199",
-      "title": "OpenMausBot 0.1.199",
       "date": "2026-12-08",
-      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.199",
       "pre": false,
-      "note": "Before you update Office network connector security fix. Allow-list entries written with leading zeros (for example 10.01.2.0/24 ) now fail closed. The Cloud side is fixed as soon as your Cloud updates. If your office runs a network connector downloaded before this release, download the connector again : older connectors keep the old behaviour. ( #8961 , #8989 ) Safe to roll back. Going back to 0.1.198 on the same data folder is safe: this release's new conversation storage leaves the older file in place. \"Keep an eye on my day\" now watches one mail and calendar account, chosen in Edit automation. ( #8941 ) What's Changed Other changes Sidebar: every place that's yours in one list (behind a flag) by @milind-soni in #8733 cloud browser: send a runner session's calls and reads to its runner by @milind-soni in #8811 Settings: a switch for each of your own places, in Advanced (behind a flag)"
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.199",
+      "published_at": "2026-12-08T07:26:47Z"
     },
     {
       "tag": "v0.1.198",
-      "title": "OpenMausBot 0.1.198",
       "date": "2026-12-06",
-      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.198",
       "pre": false,
-      "note": "What's new in 0.1.198 New Script Skill Burgers. A bot can save a repeatable job as a short program inside a skill and run it by name, stopping only where it needs your judgement. ( #8736 ) Long jobs on a cloud computer. A Script Skill Burger can start a long command on a cloud computer. The job keeps going after the turn ends and reports back when it's done. ( #8754 ) Sign in with Composio and use your Composio For You apps. ( #8780 ) Team map is back in Simple's account menu everywhere (not only on a Team Cloud), and it has its own button on the rail. ( #8761 ) Matte finishes. The desktop app icon has a Matte finish, the cursor mascot has finishes too, and new bots start in Matte. ( #8591 , #8551 , #8807 ) Change a My Cloud bot's model from this computer's page. ( #8745 ) Choose a bot's image model. Messages with pictures go to the image model you pick for that bot. ( #8669 , #8671 ) Up"
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.198",
+      "published_at": "2026-12-06T12:12:45Z"
     },
     {
       "tag": "v0.1.197",
-      "title": "OpenMausBot 0.1.197",
       "date": "2026-12-05",
-      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.197",
       "pre": false,
-      "note": "What's new in 0.1.197 A fix release for servers of your own. Fixes A Cloud with many routines no longer freezes. A check that ran for every routine line of a conversation, and again for every conversation in a list, listed every routine each time, holding the Cloud for minutes, and the freeze came back after a restart. It now runs once per list and is quick. Claude and Grok Build work again on a server installed with npm, including servers set up from Settings → Devices → Your own server. The server's package was missing the Claude Agent SDK (since 0.1.195) and Grok Build's SDK (since 0.1.194), so every turn failed with \"Cannot find module\". Sign in to your ChatGPT plan on a server of your own from any device. On a VPS or another computer set up as a server, the ChatGPT plan card now shows a code to enter on OpenAI's page, as a Cloud does, instead of asking you to finish in a browser on "
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.197",
+      "published_at": "2026-12-05T23:00:19Z"
     },
     {
       "tag": "v0.1.196",
-      "title": "OpenMausBot 0.1.196",
       "date": "2026-12-05",
-      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.196",
       "pre": false,
-      "note": "What's new in 0.1.196 Grok (SuperGrok) is back Grok (SuperGrok) is back, next to Grok Build. If you pay for SuperGrok or SuperGrok Heavy, Grok Build may treat your account as free and refuse it. Grok (SuperGrok) runs the Grok CLI you're signed in to, so your subscription works in MausBot again, and Grok bots you set up before 0.1.194 come back by themselves. Sign in from Settings → AI → Grok (SuperGrok). On a Cloud it's offered where the Grok CLI is installed. Usage says it doesn't report remaining usage. Grok Build bots can control this computer at Full access. Fixes Bots with thousands of conversations no longer freeze the server at each turn. Clouds with no connected apps wake far less often. Setting up your own server over SSH: old versions are cleaned up, a newer server is never downgraded, and Uninstall and Make my home ask first. Tailscale: when sharing lands on port 8443 or 10000"
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.196",
+      "published_at": "2026-12-05T15:24:42Z"
     },
     {
       "tag": "v0.1.195",
-      "title": "OpenMausBot 0.1.195",
       "date": "2026-12-04",
-      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.195",
       "pre": false,
-      "note": "What's new in 0.1.195 Claude on the official Claude Agent SDK Claude bots now run on Anthropic's official Claude Agent SDK, using the Claude Code you installed. Existing Claude bots keep working with no setup, and their conversations carry on. On your own computer, sign in with Terminal. In Settings → AI → Claude, Sign in with Terminal opens your terminal to sign in, or you can copy the command or use an API key. MausBot notices an existing sign-in, a finished sign-in and a sign-out on its own, with no restart. The card shows who is signed in and on which plan, and a banner says when your sign-in is about to end. On a Cloud, a phone or a remote browser, signing in takes two steps: open Claude's sign-in, then paste the code Claude shows. The code goes only to Claude Code and is never kept. Pasting a code in the app is now only for these; on your own computer you use Terminal. Team chats o"
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.195",
+      "published_at": "2026-12-04T21:08:56Z"
     },
     {
       "tag": "v0.1.194",
-      "title": "OpenMausBot 0.1.194",
       "date": "2026-12-04",
-      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.194",
       "pre": false,
-      "note": "What's new in 0.1.194 Grok Build Grok and Cursor are now one engine: Grok Build. It runs on the official SDK, which comes with the app, so there's nothing to install. Set it up fresh. Go to Settings → AI → Grok Build → Sign in to Grok Build, and finish signing in in any browser, on this computer or another device. This works from a Team Cloud, My Cloud or your own server too. You can also use a Cursor API key ( CURSOR_API_KEY ) instead of signing in. Old Grok and Cursor setups don't move over. Bots that used them ask you to choose an engine, and your old conversations stay readable. Grok Build usage isn't shown in Usage. It shows as \"not available\", with a link to Cursor's usage page. There are no MausBot approval cards on Grok Build. At Ask and Auto, Grok Build's own reviewer checks its actions. Grok Build doesn't control the computer MausBot runs on; Cloud and VM computers and the brow"
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.194",
+      "published_at": "2026-12-04T06:32:52Z"
     },
     {
       "tag": "v0.1.193",
-      "title": "OpenMausBot 0.1.193",
       "date": "2026-12-03",
-      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.193",
       "pre": false,
-      "note": "What's new in 0.1.193 Sign-ins that follow the providers' rules Gemini and Antigravity sign in only through Google's official CLIs. MausBot never reads or reuses Google sign-in tokens. Antigravity runs on Google's agy CLI (1.5.1 or newer). If you were on the older Classic runtime, update the CLI and sign in with Google once more. Antigravity no longer shows usage limits in Usage, because Google doesn't offer them to other apps. ChatGPT plan has its own sign-in again. Bots that were running on it through your Codex login move to Codex automatically. A ChatGPT plan's remaining usage shows as unavailable, with a link to ChatGPT's Usage page. Team Cloud: Kimi stays signed in. Kimi could stop answering a few minutes after each sign-in on a team Cloud; it now keeps its renewed sign-in. An expired sign-in says \"Sign in again\" instead of finishing without a reply. Teams that hit this need to sig"
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.193",
+      "published_at": "2026-12-03T07:33:41Z"
     },
     {
       "tag": "v0.1.192",
-      "title": "OpenMausBot 0.1.192",
       "date": "2026-12-02",
-      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.192",
       "pre": false,
-      "note": "What's new in 0.1.192 Faster everywhere The app starts faster and does less in the background. The main download is about 200 kB smaller. Screens that are rarely used, such as calls, search, image preview and the Cloud purchase steps, load when you first open them. Sidebar rows, cards and settings redraw only when what they show changes, and background checks pause while the window is hidden. Snappier menus and chat: menus open on press and close at once, switching chats settles in one frame, a sent message draws one bubble that doesn't jump, and long replies stream at an even pace. A cleaner message box that sits in its own cutout above the chat. The server keeps less in memory (its caches are now bounded) and reuses database statements. The apps broker answers faster. Desktop No more pairing screen at launch. The app's own messages to its server can no longer be lost at start, the scre"
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.192",
+      "published_at": "2026-12-02T06:23:08Z"
+    },
+    {
+      "tag": "v0.1.190",
+      "date": "2026-12-01",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.190",
+      "published_at": "2026-12-01T11:15:49Z"
+    },
+    {
+      "tag": "v0.1.187",
+      "date": "2026-11-29",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.187",
+      "published_at": "2026-11-29T07:01:49Z"
+    },
+    {
+      "tag": "v0.1.186",
+      "date": "2026-11-27",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.186",
+      "published_at": "2026-11-27T20:54:59Z"
+    },
+    {
+      "tag": "v0.1.184",
+      "date": "2026-11-26",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.184",
+      "published_at": "2026-11-26T23:22:08Z"
+    },
+    {
+      "tag": "v0.1.182",
+      "date": "2026-11-26",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.182",
+      "published_at": "2026-11-26T14:45:02Z"
+    },
+    {
+      "tag": "v0.1.181",
+      "date": "2026-11-25",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.181",
+      "published_at": "2026-11-25T17:46:37Z"
+    },
+    {
+      "tag": "v0.1.180",
+      "date": "2026-11-24",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.180",
+      "published_at": "2026-11-24T12:05:11Z"
+    },
+    {
+      "tag": "v0.1.178",
+      "date": "2026-11-23",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.178",
+      "published_at": "2026-11-23T23:43:31Z"
+    },
+    {
+      "tag": "v0.1.177",
+      "date": "2026-11-22",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.177",
+      "published_at": "2026-11-22T16:22:19Z"
+    },
+    {
+      "tag": "v0.1.176",
+      "date": "2026-11-21",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.176",
+      "published_at": "2026-11-21T21:30:49Z"
+    },
+    {
+      "tag": "v0.1.175",
+      "date": "2026-11-21",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.175",
+      "published_at": "2026-11-21T05:17:00Z"
+    },
+    {
+      "tag": "v0.1.173",
+      "date": "2026-11-19",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.173",
+      "published_at": "2026-11-19T23:52:37Z"
+    },
+    {
+      "tag": "v0.1.171",
+      "date": "2026-11-19",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.171",
+      "published_at": "2026-11-19T15:13:09Z"
+    },
+    {
+      "tag": "v0.1.170",
+      "date": "2026-11-19",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.170",
+      "published_at": "2026-11-19T07:51:51Z"
+    },
+    {
+      "tag": "v0.1.169",
+      "date": "2026-11-17",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.169",
+      "published_at": "2026-11-17T20:13:30Z"
+    },
+    {
+      "tag": "v0.1.167",
+      "date": "2026-11-17",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.167",
+      "published_at": "2026-11-17T17:39:06Z"
+    },
+    {
+      "tag": "v0.1.166",
+      "date": "2026-11-17",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.166",
+      "published_at": "2026-11-17T10:21:08Z"
+    },
+    {
+      "tag": "v0.1.165",
+      "date": "2026-11-16",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.165",
+      "published_at": "2026-11-16T19:04:47Z"
+    },
+    {
+      "tag": "v0.1.161",
+      "date": "2026-11-15",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.161",
+      "published_at": "2026-11-15T21:43:29Z"
+    },
+    {
+      "tag": "v0.1.160",
+      "date": "2026-11-15",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.160",
+      "published_at": "2026-11-15T11:17:28Z"
+    },
+    {
+      "tag": "v0.1.158",
+      "date": "2026-11-14",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.158",
+      "published_at": "2026-11-14T09:05:27Z"
+    },
+    {
+      "tag": "v0.1.155",
+      "date": "2026-11-13",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.155",
+      "published_at": "2026-11-13T11:33:22Z"
+    },
+    {
+      "tag": "v0.1.154",
+      "date": "2026-11-12",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.154",
+      "published_at": "2026-11-12T00:19:37Z"
+    },
+    {
+      "tag": "v0.1.153",
+      "date": "2026-11-11",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.153",
+      "published_at": "2026-11-11T13:24:23Z"
+    },
+    {
+      "tag": "v0.1.152",
+      "date": "2026-11-10",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.152",
+      "published_at": "2026-11-10T19:57:50Z"
+    },
+    {
+      "tag": "v0.1.151",
+      "date": "2026-11-09",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.151",
+      "published_at": "2026-11-09T22:56:49Z"
+    },
+    {
+      "tag": "v0.1.150",
+      "date": "2026-11-09",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.150",
+      "published_at": "2026-11-09T03:26:23Z"
+    },
+    {
+      "tag": "v0.1.149",
+      "date": "2026-11-08",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.149",
+      "published_at": "2026-11-08T12:36:46Z"
+    },
+    {
+      "tag": "v0.1.148",
+      "date": "2026-11-07",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.148",
+      "published_at": "2026-11-07T21:50:56Z"
+    },
+    {
+      "tag": "v0.1.147",
+      "date": "2026-11-07",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.147",
+      "published_at": "2026-11-07T17:12:56Z"
+    },
+    {
+      "tag": "v0.1.146",
+      "date": "2026-11-07",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.146",
+      "published_at": "2026-11-07T05:10:45Z"
+    },
+    {
+      "tag": "v0.1.145",
+      "date": "2026-11-06",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.145",
+      "published_at": "2026-11-06T22:52:51Z"
+    },
+    {
+      "tag": "v0.1.144",
+      "date": "2026-11-06",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.144",
+      "published_at": "2026-11-06T18:22:28Z"
+    },
+    {
+      "tag": "v0.1.143",
+      "date": "2026-11-06",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.143",
+      "published_at": "2026-11-06T09:40:54Z"
+    },
+    {
+      "tag": "v0.1.142",
+      "date": "2026-11-05",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.142",
+      "published_at": "2026-11-05T23:10:51Z"
+    },
+    {
+      "tag": "v0.1.141",
+      "date": "2026-11-05",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.141",
+      "published_at": "2026-11-05T07:35:57Z"
+    },
+    {
+      "tag": "v0.1.140",
+      "date": "2026-11-03",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.140",
+      "published_at": "2026-11-03T19:57:45Z"
+    },
+    {
+      "tag": "v0.1.139",
+      "date": "2026-11-03",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.139",
+      "published_at": "2026-11-03T02:04:53Z"
+    },
+    {
+      "tag": "v0.1.138",
+      "date": "2026-11-02",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.138",
+      "published_at": "2026-11-02T03:16:35Z"
+    },
+    {
+      "tag": "v0.1.137",
+      "date": "2026-11-01",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.137",
+      "published_at": "2026-11-01T06:20:03Z"
+    },
+    {
+      "tag": "v0.1.136",
+      "date": "2026-10-31",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.136",
+      "published_at": "2026-10-31T23:27:12Z"
+    },
+    {
+      "tag": "v0.1.135",
+      "date": "2026-10-31",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.135",
+      "published_at": "2026-10-31T07:51:30Z"
+    },
+    {
+      "tag": "v0.1.134",
+      "date": "2026-10-30",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.134",
+      "published_at": "2026-10-30T00:37:07Z"
+    },
+    {
+      "tag": "v0.1.133",
+      "date": "2026-10-29",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.133",
+      "published_at": "2026-10-29T20:22:50Z"
+    },
+    {
+      "tag": "v0.1.132",
+      "date": "2026-10-29",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.132",
+      "published_at": "2026-10-29T07:12:32Z"
+    },
+    {
+      "tag": "v0.1.131",
+      "date": "2026-10-28",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.131",
+      "published_at": "2026-10-28T22:20:03Z"
+    },
+    {
+      "tag": "v0.1.130",
+      "date": "2026-10-27",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.130",
+      "published_at": "2026-10-27T21:43:58Z"
+    },
+    {
+      "tag": "v0.1.129",
+      "date": "2026-10-27",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.129",
+      "published_at": "2026-10-27T11:32:05Z"
+    },
+    {
+      "tag": "v0.1.128",
+      "date": "2026-10-27",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.128",
+      "published_at": "2026-10-27T08:34:25Z"
+    },
+    {
+      "tag": "v0.1.127",
+      "date": "2026-10-24",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.127",
+      "published_at": "2026-10-24T19:45:49Z"
+    },
+    {
+      "tag": "v0.1.126",
+      "date": "2026-10-24",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.126",
+      "published_at": "2026-10-24T12:03:56Z"
+    },
+    {
+      "tag": "v0.1.125",
+      "date": "2026-10-23",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.125",
+      "published_at": "2026-10-23T16:55:06Z"
+    },
+    {
+      "tag": "v0.1.124",
+      "date": "2026-10-23",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.124",
+      "published_at": "2026-10-23T10:34:23Z"
+    },
+    {
+      "tag": "v0.1.123",
+      "date": "2026-10-22",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.123",
+      "published_at": "2026-10-22T21:02:52Z"
+    },
+    {
+      "tag": "v0.1.122",
+      "date": "2026-10-22",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.122",
+      "published_at": "2026-10-22T13:34:41Z"
+    },
+    {
+      "tag": "v0.1.121",
+      "date": "2026-10-21",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.121",
+      "published_at": "2026-10-21T15:07:15Z"
+    },
+    {
+      "tag": "v0.1.120",
+      "date": "2026-10-20",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.120",
+      "published_at": "2026-10-20T22:20:58Z"
+    },
+    {
+      "tag": "v0.1.119",
+      "date": "2026-10-20",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.119",
+      "published_at": "2026-10-20T13:46:04Z"
+    },
+    {
+      "tag": "v0.1.118",
+      "date": "2026-10-19",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.118",
+      "published_at": "2026-10-19T21:48:36Z"
+    },
+    {
+      "tag": "v0.1.117",
+      "date": "2026-10-19",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.117",
+      "published_at": "2026-10-19T17:57:03Z"
+    },
+    {
+      "tag": "v0.1.116",
+      "date": "2026-10-18",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.116",
+      "published_at": "2026-10-18T20:00:43Z"
+    },
+    {
+      "tag": "v0.1.115",
+      "date": "2026-10-17",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.115",
+      "published_at": "2026-10-17T21:01:53Z"
+    },
+    {
+      "tag": "v0.1.114",
+      "date": "2026-10-16",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.114",
+      "published_at": "2026-10-16T20:44:07Z"
+    },
+    {
+      "tag": "v0.1.113",
+      "date": "2026-10-16",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.113",
+      "published_at": "2026-10-16T12:00:10Z"
+    },
+    {
+      "tag": "v0.1.112",
+      "date": "2026-10-15",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.112",
+      "published_at": "2026-10-15T18:50:23Z"
+    },
+    {
+      "tag": "v0.1.111",
+      "date": "2026-10-15",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.111",
+      "published_at": "2026-10-15T06:55:55Z"
+    },
+    {
+      "tag": "v0.1.110",
+      "date": "2026-10-15",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.110",
+      "published_at": "2026-10-15T02:18:33Z"
+    },
+    {
+      "tag": "v0.1.109",
+      "date": "2026-10-14",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.109",
+      "published_at": "2026-10-14T15:27:34Z"
+    },
+    {
+      "tag": "v0.1.108",
+      "date": "2026-10-13",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.108",
+      "published_at": "2026-10-13T09:42:00Z"
+    },
+    {
+      "tag": "v0.1.107",
+      "date": "2026-10-10",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.107",
+      "published_at": "2026-10-10T18:03:52Z"
+    },
+    {
+      "tag": "v0.1.104",
+      "date": "2026-10-09",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.104",
+      "published_at": "2026-10-09T22:39:02Z"
+    },
+    {
+      "tag": "v0.1.103",
+      "date": "2026-10-09",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.103",
+      "published_at": "2026-10-09T15:44:59Z"
+    },
+    {
+      "tag": "v0.1.102",
+      "date": "2026-10-08",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.102",
+      "published_at": "2026-10-08T21:14:24Z"
+    },
+    {
+      "tag": "v0.1.101",
+      "date": "2026-10-08",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.101",
+      "published_at": "2026-10-08T15:01:08Z"
+    },
+    {
+      "tag": "v0.1.100",
+      "date": "2026-10-07",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.100",
+      "published_at": "2026-10-07T20:21:54Z"
+    },
+    {
+      "tag": "v0.1.99",
+      "date": "2026-10-07",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.99",
+      "published_at": "2026-10-07T16:09:17Z"
+    },
+    {
+      "tag": "v0.1.98",
+      "date": "2026-10-07",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.98",
+      "published_at": "2026-10-07T00:32:52Z"
+    },
+    {
+      "tag": "v0.1.97",
+      "date": "2026-10-06",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.97",
+      "published_at": "2026-10-06T16:41:41Z"
+    },
+    {
+      "tag": "v0.1.96",
+      "date": "2026-10-05",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.96",
+      "published_at": "2026-10-05T11:36:51Z"
+    },
+    {
+      "tag": "v0.1.95",
+      "date": "2026-10-03",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.95",
+      "published_at": "2026-10-03T15:20:46Z"
+    },
+    {
+      "tag": "v0.1.94",
+      "date": "2026-10-02",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.94",
+      "published_at": "2026-10-02T19:41:21Z"
+    },
+    {
+      "tag": "v0.1.93",
+      "date": "2026-10-02",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.93",
+      "published_at": "2026-10-02T11:51:00Z"
+    },
+    {
+      "tag": "v0.1.92",
+      "date": "2026-10-01",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.92",
+      "published_at": "2026-10-01T14:41:48Z"
+    },
+    {
+      "tag": "v0.1.91",
+      "date": "2026-09-29",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.91",
+      "published_at": "2026-09-29T19:40:57Z"
+    },
+    {
+      "tag": "v0.1.90",
+      "date": "2026-09-29",
+      "pre": false,
+      "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.90",
+      "published_at": "2026-09-29T09:27:57Z"
     }
   ]
 }

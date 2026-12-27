@@ -5,10 +5,10 @@
   "homepage": "https://timon-ai.com",
   "license": "AGPL-3.0",
   "language": "TypeScript",
-  "stars": 964,
-  "forks": 120,
-  "open_issues": 86,
-  "pushed_at": "2026-12-10T18:07:08Z",
+  "stars": 1071,
+  "forks": 134,
+  "open_issues": 169,
+  "pushed_at": "2026-12-26T21:30:06Z",
   "created_at": "2026-11-06T17:30:24Z",
   "topics": [
     "ai-agents",
@@ -28,5 +28,7 @@
   ],
   "archived": false,
   "api_status": 200,
-  "fetched_at": "2026-12-10"
+  "fetched_at": "2026-12-26",
+  "default_branch": "main",
+  "head": "c5d205eaa52e2fdf9c7a445436f30e8089905382"
 }

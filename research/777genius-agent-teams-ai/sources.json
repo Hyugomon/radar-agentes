@@ -2,21 +2,67 @@
   {
     "label": "Repositorio GitHub",
     "url": "https://github.com/777genius/agent-teams-ai",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Web oficial",
-    "url": "https://agentteams.live",
-    "accessedAt": "2026-12-10"
+    "label": "README de la revisión",
+    "url": "https://github.com/777genius/agent-teams-ai/blob/970bb55c130213c98e563cea524b4f8b2c7afdff/README.md",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "README",
-    "url": "https://github.com/777genius/agent-teams-ai#readme",
-    "accessedAt": "2026-12-10"
+    "label": "Licencia publicada",
+    "url": "https://github.com/777genius/agent-teams-ai/blob/970bb55c130213c98e563cea524b4f8b2c7afdff/LICENSE",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Releases",
+    "label": "Publicaciones en GitHub",
     "url": "https://github.com/777genius/agent-teams-ai/releases",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/777genius/agent-teams-ai/commit/970bb55c130213c98e563cea524b4f8b2c7afdff",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación v2.19.0",
+    "url": "https://github.com/777genius/agent-teams-ai/releases/tag/v2.19.0",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "SchedulerService.ts · L725",
+    "url": "https://github.com/777genius/agent-teams-ai/blob/970bb55c130213c98e563cea524b4f8b2c7afdff/src/main/services/schedule/SchedulerService.ts#L725",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "TeamTaskWriter.ts · L96",
+    "url": "https://github.com/777genius/agent-teams-ai/blob/970bb55c130213c98e563cea524b4f8b2c7afdff/src/main/services/team/TeamTaskWriter.ts#L96",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "GraphTaskCard.tsx · L146",
+    "url": "https://github.com/777genius/agent-teams-ai/blob/970bb55c130213c98e563cea524b4f8b2c7afdff/src/features/agent-graph/renderer/ui/GraphTaskCard.tsx#L146",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "PtyTerminalService.ts · L50",
+    "url": "https://github.com/777genius/agent-teams-ai/blob/970bb55c130213c98e563cea524b4f8b2c7afdff/src/main/services/infrastructure/PtyTerminalService.ts#L50",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "RuntimeToolApprovalCoordinator.ts · L288",
+    "url": "https://github.com/777genius/agent-teams-ai/blob/970bb55c130213c98e563cea524b4f8b2c7afdff/src/main/services/team/approvals/RuntimeToolApprovalCoordinator.ts#L288",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Reporte en GitHub #1411",
+    "url": "https://github.com/777genius/agent-teams-ai/issues/1411",
+    "kind": "issue",
+    "accessedAt": "2026-12-26"
   }
 ]

@@ -1,87 +1,105 @@
 {
   "repo": "androoAGI/starnet",
-  "source": "releases.atom",
-  "checked_at": "2026-12-10",
+  "source": "GitHub REST",
+  "checked_at": "2026-12-26",
   "entries": [
     {
       "tag": "v0.16.0",
-      "title": "StarNet v0.16.0",
       "date": "2026-12-09",
-      "url": "https://github.com/androoAGI/starnet/releases/tag/v0.16.0",
       "pre": false,
-      "note": "Download Platform Installer Windows (x64) StarNet_0.16.0_x64-setup.exe macOS (Apple Silicon) StarNet_0.16.0_aarch64.dmg macOS (Intel) StarNet_0.16.0_x64.dmg These downloads are mirrored byte-for-byte from the validated StarNet distribution release. Already running StarNet? Update from inside the app; your crew, sessions, keys, and station remain in place. StarNet v0.16.0 This update makes StarNet easier to find your way around: SETTINGS, ABOUT YOU, the FIELD MANUAL and the dossier are now short lists of cards, and SETTINGS › USAGE shows a calendar of what your agents used. A new COMMS session opens on your active quest, agents can draw pictures in their replies, and your phone can send and see pictures. It also fixes save and loading problems you reported. Before you update Codex now reasons at medium by default. If you never picked a reasoning level for an agent on a ChatGPT sign-in, it"
+      "url": "https://github.com/androoAGI/starnet/releases/tag/v0.16.0",
+      "published_at": "2026-12-09T08:15:15Z"
     },
     {
       "tag": "v0.15.5",
-      "title": "StarNet v0.15.5",
       "date": "2026-11-30",
-      "url": "https://github.com/androoAGI/starnet/releases/tag/v0.15.5",
       "pre": false,
-      "note": "Download Platform Installer Windows (x64) StarNet_0.15.5_x64-setup.exe macOS (Apple Silicon) StarNet_0.15.5_aarch64.dmg macOS (Intel) StarNet_0.15.5_x64.dmg These downloads are mirrored byte-for-byte from the validated StarNet distribution release. Already running StarNet? Update from inside the app; your crew, sessions, keys, and station remain in place. StarNet v0.15.5 Turning Full Access on now gives an agent the whole computer, and an agent that 0.15.3 fenced to its project folders gets that reach back. This release also makes the sign-in token ceiling hold for a whole team run, puts quests to work on desktop stations, judges shell commands by the file they run instead of refusing them, opens a large station sooner, and fits the station on a phone. Before you update Full Access agents on TRUSTED PROJECT move to THIS COMPUTER, once. Until 0.15.0, Full Access reached the whole computer"
+      "url": "https://github.com/androoAGI/starnet/releases/tag/v0.15.5",
+      "published_at": "2026-11-30T05:14:03Z"
     },
     {
       "tag": "v0.15.4",
-      "title": "StarNet v0.15.4",
       "date": "2026-11-20",
-      "url": "https://github.com/androoAGI/starnet/releases/tag/v0.15.4",
       "pre": false,
-      "note": "Download Platform Installer Windows (x64) StarNet_0.15.4_x64-setup.exe macOS (Apple Silicon) StarNet_0.15.4_aarch64.dmg macOS (Intel) StarNet_0.15.4_x64.dmg These downloads are mirrored byte-for-byte from the validated StarNet distribution release. Already running StarNet? Update from inside the app; your crew, sessions, keys, and station remain in place. StarNet v0.15.4 Full Power no longer asks. In 0.15.3 an agent on Full Access asked before every command once its chat had read a web page, an email or a connector result, and the update itself switched Full Access off for every agent. This release takes both back. It also fixes a context meter that could lock a model out of new chats. Before you update Already on 0.15.3? Turn Full Access back on once. 0.15.3 set every agent that had FULL ACCESS back to ask first and turned FULL BYPASS off. This update cannot bring that back for you. Giv"
+      "url": "https://github.com/androoAGI/starnet/releases/tag/v0.15.4",
+      "published_at": "2026-11-20T00:19:36Z"
     },
     {
       "tag": "v0.15.3",
-      "title": "StarNet v0.15.3",
       "date": "2026-11-19",
+      "pre": false,
       "url": "https://github.com/androoAGI/starnet/releases/tag/v0.15.3",
-      "pre": false,
-      "note": "Download Platform Installer Windows (x64) StarNet_0.15.3_x64-setup.exe macOS (Apple Silicon) StarNet_0.15.3_aarch64.dmg macOS (Intel) StarNet_0.15.3_x64.dmg These downloads are mirrored byte-for-byte from the validated StarNet distribution release. Already running StarNet? Update from inside the app; your crew, sessions, keys, and station remain in place. StarNet v0.15.3 On first open after this update, every agent that had Full Access asks first again and FULL BYPASS is off. Their tools, connectors and reach are kept; give Full Access back by hand in each agent's dossier. This release also brings a new dashboard look, a restart that no longer stops on RESUME asking for a key while Claude Code is signed in, a confirmation for anything that gives lasting power, routine runs that no longer fill the session list, and a fix for older chat history that would not load. Before you update Agents"
-    },
-    {
-      "tag": "v0.15.2",
-      "title": "v0.15.2",
-      "date": "2026-11-18",
-      "url": "https://github.com/androoAGI/starnet/releases/tag/v0.15.2",
-      "pre": false,
-      "note": "qa(claims): re-lock the release surface for v0.15.2"
+      "published_at": "2026-11-19T08:32:09Z"
     },
     {
       "tag": "v0.15.0",
-      "title": "StarNet v0.15.0",
       "date": "2026-11-07",
-      "url": "https://github.com/androoAGI/starnet/releases/tag/v0.15.0",
       "pre": false,
-      "note": "Download Platform Installer Windows (x64) StarNet_0.15.0_x64-setup.exe macOS (Apple Silicon) StarNet_0.15.0_aarch64.dmg macOS (Intel) StarNet_0.15.0_x64.dmg These downloads are mirrored byte-for-byte from the validated StarNet distribution release. Already running StarNet? Update from inside the app; your crew, sessions, keys, and station remain in place. StarNet v0.15.0 This update improves StarNet's reliability, privacy, security and spending controls. Jobs now wait for your decision when a reviewer blocks them, deleting a chat clears far more of what the station kept from it, images of unknown cost are capped, and save files are much smaller for stations with a lot of chat history. It also adds steering an agent mid-task from COMMS, a recovery bundle for backing up your station, and a station designer with seven new floor plans. Upgrading, and going back The first save moves your stat"
+      "url": "https://github.com/androoAGI/starnet/releases/tag/v0.15.0",
+      "published_at": "2026-11-07T08:55:50Z"
     },
     {
       "tag": "v0.14.2",
-      "title": "StarNet v0.14.2",
       "date": "2026-10-31",
-      "url": "https://github.com/androoAGI/starnet/releases/tag/v0.14.2",
       "pre": false,
-      "note": "Download Platform Installer Windows (x64) StarNet_0.14.2_x64-setup.exe macOS (Apple Silicon) StarNet_0.14.2_aarch64.dmg macOS (Intel) StarNet_0.14.2_x64.dmg These downloads are mirrored byte-for-byte from the validated StarNet distribution release. Already running StarNet? Update from inside the app; your crew, sessions, keys, and station remain in place. StarNet v0.14.2 Stations without a voice key speak again: Microsoft's free voice had been refusing StarNet since mid-October. A key you pasted into a chat is no longer sent to your AI service from other chats and background work. YOUR FIRST TASK no longer covers the message box, Gmail goes straight to app-password setup, and skills keep their files; approving one sticks. The terminal gains /connect, FLOOR and /split. StarNet's send and upload tools now take files only from an agent's workspace or project folder. Voice is back Stations w"
+      "url": "https://github.com/androoAGI/starnet/releases/tag/v0.14.2",
+      "published_at": "2026-10-31T07:41:45Z"
     },
     {
       "tag": "v0.14.1",
-      "title": "StarNet v0.14.1",
       "date": "2026-10-26",
-      "url": "https://github.com/androoAGI/starnet/releases/tag/v0.14.1",
       "pre": false,
-      "note": "Download Platform Installer Windows (x64) StarNet_0.14.1_x64-setup.exe macOS (Apple Silicon) StarNet_0.14.1_aarch64.dmg macOS (Intel) StarNet_0.14.1_x64.dmg These downloads are mirrored byte-for-byte from the validated StarNet distribution release. Already running StarNet? Update from inside the app; your crew, sessions, keys, and station remain in place. StarNet v0.14.1 The stability update. It fixes the bugs you reported most since 0.14.0, starting with stations that stopped saving, and it makes StarNet quicker to open and easier to find your way around. Your station saves again Stations stop disappearing. If StarNet closed unexpectedly between two saves (a crash, a killed app, a Windows restart), the reopened window could have every later save refused, so the station file stopped updating while the app kept working, and a restart brought back an old station. The station now records wh"
+      "url": "https://github.com/androoAGI/starnet/releases/tag/v0.14.1",
+      "published_at": "2026-10-26T21:41:24Z"
     },
     {
       "tag": "v0.14.0",
-      "title": "StarNet v0.14.0",
       "date": "2026-10-25",
-      "url": "https://github.com/androoAGI/starnet/releases/tag/v0.14.0",
       "pre": false,
-      "note": "Download Platform Installer Windows (x64) StarNet_0.14.0_x64-setup.exe macOS (Apple Silicon) StarNet_0.14.0_aarch64.dmg macOS (Intel) StarNet_0.14.0_x64.dmg These downloads are mirrored byte-for-byte from the validated StarNet distribution release. Already running StarNet? Update from inside the app; your crew, sessions, keys, and station remain in place. StarNet v0.14.0 Before you update: save a station backup first (SETTINGS › APP &amp; BACKUP › STATION BACKUP keeps your agents, settings and connectors; your conversations stay in your station folder, which the installer keeps). If agents are working when you install, choose WAIT FOR AGENTS. If the save notice says \"Another window saved newer station changes\", the in-app update will keep saying \"try again in a moment\". Press Download this window's save (not Reload current station), close StarNet, install 0.14.0 with the installer from s"
+      "url": "https://github.com/androoAGI/starnet/releases/tag/v0.14.0",
+      "published_at": "2026-10-25T01:34:19Z"
     },
     {
       "tag": "v0.13.5",
-      "title": "StarNet v0.13.5",
       "date": "2026-10-16",
-      "url": "https://github.com/androoAGI/starnet/releases/tag/v0.13.5",
       "pre": false,
-      "note": "Download Platform Installer Windows (x64) StarNet_0.13.5_x64-setup.exe macOS (Apple Silicon) StarNet_0.13.5_aarch64.dmg macOS (Intel) StarNet_0.13.5_x64.dmg These downloads are mirrored byte-for-byte from the validated StarNet distribution release. Already running StarNet? Update from inside the app; your crew, sessions, keys, and station remain in place. StarNet v0.13.5 Before you update: if you might ever go back to 0.13.3 or older, save a station backup first (SETTINGS › APP &amp; BACKUP › STATION BACKUP). Older versions don't know SEND TO or SPLIT THE JOB and delete those settings the next time they save your station. If agents are working when you install, choose WAIT FOR AGENTS. The big one. 0.13.3 was security only; this is the feature update that was promised with it, polished end to end. Your agents can bring crew into a chat and hand work to each other, conveyor lines can hand "
+      "url": "https://github.com/androoAGI/starnet/releases/tag/v0.13.5",
+      "published_at": "2026-10-16T21:17:43Z"
+    },
+    {
+      "tag": "v0.13.3",
+      "date": "2026-10-13",
+      "pre": false,
+      "url": "https://github.com/androoAGI/starnet/releases/tag/v0.13.3",
+      "published_at": "2026-10-13T02:28:08Z"
+    },
+    {
+      "tag": "v0.13.2",
+      "date": "2026-10-09",
+      "pre": false,
+      "url": "https://github.com/androoAGI/starnet/releases/tag/v0.13.2",
+      "published_at": "2026-10-09T05:40:50Z"
+    },
+    {
+      "tag": "v0.13.1",
+      "date": "2026-10-04",
+      "pre": false,
+      "url": "https://github.com/androoAGI/starnet/releases/tag/v0.13.1",
+      "published_at": "2026-10-04T19:39:39Z"
+    },
+    {
+      "tag": "v0.13.0",
+      "date": "2026-10-03",
+      "pre": false,
+      "url": "https://github.com/androoAGI/starnet/releases/tag/v0.13.0",
+      "published_at": "2026-10-03T23:10:37Z"
+    },
+    {
+      "tag": "v0.12.5",
+      "date": "2026-09-28",
+      "pre": false,
+      "url": "https://github.com/androoAGI/starnet/releases/tag/v0.12.5",
+      "published_at": "2026-09-28T02:23:40Z"
     }
   ]
 }

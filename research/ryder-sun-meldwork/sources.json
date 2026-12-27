@@ -2,21 +2,67 @@
   {
     "label": "Repositorio GitHub",
     "url": "https://github.com/Ryder-Sun/Meldwork",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Web oficial",
-    "url": "https://ryder-sun.github.io/Meldwork/",
-    "accessedAt": "2026-12-10"
+    "label": "README de la revisión",
+    "url": "https://github.com/Ryder-Sun/Meldwork/blob/db9b6c84cbb1c86f3e3facf3cbebdcd6f1f79397/README.md",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "README",
-    "url": "https://github.com/Ryder-Sun/Meldwork#readme",
-    "accessedAt": "2026-12-10"
+    "label": "Licencia publicada",
+    "url": "https://github.com/Ryder-Sun/Meldwork/blob/db9b6c84cbb1c86f3e3facf3cbebdcd6f1f79397/LICENSE",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Releases",
+    "label": "Publicaciones en GitHub",
     "url": "https://github.com/Ryder-Sun/Meldwork/releases",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/Ryder-Sun/Meldwork/commit/db9b6c84cbb1c86f3e3facf3cbebdcd6f1f79397",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación Meldwork-V1.0.9",
+    "url": "https://github.com/Ryder-Sun/Meldwork/releases/tag/Meldwork-V1.0.9",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "local-workspace-auto-runner-recovery.cjs · L201",
+    "url": "https://github.com/Ryder-Sun/Meldwork/blob/db9b6c84cbb1c86f3e3facf3cbebdcd6f1f79397/desktop/src/workspace/local-workspace-auto-runner-recovery.cjs#L201",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "orchestration-v4-records.cjs · L1675",
+    "url": "https://github.com/Ryder-Sun/Meldwork/blob/db9b6c84cbb1c86f3e3facf3cbebdcd6f1f79397/desktop/src/collaboration/orchestration-v4-records.cjs#L1675",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "conversationControllers.js · L15",
+    "url": "https://github.com/Ryder-Sun/Meldwork/blob/db9b6c84cbb1c86f3e3facf3cbebdcd6f1f79397/frontend/src/conversationControllers.js#L15",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "cli-acp-runner.cjs · L545",
+    "url": "https://github.com/Ryder-Sun/Meldwork/blob/db9b6c84cbb1c86f3e3facf3cbebdcd6f1f79397/desktop/src/agents/cli/cli-acp-runner.cjs#L545",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "run-permission-cap.cjs · L14",
+    "url": "https://github.com/Ryder-Sun/Meldwork/blob/db9b6c84cbb1c86f3e3facf3cbebdcd6f1f79397/desktop/src/workspace/run-permission-cap.cjs#L14",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "knowledge-connector-memory.cjs · L131",
+    "url": "https://github.com/Ryder-Sun/Meldwork/blob/db9b6c84cbb1c86f3e3facf3cbebdcd6f1f79397/desktop/src/knowledge/knowledge-connector-memory.cjs#L131",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
   }
 ]

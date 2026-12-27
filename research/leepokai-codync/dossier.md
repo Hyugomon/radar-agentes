@@ -5,9 +5,9 @@
 - **Licencia**: Apache-2.0
 - **Tipo de licencia**: Open source · **Uso / Precio**: Gratis
 - **Lenguaje**: Rust
-- **Estrellas**: 2676 · **Forks**: 298
-- **Último push**: 2026-12-10T23:55:16Z · **Última release**: 2026-12-10
-- **Revisado**: 2026-12-10 · **Confianza**: 62/100
+- **Estrellas**: 2817 · **Forks**: 312
+- **Último push**: 2026-12-26T22:17:35Z · **Última release**: 2026-12-18
+- **Revisado**: 2026-12-26 · **Confianza**: 75/100
 - **Tipo**: bot · **Categoría**: teams
 
 ## Qué es
@@ -16,99 +16,109 @@ Convierte más de 40 agentes CLI (Claude Code, Codex, Gemini, Hermes, OpenCode�
 
 > Tus agentes CLI, convertidos en bots.
 
-## Nota de verificación
-
-Revisión v2.49.1–v2.53.0 (2026-11-22): añade trabajo en segundo plano con event box, rutinas y webhooks, Codync Cloud desde iOS/Android/escritorio, modo Advisor, ACP elicitation y app en Google Play. Rutinas y Desatendido pasan a ON (ADN 100).
-
 ## Release revisada
 
-- **Tag**: [v2.60.0](https://github.com/leepokai/Codync/releases/tag/v2.60.0)
-- **Fecha**: 2026-12-10 (hace 0 días)
-- **Estado**: activo · **Releases en 90 días**: 10
-- **Revisado**: 2026-12-10 · **Fuente**: releases.atom
+- **Tag**: [v2.64.3](https://github.com/leepokai/Codync/releases/tag/v2.64.3)
+- **Fecha**: 2026-12-18 (hace 8 días)
+- **Estado**: reciente · **Releases en 90 días**: 130
+- **Revisado**: 2026-12-26 · **Fuente**: GitHub Releases (REST)
 
-**Qué trae**: v2.54.0–v2.60.0 (8 releases): carpetas y multiproyecto por bot, tareas en segundo plano que sobreviven reinicios del host, fallback automático por límite de cuota, hilos /plan con historial de versiones, editor visual de MEMORY.md, Stop instantáneo y servidores MCP por perfil de login.
+**Qué trae**: Un hilo puede consultar otro bot del mismo ordenador y conservar la espera aunque se reinicie el anfitrión.
 
-**Impacto en la ficha**: Sube a 85.50 S (+1.90): Producto 76→80, Autonomía 78→81, Capacidad 80→82, Memoria 90→92, Rutinas 86→88 y Computadora 86→87.
+**Impacto en la ficha**: Recalificación de 85.50 a 83.85 (-1.65). Incluye el cambio de criterio y la evidencia disponible.
 
-> Release 2.60.0 (main is at 2.59.1). MCP servers per login : Extensions › Login profiles gets a read-only MCP servers card for Claude Code and Codex. Pick a login to see the account connectors it brings and how the shared setup stands (connected, needs auth, failed), on iPhone, Android, desktop and the terminal UI. /side on more agents : side questions no longer need a Claude Code bot. Any agent that can be held read only answers without changing anything; one that can't says so. Summarize long chats for more agents : the setting now shows for every agent that reports its context window, not only Claude Code and Codex. While a fallback runs, the model panel on desktop, iPhone and Android show
+## Historial de versiones revisadas (2026-12-10 → 2026-12-26)
 
-## Historial de versiones revisadas (2026-11-23 → 2026-12-10)
+- **Base previa**: `v2.60.0` · **Publicaciones detectadas**: 3
 
-- **Base previa**: `v2.53.0` · **Nuevas versiones revisadas**: 8
+- [`v2.64.3`](https://github.com/leepokai/Codync/releases/tag/v2.64.3) (2026-12-18)
+- [`v2.64.0`](https://github.com/leepokai/Codync/releases/tag/v2.64.0) (2026-12-16)
+- [`v2.63.0`](https://github.com/leepokai/Codync/releases/tag/v2.63.0) (2026-12-15)
 
-- [`v2.60.0`](https://github.com/leepokai/Codync/releases/tag/v2.60.0) (2026-12-10) — Release 2.60.0 (main is at 2.59.1). MCP servers per login : Extensions › Login profiles gets a read-only MCP servers card for Claude Code and Codex. Pick a login to see the account connectors it brings and how the shared setup stand...
-- [`v2.59.1`](https://github.com/leepokai/Codync/releases/tag/v2.59.1) (2026-12-09) — Release 2.59.1 (main is at 2.58.3). Stop is instant : Stop on a Claude Code bot ends the turn as soon as Claude Code reports it stopped, instead of after the host's 15-second kill, also when the message was still queued. Stop on a C...
-- [`v2.58.3`](https://github.com/leepokai/Codync/releases/tag/v2.58.3) (2026-12-07) — Release 2.58.3 (main is at 2.58.2). Memory you can manage : memory is edited in the apps (the ⋯ on each MEMORY.md line edits, deletes, shows its source message or moves it into a note; notes can be created, renamed, edited or rolled...
-- [`v2.58.2`](https://github.com/leepokai/Codync/releases/tag/v2.58.2) (2026-12-06) — Release 2.58.2 (main is at 2.57.2). Plan threads : type /plan and a topic in a bot's chat (or Plan in the + menu) and the bot plans the work with you in a thread of its own, read only, with every version of the plan kept in Codync;...
-- [`v2.57.2`](https://github.com/leepokai/Codync/releases/tag/v2.57.2) (2026-12-03) — Release 2.57.2 (main is at 2.56.0). Agent fallback : when a bot or thread runs on a fallback agent because of a usage limit, the model button by the message box shows the agent, login and model in use, says why, and offers Switch ba...
-- [`v2.56.0`](https://github.com/leepokai/Codync/releases/tag/v2.56.0) (2026-12-01) — Release 2.56.0 (main is at 2.55.0). Bots keep working through a host restart : a turn running when the host stops (an update, a reinstall, a restart) goes on in the same agent and the next host carries on with it; a crash still resu...
-- [`v2.55.0`](https://github.com/leepokai/Codync/releases/tag/v2.55.0) (2026-11-30) — Release 2.55.0 (main is at 2.54.0). Threads keep working in the background : in a thread, what Claude Code runs in the background (a command, a workflow, a monitor) shows in a capsule above the message box, and the task stays in pro...
-- [`v2.54.0`](https://github.com/leepokai/Codync/releases/tag/v2.54.0) (2026-11-27) — Release 2.54.0 (main is at 2.53.0). Bots, projects and threads : a bot now lives in its own folder (its chat, routines and files) and works on its projects: add a project, make one the default or remove it, and pick a worktree mode...
+## Revisión de código y uso
 
-## Evidencia de la investigación
+Código examinado en [v2.64.3 · 34daa9c4](https://github.com/leepokai/Codync/commit/34daa9c40752b839b3aaf1b5d930c03b557e457e) del 2026-12-18.
+La nota anterior del 2026-12-10 fue **85.50**. La nueva es **83.85**. El cambio incluye la revisión de criterios.
+
+| Dimensión | Antes | Ahora | Qué se comprobó |
+|---|---:|---:|---|
+| Autonomía | 81 | **83** | Conserva el próximo reintento de una rutina fallida. Hace falta que el equipo anfitrión vuelva a estar disponible. [Código · L54](https://github.com/leepokai/Codync/blob/34daa9c40752b839b3aaf1b5d930c03b557e457e/host/src/routines/retry.rs#L54) |
+| Bots y equipo | 90 | **82** | Registra la entrega entre hilos y devuelve un error al fallar el envío. Quedan dudas sobre las menciones en grupos. [Código · L87](https://github.com/leepokai/Codync/blob/34daa9c40752b839b3aaf1b5d930c03b557e457e/host/src/chat/handoff.rs#L87) |
+| Interfaz | 80 | **85** | El cliente iOS agrupa ejecuciones de rutina dentro del chat y permite atender solicitudes sin cambiar de dispositivo. [Código · L471](https://github.com/leepokai/Codync/blob/34daa9c40752b839b3aaf1b5d930c03b557e457e/apps/ios/Kit/Sources/CodyncUI/Chat/ChatView.swift#L471) |
+| Uso de PC | 87 | **86** | Verifica el acceso del bot antes de entregar la pantalla al controlador. Requiere activar el control remoto en el equipo. [Código · L142](https://github.com/leepokai/Codync/blob/34daa9c40752b839b3aaf1b5d930c03b557e457e/host/src/screen/computer.rs#L142) |
+
+## Experiencias y reportes públicos
+
+- [Reporte en GitHub #1645](https://github.com/leepokai/Codync/issues/1645) (2026-12-25, abierto al corte). En Ubuntu con 2.64.3 se notificaron traspasos perdidos al mencionar a un compañero en grupo.
+
+No se identificó una reseña externa de uso suficientemente concreta. La valoración se apoya en el código y la evidencia disponible.
+
+## Evidencia por pilar
 
 ### ✅ Identidad
-  - “Persistent named bots, group chats, quote replies, bots asking each other for help, approval cards, per-bot memory, remote screen, voice calls and 'needs you / done' notifications.” — https://github.com/leepokai/Codync#readme
+  - [Los bots con nombre se asocian a un motor de ejecución.](https://github.com/leepokai/Codync/blob/34daa9c40752b839b3aaf1b5d930c03b557e457e/README.md)
 
 ### ✅ Computadora propia
-  - “Remote screen. See and control your computer from the iPhone over WebRTC, and let bots use the screen themselves through the built-in computer tool.” — https://github.com/leepokai/Codync#readme
+  - [Verifica el acceso del bot antes de entregar la pantalla al controlador. Requiere activar el control remoto en el equipo.](https://github.com/leepokai/Codync/blob/34daa9c40752b839b3aaf1b5d930c03b557e457e/host/src/screen/computer.rs#L142)
 
 ### ✅ Memoria
-  - “Persistent named bots, group chats, quote replies, bots asking each other for help, approval cards, per-bot memory, remote screen, voice calls.” — https://github.com/leepokai/Codync#readme
+  - [Bots con motor propio y memoria configurable](https://github.com/leepokai/Codync/blob/34daa9c40752b839b3aaf1b5d930c03b557e457e/host/src/agent/own_memory.rs#L37)
 
 ### ✅ Rutinas
-  - “Background work and the event box : a bot hands long work to background agents and keeps answering... Routines and other bots' requests run there too, background work can ask for approval or a choice and send files in the chat, and an hourly look picks up work no event reported.” — https://github.com/leepokai/Codync/releases/tag/v2.49.1
+  - [Rutinas con próximo intento guardado](https://github.com/leepokai/Codync/blob/34daa9c40752b839b3aaf1b5d930c03b557e457e/README.md)
 
 ### ✅ Apps reales
-  - “Remote screen. See and control your computer from the iPhone over WebRTC, and let bots use the screen themselves through the built-in computer tool.” — https://github.com/leepokai/Codync#readme
+  - [Verifica el acceso del bot antes de entregar la pantalla al controlador. Requiere activar el control remoto en el equipo.](https://github.com/leepokai/Codync/blob/34daa9c40752b839b3aaf1b5d930c03b557e457e/host/src/screen/computer.rs#L142)
 
 ### ✅ Coordinación
-  - “Many bots, one team. Run as many bots as you like side by side, each with its own agent, project folder and approvals... Put several in a group chat and they answer in turn.” — https://github.com/leepokai/Codync#readme
+  - [Registra la entrega entre hilos y devuelve un error al fallar el envío. Quedan dudas sobre las menciones en grupos.](https://github.com/leepokai/Codync/blob/34daa9c40752b839b3aaf1b5d930c03b557e457e/host/src/chat/handoff.rs#L87)
 
 ### ✅ Aprobaciones
-  - “The chat only shows what matters: your messages, each turn's final reply, approval cards and notices.” — https://github.com/leepokai/Codync#readme
+  - [Permiso explícito de pantalla](https://github.com/leepokai/Codync/blob/34daa9c40752b839b3aaf1b5d930c03b557e457e/README.md)
 
 ### ✅ Desatendido
-  - “Codync Cloud : first-time setup on the iPhone and Android apps can start a cloud computer instead of installing Codync on one of yours, then waits until it's ready and opens your bots.” — https://github.com/leepokai/Codync/releases/tag/v2.51.0
+  - [Conserva el próximo reintento de una rutina fallida. Hace falta que el equipo anfitrión vuelva a estar disponible.](https://github.com/leepokai/Codync/blob/34daa9c40752b839b3aaf1b5d930c03b557e457e/host/src/routines/retry.rs#L54)
 
 ## Puntuación
 
-Grok Score: **85.5** · Tier **S** · ADN **100**
+Grok Score: **83.85** · Tier **S** · ADN **100**
 
-- **capacidad**: 82/100
-- **autonomia**: 81/100
-- **computadora**: 87/100
-- **memoria**: 92/100
-- **rutinas**: 88/100
-- **equipo**: 90/100
-- **confianza**: 90/100
-- **producto**: 80/100
+- **Capacidad** · 85/100
+- **Autonomía** · 83/100
+- **Uso de PC** · 86/100
+- **Memoria** · 80/100
+- **Rutinas** · 84/100
+- **Bots y equipo** · 82/100
+- **Control y permisos** · 84/100
+- **Interfaz** · 85/100
 
 ## Fortalezas
 
-- Bots persistentes con memoria, chats grupales, delegación, modo Advisor y subagentes visibles
-- Trabajo en segundo plano con event box, rutinas, webhooks y watchdog de tareas atascadas
-- Codync Cloud para levantar computadoras en la nube desde iPhone, Android o escritorio, además de pantalla remota WebRTC
-- App nativa en App Store y Google Play con relay E2E gratuito
+- Adecuado para dirigir agentes de terminal desde el móvil.
 
 ## Lo que le falta / riesgos
 
-- Sigue dependiendo de suscripciones/CLIs externos para los motores de los agentes
-- Pantalla remota aún no disponible en hosts Windows
-- Ecosistema todavía mediano frente a plataformas más antiguas
+- El alcance de la memoria y del control cambia con el motor y el anfitrión.
 
-## Comparación con el listón
+## Perfil, rutinas y control
 
-Con rutinas, trabajo en segundo plano, Codync Cloud y Android ya cubre los 8/8 pilares de Grok Bot usando tus propios agentes CLI; su madurez de producto aún es menor.
+Bots con motor propio y memoria configurable. Rutinas con próximo intento guardado. Permiso explícito de pantalla.
 
 ## Fuentes consultadas
 
-- [Repositorio GitHub](https://github.com/leepokai/Codync) · consultado 2026-12-10
-- [Web oficial](https://www.codync.dev) · consultado 2026-12-10
-- [README](https://github.com/leepokai/Codync#readme) · consultado 2026-12-10
-- [Releases](https://github.com/leepokai/Codync/releases) · consultado 2026-12-10
+- [Repositorio GitHub](https://github.com/leepokai/Codync) · consultado 2026-12-26
+- [README de la revisión](https://github.com/leepokai/Codync/blob/34daa9c40752b839b3aaf1b5d930c03b557e457e/README.md) · consultado 2026-12-26
+- [Licencia publicada](https://github.com/leepokai/Codync/blob/34daa9c40752b839b3aaf1b5d930c03b557e457e/LICENSE) · consultado 2026-12-26
+- [Publicaciones en GitHub](https://github.com/leepokai/Codync/releases) · consultado 2026-12-26
+- [Rama principal al corte](https://github.com/leepokai/Codync/commit/34daa9c40752b839b3aaf1b5d930c03b557e457e) · consultado 2026-12-26
+- [Publicación v2.64.3](https://github.com/leepokai/Codync/releases/tag/v2.64.3) · consultado 2026-12-26
+- [retry.rs · L54](https://github.com/leepokai/Codync/blob/34daa9c40752b839b3aaf1b5d930c03b557e457e/host/src/routines/retry.rs#L54) · consultado 2026-12-26
+- [handoff.rs · L87](https://github.com/leepokai/Codync/blob/34daa9c40752b839b3aaf1b5d930c03b557e457e/host/src/chat/handoff.rs#L87) · consultado 2026-12-26
+- [ChatView.swift · L471](https://github.com/leepokai/Codync/blob/34daa9c40752b839b3aaf1b5d930c03b557e457e/apps/ios/Kit/Sources/CodyncUI/Chat/ChatView.swift#L471) · consultado 2026-12-26
+- [computer.rs · L142](https://github.com/leepokai/Codync/blob/34daa9c40752b839b3aaf1b5d930c03b557e457e/host/src/screen/computer.rs#L142) · consultado 2026-12-26
+- [own_memory.rs · L37](https://github.com/leepokai/Codync/blob/34daa9c40752b839b3aaf1b5d930c03b557e457e/host/src/agent/own_memory.rs#L37) · consultado 2026-12-26
+- [Reporte en GitHub #1645](https://github.com/leepokai/Codync/issues/1645) · consultado 2026-12-26
 
 ---
 
-_Investigación documental: README del repositorio, web oficial, releases y snapshot previo del pipeline. No se instaló ni se probó el producto en una tarea real. Las citas son literales de las fuentes enlazadas._
+_Revisión editorial estática de una muestra de código, documentación y experiencias públicas. Los hallazgos están resumidos. No se instalaron los agentes ni se midió una tasa de éxito._

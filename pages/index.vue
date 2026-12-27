@@ -3,10 +3,10 @@
     <section class="hero container">
       <div class="hero__grid">
         <div>
-          <span class="eyebrow">◎ Radar 2026 · solo open source</span>
-          <h1>Los agentes open source que <em>de verdad</em> trabajan por ti</h1>
+          <span class="eyebrow">◎ Radar 2026 · código público</span>
+          <h1>Los agentes que <em>de verdad</em> trabajan por ti</h1>
           <p class="lead">
-            Un ranking de <b>repos open source</b> que puedes instalar o autoalojar. El listón es
+            Compara agentes y bots que puedes instalar o autoalojar. El listón es
             <b>Grok Bot</b>, un producto cerrado: identidad propia, computadora, memoria, rutinas y
             aprobaciones. Aquí ves qué tan cerca está cada repo y qué le falta.
           </p>
@@ -52,12 +52,11 @@
     <section class="container" style="padding-top: 8px">
       <div class="manifesto">
         <div>
-          <span class="eyebrow">SOLO OPEN SOURCE</span>
-          <h2>Repos open source, no frameworks ni productos cerrados</h2>
+          <span class="eyebrow">EVIDENCIA</span>
+          <h2>Qué respalda cada nota</h2>
           <p>
-            Grok Bot, Dots, Muse o Cue son la referencia de lo que debe hacer un agente, pero
-            <b>no entran</b>: son cerrados. LangChain, LangGraph, CrewAI, AutoGen, SDKs y runtimes
-            tampoco: no son agentes finales. Aquí solo hay repos que puedes instalar, auditar y autoalojar.
+            Contrastamos versiones con el código y buscamos experiencias de uso. Cada ficha distingue
+            las reseñas de los reportes técnicos e indica qué falta por comprobar. Señalamos las licencias con condiciones especiales.
           </p>
         </div>
         <div class="manifesto__badges">
@@ -72,15 +71,15 @@
       <div class="shortlist">
         <div class="shortlist__head">
           <div>
-            <span class="eyebrow">SHORTLIST</span>
-            <h2>Si quieres lo más parecido a Grok Bot</h2>
+            <span class="eyebrow">POR DIMENSIÓN</span>
+            <h2>Quién destaca en cada tarea</h2>
           </div>
-          <p class="muted">Cuatro atajos entre los repos open source del ranking.</p>
+          <p class="muted">Cada tarjeta muestra la mejor nota en esa dimensión. En caso de empate se usa el orden general.</p>
         </div>
         <div class="shortlist__grid">
           <NuxtLink
             v-for="pick in shortlist"
-            :key="pick.agent.slug"
+            :key="pick.key"
             :to="`/agente/${pick.agent.slug}`"
             class="shortlist__card"
           >
@@ -91,7 +90,7 @@
             <b>{{ pick.agent.full_name }}</b>
             <p>{{ pick.agent.tagline }}</p>
             <div class="shortlist__bottom">
-              <span class="shortlist__score">{{ pick.agent.total.toFixed(1) }}<small>/100</small></span>
+              <span class="shortlist__score">{{ pick.agent.dimensions[pick.key] }}<small>/100</small></span>
               <span class="tiny">{{ pick.agent.license }} · {{ pick.agent.setupLabel }}</span>
             </div>
           </NuxtLink>
@@ -103,8 +102,8 @@
       <div class="panel">
         <div class="panel__head">
           <div>
-            <span class="eyebrow">RANKING 2026</span>
-            <h2 style="font-size: 20px; margin-top: 8px">Repos open source que puedes instalar hoy</h2>
+            <span class="eyebrow">Ranking · {{ reviewDates }}</span>
+            <h2 style="font-size: 20px; margin-top: 8px">Agentes y bots con código público</h2>
           </div>
           <div class="spacer" />
           <div class="chips">
@@ -127,6 +126,13 @@
             </svg>
             <input v-model="q" type="search" placeholder="Buscar repo, maker, licencia…" />
           </label>
+          <div class="chips" aria-label="Orden por dimensión">
+            <button class="chip" :class="{ 'is-active': sort === 'rank' }" @click="sort = 'rank'; dir = 1">General</button>
+            <button v-for="d in meta.rubric" :key="d.key" class="chip" :class="{ 'is-active': sort === d.key }"
+              :aria-pressed="sort === d.key" @click="setSort(d.key)">
+              {{ d.label }}{{ sort === d.key ? (dir > 0 ? ' ↑' : ' ↓') : '' }}
+            </button>
+          </div>
           <div class="chips">
             <button
               v-for="t in ['ALL', 'SS', 'S', 'A', 'B', 'C']"
@@ -160,11 +166,18 @@
                     <span v-if="a.licenseType && a.licenseType !== 'Open source'" class="tag tag--warn">⚠️ {{ a.licenseType }}</span>
                   </div>
                   <div class="repo-desc">{{ a.tagline }} — {{ a.summary }}</div>
+                  <div class="axis-values">
+                    <span v-for="d in meta.rubric" :key="d.key" :class="{ selected: sort === d.key }">
+                      {{ d.label }} <b>{{ a.dimensions[d.key] }}</b>
+                    </span>
+                  </div>
                   <div class="dims" :title="dimTitle(a)">
                     <i v-for="d in dims" :key="d.key"><b :style="{ width: Math.max(0, Math.min(100, a.dimensions?.[d.key] || 0)) + '%', background: dimColor(a.dimensions?.[d.key] || 0) }" /></i>
                   </div>
                 </td>
-                <td class="num score-cell"><b>{{ a.total.toFixed(1) }}</b><div class="tiny">Grok Score</div></td>
+                <td class="num score-cell"><b>{{ a.total.toFixed(2) }}</b><div class="tiny">Grok Score</div>
+                  <div v-if="a.previous_total != null" class="tiny">Antes {{ a.previous_total.toFixed(2) }}</div>
+                </td>
                 <td class="num">{{ Math.round(a.agency) }}</td>
                 <td>
                   <span class="tag" :class="{ 'tag--warn': a.licenseType && a.licenseType !== 'Open source' }">{{ a.license || '—' }}</span>
@@ -183,7 +196,7 @@
         </div>
       </div>
       <p class="tiny" style="margin: 12px 2px 0">
-        {{ visible.length }} de {{ counts.ready || 0 }} repos ({{ counts.open ?? counts.ready }} open source{{ counts.sourceAvailable ? ` · ${counts.sourceAvailable} source-available con aviso` : '' }}) · Orden por Grok Score; el ADN desempata.
+        {{ visible.length }} de {{ counts.ready || 0 }} repos ({{ counts.open ?? counts.ready }} abiertos{{ counts.sourceAvailable ? ` · ${counts.sourceAvailable} con aviso de licencia` : '' }}). La columna # indica la posición general.
         Haz clic en una fila para ver la ficha completa, las fuentes y el dossier.
       </p>
     </section>
@@ -195,7 +208,7 @@
           <h3>Grok Score no es “me gusta más”</h3>
           <p>
             Es una nota de 0 a 100 contra el estándar de Grok Bot: 15 % capacidad, 15 % autonomía,
-            15 % computadora, 10 % memoria, 10 % rutinas, 10 % equipo, 10 % confianza y 15 % producto.
+            15 % uso de PC, 10 % memoria, 10 % rutinas, 10 % bots y equipo, 10 % control y permisos y 15 % interfaz.
             El <b>ADN</b> marca las 8 piezas que separan un bot de un chat con herramientas.
           </p>
         </div>
@@ -203,23 +216,27 @@
       </div>
     </section>
 
-    <RepoDrawer :slug="selected" @close="selected = ''" />
+    <RepoDrawer :key="data?.version" :slug="selected" @close="selected = ''" />
   </div>
 </template>
 
 <script setup lang="ts">
-const { data } = await useFetch('/api/agents')
-const radar = data.value as any
-if (!radar) throw createError({ statusCode: 502, statusMessage: 'Sin datos' })
+const { data, refresh } = await useFetch('/api/agents')
+useRadarRefresh(() => data.value?.version, refresh)
+if (!data.value) throw createError({ statusCode: 502, statusMessage: 'Sin datos' })
 
-const counts = computed(() => radar.counts || {})
-const meta = radar.meta
-const dims = meta.dimensions
-const ready = computed(() => (radar.groups.ready || []) as any[])
-const reference = computed(() => meta.reference)
+const counts = computed(() => data.value?.counts || {})
+const meta = computed(() => data.value!.meta)
+const dims = computed(() => meta.value.dimensions)
+const ready = computed(() => (data.value?.groups.ready || []) as any[])
+const reference = computed(() => meta.value.reference)
 const topTiers = computed(() => ready.value.filter(a => ['SS', 'S'].includes(a.tier)).length)
 
-useState('radar-generated', () => radar.generated_at)
+const reviewDates = computed(() => {
+  const days = ready.value.map(a => a.judged_day).filter(Boolean).sort()
+  if (!days.length) return String(data.value?.generated_at).slice(0, 10)
+  return days[0] === days.at(-1) ? days[0] : days[0] + ' – ' + days.at(-1)
+})
 
 const filters = [
   { key: 'ALL', label: 'Todos' },
@@ -233,18 +250,12 @@ const tier = ref('ALL')
 const sort = ref('rank')
 const dir = ref(1)
 const selected = ref('')
+watch(ready, rows => { if (selected.value && !rows.some(a => a.slug === selected.value)) selected.value = '' })
 
-const shortlist = computed(() => {
-  const picks = [
-    { slug: 'milind-soni-openmausbot', label: 'El más cercano a Grok Bot' },
-    { slug: 'leepokai-codync', label: 'Mejor desde el móvil' },
-    { slug: 'anil-matcha-open-duet', label: 'Mejor equipo' },
-    { slug: 'nanocoai-nanoclaw', label: 'Mejor aislamiento' }
-  ]
-  return picks
-    .map(pick => ({ ...pick, agent: ready.value.find(a => a.slug === pick.slug) }))
-    .filter(pick => !!pick.agent)
-})
+const shortlist = computed(() => (meta.value.rubric || []).map(({ key, label }: { key: string; label: string }) => ({
+  key, label,
+  agent: ready.value.reduce((best, row) => !best || row.dimensions[key] > best.dimensions[key] ? row : best, null)
+})).filter((pick: any) => pick.agent))
 
 const columns = [
   { key: 'rank', label: '#' },
@@ -280,7 +291,8 @@ const visible = computed(() => {
       .join(' ').toLowerCase().includes(needle)
   })
   return filtered.sort((a, b) => {
-    const x = a[sort.value], y = b[sort.value]
+    const x = a[sort.value] ?? a.dimensions[sort.value]
+    const y = b[sort.value] ?? b.dimensions[sort.value]
     if (typeof x === 'string' || typeof y === 'string') return String(x).localeCompare(String(y)) * dir.value
     return ((x ?? -1e9) - (y ?? -1e9)) * dir.value
   })
@@ -288,14 +300,14 @@ const visible = computed(() => {
 
 function dimColor(v: number) { return v >= 80 ? 'var(--good)' : v >= 65 ? 'var(--accent)' : v >= 45 ? 'var(--t-D)' : 'var(--bad)' }
 function dimTitle(a: any) {
-  return dims.map((d: any) => `${d.label}: ${a.dimensions?.[d.key] || 0}`).join(' · ')
+  return dims.value.map((d: any) => `${d.label}: ${a.dimensions?.[d.key] || 0}`).join(' · ')
 }
 function open(slug: string) { selected.value = slug }
 
 useHead({
-  title: 'Ranking de agentes open source que trabajan por ti',
+  title: 'Ranking de agentes que trabajan por ti',
   meta: [
-    { name: 'description', content: `Ranking de ${counts.value.ready} repos open source medidos contra Grok Bot: identidad, computadora, memoria, rutinas y aprobaciones. Sin frameworks ni productos cerrados.` }
+    { name: 'description', content: `Ranking de ${counts.value.ready} repositorios con código público medidos contra Grok Bot: identidad, computadora, memoria, rutinas y aprobaciones. Sin frameworks ni productos cerrados.` }
   ],
   script: [
     {
@@ -316,3 +328,10 @@ useHead({
   ]
 })
 </script>
+
+<style scoped>
+.axis-values { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 7px; font-size: 11.5px; color: var(--ink-2); }
+.axis-values b { font-variant-numeric: tabular-nums; }
+.axis-values .selected { color: var(--accent); font-weight: 750; }
+.shortlist__card { min-width: 0; overflow-wrap: anywhere; }
+</style>

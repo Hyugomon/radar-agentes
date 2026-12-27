@@ -2,21 +2,84 @@
   {
     "label": "Repositorio GitHub",
     "url": "https://github.com/rome-os/rome",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Web oficial",
-    "url": "https://romeos.cc",
-    "accessedAt": "2026-12-10"
+    "label": "README de la revisión",
+    "url": "https://github.com/rome-os/rome/blob/a4b53b3decf186526bea4c8118b1fe976614f6c7/README.md",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "README",
-    "url": "https://github.com/rome-os/rome#readme",
-    "accessedAt": "2026-12-10"
+    "label": "Licencia publicada",
+    "url": "https://github.com/rome-os/rome/blob/a4b53b3decf186526bea4c8118b1fe976614f6c7/LICENSE",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Releases",
+    "label": "Publicaciones en GitHub",
     "url": "https://github.com/rome-os/rome/releases",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/rome-os/rome/commit/910f329fa96e6f8ac8f54e751253c41d24d7121e",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Cliente Android 1.0.2",
+    "url": "https://github.com/rome-os/rome/releases/tag/android-v1.0.2",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación v1.1.288",
+    "url": "https://github.com/rome-os/rome/releases/tag/v1.1.288",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "restart-recovery.ts · L30",
+    "url": "https://github.com/rome-os/rome/blob/a4b53b3decf186526bea4c8118b1fe976614f6c7/packages/core/src/apps/actions/restart-recovery.ts#L30",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "subagent.ts · L85",
+    "url": "https://github.com/rome-os/rome/blob/a4b53b3decf186526bea4c8118b1fe976614f6c7/packages/core/src/agent/domain/subagent.ts#L85",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "approval-cards.ts · L100",
+    "url": "https://github.com/rome-os/rome/blob/a4b53b3decf186526bea4c8118b1fe976614f6c7/packages/core/src/webchat/approval-cards.ts#L100",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "browser.ts · L159",
+    "url": "https://github.com/rome-os/rome/blob/a4b53b3decf186526bea4c8118b1fe976614f6c7/packages/app-runtime-sdk/src/browser.ts#L159",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "routines.ts · L169",
+    "url": "https://github.com/rome-os/rome/blob/a4b53b3decf186526bea4c8118b1fe976614f6c7/packages/core/src/api/routes/routines.ts#L169",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "computer-use.ts · L181",
+    "url": "https://github.com/rome-os/rome/blob/a4b53b3decf186526bea4c8118b1fe976614f6c7/packages/core/src/desktops/computer-use.ts#L181",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "profile-memory.ts · L112",
+    "url": "https://github.com/rome-os/rome/blob/a4b53b3decf186526bea4c8118b1fe976614f6c7/packages/core/src/profile-memory.ts#L112",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Colaborador en GitHub #4247",
+    "url": "https://github.com/rome-os/rome/issues/4247",
+    "kind": "contributor",
+    "accessedAt": "2026-12-26"
   }
 ]

@@ -1,5 +1,5 @@
 /**
- * Exporta el Ranking 2026 completo de agentes (33 repositorios) en un único archivo Markdown
+ * Exporta el Ranking 2026 completo de agentes en un único archivo Markdown
  * determinista, estructurado y optimizado para lectura humana y de modelos de IA.
  *
  * Lee:
@@ -13,6 +13,7 @@
  *   node scripts/export-ranking-md.mjs
  */
 import { readFileSync, writeFileSync } from 'node:fs'
+import { reviewMarkdown } from './agent-review.mjs'
 import { fileURLToPath } from 'node:url'
 import { dirname, join } from 'node:path'
 
@@ -100,8 +101,8 @@ push(
   '',
   '> **Guía rápida para lectores y modelos de IA:** Este documento consolida en un solo archivo el catálogo completo del Ranking 2026 generado determinísticamente desde `data/agents.json` y `research/index.json` (fecha de corte: `' + dataDate + '`).',
   '> - **`Grok Score` (0–100):** Suma ponderada exacta de 8 dimensiones comparadas contra el listón conceptual cerrado (**Grok Bot = 100/100**).',
-  '> - **`ADN Grok Bot` (0–100):** Suma de pesos de 8 pilares arquitectónicos binarios; cada pilar se marca `✅` solo con cita literal verificada en documentación oficial o notas de release (ante la duda, `❌`).',
-  '> - **`Licencia` / `Tipo de licencia`:** De los `' + agents.length + '` repositorios, `' + (counts.open ?? 32) + '` son **Open source (OSI)** y `' + (counts.sourceAvailable ?? 1) + '` es **Source-available con aviso negativo explícito** (`nightly-labs/openbot`, licencia `PolyForm-Noncommercial-1.0.0`: gratuito para uso personal/no comercial y de pago para uso laboral o business).',
+  '> El ADN suma ocho capacidades verificadas y desempata. Los enlaces apuntan a una revisión concreta del código. Las experiencias de terceros no equivalen a una prueba controlada.',
+  '> El catálogo tiene ' + counts.open + ' proyectos abiertos y ' + counts.sourceAvailable + ' con avisos de licencia.',
   ''
 )
 
@@ -141,12 +142,14 @@ push(
 for (const d of dims) {
   push(`| \`${cell(d.key)}\` | **${cell(d.label)}** | ${Math.round(Number(d.weight || 0) * 100)}% | ${cell(d.hint)} |`)
 }
+push('', '| Criterio | ' + meta.bands.join(' | ') + ' |', '|---|---|---|---|---|')
+for (const r of meta.rubric) push('| ' + r.label + ' | ' + r.levels.join(' | ') + ' |')
 push('')
 
 push(
   `### 1.4 Los 8 pilares del ADN Grok Bot (máximo ${meta.agency_max ?? 100} puntos)`,
   '',
-  'Regla metodológica: *Se marcan solo con evidencia documental literal; ante la duda, falso (`❌`). El ADN desempata entre repos con igual Grok Score.*',
+  'Cada pilar requiere respaldo en código o documentación. Ante la duda queda sin marcar.',
   '',
   '| Clave | Pilar | Peso ADN | Criterio |',
   '|---|---|---:|---|'
@@ -217,7 +220,7 @@ push('')
 push(
   '### 2.3 Matriz Comparativa de Dimensiones (0–100) y Pilares ADN',
   '',
-  '| # | Repositorio | Total | Cap | Aut | Comp | Mem | Rut | Eq | Conf | Prod | ADN | Id | PC | Mem | Rut | Apps | Coord | Aprob | 24/7 |',
+  '| # | Repositorio | Total | Cap | Aut | PC | Mem | Rut | Bots | Control | Interfaz | ADN | Id | PC | Mem | Rut | Apps | Coord | Aprob | 24/7 |',
   '|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|'
 )
 
@@ -261,7 +264,7 @@ for (const a of agents) {
   push(`- **Lenguaje principal:** ${cleanLine(a.language)}`)
   push(`- **Repositorio GitHub:** ${cleanLine(a.repo)}`)
   push(`- **Web oficial:** ${cleanLine(a.website)}`)
-  push(`- **Dossier en GitHub:** ${cleanLine(a.researchUrl)}`)
+  push(`- [Dossier de investigación](./research/${a.slug}/dossier.md)`)
   push(`- **Licencia:** \`${cleanLine(a.license)}\` (**Tipo:** ${cleanLine(a.licenseType || 'Open source')})`)
   push(`- **Modelo de precio:** \`${cleanLine(a.pricing)}\` · **Uso / Precio:** ${cleanLine(a.priceLabel)}`)
   push(`- **Detalle de uso (personal vs. business / costos):** ${cleanLine(a.priceNote)}`)
@@ -275,16 +278,17 @@ for (const a of agents) {
   push(`- **Revisión editorial:** fecha \`${cleanLine(a.judged_day)}\` · confianza **${a.confidence ?? '—'}/100**`)
   push('')
 
-  push('#### Descripción, Veredicto y Comparación con Grok Bot')
+  push('#### Descripción y evaluación')
   push('')
   push(`- **Tagline:** ${cleanLine(a.tagline)}`)
   push(`- **Resumen:** ${cleanLine(a.summary)}`)
-  push(`- **Frente a Grok Bot:** ${cleanLine(a.comparison)}`)
+  push(`- **Perfil, rutinas y control:** ${cleanLine(a.comparison)}`)
   if (verificationNote) {
     push(`- **Nota de verificación:** ${cleanLine(verificationNote)}`)
   }
   push('')
 
+  if (a.review) push(reviewMarkdown(a, '####'))
   push('#### Desglose de Puntuación (8 Dimensiones)')
   push('')
   push('| Dimensión | Clave | Nota (0–100) | Peso | Aporte ponderado |')
@@ -305,7 +309,7 @@ for (const a of agents) {
     push(`- ${on ? '✅' : '❌'} **${cleanLine(p.label)}** (\`${cleanLine(p.key)}\`, peso ${p.weight}):`)
     if (evList.length) {
       for (const e of evList) {
-        push(`  - “${cleanLine(e.text)}” — ${cleanLine(e.source)}`)
+        push(`  - [${cleanLine(e.text)}](${cleanLine(e.source)})`)
       }
     } else {
       push('  - Sin evidencia documental directa en las fuentes revisadas.')
@@ -337,7 +341,7 @@ for (const a of agents) {
     ? (a.last_release_url ? `[${cleanLine(a.last_release_tag)}](${cleanLine(a.last_release_url)})` : cleanLine(a.last_release_tag))
     : '—'
   const relDays = a.last_release_days !== null && a.last_release_days !== undefined ? `${a.last_release_days} días` : '—'
-  push(`- **Último tag:** ${tagText} · **Fecha:** ${cleanLine(a.last_release)} (hace ${relDays})`)
+  push(`- **Último tag:** ${tagText} · **Fecha:** ${cleanLine(a.last_release)}${a.last_release ? ` (hace ${relDays})` : ''}`)
   push(`- **Estado:** ${cleanLine(a.release_status)} · **Releases en 90 días:** ${a.releases_90 ?? '—'} · **Fuente:** \`${cleanLine(a.release_source)}\` · **Revisado:** \`${cleanLine(a.release_checked_at)}\``)
   if (a.release_highlight) push(`- **Qué trae:** ${cleanLine(a.release_highlight)}`)
   if (a.release_impact) push(`- **Impacto en la ficha:** ${cleanLine(a.release_impact)}`)
@@ -352,7 +356,7 @@ for (const a of agents) {
   }
   push('')
 
-  push('#### Fuentes Oficiales Consultadas')
+  push('#### Fuentes de código, documentación y experiencias')
   push('')
   if (Array.isArray(a.sources) && a.sources.length) {
     for (const s of a.sources) {

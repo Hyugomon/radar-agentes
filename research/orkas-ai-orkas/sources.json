@@ -2,21 +2,79 @@
   {
     "label": "Repositorio GitHub",
     "url": "https://github.com/Orkas-AI/Orkas",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Web oficial",
-    "url": "https://orkas.ai?source=gh-orkas",
-    "accessedAt": "2026-12-10"
+    "label": "README de la revisión",
+    "url": "https://github.com/Orkas-AI/Orkas/blob/611b9c8ec0f8cbc90ce08b0291533cdcaa5db4f4/README.md",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "README",
-    "url": "https://github.com/Orkas-AI/Orkas#readme",
-    "accessedAt": "2026-12-10"
+    "label": "Licencia publicada",
+    "url": "https://github.com/Orkas-AI/Orkas/blob/611b9c8ec0f8cbc90ce08b0291533cdcaa5db4f4/LICENSE",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Releases",
+    "label": "Publicaciones en GitHub",
     "url": "https://github.com/Orkas-AI/Orkas/releases",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/Orkas-AI/Orkas/commit/04e9ba1654dfeff1274d02efdb13710e285aefea",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación v2026.12.25",
+    "url": "https://github.com/Orkas-AI/Orkas/releases/tag/v2026.12.25",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "recovery-evidence.ts · L68",
+    "url": "https://github.com/Orkas-AI/Orkas/blob/611b9c8ec0f8cbc90ce08b0291533cdcaa5db4f4/src/main/features/group_chat/recovery-evidence.ts#L68",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "submit-handoff.ts · L55",
+    "url": "https://github.com/Orkas-AI/Orkas/blob/611b9c8ec0f8cbc90ce08b0291533cdcaa5db4f4/src/main/features/group_chat/submit-handoff.ts#L55",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "screen-capture.js · L113",
+    "url": "https://github.com/Orkas-AI/Orkas/blob/611b9c8ec0f8cbc90ce08b0291533cdcaa5db4f4/src/renderer/modules/screen-capture.js#L113",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "codex-computer-use.ts · L104",
+    "url": "https://github.com/Orkas-AI/Orkas/blob/611b9c8ec0f8cbc90ce08b0291533cdcaa5db4f4/src/main/features/local_agents/backends/codex-computer-use.ts#L104",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "memory.ts · L536",
+    "url": "https://github.com/Orkas-AI/Orkas/blob/611b9c8ec0f8cbc90ce08b0291533cdcaa5db4f4/src/main/features/memory.ts#L536",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "permissions.ts · L171",
+    "url": "https://github.com/Orkas-AI/Orkas/blob/611b9c8ec0f8cbc90ce08b0291533cdcaa5db4f4/src/main/features/permissions.ts#L171",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "screen-capture-tool.ts · L96",
+    "url": "https://github.com/Orkas-AI/Orkas/blob/611b9c8ec0f8cbc90ce08b0291533cdcaa5db4f4/src/main/model/core-agent/screen-capture-tool.ts#L96",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Reporte en GitHub #274",
+    "url": "https://github.com/Orkas-AI/Orkas/issues/274",
+    "kind": "issue",
+    "accessedAt": "2026-12-26"
   }
 ]

@@ -1,0 +1,68 @@
+[
+  {
+    "label": "Repositorio GitHub",
+    "url": "https://github.com/calvincs/Pernix",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "README de la revisión",
+    "url": "https://github.com/calvincs/Pernix/blob/4b91de0281f94b451eb076bf400832ae5aa86e25/README.md",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Licencia publicada",
+    "url": "https://github.com/calvincs/Pernix/blob/4b91de0281f94b451eb076bf400832ae5aa86e25/LICENSE",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicaciones en GitHub",
+    "url": "https://github.com/calvincs/Pernix/releases",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/calvincs/Pernix/commit/4b91de0281f94b451eb076bf400832ae5aa86e25",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Etiqueta v3.5.1",
+    "url": "https://github.com/calvincs/Pernix/tree/v3.5.1",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "jobs.py · L214",
+    "url": "https://github.com/calvincs/Pernix/blob/4b91de0281f94b451eb076bf400832ae5aa86e25/api/routers/jobs.py#L214",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "report.py · L85",
+    "url": "https://github.com/calvincs/Pernix/blob/4b91de0281f94b451eb076bf400832ae5aa86e25/core/extensions/orchestration/report.py#L85",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "timeline.js · L953",
+    "url": "https://github.com/calvincs/Pernix/blob/4b91de0281f94b451eb076bf400832ae5aa86e25/static/js/components/modals/timeline.js#L953",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "browser_session.py · L520",
+    "url": "https://github.com/calvincs/Pernix/blob/4b91de0281f94b451eb076bf400832ae5aa86e25/core/extensions/web/browser_session.py#L520",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "internal_recall.py · L105",
+    "url": "https://github.com/calvincs/Pernix/blob/4b91de0281f94b451eb076bf400832ae5aa86e25/core/memory/internal_recall.py#L105",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "terminal_tool.py · L682",
+    "url": "https://github.com/calvincs/Pernix/blob/4b91de0281f94b451eb076bf400832ae5aa86e25/core/tools/builtin/terminal_tool.py#L682",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  }
+]

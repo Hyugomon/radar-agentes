@@ -1,87 +1,504 @@
 {
   "repo": "Fei-Craft/DS-Bot",
-  "source": "releases.atom",
-  "checked_at": "2026-12-10",
+  "source": "GitHub REST",
+  "checked_at": "2026-12-26",
   "entries": [
     {
-      "tag": "v0.4.10-alpha.4",
-      "title": "v0.4.10-alpha.4 (Alpha)",
-      "date": "2026-12-10",
-      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.10-alpha.4",
+      "tag": "v0.4.16-alpha.12",
+      "date": "2026-12-26",
       "pre": true,
-      "note": "Download / 下载 System / 系统 Download / 下载 Size / 大小 Windows 10/11 (64-bit / 64 位) Double-click to install / 双击安装 DS-Bot-0.4.10-alpha.4-win-x64.exe 348 MB macOS, Apple chip / Apple 芯片 DS-Bot-0.4.10-alpha.4-mac-arm64.zip 444 MB macOS, Intel DS-Bot-0.4.10-alpha.4-mac-x64.zip 460 MB Linux, AppImage DS-Bot-0.4.10-alpha.4-linux-x86_64.AppImage 406 MB Linux, deb (Debian, Ubuntu) DS-Bot-0.4.10-alpha.4-linux-amd64.deb 315 MB Android (phone app / 手机 App) DS-Bot-0.4.10-alpha.4-android.apk 59 MB The .blockmap , latest*.yml and ds-bot-*.tgz files and the source code archives are for updates and the plugin: you do not need to download them. .blockmap 、 latest*.yml 、 ds-bot-*.tgz 和源代码是给自动更新和插件用的，不用下载。 To check a download, compare its SHA-256 with SHA256SUMS.txt . / 下载后可以用 SHA256SUMS.txt 核对 SHA-256。 Alpha pre-release built from dev @ 6eb1a663 . Enable Alpha in Settings → About → Update channel to receive "
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.16-alpha.12",
+      "published_at": "2026-12-26T10:58:34Z"
+    },
+    {
+      "tag": "v0.4.16-alpha.11",
+      "date": "2026-12-25",
+      "pre": true,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.16-alpha.11",
+      "published_at": "2026-12-25T11:56:43Z"
+    },
+    {
+      "tag": "v0.4.16-alpha.10",
+      "date": "2026-12-25",
+      "pre": true,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.16-alpha.10",
+      "published_at": "2026-12-25T02:14:49Z"
+    },
+    {
+      "tag": "v0.4.16-alpha.9",
+      "date": "2026-12-24",
+      "pre": true,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.16-alpha.9",
+      "published_at": "2026-12-24T10:47:12Z"
+    },
+    {
+      "tag": "v0.4.16-alpha.8",
+      "date": "2026-12-24",
+      "pre": true,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.16-alpha.8",
+      "published_at": "2026-12-24T02:16:13Z"
+    },
+    {
+      "tag": "v0.4.16-alpha.7",
+      "date": "2026-12-23",
+      "pre": true,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.16-alpha.7",
+      "published_at": "2026-12-23T10:47:39Z"
+    },
+    {
+      "tag": "v0.4.16-alpha.6",
+      "date": "2026-12-23",
+      "pre": true,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.16-alpha.6",
+      "published_at": "2026-12-23T02:18:42Z"
+    },
+    {
+      "tag": "v0.4.16-alpha.5",
+      "date": "2026-12-22",
+      "pre": true,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.16-alpha.5",
+      "published_at": "2026-12-22T14:26:47Z"
+    },
+    {
+      "tag": "v0.4.16-alpha.4",
+      "date": "2026-12-22",
+      "pre": true,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.16-alpha.4",
+      "published_at": "2026-12-22T10:46:42Z"
+    },
+    {
+      "tag": "v0.4.16-alpha.3",
+      "date": "2026-12-22",
+      "pre": true,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.16-alpha.3",
+      "published_at": "2026-12-22T02:16:49Z"
+    },
+    {
+      "tag": "v0.4.16-alpha.2",
+      "date": "2026-12-21",
+      "pre": true,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.16-alpha.2",
+      "published_at": "2026-12-21T10:45:53Z"
+    },
+    {
+      "tag": "v0.4.16-alpha.1",
+      "date": "2026-12-21",
+      "pre": true,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.16-alpha.1",
+      "published_at": "2026-12-21T02:18:59Z"
+    },
+    {
+      "tag": "v0.4.15",
+      "date": "2026-12-20",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.15",
+      "published_at": "2026-12-20T14:10:58Z"
+    },
+    {
+      "tag": "v0.4.15-alpha.3",
+      "date": "2026-12-20",
+      "pre": true,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.15-alpha.3",
+      "published_at": "2026-12-20T11:12:01Z"
+    },
+    {
+      "tag": "v0.4.15-alpha.2",
+      "date": "2026-12-20",
+      "pre": true,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.15-alpha.2",
+      "published_at": "2026-12-20T02:22:45Z"
+    },
+    {
+      "tag": "v0.4.15-alpha.1",
+      "date": "2026-12-19",
+      "pre": true,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.15-alpha.1",
+      "published_at": "2026-12-19T11:07:35Z"
+    },
+    {
+      "tag": "v0.4.14",
+      "date": "2026-12-19",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.14",
+      "published_at": "2026-12-19T08:46:18Z"
+    },
+    {
+      "tag": "v0.4.14-alpha.4",
+      "date": "2026-12-19",
+      "pre": true,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.14-alpha.4",
+      "published_at": "2026-12-19T02:23:34Z"
+    },
+    {
+      "tag": "v0.4.14-alpha.3",
+      "date": "2026-12-18",
+      "pre": true,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.14-alpha.3",
+      "published_at": "2026-12-18T10:50:05Z"
+    },
+    {
+      "tag": "v0.4.14-alpha.2",
+      "date": "2026-12-18",
+      "pre": true,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.14-alpha.2",
+      "published_at": "2026-12-18T02:17:31Z"
+    },
+    {
+      "tag": "v0.4.14-alpha.1",
+      "date": "2026-12-16",
+      "pre": true,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.14-alpha.1",
+      "published_at": "2026-12-16T10:44:57Z"
+    },
+    {
+      "tag": "v0.4.13",
+      "date": "2026-12-15",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.13",
+      "published_at": "2026-12-15T10:58:10Z"
+    },
+    {
+      "tag": "v0.4.13-alpha.5",
+      "date": "2026-12-15",
+      "pre": true,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.13-alpha.5",
+      "published_at": "2026-12-15T10:46:49Z"
+    },
+    {
+      "tag": "v0.4.13-alpha.4",
+      "date": "2026-12-15",
+      "pre": true,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.13-alpha.4",
+      "published_at": "2026-12-15T02:23:11Z"
+    },
+    {
+      "tag": "v0.4.13-alpha.3",
+      "date": "2026-12-14",
+      "pre": true,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.13-alpha.3",
+      "published_at": "2026-12-14T02:17:24Z"
+    },
+    {
+      "tag": "v0.4.13-alpha.2",
+      "date": "2026-12-13",
+      "pre": true,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.13-alpha.2",
+      "published_at": "2026-12-13T02:14:42Z"
+    },
+    {
+      "tag": "v0.4.13-alpha.1",
+      "date": "2026-12-12",
+      "pre": true,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.13-alpha.1",
+      "published_at": "2026-12-12T10:44:12Z"
+    },
+    {
+      "tag": "v0.4.12",
+      "date": "2026-12-12",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.12",
+      "published_at": "2026-12-12T07:26:26Z"
+    },
+    {
+      "tag": "v0.4.12-alpha.1",
+      "date": "2026-12-12",
+      "pre": true,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.12-alpha.1",
+      "published_at": "2026-12-12T02:15:52Z"
+    },
+    {
+      "tag": "v0.4.11",
+      "date": "2026-12-11",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.11",
+      "published_at": "2026-12-11T18:19:12Z"
+    },
+    {
+      "tag": "v0.4.10-alpha.6",
+      "date": "2026-12-11",
+      "pre": true,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.10-alpha.6",
+      "published_at": "2026-12-11T10:54:49Z"
+    },
+    {
+      "tag": "v0.4.10",
+      "date": "2026-12-11",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.10",
+      "published_at": "2026-12-11T10:45:27Z"
+    },
+    {
+      "tag": "v0.4.10-alpha.5",
+      "date": "2026-12-11",
+      "pre": true,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.10-alpha.5",
+      "published_at": "2026-12-11T07:40:11Z"
+    },
+    {
+      "tag": "v0.4.10-alpha.4",
+      "date": "2026-12-10",
+      "pre": true,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.10-alpha.4",
+      "published_at": "2026-12-10T20:56:34Z"
     },
     {
       "tag": "v0.4.10-alpha.3",
-      "title": "v0.4.10-alpha.3 (Alpha)",
       "date": "2026-12-10",
-      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.10-alpha.3",
       "pre": true,
-      "note": "Download / 下载 System / 系统 Download / 下载 Size / 大小 Windows 10/11 (64-bit / 64 位) Double-click to install / 双击安装 DS-Bot-0.4.10-alpha.3-win-x64.exe 347 MB macOS, Apple chip / Apple 芯片 DS-Bot-0.4.10-alpha.3-mac-arm64.zip 444 MB macOS, Intel DS-Bot-0.4.10-alpha.3-mac-x64.zip 459 MB Linux, AppImage DS-Bot-0.4.10-alpha.3-linux-x86_64.AppImage 406 MB Linux, deb (Debian, Ubuntu) DS-Bot-0.4.10-alpha.3-linux-amd64.deb 315 MB Android (phone app / 手机 App) DS-Bot-0.4.10-alpha.3-android.apk 59 MB The .blockmap , latest*.yml and ds-bot-*.tgz files and the source code archives are for updates and the plugin: you do not need to download them. .blockmap 、 latest*.yml 、 ds-bot-*.tgz 和源代码是给自动更新和插件用的，不用下载。 To check a download, compare its SHA-256 with SHA256SUMS.txt . / 下载后可以用 SHA256SUMS.txt 核对 SHA-256。 Alpha pre-release built from dev @ 5d0de657 . Enable Alpha in Settings → About → Update channel to receive "
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.10-alpha.3",
+      "published_at": "2026-12-10T10:48:53Z"
     },
     {
       "tag": "v0.4.10-alpha.2",
-      "title": "v0.4.10-alpha.2 (Alpha)",
       "date": "2026-12-10",
-      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.10-alpha.2",
       "pre": true,
-      "note": "Download / 下载 System / 系统 Download / 下载 Size / 大小 Windows 10/11 (64-bit / 64 位) Double-click to install / 双击安装 DS-Bot-0.4.10-alpha.2-win-x64.exe 347 MB macOS, Apple chip / Apple 芯片 DS-Bot-0.4.10-alpha.2-mac-arm64.zip 444 MB macOS, Intel DS-Bot-0.4.10-alpha.2-mac-x64.zip 459 MB Linux, AppImage DS-Bot-0.4.10-alpha.2-linux-x86_64.AppImage 406 MB Linux, deb (Debian, Ubuntu) DS-Bot-0.4.10-alpha.2-linux-amd64.deb 316 MB Android (phone app / 手机 App) DS-Bot-0.4.10-alpha.1-android.apk (unchanged since v0.4.10-alpha.1 / 同 v0.4.10-alpha.1) 59 MB The .blockmap , latest*.yml and ds-bot-*.tgz files and the source code archives are for updates and the plugin: you do not need to download them. .blockmap 、 latest*.yml 、 ds-bot-*.tgz 和源代码是给自动更新和插件用的，不用下载。 To check a download, compare its SHA-256 with SHA256SUMS.txt . / 下载后可以用 SHA256SUMS.txt 核对 SHA-256。 Alpha pre-release built from dev @ d88e5122 . Enable "
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.10-alpha.2",
+      "published_at": "2026-12-10T02:13:19Z"
     },
     {
       "tag": "v0.4.10-alpha.1",
-      "title": "v0.4.10-alpha.1 (Alpha)",
       "date": "2026-12-09",
-      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.10-alpha.1",
       "pre": true,
-      "note": "Download / 下载 System / 系统 Download / 下载 Size / 大小 Windows 10/11 (64-bit / 64 位) Double-click to install / 双击安装 DS-Bot-0.4.10-alpha.1-win-x64.exe 347 MB macOS, Apple chip / Apple 芯片 DS-Bot-0.4.10-alpha.1-mac-arm64.zip 444 MB macOS, Intel DS-Bot-0.4.10-alpha.1-mac-x64.zip 459 MB Linux, AppImage DS-Bot-0.4.10-alpha.1-linux-x86_64.AppImage 406 MB Linux, deb (Debian, Ubuntu) DS-Bot-0.4.10-alpha.1-linux-amd64.deb 316 MB Android (phone app / 手机 App) DS-Bot-0.4.10-alpha.1-android.apk 59 MB The .blockmap , latest*.yml and ds-bot-*.tgz files and the source code archives are for updates and the plugin: you do not need to download them. .blockmap 、 latest*.yml 、 ds-bot-*.tgz 和源代码是给自动更新和插件用的，不用下载。 To check a download, compare its SHA-256 with SHA256SUMS.txt . / 下载后可以用 SHA256SUMS.txt 核对 SHA-256。 Alpha pre-release built from dev @ 51f703e8 . Enable Alpha in Settings → About → Update channel to receive "
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.10-alpha.1",
+      "published_at": "2026-12-09T15:25:14Z"
     },
     {
       "tag": "v0.4.9",
-      "title": "v0.4.9",
       "date": "2026-12-09",
-      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.9",
       "pre": false,
-      "note": "Download / 下载 System / 系统 Download / 下载 Size / 大小 Windows 10/11 (64-bit / 64 位) Double-click to install / 双击安装 DS-Bot-0.4.9-win-x64.exe 347 MB macOS, Apple chip / Apple 芯片 DS-Bot-0.4.9-mac-arm64.zip 443 MB macOS, Intel DS-Bot-0.4.9-mac-x64.zip 459 MB Linux, AppImage DS-Bot-0.4.9-linux-x86_64.AppImage 405 MB Linux, deb (Debian, Ubuntu) DS-Bot-0.4.9-linux-amd64.deb 316 MB Android (phone app / 手机 App) DS-Bot-0.4.9-android.apk 59 MB The .blockmap , latest*.yml and ds-bot-*.tgz files and the source code archives are for updates and the plugin: you do not need to download them. .blockmap 、 latest*.yml 、 ds-bot-*.tgz 和源代码是给自动更新和插件用的，不用下载。 To check a download, compare its SHA-256 with SHA256SUMS.txt . / 下载后可以用 SHA256SUMS.txt 核对 SHA-256。 紧急修复 v0.4.8 重启后弹出异常暂停卡片挡住聊天区的问题。 移除输入框上方、收件箱与 Bot 互聊中的暂停确认卡片，不再遮挡聊天界面（ #3533 ） 重启后若对话曾短暂挂起，再次给 Bot 发消息会自动恢复，且不重复执行旧任务（ #3533 ） Hotfix removing unexpected pause c"
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.9",
+      "published_at": "2026-12-09T03:15:48Z"
     },
     {
       "tag": "v0.4.8",
-      "title": "v0.4.8",
       "date": "2026-12-08",
-      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.8",
       "pre": false,
-      "note": "Download / 下载 System / 系统 Download / 下载 Size / 大小 Windows 10/11 (64-bit / 64 位) Double-click to install / 双击安装 DS-Bot-0.4.8-win-x64.exe 347 MB macOS, Apple chip / Apple 芯片 DS-Bot-0.4.8-mac-arm64.zip 443 MB macOS, Intel DS-Bot-0.4.8-mac-x64.zip 459 MB Linux, AppImage DS-Bot-0.4.8-linux-x86_64.AppImage 405 MB Linux, deb (Debian, Ubuntu) DS-Bot-0.4.8-linux-amd64.deb 316 MB Android (phone app / 手机 App) DS-Bot-0.4.8-android.apk 59 MB The .blockmap , latest*.yml and ds-bot-*.tgz files and the source code archives are for updates and the plugin: you do not need to download them. .blockmap 、 latest*.yml 、 ds-bot-*.tgz 和源代码是给自动更新和插件用的，不用下载。 To check a download, compare its SHA-256 with SHA256SUMS.txt . / 下载后可以用 SHA256SUMS.txt 核对 SHA-256。 Added Unified model &amp; local CLI Agent switcher : switch between built-in models and local CLI agents from a single picker with flicker-free part rollover ( #"
-    },
-    {
-      "tag": "nightly",
-      "title": "Nightly (dev @ c3787d1f)",
-      "date": "2026-12-07",
-      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/nightly",
-      "pre": true,
-      "note": "Nightly Build ( dev @ c3787d1f ) Commit : c3787d1fcde5850710c44dbdba9ede31623fb086 Base version : v0.4.7 Android APK : rebuilt for this nightly Channel : rolling GitHub Pre-release ( nightly ); never marked Latest and never published to npm latest . Release Readiness Active Milestone : none open above v0.4.7 Open PRs waiting on needs-product-ok : 40 [PR] #3455 refactor(mobile): keep the space above the input empty [PR] #3454 refactor(ui): one card system (Deep View) and nothing above the input [PR] #3453 feat(group): support /new-part in group chats (all idle or @bot ) [PR] #3450 feat(client): support mouse side-button back/forward conversation navigation ( #3445 ) [PR] #3449 fix(app): 锁定桌面端对话布局高度链，修复输入框不沉底与切 Bot 上浮 ( #3444 ) [PR] #3441 feat(plugins): let Bots install, uninstall, and manage plugins with user approval [PR] #3423 feat(ui): inline tool approval card unified with Computer Us"
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.8",
+      "published_at": "2026-12-08T19:19:24Z"
     },
     {
       "tag": "v0.4.7",
-      "title": "v0.4.7",
-      "date": "2026-12-05",
-      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.7",
+      "date": "2026-12-04",
       "pre": false,
-      "note": "Download / 下载 System / 系统 Download / 下载 Size / 大小 Windows 10/11 (64-bit / 64 位) Double-click to install / 双击安装 DS-Bot-0.4.7-win-x64.exe 347 MB macOS, Apple chip / Apple 芯片 DS-Bot-0.4.7-mac-arm64.zip 443 MB macOS, Intel DS-Bot-0.4.7-mac-x64.zip 459 MB Linux, AppImage DS-Bot-0.4.7-linux-x86_64.AppImage 405 MB Linux, deb (Debian, Ubuntu) DS-Bot-0.4.7-linux-amd64.deb 315 MB Android (phone app / 手机 App) DS-Bot-0.4.7-android.apk 59 MB The .blockmap , latest*.yml and ds-bot-*.tgz files and the source code archives are for updates and the plugin: you do not need to download them. .blockmap 、 latest*.yml 、 ds-bot-*.tgz 和源代码是给自动更新和插件用的，不用下载。 To check a download, compare its SHA-256 with SHA256SUMS.txt . / 下载后可以用 SHA256SUMS.txt 核对 SHA-256。 Added Rich Markdown typography &amp; compact quote annotations : upgraded Markdown rendering with richer typography and bidirectional CJK bold (suggested by @lau"
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.7",
+      "published_at": "2026-12-04T16:06:19Z"
     },
     {
       "tag": "v0.4.6",
-      "title": "v0.4.6",
-      "date": "2026-12-05",
-      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.6",
+      "date": "2026-12-03",
       "pre": false,
-      "note": "Download / 下载 System / 系统 Download / 下载 Size / 大小 Windows 10/11 (64-bit / 64 位) Double-click to install / 双击安装 DS-Bot-0.4.6-win-x64.exe 346 MB macOS, Apple chip / Apple 芯片 DS-Bot-0.4.6-mac-arm64.zip 443 MB macOS, Intel DS-Bot-0.4.6-mac-x64.zip 459 MB Linux, AppImage DS-Bot-0.4.6-linux-x86_64.AppImage 405 MB Linux, deb (Debian, Ubuntu) DS-Bot-0.4.6-linux-amd64.deb 316 MB Android (phone app / 手机 App) DS-Bot-0.4.6-android.apk 59 MB The .blockmap , latest*.yml and ds-bot-*.tgz files and the source code archives are for updates and the plugin: you do not need to download them. .blockmap 、 latest*.yml 、 ds-bot-*.tgz 和源代码是给自动更新和插件用的，不用下载。 To check a download, compare its SHA-256 with SHA256SUMS.txt . / 下载后可以用 SHA256SUMS.txt 核对 SHA-256。 Added Multiple project folders for Bots and groups : configure and grant access to multiple project folders per Bot or group chat. ( #2780 ) On-demand local agen"
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.6",
+      "published_at": "2026-12-03T06:37:45Z"
     },
     {
       "tag": "v0.4.5",
-      "title": "v0.4.5",
       "date": "2026-12-01",
-      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.5",
       "pre": false,
-      "note": "Download / 下载 System / 系统 Download / 下载 Size / 大小 Windows 10/11 (64-bit / 64 位) Double-click to install / 双击安装 DS-Bot-0.4.5-win-x64.exe 346 MB macOS, Apple chip / Apple 芯片 DS-Bot-0.4.5-mac-arm64.zip 442 MB macOS, Intel DS-Bot-0.4.5-mac-x64.zip 458 MB Linux, AppImage DS-Bot-0.4.5-linux-x86_64.AppImage 404 MB Linux, deb (Debian, Ubuntu) DS-Bot-0.4.5-linux-amd64.deb 317 MB Android (phone app / 手机 App) DS-Bot-0.4.5-android.apk 59 MB The .blockmap , latest*.yml and ds-bot-*.tgz files and the source code archives are for updates and the plugin: you do not need to download them. .blockmap 、 latest*.yml 、 ds-bot-*.tgz 和源代码是给自动更新和插件用的，不用下载。 To check a download, compare its SHA-256 with SHA256SUMS.txt . / 下载后可以用 SHA256SUMS.txt 核对 SHA-256。 Added Structured multi-mode history archive ( read_own_chat ) : upgraded read_own_chat and chat-index into a structured history archive supporting multi-dimensio"
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.5",
+      "published_at": "2026-12-01T17:16:51Z"
+    },
+    {
+      "tag": "v0.4.3",
+      "date": "2026-11-29",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.3",
+      "published_at": "2026-11-29T22:38:14Z"
+    },
+    {
+      "tag": "nightly",
+      "date": "2026-11-28",
+      "pre": true,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/nightly",
+      "published_at": "2026-11-28T20:13:25Z"
+    },
+    {
+      "tag": "v0.4.2",
+      "date": "2026-11-28",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.2",
+      "published_at": "2026-11-28T05:25:05Z"
+    },
+    {
+      "tag": "v0.4.1",
+      "date": "2026-11-27",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.1",
+      "published_at": "2026-11-27T14:31:58Z"
+    },
+    {
+      "tag": "v0.4.0",
+      "date": "2026-11-27",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.0",
+      "published_at": "2026-11-27T09:12:05Z"
+    },
+    {
+      "tag": "v0.3.10",
+      "date": "2026-11-22",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.3.10",
+      "published_at": "2026-11-22T10:26:03Z"
+    },
+    {
+      "tag": "v0.3.9",
+      "date": "2026-11-21",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.3.9",
+      "published_at": "2026-11-21T11:00:44Z"
+    },
+    {
+      "tag": "v0.3.8",
+      "date": "2026-11-16",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.3.8",
+      "published_at": "2026-11-16T15:31:13Z"
+    },
+    {
+      "tag": "v0.3.6",
+      "date": "2026-11-12",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.3.6",
+      "published_at": "2026-11-12T17:04:34Z"
+    },
+    {
+      "tag": "v0.3.5",
+      "date": "2026-11-11",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.3.5",
+      "published_at": "2026-11-11T15:20:36Z"
+    },
+    {
+      "tag": "v0.3.2",
+      "date": "2026-11-09",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.3.2",
+      "published_at": "2026-11-09T09:50:35Z"
+    },
+    {
+      "tag": "v0.3.1",
+      "date": "2026-11-07",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.3.1",
+      "published_at": "2026-11-07T01:36:25Z"
+    },
+    {
+      "tag": "v0.3.0",
+      "date": "2026-11-06",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.3.0",
+      "published_at": "2026-11-06T15:21:16Z"
+    },
+    {
+      "tag": "v0.2.7",
+      "date": "2026-11-03",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.2.7",
+      "published_at": "2026-11-03T14:30:57Z"
+    },
+    {
+      "tag": "v0.2.6",
+      "date": "2026-11-02",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.2.6",
+      "published_at": "2026-11-02T09:26:22Z"
+    },
+    {
+      "tag": "v0.2.5",
+      "date": "2026-11-01",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.2.5",
+      "published_at": "2026-11-01T15:17:36Z"
+    },
+    {
+      "tag": "v0.2.4",
+      "date": "2026-10-29",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.2.4",
+      "published_at": "2026-10-29T15:26:31Z"
+    },
+    {
+      "tag": "v0.2.3",
+      "date": "2026-10-27",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.2.3",
+      "published_at": "2026-10-27T14:05:08Z"
+    },
+    {
+      "tag": "v0.2.2",
+      "date": "2026-10-25",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.2.2",
+      "published_at": "2026-10-25T11:16:15Z"
+    },
+    {
+      "tag": "v0.2.1",
+      "date": "2026-10-23",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.2.1",
+      "published_at": "2026-10-23T15:23:38Z"
+    },
+    {
+      "tag": "v0.2.0",
+      "date": "2026-10-21",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.2.0",
+      "published_at": "2026-10-21T06:11:36Z"
+    },
+    {
+      "tag": "v0.1.7",
+      "date": "2026-10-16",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.1.7",
+      "published_at": "2026-10-16T14:02:27Z"
+    },
+    {
+      "tag": "v0.1.6",
+      "date": "2026-10-14",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.1.6",
+      "published_at": "2026-10-14T16:29:20Z"
+    },
+    {
+      "tag": "v0.1.5",
+      "date": "2026-10-13",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.1.5",
+      "published_at": "2026-10-13T14:44:30Z"
+    },
+    {
+      "tag": "v0.1.4",
+      "date": "2026-10-13",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.1.4",
+      "published_at": "2026-10-13T07:54:43Z"
+    },
+    {
+      "tag": "v0.1.3",
+      "date": "2026-10-13",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.1.3",
+      "published_at": "2026-10-13T02:52:01Z"
+    },
+    {
+      "tag": "v0.1.2",
+      "date": "2026-10-11",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.1.2",
+      "published_at": "2026-10-11T09:47:25Z"
+    },
+    {
+      "tag": "v0.1.1",
+      "date": "2026-10-11",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.1.1",
+      "published_at": "2026-10-11T08:53:38Z"
+    },
+    {
+      "tag": "v0.1.0",
+      "date": "2026-10-10",
+      "pre": false,
+      "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.1.0",
+      "published_at": "2026-10-10T15:45:50Z"
     }
   ]
 }

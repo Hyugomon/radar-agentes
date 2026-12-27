@@ -1,16 +1,19 @@
 # Radar de Agentes IA — web
 
-Ranking de **repos open source** de agentes y bots, no de frameworks ni de productos cerrados. Cada repo
-se investiga con su README, su web oficial, sus releases y el snapshot previo del pipeline. El listón es
-**Grok Bot**: un producto cerrado que define identidad, computadora, memoria, rutinas, apps reales,
-coordinación y aprobaciones. Grok Bot **no compite** en el ranking; se usa como referencia.
+Ranking de agentes y bots instalables con código público. Grok Bot sirve de referencia conceptual.
+Cada revisión identifica la última publicación, fija el commit leído y contrasta la implementación
+con reseñas de uso e incidencias públicas. Los proyectos con licencias especiales llevan un aviso.
+
+[Comparativa de los 43 agentes del 26 de diciembre de 2026](research/recalificacion-2026-12-26.md) ·
+[Ranking completo con fuentes](ranking-2026-completo.md)
 
 ## Rutas
 
 | Ruta | Qué es |
 |---|---|
-| `/` | Ranking open source, shortlist, filtros y ficha lateral |
+| `/` | Ranking general y por autonomía, bots y equipo, interfaz o uso de PC |
 | `/agente/[slug]` | Ficha completa (SSR, indexable) con fuentes y dossier |
+| `/api/dossier/[slug]` | Descarga del dossier en Markdown para los agentes publicados |
 | `/versus` | Duelo entre agentes open source o entre ADEs, con desglose de dimensiones y características |
 | `/ades` | Ranking ADE con investigación uno por uno y cola de pendientes |
 | `/ades/[slug]` | Ficha ADE con dimensiones, checklist, fuentes y dossier |
@@ -26,33 +29,69 @@ Cada repo tiene una carpeta en `research/<slug>/`:
 | `meta.json` | Datos actuales de GitHub: estrellas, forks, licencia, lenguaje, último push, topics |
 | `readme.md` | README descargado (extracto de 40k caracteres) |
 | `homepage.txt` | Texto extraído de la web oficial, si existe |
-| `releases.json` | Últimas releases desde el Atom de GitHub |
+| `releases.json` | Historial reciente de GitHub Releases, con fecha y publicaciones preliminares |
 | `sources.json` | URLs consultadas y fecha de consulta |
 | `dossier.md` | Qué es, evidencia por cada pieza del ADN, puntuación, fortalezas, riesgos y fuentes |
 
-`research/index.json` consolida todos los dossiers. `research/overrides.json` guarda las correcciones
-manuales de features y metadatos de producto (tagline, setup, plataformas, canales), con una nota de
-verificación.
+`research/index.json` consolida los proyectos. En `research/overrides.json` se conservan las ocho
+notas editoriales (`dimensions`), los pilares (`pillars` y `evidence`) y la revisión (`review`).
+Esta última reúne fecha, versión, SHA, notas anteriores, hallazgos por dimensión y experiencias.
+Las reseñas de uso, informes de colaboradores, incidencias y artículos de contexto se etiquetan
+por separado. La confianza editorial describe cuánta evidencia se pudo consultar y queda fuera de la nota.
 
-Scripts:
+Para un nuevo corte, guarda primero el resultado anterior en `review.previous`. Actualiza el historial
+y los metadatos, comprueba el código de la versión elegida, revisa los reportes y guarda los enlaces
+permanentes en `review.findings` y `extraSources`. Al usar la rama principal, identifica su commit
+y conserva aparte la última publicación. Un cambio de versión por sí solo no cambia la nota.
+Los dossiers manuales previos se conservan como `dossier-2026-12-10.md` cuando corresponde.
+
+Desde la raíz del repositorio se puede regenerar y verificar solo la sección de agentes.
 
 ```bash
-# 1) Investigar/actualizar repos (GitHub API + README + web + releases)
-node scripts/research-projects.mjs
-node scripts/research-projects.mjs --refresh
-node scripts/research-projects.mjs --only=openmausbot
-
-# 2) Aplicar overrides y reescribir dossiers (sin red)
 node scripts/rebuild-research.mjs
-
-# 3) Generar data/agents.json desde research/index.json
-node scripts/build-products.mjs
-
-# 4) Subir el catálogo a InsForge
-INSFORGE_URL=https://insforge.amaqon.cloud \
-INSFORGE_API_KEY=ik_... \
-node scripts/sync-insforge.mjs
+npm run catalog
+node scripts/export-ranking-md.mjs
+npm run check:agents
+node scripts/sync-insforge.mjs --dry
 ```
+
+Para comprobar la API, las fichas y los archivos descargables con el servidor en marcha,
+ejecuta `npm run check:agents -- --url=http://127.0.0.1:3000` con el puerto que corresponda.
+`npm run refresh:all` incluye los ADEs y requiere una revisión editorial posterior.
+
+## Publicar desde la base de datos
+
+La web lee las filas publicadas de `radar_products` y sus fuentes. Al editar
+`dimensions` en InsForge, vuelve a calcular el total con los pesos de `radar_catalog_meta`.
+El campo `payload` guarda la versión, la revisión, los informes y las evidencias de cada pilar.
+La descarga Markdown se genera en cada petición a partir de la ficha publicada.
+Para retirar una ficha basta con poner `published = false`.
+
+La caché del servidor dura 10 segundos. Las pestañas visibles comprueban la versión cada
+10 segundos y recargan los datos al detectar cambios. Versus espera a que termine el duelo.
+La actualización habitual tarda hasta unos 20 segundos más la latencia de la conexión.
+La API `/api/agents` indica el origen en `origin` y la revisión de los datos en `version`.
+
+Para publicar desde el repositorio, usa una clave administrativa únicamente en la terminal
+de publicación. En instalaciones nuevas aplica primero `db/001_radar_products.sql` y después
+`npm run sync -- --migrate` una vez. La migración añade columnas opcionales para la rúbrica.
+
+```bash
+npm run sync -- --check --only=rakazo
+npm run sync -- --only=rakazo
+
+# Catálogo completo y rúbrica
+npm run check:agents
+npm run sync -- --check
+npm run sync
+```
+
+`--dry` valida localmente, sin conexión. `--check` envía el lote a InsForge sin publicar.
+La sincronización usa una sola sentencia parametrizada para actualizar fichas, fuentes e
+historial. Conserva los proyectos ausentes del lote y rechaza fichas ocultas o con una fecha
+de revisión posterior. Si editas manualmente en InsForge, incorpora esos cambios al repositorio
+antes de sincronizar otra vez esas fichas. Las ediciones directas de tablas no crean una
+entrada de historial. El sincronizador sí la crea cuando cambia la revisión.
 
 ## ADEs (Agent Development Environments)
 
@@ -115,12 +154,13 @@ ranking. El catálogo nuevo vive en:
 |---|---|
 | `radar_catalog_meta` | Una fila (`id = 'main'`) con dimensiones, pilares, tiers, calibración, límites, referencia y reglas |
 | `radar_products` | Un repo por fila: identidad, maker, licencia, setup, plataformas, scores, ADN, payload completo y `published` |
-| `radar_product_sources` | Fuentes oficiales por repo (`product_slug`, `label`, `url`, `checked_at`) |
+| `radar_product_sources` | Fuentes por repo (`product_slug`, `label`, `url`, `kind`, `checked_at`) |
 | `radar_product_revisions` | Historial de cada revisión: score, tier, ADN, dimensiones, pilares y payload |
 | `radar_analysis_jobs` | Cola privada del pipeline: `queued/running/done/failed`, prioridad, modelo, fuentes y resultado |
 
-El DDL reproducible está en `db/001_radar_products.sql`. RLS: lectura pública solo de repos publicados
-y metadatos; las escrituras se hacen con la `INSFORGE_API_KEY` desde el script de sincronización.
+El esquema se define en `db/001_radar_products.sql` y `db/002_radar_live.sql`.
+La operación de publicación está en `db/publish-agents.sql`. La web utiliza lectura pública.
+La clave `INSFORGE_API_KEY` se reserva para el sincronizador.
 
 > Si tu pipeline actual sigue escribiendo en `radar_agents`, no alimenta esta web. Debe escribir en
 > `radar_products` (y sus tablas de fuentes/revisiones) o ejecutar `npm run sync` después de generar
@@ -135,7 +175,9 @@ INSFORGE_ANON_KEY=anon_...          # lectura pública (o JWT con role anon)
 NUXT_PUBLIC_SITE_URL=https://radar-agentes.72.60.159.20.sslip.io
 ```
 
-Sin `INSFORGE_URL`/`INSFORGE_ANON_KEY` la app funciona con el snapshot local. El dominio
+La instancia predeterminada admite consultas públicas sin clave. En ejecución puedes configurar
+`NUXT_INSFORGE_URL` y `NUXT_INSFORGE_ANON_KEY`. Si la consulta falla, el servidor conserva el
+último catálogo válido y, en un arranque sin conexión, usa `data/agents.json`. El dominio
 `radar.amaqon.cloud` sigue pendiente de registro A; mientras tanto el canonical apunta al host de
 Coolify. Cuando exista el dominio, basta cambiarlo en Coolify y volver a desplegar.
 

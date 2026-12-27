@@ -1,87 +1,168 @@
 {
   "repo": "openBitFun/OpenBitFun",
-  "source": "releases.atom",
-  "checked_at": "2026-12-10",
+  "source": "GitHub REST",
+  "checked_at": "2026-12-26",
   "entries": [
     {
-      "tag": "v2.0.0-beta.3",
-      "title": "OpenBitFun 2.0.0-beta.3",
-      "date": "2026-12-10",
-      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/v2.0.0-beta.3",
+      "tag": "v2.0.0-preview.2",
+      "date": "2026-12-26",
       "pre": true,
-      "note": "What's Changed fix(session): Use config IDs for token anchors by @wsp1911 in #4050 fix(installer): request elevation when the maintenance lock requires it by @kev1n77 in #4072 docs: announce OpenBitFun 2.0 public beta by @GCWing in #4083 chore(release): prepare 1.0.13 stable release by @wgqqqqq in #4082 fix(core): Backport compaction recovery and bounded image replay to 1.0 by @wsp1911 in #4107 fix(acp): synchronize model selection with session config by @guantw in #4103 fix(models): Stop offering image-service models as chat models by @wgqqqqq in #4110 perf(ci): cut 2.0 release packaging time by 41–59% with shared UI prebuild, lean split Rust cache, and crate-local LTO by @wgqqqqq in #4111 fix(link,mobile-nsh): surface signed_out refresh failures instead of using stale cached credentials by @wgqqqqq in #4112 fix(mobile-nsh): avoid iOS Keychain V7 SecItemUpdate auth loop on SecAccessCont"
+      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/v2.0.0-preview.2",
+      "published_at": "2026-12-26T01:29:07Z"
     },
     {
-      "tag": "channel-v2-beta",
-      "title": "OpenBitFun Beta Update Channel",
-      "date": "2026-12-10",
-      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/channel-v2-beta",
+      "tag": "v2.0.0-preview",
+      "date": "2026-12-17",
       "pre": true,
-      "note": "Mutable updater pointer. Installable beta releases use immutable version tags."
+      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/v2.0.0-preview",
+      "published_at": "2026-12-17T12:29:00Z"
+    },
+    {
+      "tag": "channel-v2-preview",
+      "date": "2026-12-16",
+      "pre": true,
+      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/channel-v2-preview",
+      "published_at": "2026-12-16T11:59:55Z"
+    },
+    {
+      "tag": "v2.0.0-beta.6",
+      "date": "2026-12-16",
+      "pre": true,
+      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/v2.0.0-beta.6",
+      "published_at": "2026-12-16T11:59:06Z"
+    },
+    {
+      "tag": "v2.0.0-beta.5",
+      "date": "2026-12-14",
+      "pre": true,
+      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/v2.0.0-beta.5",
+      "published_at": "2026-12-14T14:07:24Z"
+    },
+    {
+      "tag": "v2.0.0-beta.3",
+      "date": "2026-12-10",
+      "pre": true,
+      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/v2.0.0-beta.3",
+      "published_at": "2026-12-10T09:17:25Z"
     },
     {
       "tag": "v2.0.0-beta.2",
-      "title": "OpenBitFun 2.0.0-beta.2",
-      "date": "2026-12-08",
+      "date": "2026-12-07",
+      "pre": true,
       "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/v2.0.0-beta.2",
-      "pre": true,
-      "note": "What's Changed refactor(nsh-ui): unify frontend surfaces with shared components by @kev1n77 in #4081 fix(ci): sign and publish the Windows desktop installer by @kev1n77 in #4084 fix(nsh-ui): align desktop window chrome with scene toolbars by @GCWing in #4086 fix(nsh-ui): align sidebar labels with workspace rows by @GCWing in #4087 fix(nsh-ui): place external session source filter in workspace row trailing by @wgqqqqq in #4088 feat(acp,nsh-ui): unify ACP entry, external session continuation, and runtime diagnostics by @wgqqqqq in #4090 fix(runtime): count replayed reasoning in context pressure by @wgqqqqq in #4096 feat(nsh-ui): polish workbench navigation and assistant avatars by @GCWing in #4097 fix(nsh-ui): remove collapsed settings navigation background by @GCWing in #4098 fix(design-system): allow wrapped MessageActionRow to grow vertically on narrow viewports by @wgqqqqq in #4100 ref"
-    },
-    {
-      "tag": "v2.0.0-beta.1",
-      "title": "OpenBitFun 2.0.0-beta.1",
-      "date": "2026-12-04",
-      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/v2.0.0-beta.1",
-      "pre": true,
-      "note": "What's Changed fix(release): verify macOS icons with the pinned package CLI by @wgqqqqq in #4025 fix(editor): open relative Markdown links as workspace files by @kev1n77 in #4020 fix: retire Antigravity subscription imports by @wgqqqqq in #4026 fix(flow-chat): Reuse blank drafts and defer Claw creation by @wsp1911 in #4027 fix: reuse retained subscription slots on reauth by @wgqqqqq in #4028 feat(btw): Add model defaults and refine activity indicators by @wsp1911 in #4029 fix(desktop): keep Linux HTML previews inside the browser panel by @kev1n77 in #4033 fix(acp): recover saved sessions on the execution host by @guantw in #4030 feat(snapshot): Bound snapshot memory use and add storage cleanup by @wsp1911 in #4035 feat(desktop): Add local HTTP control for tasks by @wsp1911 in #4037 fix: budget tool images against the selected model context window by @uiharuayako in #4032 feat(nsh-ui): Br"
+      "published_at": "2026-12-07T15:38:27Z"
     },
     {
       "tag": "v1.0.13",
-      "title": "OpenBitFun 1.0.13",
       "date": "2026-12-04",
-      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/v1.0.13",
       "pre": false,
-      "note": "What's Changed fix(release): verify macOS icons with the pinned package CLI by @wgqqqqq in #4025 fix(editor): open relative Markdown links as workspace files by @kev1n77 in #4020 fix: retire Antigravity subscription imports by @wgqqqqq in #4026 fix(flow-chat): Reuse blank drafts and defer Claw creation by @wsp1911 in #4027 fix: reuse retained subscription slots on reauth by @wgqqqqq in #4028 feat(btw): Add model defaults and refine activity indicators by @wsp1911 in #4029 fix(desktop): keep Linux HTML previews inside the browser panel by @kev1n77 in #4033 fix(acp): recover saved sessions on the execution host by @guantw in #4030 feat(snapshot): Bound snapshot memory use and add storage cleanup by @wsp1911 in #4035 feat(desktop): Add local HTTP control for tasks by @wsp1911 in #4037 fix: budget tool images against the selected model context window by @uiharuayako in #4032 fix(session): Us"
+      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/v1.0.13",
+      "published_at": "2026-12-04T18:55:06Z"
+    },
+    {
+      "tag": "channel-v2-beta",
+      "date": "2026-12-04",
+      "pre": true,
+      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/channel-v2-beta",
+      "published_at": "2026-12-04T14:29:28Z"
+    },
+    {
+      "tag": "v2.0.0-beta.1",
+      "date": "2026-12-04",
+      "pre": true,
+      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/v2.0.0-beta.1",
+      "published_at": "2026-12-04T14:29:18Z"
     },
     {
       "tag": "v1.0.12",
-      "title": "OpenBitFun 1.0.12",
       "date": "2026-11-20",
-      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/v1.0.12",
       "pre": false,
-      "note": "What's Changed fix(web-ui): promote re-added workspaces within their device by @bobleer in #3938 fix(web-ui): show re-added workspace promotion immediately and keep it scoped by @bobleer in #3939 fix(web-ui): polish promoted workspace reveal, persistence, and CLI peer reorder by @bobleer in #3943 fix(installer): preserve legacy updates and allow parallel installations by @kev1n77 in #3944 fix(visual-skin): allow disabling the active skin by @kev1n77 in #3946 refactor(workspace): unify project open ordering in backend and drop display-order heuristics by @bobleer in #3955 fix(exec): Increase default yield time to 180s by @wsp1911 in #3945 fix(context): Estimate composition on demand by @wsp1911 in #3959 feat(visual-skin): simplify package limits and support MP4 surface backdrops by @bobleer in #3961 fix(settings): refine fallback channel routing layout in model editor by @bobleer in #3965"
+      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/v1.0.12",
+      "published_at": "2026-11-20T21:59:06Z"
     },
     {
       "tag": "v1.0.11",
-      "title": "OpenBitFun 1.0.11",
       "date": "2026-11-16",
-      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/v1.0.11",
       "pre": false,
-      "note": "OpenBitFun 1.0.11 桌面端更新 长会话更流畅。减少流式 Markdown、工具组和并行 BTW 会话更新时的重复渲染，优化长会话首次打开、连续滚动和历史定位。 工作台与设置响应更快。优化工作区会话列表、标签切换、全局搜索和设置搜索；工作区历史支持移除条目，画布切换后保留编辑器布局。 新增手动压缩会话上下文的入口和基于模型的工具审批。改进模型分组配置、会话恢复时的工具历史，以及默认输出长度的选择。 改善跨设备和远程控制的断线恢复。修复远程会话归属、过期运行状态与权限回复丢失问题，并改进飞书、Telegram 和微信机器人的重连与消息重试。 新增 LaTeX 写作工作台，支持 PDF 预览、标注和编译反馈；完善加密 PDF 与审阅冲突的处理。 支持导入、预览和应用视觉皮肤包，取代原有皮肤市场入口。 Windows 安装器支持恢复中断的安装、更新与卸载。macOS 改善旧版钥匙串凭据迁移，并缩短桌面前端资源加载时间。 What's Changed fix(ci): reuse Bun executable caches without PR writes by @kev1n77 in #3848 perf(flow-chat): reuse turn indexes and summaries during streaming by @kev1n77 in #3851 fix(web-ui): keep welcome brand and tagline from overlapping by @bobleer in #3854 fix(web-ui): keep todo editor form from collapsing on older WebKit by @bobleer in #3855 feat(desktop): add LaTeX paper writing and PDF preview by @nonoqing in #3850 docs: slim the root agent guide and correct stale owne"
+      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/v1.0.11",
+      "published_at": "2026-11-16T08:59:19Z"
     },
     {
       "tag": "v1.0.10",
-      "title": "OpenBitFun 1.0.10",
       "date": "2026-11-09",
-      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/v1.0.10",
       "pre": false,
-      "note": "OpenBitFun 1.0.10 桌面端更新 Office 文档生成：新增 Word、Excel、PowerPoint 文档的增量创建与编辑，支持 Excel 图表、Word 公式、多语言内容和字体继承，并完善文件导出与错误恢复。 消息队列：待发送消息以输入框托盘呈现，支持预览、编辑和排序；移动端提供原生排序操作，CLI 提供键盘管理，队列顺序由执行宿主统一维护。 多设备工作台：支持本地管理设备排序与侧边栏可见性，改进设备预览、切换动画和会话预热；修复 Peer Device 会话附件、控制端文件选择和主题设置的归属问题。 Generative UI 与 Agent：不完整的交互界面可自动修复，减少修复过程中的额外消息；完善 MiniApp 会话恢复、BTW 权限继承和 Claw 用户问题处理，并新增 BTW 关闭确认偏好。 搜索与链接：新增 Keenable Search 搜索服务，可为会话链接选择默认浏览器，并在多个窗口间同步浏览器偏好。 会话与快捷键：改进回滚后的历史恢复与空状态、工具组宽度和长错误文本展示，修复标签关闭、画布导航及快捷键录制的焦点与冲突处理。 性能与稳定性：降低长轮次流式投影、滚动和工作台常驻渲染开销，改进终端生命周期；修复禁用代理和 Windows 代理绕过规则，并在系统托盘新增重启入口。 远程控制：Relay 链接改用版本查询参数并兼容旧版入口与已保存凭据，机器人模型菜单显示实际模型名称，移动端 Web 使用轮次完成时间标记回复。"
-    },
-    {
-      "tag": "nightly",
-      "title": "nightly: Merge pull request #3848 from kev1n77/fmy/bugfix",
-      "date": "2026-11-09",
-      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/nightly",
-      "pre": true,
-      "note": "fix(ci): reuse Bun executable caches without PR writes"
+      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/v1.0.10",
+      "published_at": "2026-11-09T23:29:29Z"
     },
     {
       "tag": "v1.0.9",
-      "title": "OpenBitFun 1.0.9",
-      "date": "2026-11-06",
-      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/v1.0.9",
+      "date": "2026-11-05",
       "pre": false,
-      "note": "更新演示 / What’s New 中文 OpenBitFun-1.0.9-demo-cn.mp4 English OpenBitFun-1.0.9-demo-en.mp4 OpenBitFun 1.0.9 桌面端更新 多设备工作台：可在侧边栏、会话标签和 Agent companion 中浏览其他设备的工作区与会话，支持跨设备打开项目、创建项目、重命名设备和管理会话。 远程工作区与控制：SSH 支持 ProxyCommand 与预认证隧道，改进 SFTP 恢复、远程搜索和终端链接；CLI 可提供文件、Git、会话用量及远程控制能力，并支持向其他设备派发任务。 移动端控制：新增设备模型角色设置、命令面板、会话用量查看和子 Agent 实时任务卡片；支持一键发送下一轮建议，并改进会话与设备切换体验。 Generative UI：集成 OpenUI Lang 流式交互界面，提供组件库、HTML 渲染、交互状态与能力调用，跟随 OpenBitFun 明暗主题和语义颜色，并改进渲染失败后的修复体验。 Agent 与扩展：项目 Hooks 可在远程工作区运行，Python 程序化工具调用可用，Claw 与 Cowork 默认支持 Generative UI，并扩展 Pages 管理能力。 图片生成与 ACP：ChatGPT 订阅使用独立图片请求；外部 ACP 会话创建时显示启动进度，失败时提供错误提示与重试，减少初始化元数据的重复读取。 桌面与会话体验：新增 Windows 桌面卡片固定，改进模型设置、项目默认模型与模式、上下文浏览、全局搜索、历史加载和流式会话恢复。 输入与消息：改进输入框撤销、重做及中文输入分组，大段粘贴发送后可查看、复制和重新编辑完整内容，修复展开消息被外部点击意外收起的问题。 长会话性能：按 Markdown 语义分段和内容块限制渲染开销，优化代码高亮、流式前缀复用与历史滚动，保留搜索、摘录、书签及阅读位置。 远程传输性能：支持协商 Zstd 消息压缩，兼容旧版设备；复用会话预热、并行连接准备和历史读取，减少打开会话、发送消息及空闲状态查询的等待。 稳定性"
+      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/v1.0.9",
+      "published_at": "2026-11-05T15:18:09Z"
+    },
+    {
+      "tag": "v1.0.8",
+      "date": "2026-10-29",
+      "pre": false,
+      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/v1.0.8",
+      "published_at": "2026-10-29T09:13:32Z"
+    },
+    {
+      "tag": "v1.0.7",
+      "date": "2026-10-21",
+      "pre": false,
+      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/v1.0.7",
+      "published_at": "2026-10-21T18:52:57Z"
+    },
+    {
+      "tag": "v1.0.6",
+      "date": "2026-10-15",
+      "pre": false,
+      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/v1.0.6",
+      "published_at": "2026-10-15T11:22:37Z"
+    },
+    {
+      "tag": "mobile-v1.0.0",
+      "date": "2026-10-10",
+      "pre": true,
+      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/mobile-v1.0.0",
+      "published_at": "2026-10-10T06:12:54Z"
+    },
+    {
+      "tag": "data-migrator-v0.1.2",
+      "date": "2026-10-10",
+      "pre": false,
+      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/data-migrator-v0.1.2",
+      "published_at": "2026-10-10T03:09:29Z"
+    },
+    {
+      "tag": "v1.0.5",
+      "date": "2026-10-09",
+      "pre": false,
+      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/v1.0.5",
+      "published_at": "2026-10-09T14:48:49Z"
+    },
+    {
+      "tag": "v1.0.3",
+      "date": "2026-09-30",
+      "pre": false,
+      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/v1.0.3",
+      "published_at": "2026-09-30T14:17:20Z"
+    },
+    {
+      "tag": "channel-v1-beta",
+      "date": "2026-09-30",
+      "pre": true,
+      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/channel-v1-beta",
+      "published_at": "2026-09-30T07:34:40Z"
+    },
+    {
+      "tag": "v1.0.3-beta.1",
+      "date": "2026-09-30",
+      "pre": true,
+      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/v1.0.3-beta.1",
+      "published_at": "2026-09-30T07:34:31Z"
     }
   ]
 }

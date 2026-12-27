@@ -1,0 +1,28 @@
+{
+  "full_name": "mandarwagh9/botroster",
+  "html_url": "https://github.com/mandarwagh9/botroster",
+  "description": "Open Source Alternative to Grok Bot, muse by meta and dots by openai",
+  "homepage": "",
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "stars": 54,
+  "forks": 15,
+  "open_issues": 1,
+  "pushed_at": "2026-12-14T15:37:53Z",
+  "created_at": "2026-08-19T06:56:49Z",
+  "topics": [
+    "agent-client-protocol",
+    "agents",
+    "ai-agents",
+    "llm",
+    "mcp",
+    "rust",
+    "self-hosted",
+    "tauri"
+  ],
+  "archived": false,
+  "api_status": 200,
+  "fetched_at": "2026-12-26",
+  "default_branch": "main",
+  "head": "00433a618c6589f4bd24f9fbe9053aa4b61090e7"
+}

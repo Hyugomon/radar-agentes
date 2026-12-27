@@ -1,22 +1,80 @@
 [
   {
     "label": "Repositorio GitHub",
-    "url": "https://github.com/nightly-labs/openbot",
-    "accessedAt": "2026-12-10"
+    "url": "https://github.com/openbot-hub/openbot",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Web oficial",
-    "url": "https://openbot.run/",
-    "accessedAt": "2026-12-10"
+    "label": "README de la revisión",
+    "url": "https://github.com/openbot-hub/openbot/blob/d762e9302829710f423bdddc946d9e0f708d395d/README.md",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "README",
-    "url": "https://github.com/nightly-labs/openbot#readme",
-    "accessedAt": "2026-12-10"
+    "label": "Licencia publicada",
+    "url": "https://github.com/openbot-hub/openbot/blob/d762e9302829710f423bdddc946d9e0f708d395d/LICENSE",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Releases",
-    "url": "https://github.com/nightly-labs/openbot/releases",
-    "accessedAt": "2026-12-10"
+    "label": "Publicaciones en GitHub",
+    "url": "https://github.com/openbot-hub/openbot/releases",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/openbot-hub/openbot/commit/d4cc3ac074c498d1d41d8014583cf03f45312b3e",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación v0.96.7",
+    "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.96.7",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "routine-scheduler.ts · L638",
+    "url": "https://github.com/openbot-hub/openbot/blob/d762e9302829710f423bdddc946d9e0f708d395d/src/backend/agent/routine-scheduler.ts#L638",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "mcp-delegation.ts · L55",
+    "url": "https://github.com/openbot-hub/openbot/blob/d762e9302829710f423bdddc946d9e0f708d395d/src/backend/agent/mcp-delegation.ts#L55",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "MediaApprovalCard.tsx · L99",
+    "url": "https://github.com/openbot-hub/openbot/blob/d762e9302829710f423bdddc946d9e0f708d395d/packages/ui/src/features/conversation/MediaApprovalCard.tsx#L99",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "client-computer-use.ts · L265",
+    "url": "https://github.com/openbot-hub/openbot/blob/d762e9302829710f423bdddc946d9e0f708d395d/src/main/client-computer-use.ts#L265",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "agent-memories.ts · L399",
+    "url": "https://github.com/openbot-hub/openbot/blob/d762e9302829710f423bdddc946d9e0f708d395d/src/backend/agent/agent-memories.ts#L399",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "plan-approval.ts · L14",
+    "url": "https://github.com/openbot-hub/openbot/blob/d762e9302829710f423bdddc946d9e0f708d395d/src/backend/agent/plan-approval.ts#L14",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Reddit",
+    "url": "https://www.reddit.com/r/OpenBot_/comments/1ymtc9g/how_are_you_guys_actually_using_openbot_finding/",
+    "kind": "review",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Colaborador en GitHub #42058",
+    "url": "https://github.com/openbot-hub/openbot/issues/42058",
+    "kind": "contributor",
+    "accessedAt": "2026-12-26"
   }
 ]

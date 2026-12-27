@@ -1,87 +1,287 @@
 {
   "repo": "ForeactLabs/OpenExecutive",
-  "source": "releases.atom",
-  "checked_at": "2026-12-10",
+  "source": "GitHub REST",
+  "checked_at": "2026-12-26",
   "entries": [
     {
-      "tag": "v0.8.5",
-      "title": "v0.8.5",
-      "date": "2026-12-10",
-      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.5",
+      "tag": "v0.8.8",
+      "date": "2026-12-19",
       "pre": false,
-      "note": "0.8.5 (2026-12-10) Fixed integrations: answer Telegram topic messages in their topic ( #1266 ) ( c02b2df )"
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.8",
+      "published_at": "2026-12-19T13:26:49Z"
+    },
+    {
+      "tag": "v0.8.7",
+      "date": "2026-12-14",
+      "pre": false,
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.7",
+      "published_at": "2026-12-14T18:00:53Z"
+    },
+    {
+      "tag": "v0.8.6",
+      "date": "2026-12-13",
+      "pre": false,
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.6",
+      "published_at": "2026-12-13T13:44:13Z"
+    },
+    {
+      "tag": "v0.8.5",
+      "date": "2026-12-10",
+      "pre": false,
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.5",
+      "published_at": "2026-12-10T19:15:59Z"
     },
     {
       "tag": "v0.8.4",
-      "title": "v0.8.4",
       "date": "2026-12-09",
-      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.4",
       "pre": false,
-      "note": "0.8.4 (2026-12-09) Added briefing: let people choose weekly summaries instead of daily ( #1264 ) ( ade812a ) browser: set a slider, date or time field in one step ( #1223 ) ( fffa724 ) memory: make topic pages the way into what it knows ( #1227 ) ( 068558d ) memory: read project topic pages instead of keeping a separate projects list ( #1231 ) ( 96593eb ) scheduler: word every message outside a chat turn in one sender ( #1236 ) ( a9d3048 ) ui: spell out every card's choices as sentences ( #1243 ) ( b4e6051 ) Fixed briefing: send a missed week-ahead brief on the next morning ( #1265 ) ( 1485b87 ) browser: find a button the site drew again instead of failing the click ( #1233 ) ( e40a2d8 ) chat: add moving dots and the time to the working line ( #1240 ) ( 6782ddc ) chat: catch a reply that says done over a step still on a card ( #1248 ) ( fa66d91 ) chat: fill a new focus area from its chat"
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.4",
+      "published_at": "2026-12-09T17:13:16Z"
     },
     {
       "tag": "v0.8.3",
-      "title": "v0.8.3",
       "date": "2026-12-05",
-      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.3",
       "pre": false,
-      "note": "0.8.3 (2026-12-05) Added artifacts: share a document with a teammate ( #1208 ) ( 70fc5e0 ) browser: leave a chat's hand-over in the background, open it on request ( #1183 ) ( 9255fea ) browser: let a follow-up someone set for themselves use their browser ( #1213 ) ( 48a6da8 ) browser: let the sign-in form pick from a page's account list ( #1218 ) ( aca7647 ) browser: sign-in form for a hand-over in their own browser, email-first pages ( #1182 ) ( 3004749 ) chat: cross out only a fact a second look corrected ( #1220 ) ( 7f2036c ) chat: mark what a second look changed in a reply ( #1211 ) ( 8b34373 ) chat: start work alongside a busy chat and list what is working now ( #1204 ) ( 13cdeb9 ) memory: check memory first with one recall step, matched by meaning ( #1216 ) ( f6402cd ) memory: keep and fix learned skills when looking back at a chat ( #1192 ) ( 20a3ec0 ) memory: keep how a website w"
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.3",
+      "published_at": "2026-12-05T20:18:39Z"
     },
     {
       "tag": "v0.8.2",
-      "title": "v0.8.2",
       "date": "2026-12-03",
-      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.2",
       "pre": false,
-      "note": "0.8.2 (2026-12-03) Added alerts: cards say what they are for, clear once read and carry on in their chat ( #1118 ) ( 6b56203 ) alerts: say why a card is there and clear a document card once opened ( #1114 ) ( 318beac ) alerts: title a card about what came in with one line on who and what ( #1119 ) ( 5b0c2a1 ) browser: list a page's sign-in fields and connect by Chrome policy again ( #1102 ) ( b47de38 ) chat: add focus areas that keep notes, documents and people for their chats ( #1098 ) ( abaa3e7 ) chat: let the Executive make and tidy focus areas ( #1157 ) ( 5410043 ) chat: let the Executive read a web page on any model ( #1161 ) ( a9031ce ) chat: offer to make a busy topic a focus area ( #1169 ) ( d267115 ) chat: say what works when something is out of reach ( #1105 ) ( a391529 ) chat: show Gmail, Outlook and app logos on timeline steps ( #1168 ) ( 864455d ) knowledge: say who added ea"
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.2",
+      "published_at": "2026-12-03T22:03:36Z"
     },
     {
       "tag": "v0.8.1",
-      "title": "v0.8.1",
       "date": "2026-12-01",
-      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.1",
       "pre": false,
-      "note": "0.8.1 (2026-12-01) Added alerts: talk with the Executive on a card ( #1052 ) ( ad834c3 ) briefing: learn from a person's own mail once, when they connect it ( #1041 ) ( b03891d ) briefing: retell only what moved and send teammates a brief ( #1015 ) ( 375275b ) briefing: stack texts and email replies in For you by kind ( #1049 ) ( a8c055e ) browser: connect the extension to a site set by Chrome policy ( #1027 ) ( 27d41f8 ) browser: keep a look's screenshot as a file the Executive can attach ( #1045 ) ( 7f82887 ) chat: drop or paste files into chat and send a picture on its own ( #1071 ) ( b025a8e ) chat: move a chat that changed topic into a new chat ( #1075 ) ( edebb75 ) chat: show a connected app's name and icon on its steps ( #1073 ) ( 8f41250 ) chat: show what a turn did as a tappable timeline ( #1008 ) ( 48a4c99 ) chat: show what each timeline step touched, with a site's own icon ( #"
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.1",
+      "published_at": "2026-12-01T09:50:46Z"
     },
     {
       "tag": "v0.8.0",
-      "title": "v0.8.0",
       "date": "2026-11-27",
-      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.0",
       "pre": false,
-      "note": "0.8.0 (2026-11-26) ⚠ BREAKING CHANGES delegation: send as you through the one gate, with one In training ( #986 ) Added briefing: offer a few real steps on Home with I can also take on ( #985 ) ( aa4627d ) briefing: tidy waiting steps the rules no longer hold ( #980 ) ( beef8da ) chat: let the mic work with a Gemini key or the browser's own speech ( #1001 ) ( c14631f ) delegation: read and send texts through Google Messages in the browser extension ( #991 ) ( bdaf241 ) providers: run Claude on a company's own Amazon Bedrock or Google Vertex AI ( #999 ) ( dbfa546 ) providers: run models a company deploys in its own Azure account ( #997 ) ( c4c819f ) providers: send Gemini and Grok to Google's and xAI's own keys ( #998 ) ( 2537573 ) ui: press Send in Google Messages with a real click through Chrome ( #1006 ) ( 60ca762 ) ui: put Texts under email on As you and show pairing in progress ( #10"
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.0",
+      "published_at": "2026-11-27T13:37:59Z"
     },
     {
       "tag": "v0.7.8",
-      "title": "v0.7.8",
       "date": "2026-11-24",
-      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.7.8",
       "pre": false,
-      "note": "0.7.8 (2026-11-24) Added alerts: tidy up Needs you on its own, each with why and Undo ( #969 ) ( 663881a ) chat: give a chat turn one web search budget ( #963 ) ( da12e5a ) delegation: let every email card go from the Executive, and show tables as tables ( #938 ) ( f720585 ) monitoring: watch your own inbox from the watch list ( #949 ) ( 4a55d9e ) orchestrator: add topic rules and a card's Next time rule, and stop wrong someone-new and contract holds ( #952 ) ( a95dea5 ) watchlist: watch the Executive's inbox, join the thread's card, ping if nothing comes ( #974 ) ( 418a0b3 ) Fixed alerts: email an alert to its own person, not the Executive's mailbox ( #959 ) ( 9ba08ad ) alerts: show a teammate's card only to them and whom it is for ( #961 ) ( 627a5ed ) alerts: show names, not numbers, on a waiting step's card ( #958 ) ( 59897b7 ) approvals: never put a step only its speaker can do on a "
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.7.8",
+      "published_at": "2026-11-24T14:02:28Z"
     },
     {
       "tag": "v0.7.7",
-      "title": "v0.7.7",
       "date": "2026-11-18",
-      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.7.7",
       "pre": false,
-      "note": "0.7.7 (2026-11-18) Added alerts: give every card options and one \"Or tell me\" box ( #921 ) ( 0d42d34 ) alerts: give held step and email reply cards options and Or tell me ( #924 ) ( 2706d2f ) alerts: make held cards say who they wait on and why, and let Google Doc appends run ( #930 ) ( ad93df0 ) chat: approve a held step right in the chat and carry on ( #932 ) ( 253e63e ) delegation: join a follow-up email to its card and show its work as it runs ( #908 ) ( 2015b5c ) delegation: keep one version of a reply card's words and put the talk under Send ( #935 ) ( b89463b ) delegation: let a reply card send from the Executive, with you on cc ( #918 ) ( 9386eb9 ) integrations: give chat app cards the app's words and options ( #926 ) ( a5988bd ) integrations: take \"Or tell me\" words on a card in Slack and Google Chat ( #927 ) ( 9984ba5 ) memory: show a note as \"You said …\" to its owner ( #903 ) "
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.7.7",
+      "published_at": "2026-11-18T19:48:31Z"
     },
     {
       "tag": "v0.7.6",
-      "title": "v0.7.6",
       "date": "2026-11-17",
-      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.7.6",
       "pre": false,
-      "note": "0.7.6 (2026-11-17) Added alerts: drop the card menu's link to a person's page ( #900 ) ( 15929ae ) alerts: make every card say what its button does ( #895 ) ( 789f63f ) alerts: stop watch cards repeating themselves or handing out look-ups ( #898 ) ( d05dbd9 ) chat: show a chat-started workflow's steps as they happen ( #887 ) ( 132fc47 ) integrations: post announcements and department messages to Google Chat spaces ( #889 ) ( 9eed644 ) orchestrator: tell the Executive how people reach it in Google Chat ( #884 ) ( c2bc574 ) Fixed alerts: keep a personal card's words with the person it is for ( #888 ) ( c3a600c ) approvals: run a held card on its asker's tap, whichever gate held it ( #896 ) ( 5d9728f ) approvals: the owner's own ask meets Your rules and In training ( #894 ) ( 1804e50 ) browser: ask browser hand-overs in the chat and close their cards with them ( #881 ) ( 61d2eaf ) chat: gre"
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.7.6",
+      "published_at": "2026-11-17T14:52:18Z"
     },
     {
       "tag": "v0.7.5",
-      "title": "v0.7.5",
       "date": "2026-11-16",
-      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.7.5",
       "pre": false,
-      "note": "0.7.5 (2026-11-16) Added alerts: change a card's plan from a reply on the card ( #845 ) ( cd8e0db ) briefing: count everything that waits on Home ( #869 ) ( 0fd96b9 ) briefing: decide each Needs you card's words and buttons on the server ( #875 ) ( f1659ba ) browser: let the Executive use the person's own browser ( #834 ) ( c57fc58 ) chat: show the speaker's recent chats so past work gets searched ( #846 ) ( 04efd46 ) delegation: read the connected mailbox's address from its credential file ( #861 ) ( 925e3fb ) mcp: make an AI app's turn the person's own and add card answers and workflow runs ( #865 ) ( ad00bab ) memory: keep cards and decisions from one person's own chat to them ( #849 ) ( 7885b2f ) ui: list everything on its schedule on one Schedule page ( #870 ) ( 53c8f34 ) ui: make People one page with Needs a look on top ( #853 ) ( c9c6b02 ) ui: open Home with a headline and things "
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.7.5",
+      "published_at": "2026-11-16T17:32:22Z"
+    },
+    {
+      "tag": "v0.7.4",
+      "date": "2026-11-15",
+      "pre": false,
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.7.4",
+      "published_at": "2026-11-15T21:04:30Z"
+    },
+    {
+      "tag": "v0.7.3",
+      "date": "2026-11-12",
+      "pre": false,
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.7.3",
+      "published_at": "2026-11-12T15:10:02Z"
+    },
+    {
+      "tag": "v0.7.2",
+      "date": "2026-11-11",
+      "pre": false,
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.7.2",
+      "published_at": "2026-11-11T21:58:50Z"
+    },
+    {
+      "tag": "v0.7.1",
+      "date": "2026-11-10",
+      "pre": false,
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.7.1",
+      "published_at": "2026-11-10T22:36:12Z"
+    },
+    {
+      "tag": "v0.7.0",
+      "date": "2026-11-07",
+      "pre": false,
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.7.0",
+      "published_at": "2026-11-07T17:42:31Z"
+    },
+    {
+      "tag": "v0.6.9",
+      "date": "2026-11-03",
+      "pre": false,
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.6.9",
+      "published_at": "2026-11-03T16:52:11Z"
+    },
+    {
+      "tag": "v0.6.8",
+      "date": "2026-10-30",
+      "pre": false,
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.6.8",
+      "published_at": "2026-10-30T20:52:18Z"
+    },
+    {
+      "tag": "v0.6.7",
+      "date": "2026-10-28",
+      "pre": false,
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.6.7",
+      "published_at": "2026-10-28T20:46:58Z"
+    },
+    {
+      "tag": "v0.6.6",
+      "date": "2026-10-26",
+      "pre": false,
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.6.6",
+      "published_at": "2026-10-26T14:00:50Z"
+    },
+    {
+      "tag": "v0.6.5",
+      "date": "2026-10-24",
+      "pre": false,
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.6.5",
+      "published_at": "2026-10-24T21:36:36Z"
+    },
+    {
+      "tag": "v0.6.4",
+      "date": "2026-10-22",
+      "pre": false,
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.6.4",
+      "published_at": "2026-10-22T01:00:42Z"
+    },
+    {
+      "tag": "v0.6.3",
+      "date": "2026-10-21",
+      "pre": false,
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.6.3",
+      "published_at": "2026-10-21T13:16:33Z"
+    },
+    {
+      "tag": "v0.6.2",
+      "date": "2026-10-20",
+      "pre": false,
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.6.2",
+      "published_at": "2026-10-20T12:50:12Z"
+    },
+    {
+      "tag": "v0.6.1",
+      "date": "2026-10-18",
+      "pre": false,
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.6.1",
+      "published_at": "2026-10-18T12:45:04Z"
+    },
+    {
+      "tag": "v0.6.0",
+      "date": "2026-10-16",
+      "pre": false,
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.6.0",
+      "published_at": "2026-10-16T20:41:26Z"
+    },
+    {
+      "tag": "v0.5.6",
+      "date": "2026-10-14",
+      "pre": false,
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.5.6",
+      "published_at": "2026-10-14T21:12:48Z"
+    },
+    {
+      "tag": "v0.5.5",
+      "date": "2026-10-13",
+      "pre": false,
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.5.5",
+      "published_at": "2026-10-13T20:50:55Z"
+    },
+    {
+      "tag": "v0.5.4",
+      "date": "2026-10-11",
+      "pre": false,
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.5.4",
+      "published_at": "2026-10-11T03:01:19Z"
+    },
+    {
+      "tag": "v0.5.3",
+      "date": "2026-10-09",
+      "pre": false,
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.5.3",
+      "published_at": "2026-10-09T17:06:21Z"
+    },
+    {
+      "tag": "v0.5.2",
+      "date": "2026-10-06",
+      "pre": false,
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.5.2",
+      "published_at": "2026-10-06T20:40:11Z"
+    },
+    {
+      "tag": "v0.5.1",
+      "date": "2026-10-04",
+      "pre": false,
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.5.1",
+      "published_at": "2026-10-04T19:51:12Z"
+    },
+    {
+      "tag": "v0.5.0",
+      "date": "2026-10-03",
+      "pre": false,
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.5.0",
+      "published_at": "2026-10-03T22:25:50Z"
+    },
+    {
+      "tag": "v0.4.6",
+      "date": "2026-10-02",
+      "pre": false,
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.4.6",
+      "published_at": "2026-10-02T21:10:03Z"
+    },
+    {
+      "tag": "v0.4.5",
+      "date": "2026-10-02",
+      "pre": false,
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.4.5",
+      "published_at": "2026-10-02T10:56:04Z"
+    },
+    {
+      "tag": "v0.4.4",
+      "date": "2026-09-30",
+      "pre": false,
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.4.4",
+      "published_at": "2026-09-30T21:45:19Z"
+    },
+    {
+      "tag": "v0.4.3",
+      "date": "2026-09-29",
+      "pre": false,
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.4.3",
+      "published_at": "2026-09-29T22:29:16Z"
+    },
+    {
+      "tag": "v0.4.2",
+      "date": "2026-09-28",
+      "pre": false,
+      "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.4.2",
+      "published_at": "2026-09-28T16:13:51Z"
     }
   ]
 }

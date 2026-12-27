@@ -1,13 +1,27 @@
 <template>
   <div class="container" style="padding-top: 40px">
     <span class="eyebrow">METODOLOGÍA · 2026</span>
-    <h1 style="font-size: 38px; max-width: 980px; margin-top: 14px">Cómo se califica: solo open source, con Grok Bot como listón</h1>
+    <h1 style="font-size: 38px; max-width: 980px; margin-top: 14px">Cómo calificamos a los agentes</h1>
     <p class="muted" style="font-size: 16px; max-width: 860px; margin-top: 12px">
-      Esto no es un ranking de frameworks ni de productos cerrados. Es un ranking de <b>repos open source</b>
-      que puedes instalar o autoalojar. Grok Bot define el estándar —identidad, computadora propia, memoria,
-      rutinas, apps reales, coordinación y aprobaciones—, pero <b>no compite</b>: es cerrado. Cada repo se
-      mide contra esa lista y guarda su dossier con las fuentes consultadas.
+      Comparamos agentes instalables con código público. Grok Bot sirve como referencia conceptual.
+      Cada ficha enlaza la versión publicada, los archivos examinados y los reportes relevantes.
     </p>
+    <section v-if="meta.rubric" class="panel" style="margin-top: 26px; padding: 22px 24px">
+      <h2 style="font-size: 18px">Cómo interpretar las cuatro notas principales</h2>
+      <p class="lede">Los intervalos orientan el juicio editorial. Dentro de cada tramo cuentan el alcance, la recuperación ante fallos y las limitaciones observadas. Un 85 no significa un 85 % de tareas completadas.</p>
+      <div class="table-wrap">
+        <table class="calc" style="min-width: 700px">
+          <thead><tr><th>Dimensión</th><th v-for="band in meta.bands" :key="band">{{ band }}</th></tr></thead>
+          <tbody>
+            <tr v-for="r in meta.rubric" :key="r.key">
+              <td class="dim-name">{{ r.label }}</td>
+              <td v-for="level in r.levels" :key="level">{{ level }}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="lede" style="margin-top: 14px">La comparación anterior incluye una nota de Producto más amplia y otra de Equipo. Ahora se evalúa directamente la interfaz y se distingue tener varios bots de poder delegar entre ellos. Las variaciones combinan estos criterios con los cambios del software.</p>
+    </section>
 
     <div class="grid-2" style="margin-top: 26px">
       <div class="panel" style="padding: 22px 24px">
@@ -27,13 +41,15 @@
           <span v-for="x in meta.excluded" :key="x" class="tag">{{ x }}</span>
         </div>
 
-        <h2 style="font-size: 16px; margin: 22px 0 10px">El circuito</h2>
+        <h2 style="font-size: 16px; margin: 22px 0 10px">Cómo revisamos cada proyecto</h2>
         <ol style="margin: 0; padding-left: 18px; color: var(--ink-2); font-size: 13.5px; line-height: 1.7">
-          <li><b style="color: var(--ink)">Ficha.</b> README actual, web oficial, releases y snapshot previo. Cada repo guarda su carpeta <code>research/&lt;slug&gt;/</code> con la evidencia y las citas.</li>
-          <li><b style="color: var(--ink)">Puntuación.</b> 8 dimensiones ponderadas + 8 piezas del ADN Grok Bot.</li>
-          <li><b style="color: var(--ink)">Lectura.</b> Grok Score (0-100) y tier. El ADN desempata; no premia la popularidad.</li>
-          <li><b style="color: var(--ink)">Revisión.</b> Precios, límites y funciones cambian: la fecha de revisión queda en cada ficha.</li>
+          <li>Buscamos la última publicación del agente en GitHub. Distinguimos compilaciones preliminares, clientes auxiliares y etiquetas de código.</li>
+          <li>Leemos una muestra de la implementación y enlazamos las líneas del commit examinado. Si se revisó la rama principal, puede incluir cambios posteriores a la publicación.</li>
+          <li>Contrastamos reseñas y reportes públicos con la versión afectada y la respuesta del proyecto. Distinguimos la experiencia de un usuario de una propuesta o un informe de un colaborador.</li>
+          <li>Asignamos ocho notas, calculamos su suma ponderada y usamos el ADN para desempatar. Las estrellas no dan puntos.</li>
         </ol>
+        <h2 style="font-size: 16px; margin: 22px 0 10px">Confianza editorial</h2>
+        <p class="lede">Partimos de 60 por la revisión estática con referencias. Sumamos 5 al examinar la publicación directamente, 10 por una reseña externa de uso y 10 por un reporte público sin afiliación declarada o 5 si procede de un colaborador. Esta cifra describe la cobertura de evidencia y queda fuera de la nota.</p>
 
         <h2 style="font-size: 16px; margin: 22px 0 10px">Escalera de tiers</h2>
         <div class="ladder">
@@ -48,7 +64,7 @@
 
       <div class="panel" style="padding: 22px 24px">
         <h2 style="font-size: 16px; margin-bottom: 10px">Dimensiones y pesos</h2>
-        <p class="lede">Capacidad, autonomía y computadora pesan 45 % juntas: lo que separa un bot que trabaja de un chat con herramientas. Producto pesa 15 % porque la mejor arquitectura no sirve si no puedes usarla.</p>
+        <p class="lede">Se mantienen los ocho pesos. Los permisos y el control forman parte de la nota. La confianza editorial se presenta aparte.</p>
         <table class="calc">
           <tbody>
             <tr v-for="d in meta.dimensions" :key="d.key">
@@ -78,7 +94,7 @@
         <h2 style="font-size: 16px; margin: 22px 0 10px">Cobertura</h2>
         <div class="kvrow" style="padding: 6px 0; border-bottom: 1px solid var(--line-2)"><span>Total en ranking</span><b>{{ fmt(counts.ready) }}</b></div>
         <div class="kvrow" style="padding: 6px 0; border-bottom: 1px solid var(--line-2)"><span>Repos open source (OSI)</span><b>{{ fmt(counts.open ?? counts.ready) }}</b></div>
-        <div v-if="counts.sourceAvailable" class="kvrow" style="padding: 6px 0; border-bottom: 1px solid var(--line-2)"><span>Source-available (con aviso)</span><b>{{ fmt(counts.sourceAvailable) }}</b></div>
+        <div v-if="counts.sourceAvailable" class="kvrow" style="padding: 6px 0; border-bottom: 1px solid var(--line-2)"><span>Con aviso de licencia</span><b>{{ fmt(counts.sourceAvailable) }}</b></div>
         <div class="kvrow" style="padding: 6px 0; border-bottom: 1px solid var(--line-2)"><span>Bots personales</span><b>{{ fmt(counts.personal) }}</b></div>
         <div class="kvrow" style="padding: 6px 0; border-bottom: 1px solid var(--line-2)"><span>Equipos</span><b>{{ fmt(counts.teams) }}</b></div>
         <div class="kvrow" style="padding: 6px 0; border-bottom: 1px solid var(--line-2)"><span>Agentes generales</span><b>{{ fmt(counts.general) }}</b></div>
@@ -100,15 +116,15 @@
 </template>
 
 <script setup lang="ts">
-const { data } = await useFetch('/api/agents')
-const radar = data.value as any
-const meta = radar.meta
-const counts = radar.counts || {}
+const { data, refresh } = await useFetch('/api/agents')
+useRadarRefresh(() => data.value?.version, refresh)
+const meta = computed(() => data.value!.meta)
+const counts = computed(() => data.value?.counts || {})
 
 function fmt(n: number) { return new Intl.NumberFormat('es-PE').format(n || 0) }
 
 useHead({
-  title: 'Metodología: cómo se califica cada repo open source contra Grok Bot',
-  meta: [{ name: 'description', content: 'Rúbrica de 8 dimensiones, 8 piezas del ADN Grok Bot y tiers. Solo repos open source; productos cerrados y frameworks quedan fuera del ranking.' }]
+  title: 'Metodología: cómo se califica a los agentes',
+  meta: [{ name: 'description', content: 'Rúbrica de 8 dimensiones, 8 piezas del ADN Grok Bot y tiers. Revisión de código, versiones y experiencias públicas.' }]
 })
 </script>

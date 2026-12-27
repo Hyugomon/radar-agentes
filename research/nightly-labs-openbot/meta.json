@@ -1,14 +1,14 @@
 {
-  "full_name": "nightly-labs/openbot",
-  "html_url": "https://github.com/nightly-labs/openbot",
-  "description": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
-  "homepage": "https://openbot.run/",
+  "full_name": "openbot-hub/openbot",
+  "html_url": "https://github.com/openbot-hub/openbot",
+  "description": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
+  "homepage": "https://status.openbot.run/",
   "license": "PolyForm-Noncommercial-1.0.0",
   "language": "TypeScript",
-  "stars": 16066,
-  "forks": 1567,
-  "open_issues": 10280,
-  "pushed_at": "2026-12-10T23:59:34Z",
+  "stars": 19606,
+  "forks": 1957,
+  "open_issues": 8753,
+  "pushed_at": "2026-12-26T22:29:44Z",
   "created_at": "2026-08-12T21:32:03Z",
   "topics": [
     "ai-agents",
@@ -22,5 +22,7 @@
   ],
   "archived": false,
   "api_status": 200,
-  "fetched_at": "2026-12-10"
+  "fetched_at": "2026-12-26",
+  "default_branch": "main",
+  "head": "d4cc3ac074c498d1d41d8014583cf03f45312b3e"
 }

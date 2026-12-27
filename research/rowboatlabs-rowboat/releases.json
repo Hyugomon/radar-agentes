@@ -1,87 +1,77 @@
 {
   "repo": "rowboatlabs/rowboat",
-  "source": "releases.atom",
-  "checked_at": "2026-12-10",
+  "source": "GitHub REST",
+  "checked_at": "2026-12-26",
   "entries": [
     {
+      "tag": "v1.1.5",
+      "date": "2026-12-22",
+      "pre": true,
+      "url": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.5",
+      "published_at": "2026-12-22T09:10:59Z"
+    },
+    {
       "tag": "v1.1.4",
-      "title": "v1.1.4",
       "date": "2026-12-08",
-      "url": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.4",
       "pre": false,
-      "note": "What's new 🤖 Agents that run the space: every space gets its own agent. Spaces gain tasks, an org chart with teams, autonomous mode, and a calendar. Super agents can set up new agents end to end in chat. 🔌 Connections: connect an app to a space and get its updates there. 🎨 A refreshed look: one theme and one component kit across the app, with a new canvas and sheet in Spaces, flat threads, inline thread cards with Reply, and keyboard-friendly dialogs and pickers. ⚡ Faster Spaces: live events update the feed in place instead of refetching it."
+      "url": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.4",
+      "published_at": "2026-12-08T17:05:47Z"
     },
     {
       "tag": "v1.1.3",
-      "title": "v1.1.3",
       "date": "2026-12-08",
+      "pre": true,
       "url": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.3",
-      "pre": false,
-      "note": "Merge pull request #1557 from rowboatlabs/kit-overlays Dialogs and pickers from the kit, so the keyboard works everywhere"
+      "published_at": "2026-12-08T16:01:04Z"
     },
     {
       "tag": "v1.1.2",
-      "title": "v1.1.2",
       "date": "2026-12-03",
+      "pre": true,
       "url": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.2",
-      "pre": false,
-      "note": "perf(retention): traverse turn references without shifting the queue ( #… …1483 )"
+      "published_at": "2026-12-03T05:58:28Z"
     },
     {
       "tag": "v1.1.1",
-      "title": "v1.1.1",
       "date": "2026-12-02",
+      "pre": true,
       "url": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.1",
-      "pre": false,
-      "note": "No content."
-    },
-    {
-      "tag": "v1.1.0",
-      "title": "v1.1.0: Merge pull request #1425 from rowboatlabs/orgs-return",
-      "date": "2026-11-24",
-      "url": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.0",
-      "pre": false,
-      "note": "Return of organizations: restore the pre-November-9 org model"
+      "published_at": "2026-12-02T15:26:42Z"
     },
     {
       "tag": "v1.0.9",
-      "title": "v1.0.9",
       "date": "2026-11-11",
-      "url": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.0.9",
       "pre": false,
-      "note": "What's new This release brings together the major changes since v1.0.3 , with a focus on building and working with your own team of AI coworkers. 🤖 Bring your AI teammates into Spaces. Create hosted Hermes, Claude Code, and Codex agents, or connect agents you already run—including Claude Code and Codex on your own computer. Give them roles and personalities, add them to a shared space, and let them work alongside you and each other. Choose who can ask each agent for help, follow its progress, and handle approvals in the conversation. Managed agents gain Composio integrations for connected services, and super agents can create other agents to delegate work to, with permission prompts on by default. 🌐 Spaces on the web and on your phone. Use Spaces in your browser for conversations, agents, shared files, and notifications. The iOS app gains richer messaging, editable notes and files, inl"
+      "url": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.0.9",
+      "published_at": "2026-11-11T14:46:39Z"
     },
     {
       "tag": "v1.0.8",
-      "title": "v1.0.8",
       "date": "2026-11-11",
+      "pre": true,
       "url": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.0.8",
-      "pre": false,
-      "note": "Mobile: links open the right screen from a cold start; iOS 1.1.0 ( #1357 ) The phone's link routes from #1354 , tested on the simulator against the one-server production build: - A link that launches the app waited for nothing: sign-in was still loading, so it fell through to Home. It now waits for sign-in and the server record. - The hand-off page's \"Open in the Rowboat app\" (rowboat://open?...) had no route and showed \"Unmatched Route\". It maps onto the same routes as the https links; an invite goes to the join screen. - A message link to a reply used the reply's id as the thread root, so live replies, read marks and sends went nowhere. The thread takes the root the server answers with. - Chats opened by link or push were titled \"Space\" / \"#undefined\". They are named from Home's cached list or the server; a DM for the other person. The thread header names its space the same way. - A ch"
+      "published_at": "2026-11-11T00:17:31Z"
     },
     {
       "tag": "v1.0.7",
-      "title": "v1.0.7",
       "date": "2026-11-03",
+      "pre": true,
       "url": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.0.7",
-      "pre": false,
-      "note": "This prerelease carries the Spaces skill refresh instruction into desktop-managed agents: update and read the latest rowboat-spaces skill once per session, with an offline fallback. The shared skill also asks directly connected Hermes agents to check for supported Rowboat plugin updates once per session and defer any gateway restart until active work is finished. It supersedes v1.0.6, whose Linux packaging failed after the GitHub runner changed to Ubuntu 26.04. The Linux release runner is pinned to Ubuntu 24.04 in #1293 . All final-head PR checks passed before merge. The release workflow passed on macOS, Windows and Linux; all installers and ZIP packages are published below. Like v1.0.6, this includes the other main-branch changes since v1.0.5. This is a prerelease, not a promotion to the stable desktop channel. What's Changed Pin Linux release runner to Ubuntu 24.04 for RPM compatibilit"
+      "published_at": "2026-11-03T06:19:23Z"
     },
     {
       "tag": "v1.0.6",
-      "title": "v1.0.6",
       "date": "2026-11-03",
+      "pre": true,
       "url": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.0.6",
-      "pre": false,
-      "note": "Superseded by v1.0.7 , which includes the Linux packaging fix and installers for all platforms. This desktop prerelease includes the shared Spaces prompt that refreshes the Rowboat skill once per session, plus the other merged changes since v1.0.5. The skill now also guides standalone Hermes plugin maintenance without interrupting active work. Validation: all checks on PR #1292 passed (Harbor, apps/x tests and typecheck, Electron package smoke test). Platform packages are built and attached by the release workflow. Requested by Ramnique Singh, https://rowboat.spaces.x.rowboatlabs.com/s/01M0HWBJR0KSG04PWM4411N29X/m/01M6B79F0NFDPB6N6RQQXC2ZWD . What's Changed Agent members: the invocation contract and its implementation by @ramnique in #1140 Replicas on the agent contract: agent kinds, connectors Harbor runs, and the Replicas connector by @ramnique in #1142 Agents see mention tokens, and l"
+      "published_at": "2026-11-03T06:07:17Z"
     },
     {
       "tag": "v1.0.5",
-      "title": "v1.0.5",
       "date": "2026-09-30",
+      "pre": true,
       "url": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.0.5",
-      "pre": false,
-      "note": "No content."
+      "published_at": "2026-09-30T07:51:24Z"
     }
   ]
 }

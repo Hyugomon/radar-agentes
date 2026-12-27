@@ -5,104 +5,119 @@
 - **Licencia**: MIT
 - **Tipo de licencia**: Open source · **Uso / Precio**: Gratis
 - **Lenguaje**: TypeScript
-- **Estrellas**: 175 · **Forks**: 44
-- **Último push**: 2026-12-01T06:44:30Z · **Última release**: 2026-11-26
-- **Revisado**: 2026-12-10 · **Confianza**: 62/100
+- **Estrellas**: 177 · **Forks**: 45
+- **Último push**: 2026-12-24T08:00:38Z · **Última release**: 2026-11-26
+- **Revisado**: 2026-12-26 · **Confianza**: 65/100
 - **Tipo**: agent · **Categoría**: teams
 
 ## Qué es
 
 Estudio open source para desplegar equipos de agentes con un jefe que reparte tareas, memoria compartida, rutinas, conectores y aprobaciones; los agentes corren sobre Claude Code, Codex, Hermes, OpenClaw o el runtime propio.
 
-> Un jefe AI para tu equipo de agentes.
-
-## Nota de verificación
-
-README: estudio de equipos de agentes con Boo Zero como jefe, varios runtimes, memoria compartida, rutinas, conectores y aprobaciones. La computadora es el entorno local; no hay VM aislada por agente.
+> Coordinación de equipos de agentes con memoria compartida.
 
 ## Release revisada
 
 - **Tag**: [clawboo@0.9.2](https://github.com/clawboo/clawboo/releases/tag/clawboo%400.9.2)
-- **Fecha**: 2026-11-26 (hace 14 días)
+- **Fecha**: 2026-11-26 (hace 30 días)
 - **Estado**: reciente · **Releases en 90 días**: 8
-- **Revisado**: 2026-12-10 · **Fuente**: releases.atom
+- **Revisado**: 2026-12-26 · **Fuente**: GitHub Releases (REST)
 
-**Qué trae**: clawboo@0.9.2: envío idempotente en chats 1:1 (POST /api/agents/:agentId/chat) para puentes, scripts y apps externas.
+**Qué trae**: La última publicación identifica cada entrada para evitar turnos duplicados. También se revisó la rama posterior de diciembre.
 
-**Impacto en la ficha**: Sin cambio de puntaje (81.00 S): mejora de interoperabilidad en chat API.
+**Impacto en la ficha**: Recalificación de 81.00 a 78.40 (-2.60). Incluye el cambio de criterio y la evidencia disponible.
 
-> Patch Changes 2d2cdc5 : A program that posts into an agent's one-to-one chat, such as a script, a bot bridge or a second app, can now send each message once and tell which rows answer it. POST /api/agents/:agentId/chat starts one turn per entryId , ever. Sending the same id to the same chat again stores nothing, starts no turn and answers 202 with "duplicate": true , so retrying after a dropped connection is safe. To try again after a turn failed, send a new id. An id another chat already holds answers 409 with "error": "entry_id_in_use" . Before, that message was dropped and its turn still ran. Every 202 now returns the message's entryId , including the one the server makes when you send no
+## Historial de versiones revisadas (2026-12-10 → 2026-12-26)
 
-## Historial de versiones revisadas (2026-11-23 → 2026-12-10)
+- **Base previa**: `clawboo@0.9.2` · **Publicaciones detectadas**: 0
 
-- **Base previa**: `clawboo@0.9.1` · **Nuevas versiones revisadas**: 1
+- Sin nuevas releases publicadas entre 2026-12-10 y 2026-12-26.
 
-- [`clawboo@0.9.2`](https://github.com/clawboo/clawboo/releases/tag/clawboo%400.9.2) (2026-11-26) — Patch Changes 2d2cdc5 : A program that posts into an agent's one-to-one chat, such as a script, a bot bridge or a second app, can now send each message once and tell which rows answer it. POST /api/agents/:agentId/chat starts one tu...
+## Revisión de código y uso
 
-## Evidencia de la investigación
+Código examinado en [main · 9e0c87d2](https://github.com/clawboo/clawboo/commit/9e0c87d27daf61ba16a2bf11fbee54742cc3f50d) del 2026-12-24.
+La nota anterior del 2026-12-10 fue **81.00**. La nueva es **78.40**. El cambio incluye la revisión de criterios.
+
+| Dimensión | Antes | Ahora | Qué se comprobó |
+|---|---:|---:|---|
+| Autonomía | 74 | **77** | Retira solicitudes de aprobación caducadas. El servidor conserva las rutinas y puede volver a activarlas. [Código · L55](https://github.com/clawboo/clawboo/blob/9e0c87d27daf61ba16a2bf11fbee54742cc3f50d/apps/web/server/lib/approvalReaper.ts#L55) |
+| Bots y equipo | 90 | **84** | Recorre los vínculos de delegación para detectar ciclos antes de devolver el trabajo. [Código · L39](https://github.com/clawboo/clawboo/blob/9e0c87d27daf61ba16a2bf11fbee54742cc3f50d/packages/board-core/src/handOffCycle.ts#L39) |
+| Interfaz | 70 | **78** | Distingue acciones de envío o destrucción y permite desplegar detalles antes de autorizar. [Código · L95](https://github.com/clawboo/clawboo/blob/9e0c87d27daf61ba16a2bf11fbee54742cc3f50d/apps/web/src/features/approvals/ToolApprovalCard.tsx#L95) |
+| Uso de PC | 78 | **74** | El servidor gestiona el control de equipos vinculados y su desconexión. La capacidad efectiva depende del entorno conectado. [Código · L457](https://github.com/clawboo/clawboo/blob/9e0c87d27daf61ba16a2bf11fbee54742cc3f50d/apps/web/server/api/computer.ts#L457) |
+
+## Experiencias y reportes públicos
+
+- [Colaborador en GitHub #95](https://github.com/clawboo/clawboo/issues/95) (2026-07-24, cerrado al corte). Un contribuidor describió pérdida de datos al pulsar Escape en una ventana con selector. Es un antecedente cerrado de agosto.
+
+No se identificó una reseña externa de uso suficientemente concreta. La valoración se apoya en el código y la evidencia disponible.
+
+## Evidencia por pilar
 
 ### ✅ Identidad
-  - “Ask once. Boo Zero, your team lead, splits the work into jobs on one board and hands each job to a teammate.” — https://github.com/clawboo/clawboo#readme
+  - [Hay responsables y compañeros diferenciados dentro del equipo.](https://github.com/clawboo/clawboo/blob/9e0c87d27daf61ba16a2bf11fbee54742cc3f50d/README.md)
 
 ### ✅ Computadora propia
-  - “Share the Playwright or Chrome DevTools connector with an agent, and its Browser tab shows the latest screenshot from its browser. Each of those agents gets its own browser profile, so its logins stay its own.” — https://github.com/clawboo/clawboo#readme
-  - “On Linux, each agent can now run as an operating system user of its own, so agents are walled off from each other as well as from Clawboo.” — https://github.com/clawboo/clawboo/releases/tag/clawboo%400.8.0
+  - [El servidor gestiona el control de equipos vinculados y su desconexión. La capacidad efectiva depende del entorno conectado.](https://github.com/clawboo/clawboo/blob/9e0c87d27daf61ba16a2bf11fbee54742cc3f50d/apps/web/server/api/computer.ts#L457)
 
 ### ✅ Memoria
-  - “Memory lives in Clawboo itself, so a fact one teammate saves can be recalled by any teammate, whatever tool it runs on.” — https://github.com/clawboo/clawboo#readme
+  - [Consulta hechos y procedimientos en el ámbito solicitado.](https://github.com/clawboo/clawboo/blob/9e0c87d27daf61ba16a2bf11fbee54742cc3f50d/apps/web/server/api/memory.ts#L115)
 
 ### ✅ Rutinas
-  - “Put work on a clock. A team routine posts into the group chat for Boo Zero to pick up, and an agent routine hands one agent a task.” — https://github.com/clawboo/clawboo#readme
+  - [Horarios administrados por el servidor](https://github.com/clawboo/clawboo/blob/9e0c87d27daf61ba16a2bf11fbee54742cc3f50d/apps/web/server/api/schedules.ts#L283)
 
 ### ✅ Apps reales
-  - “A Connectors page starts or signs in to popular MCP servers for you (GitHub, Linear, Notion, Figma, Stripe, Playwright, a local folder and more; some ask for a key or token once). Gmail, Slack, Jira and 38 more apps connect through your Composio account: paste a Composio project key once, and Composio keeps those apps' sign-ins.” — https://github.com/clawboo/clawboo#readme
+  - [El servidor gestiona el control de equipos vinculados y su desconexión. La capacidad efectiva depende del entorno conectado.](https://github.com/clawboo/clawboo/blob/9e0c87d27daf61ba16a2bf11fbee54742cc3f50d/apps/web/server/api/computer.ts#L457)
 
 ### ✅ Coordinación
-  - “Boo Zero splits your request into jobs, hands them out, and pulls the results together in the chat.” — https://github.com/clawboo/clawboo#readme
+  - [Recorre los vínculos de delegación para detectar ciclos antes de devolver el trabajo.](https://github.com/clawboo/clawboo/blob/9e0c87d27daf61ba16a2bf11fbee54742cc3f50d/packages/board-core/src/handOffCycle.ts#L39)
 
 ### ✅ Aprobaciones
-  - “Risky tool calls that go through Clawboo ask you first, on any runtime.” — https://github.com/clawboo/clawboo#readme
+  - [Caducidad de solicitudes pendientes](https://github.com/clawboo/clawboo/blob/9e0c87d27daf61ba16a2bf11fbee54742cc3f50d/apps/web/server/lib/approvalReaper.ts#L55)
 
 ### ✅ Desatendido
-  - “Every handoff is a real task on a durable board that survives restarts, and the team talks it through in one room.” — https://github.com/clawboo/clawboo#readme
+  - [Retira solicitudes de aprobación caducadas. El servidor conserva las rutinas y puede volver a activarlas.](https://github.com/clawboo/clawboo/blob/9e0c87d27daf61ba16a2bf11fbee54742cc3f50d/apps/web/server/lib/approvalReaper.ts#L55)
 
 ## Puntuación
 
-Grok Score: **81** · Tier **S** · ADN **100**
+Grok Score: **78.4** · Tier **A** · ADN **100**
 
-- **capacidad**: 78/100
-- **autonomia**: 74/100
-- **computadora**: 78/100
-- **memoria**: 90/100
-- **rutinas**: 90/100
-- **equipo**: 90/100
-- **confianza**: 90/100
-- **producto**: 70/100
+- **Capacidad** · 79/100
+- **Autonomía** · 77/100
+- **Uso de PC** · 74/100
+- **Memoria** · 78/100
+- **Rutinas** · 79/100
+- **Bots y equipo** · 84/100
+- **Control y permisos** · 81/100
+- **Interfaz** · 78/100
 
 ## Fortalezas
 
-- Boo Zero reparte tareas y coordina varios runtimes
-- Memoria compartida y tablero durable
-- Rutinas, conectores MCP/Composio y aprobaciones
-- Corre local con una sola orden
+- Interesante para montar equipos que se pasan tareas sin formar bucles.
 
 ## Lo que le falta / riesgos
 
-- Proyecto pequeño (175 estrellas) y ecosistema joven
-- Aislamiento por usuario OS disponible solo en Linux (en macOS/Windows comparte entorno local)
-- Depende de runtimes externos y de sus propios límites de permisos
+- Parte del código examinado es posterior al último paquete publicado.
 
-## Comparación con el listón
+## Perfil, rutinas y control
 
-Coordina agentes como un equipo real, pero su computadora es local y su ecosistema aún es pequeño frente a Grok Bot.
+Agentes y memoria del equipo. Horarios administrados por el servidor. Caducidad de solicitudes pendientes.
 
 ## Fuentes consultadas
 
-- [Repositorio GitHub](https://github.com/clawboo/clawboo) · consultado 2026-12-10
-- [Web oficial](https://www.claw.boo) · consultado 2026-12-10
-- [README](https://github.com/clawboo/clawboo#readme) · consultado 2026-12-10
-- [Releases](https://github.com/clawboo/clawboo/releases) · consultado 2026-12-10
+- [Repositorio GitHub](https://github.com/clawboo/clawboo) · consultado 2026-12-26
+- [README de la revisión](https://github.com/clawboo/clawboo/blob/9e0c87d27daf61ba16a2bf11fbee54742cc3f50d/README.md) · consultado 2026-12-26
+- [Licencia publicada](https://github.com/clawboo/clawboo/blob/9e0c87d27daf61ba16a2bf11fbee54742cc3f50d/LICENSE) · consultado 2026-12-26
+- [Publicaciones en GitHub](https://github.com/clawboo/clawboo/releases) · consultado 2026-12-26
+- [Rama principal al corte](https://github.com/clawboo/clawboo/commit/9e0c87d27daf61ba16a2bf11fbee54742cc3f50d) · consultado 2026-12-26
+- [Publicación clawboo@0.9.2](https://github.com/clawboo/clawboo/releases/tag/clawboo%400.9.2) · consultado 2026-12-26
+- [approvalReaper.ts · L55](https://github.com/clawboo/clawboo/blob/9e0c87d27daf61ba16a2bf11fbee54742cc3f50d/apps/web/server/lib/approvalReaper.ts#L55) · consultado 2026-12-26
+- [handOffCycle.ts · L39](https://github.com/clawboo/clawboo/blob/9e0c87d27daf61ba16a2bf11fbee54742cc3f50d/packages/board-core/src/handOffCycle.ts#L39) · consultado 2026-12-26
+- [ToolApprovalCard.tsx · L95](https://github.com/clawboo/clawboo/blob/9e0c87d27daf61ba16a2bf11fbee54742cc3f50d/apps/web/src/features/approvals/ToolApprovalCard.tsx#L95) · consultado 2026-12-26
+- [computer.ts · L457](https://github.com/clawboo/clawboo/blob/9e0c87d27daf61ba16a2bf11fbee54742cc3f50d/apps/web/server/api/computer.ts#L457) · consultado 2026-12-26
+- [schedules.ts · L283](https://github.com/clawboo/clawboo/blob/9e0c87d27daf61ba16a2bf11fbee54742cc3f50d/apps/web/server/api/schedules.ts#L283) · consultado 2026-12-26
+- [Colaborador en GitHub #95](https://github.com/clawboo/clawboo/issues/95) · consultado 2026-12-26
+- [memory.ts · L115](https://github.com/clawboo/clawboo/blob/9e0c87d27daf61ba16a2bf11fbee54742cc3f50d/apps/web/server/api/memory.ts#L115) · consultado 2026-12-26
 
 ---
 
-_Investigación documental: README del repositorio, web oficial, releases y snapshot previo del pipeline. No se instaló ni se probó el producto en una tarea real. Las citas son literales de las fuentes enlazadas._
+_Revisión editorial estática de una muestra de código, documentación y experiencias públicas. Los hallazgos están resumidos. No se instalaron los agentes ni se midió una tasa de éxito._

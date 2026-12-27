@@ -2,21 +2,73 @@
   {
     "label": "Repositorio GitHub",
     "url": "https://github.com/opencrabs/opencrabs",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Web oficial",
-    "url": "https://opencrabs.com",
-    "accessedAt": "2026-12-10"
+    "label": "README de la revisión",
+    "url": "https://github.com/opencrabs/opencrabs/blob/477022df8185bcd871c611c1fddfa240b5f36173/README.md",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "README",
-    "url": "https://github.com/opencrabs/opencrabs#readme",
-    "accessedAt": "2026-12-10"
+    "label": "Licencia publicada",
+    "url": "https://github.com/opencrabs/opencrabs/blob/477022df8185bcd871c611c1fddfa240b5f36173/LICENSE.md",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Releases",
+    "label": "Publicaciones en GitHub",
     "url": "https://github.com/opencrabs/opencrabs/releases",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/opencrabs/opencrabs/commit/477022df8185bcd871c611c1fddfa240b5f36173",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación v0.7.0",
+    "url": "https://github.com/opencrabs/opencrabs/releases/tag/v0.7.0",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "restart_recovery.rs · L326",
+    "url": "https://github.com/opencrabs/opencrabs/blob/477022df8185bcd871c611c1fddfa240b5f36173/src/brain/agent/service/restart_recovery.rs#L326",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "spawn.rs · L712",
+    "url": "https://github.com/opencrabs/opencrabs/blob/477022df8185bcd871c611c1fddfa240b5f36173/src/brain/tools/subagent/spawn.rs#L712",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "remote_approval.rs · L182",
+    "url": "https://github.com/opencrabs/opencrabs/blob/477022df8185bcd871c611c1fddfa240b5f36173/src/gui/remote_approval.rs#L182",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "screenshot.rs · L142",
+    "url": "https://github.com/opencrabs/opencrabs/blob/477022df8185bcd871c611c1fddfa240b5f36173/src/brain/tools/browser/screenshot.rs#L142",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "scheduler.rs · L768",
+    "url": "https://github.com/opencrabs/opencrabs/blob/477022df8185bcd871c611c1fddfa240b5f36173/src/cron/scheduler.rs#L768",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "memory_recall.rs · L149",
+    "url": "https://github.com/opencrabs/opencrabs/blob/477022df8185bcd871c611c1fddfa240b5f36173/src/brain/memory_recall.rs#L149",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Colaborador en GitHub #3562",
+    "url": "https://github.com/opencrabs/opencrabs/issues/3562",
+    "kind": "contributor",
+    "accessedAt": "2026-12-26"
   }
 ]

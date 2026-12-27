@@ -44,7 +44,10 @@ Most agent tools hand you a session on someone else's servers. It forgets when i
 - **Any model.** Anthropic, OpenAI, Google Gemini, xAI Grok, OpenRouter, MiniMax, or your own Ollama, vLLM or other OpenAI-compatible server, with a model and reasoning effort per agent. ChatGPT and SuperGrok plans can sign in instead of an API key.
 - **Native connectors.** 45 of them, including GitHub, GitLab, Google, Microsoft 365, Slack, Notion, Linear, Devin, Jira, Home Assistant, Proxmox and Prometheus, plus any MCP server.
 - **A console that tells you what needs you.** Questions, approvals and logins come first in Activity and as push notifications in the installable app. Every reply has a trace of each model and tool call with its time and cost.
-- **You stay in control.** Grants per agent and connection, approvals for sensitive actions, a vault whose passwords the model never sees, an audit log, roles and groups, two-factor sign-in, single sign-on with OpenID Connect, daily and monthly budgets per agent, a watchdog that reports odd behavior, and backups to S3.
+- **Your own observability.** OpenTelemetry traces, metrics and logs pushed to your collector, with every agent run as a trace of its model and tool calls, and a Prometheus endpoint. Cubebot stores none of it.
+- **Your own accounts.** Everyone connects their own accounts, MCP servers and vault, and chooses which of the agents they manage use them. Administrators share others with everyone.
+- **Private by default.** Administrators see every agent's status and cost and can stop it, but not its chats, memory, files or desktop unless it is shared with them. Auditors, whom only the owner appoints, read everything. Whoever runs the server can still reach its database and backups.
+- **You stay in control.** Grants per agent and connection, approvals for sensitive actions, a vault whose passwords the model never sees and whose API keys apps use without holding them, an audit log, roles and groups, two-factor sign-in, single sign-on with OpenID Connect, daily and monthly budgets per agent, a watchdog that reports odd behavior, and backups to S3.
 
 The [feature tour](https://cubebot.io/docs/features/) lists everything that runs today and what does not yet.
 
@@ -68,10 +71,10 @@ The installer asks four questions. Each has a sensible default, so pressing Ente
 ### Your first five minutes
 
 1. Open the address the installer printed and sign in as the administrator.
-2. Open the gear beside your name, then **AI providers**. Paste a key and pick a model, or sign in with a ChatGPT plan.
+2. Open **Settings › AI providers**. Paste a key and pick a model, or sign in with a ChatGPT plan.
 3. Press **+** beside **Agents** and choose **New agent**. Give it a name and instructions. It starts right away and sleeps while it has no work.
 4. Give it real work, for example: _"Find the three most popular open-source KVM monitors, compare them in a short table and save it as a file."_ Open **Desktop** to watch its computer while it works, or **Call** to talk to it.
-5. Connect an account under **Platform › Connections**, create a second agent, then describe a bigger outcome in **Tasks** and watch the orchestrator split it between them.
+5. Connect an account under **Settings › Connections**, create a second agent, then describe a bigger outcome in **Tasks** and watch the orchestrator split it between them.
 
 ### Manage the installation
 

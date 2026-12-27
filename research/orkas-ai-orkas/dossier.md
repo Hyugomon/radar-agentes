@@ -5,9 +5,9 @@
 - **Licencia**: MIT
 - **Tipo de licencia**: Open source · **Uso / Precio**: Gratis
 - **Lenguaje**: JavaScript
-- **Estrellas**: 7721 · **Forks**: 512
-- **Último push**: 2026-12-10T22:33:40Z · **Última release**: 2026-12-10
-- **Revisado**: 2026-12-10 · **Confianza**: 70/100
+- **Estrellas**: 5483 · **Forks**: 387
+- **Último push**: 2026-12-26T22:27:01Z · **Última release**: 2026-12-25
+- **Revisado**: 2026-12-26 · **Confianza**: 75/100
 - **Tipo**: agent · **Categoría**: teams
 
 ## Qué es
@@ -16,97 +16,109 @@ App de escritorio local-first que convierte un objetivo en un proyecto con memor
 
 > Una oficina de agentes en tu escritorio.
 
-## Nota de verificación
-
-README: proyectos con memoria, 16 especialistas, un Commander que delega y automatizaciones programadas. Es local-first; no hay evidencia de operar apps GUI ni aprobaciones formales.
-
 ## Release revisada
 
-- **Tag**: [v2026.12.11](https://github.com/Orkas-AI/Orkas/releases/tag/v2026.12.11)
-- **Fecha**: 2026-12-10 (hace 0 días)
-- **Estado**: activo · **Releases en 90 días**: 10
-- **Revisado**: 2026-12-10 · **Fuente**: releases.atom
+- **Tag**: [v2026.12.25](https://github.com/Orkas-AI/Orkas/releases/tag/v2026.12.25)
+- **Fecha**: 2026-12-25 (hace 1 días)
+- **Estado**: activo · **Releases en 90 días**: 9
+- **Revisado**: 2026-12-26 · **Fuente**: GitHub Releases (REST)
 
-**Qué trae**: v2026.11.26–v2026.12.11 (3 releases): gestión local de conectores y agentes CLI reanudables, mejoras de timeline de video/audio local y estabilidad de agentes del Marketplace.
+**Qué trae**: VideoStudio permite planificar tomas, revisar un guion gráfico y reutilizar metraje en una edición posterior.
 
-**Impacto en la ficha**: Sube a 79.90 A (+0.30): Capacidad 84→85 y Producto 59→60; sigue en Tier A al faltar aprobaciones y ejecución desatendida.
+**Impacto en la ficha**: Recalificación de 79.90 a 76.60 (-3.30). Incluye el cambio de criterio y la evidencia disponible.
 
-> v2026.12.11 Download Download Orkas Highlights Keep using bundled Agents in existing projects after a Marketplace update and restart. Get immediate feedback when assigning a new or existing project to-do to a disabled Agent. Edit existing to-dos or clear their assignment after the assigned Agent is disabled. Full changelog Compare v2026.12.10...v2026.12.11
+## Historial de versiones revisadas (2026-12-10 → 2026-12-26)
 
-## Historial de versiones revisadas (2026-11-23 → 2026-12-10)
+- **Base previa**: `v2026.12.11` · **Publicaciones detectadas**: 1
 
-- **Base previa**: `v2026.11.16` · **Nuevas versiones revisadas**: 3
+- [`v2026.12.25`](https://github.com/Orkas-AI/Orkas/releases/tag/v2026.12.25) (2026-12-25)
 
-- [`v2026.12.11`](https://github.com/Orkas-AI/Orkas/releases/tag/v2026.12.11) (2026-12-10) — v2026.12.11 Download Download Orkas Highlights Keep using bundled Agents in existing projects after a Marketplace update and restart. Get immediate feedback when assigning a new or existing project to-do to a disabled Agent. Edit ex...
-- [`v2026.12.10`](https://github.com/Orkas-AI/Orkas/releases/tag/v2026.12.10) (2026-12-10) — v2026.12.10 Download Download Orkas Highlights Manage connector activity on your device, review updates, and turn a card into a task. Use more local CLI agents from Orkas and resume their work with the original task and conversation...
-- [`v2026.11.26`](https://github.com/Orkas-AI/Orkas/releases/tag/v2026.11.26) (2026-11-26) — v2026.11.26 Download Download Orkas Highlights Create and refine videos with clearer timeline controls, more predictable audio mixing, and better delivery of exported files. Work with local speech and audio using improved voice gene...
+## Revisión de código y uso
 
-## Evidencia de la investigación
+Código examinado en [v2026.12.25 · 611b9c8e](https://github.com/Orkas-AI/Orkas/commit/611b9c8ec0f8cbc90ce08b0291533cdcaa5db4f4) del 2026-12-25.
+La nota anterior del 2026-12-10 fue **79.90**. La nueva es **76.60**. El cambio incluye la revisión de criterios.
+
+| Dimensión | Antes | Ahora | Qué se comprobó |
+|---|---:|---:|---|
+| Autonomía | 82 | **75** | Guarda evidencia del intento previo para reconstruir el encargo tras una interrupción. No todos los fallos permiten continuar. [Código · L68](https://github.com/Orkas-AI/Orkas/blob/611b9c8ec0f8cbc90ce08b0291533cdcaa5db4f4/src/main/features/group_chat/recovery-evidence.ts#L68) |
+| Bots y equipo | 90 | **85** | Comprueba que cada entrega sea un archivo válido y que pertenezca a la tarea antes de pasarla al siguiente especialista. [Código · L55](https://github.com/Orkas-AI/Orkas/blob/611b9c8ec0f8cbc90ce08b0291533cdcaa5db4f4/src/main/features/group_chat/submit-handoff.ts#L55) |
+| Interfaz | 60 | **79** | El capturador muestra una selección de ventana y distingue errores de captura. La revisión visual del proyecto es su punto fuerte. [Código · L113](https://github.com/Orkas-AI/Orkas/blob/611b9c8ec0f8cbc90ce08b0291533cdcaa5db4f4/src/renderer/modules/screen-capture.js#L113) |
+| Uso de PC | 89 | **67** | La integración de control depende del cliente de Codex. Capturar o grabar una ventana por sí solo no demuestra que pueda manejarla. [Código · L104](https://github.com/Orkas-AI/Orkas/blob/611b9c8ec0f8cbc90ce08b0291533cdcaa5db4f4/src/main/features/local_agents/backends/codex-computer-use.ts#L104) |
+
+## Experiencias y reportes públicos
+
+- [Reporte en GitHub #274](https://github.com/Orkas-AI/Orkas/issues/274) (2026-11-27, abierto al corte). En Windows con un modelo personalizado se registraron tres reintentos tras errores HTTP 500 y luego la detención del trabajo.
+
+No se identificó una reseña externa de uso suficientemente concreta. La valoración se apoya en el código y la evidencia disponible.
+
+## Evidencia por pilar
 
 ### ✅ Identidad
-  - “16 specialists ship with the app, each with its own skills, memory and tools.” — https://github.com/Orkas-AI/Orkas#readme
+  - [El proyecto asigna trabajo a especialistas de la oficina.](https://github.com/Orkas-AI/Orkas/blob/611b9c8ec0f8cbc90ce08b0291533cdcaa5db4f4/README.md)
 
-### ✅ Computadora propia
-  - “Orkas runs on your computer. It is a local-first multi-agent desktop app.” — https://github.com/Orkas-AI/Orkas#readme
+### ❌ Computadora propia
+  - Evidencia insuficiente para marcar este pilar.
 
 ### ✅ Memoria
-  - “A project holds the goal, rules, memory and files, so every new conversation picks up where the last one left off.” — https://github.com/Orkas-AI/Orkas#readme
+  - [Especialistas y recuerdos guardados en el proyecto](https://github.com/Orkas-AI/Orkas/blob/611b9c8ec0f8cbc90ce08b0291533cdcaa5db4f4/src/main/features/memory.ts#L536)
 
 ### ✅ Rutinas
-  - “Scheduled automations - run any task hourly, daily, weekly or monthly.” — https://github.com/Orkas-AI/Orkas#readme
+  - [Automatizaciones vinculadas al entorno local](https://github.com/Orkas-AI/Orkas/blob/611b9c8ec0f8cbc90ce08b0291533cdcaa5db4f4/README.md)
 
-### ❌ Apps reales
-  - “- **Connectors** — Gmail, Google Calendar, Sheets and Drive, Notion, Slack, Shopify, Stripe and many more.” — https://github.com/Orkas-AI/Orkas#readme
-  - “Published web apps cannot directly use desktop AI, local files or connectors.” — https://orkas.ai?source=gh-orkas
-  - “- **Apps** — describe a tool and Orkas builds it as a local app inside the desktop app.” — https://github.com/Orkas-AI/Orkas#readme
+### ✅ Apps reales
+  - [La integración de control depende del cliente de Codex. Capturar o grabar una ventana por sí solo no demuestra que pueda manejarla.](https://github.com/Orkas-AI/Orkas/blob/611b9c8ec0f8cbc90ce08b0291533cdcaa5db4f4/src/main/features/local_agents/backends/codex-computer-use.ts#L104)
 
 ### ✅ Coordinación
-  - “A Commander that plans, delegates and does the rest - it breaks down goals, picks the right agents, skills, connectors and tools.” — https://github.com/Orkas-AI/Orkas#readme
+  - [Comprueba que cada entrega sea un archivo válido y que pertenezca a la tarea antes de pasarla al siguiente especialista.](https://github.com/Orkas-AI/Orkas/blob/611b9c8ec0f8cbc90ce08b0291533cdcaa5db4f4/src/main/features/group_chat/submit-handoff.ts#L55)
 
-### ❌ Aprobaciones
-  - “Three things need attention: Sales Orders Rating $12,480 248 4.8 / 5 weekly-review.xlsx To-do Replenish the bestseller ECommerceOperator Lin Pending Confirm the delivery date ECommerceOperator Lin In progress Reply to the review ECommerceReviewer Lin Awaiting confirmation ECommerceReviewer 2026-10-19 10:02 A reply draft for review #HC-0248 is waiting for your approval: Thanks for your feedback.” — https://orkas.ai?source=gh-orkas
-  - “Shall we confirm next quarter's budget on Thursday?” — https://orkas.ai?source=gh-orkas
-  - “Connections and permissions, your choice You choose which services to connect and which permissions to grant.” — https://orkas.ai?source=gh-orkas
+### ✅ Aprobaciones
+  - [Política configurable para operar en el equipo](https://github.com/Orkas-AI/Orkas/blob/611b9c8ec0f8cbc90ce08b0291533cdcaa5db4f4/src/main/features/permissions.ts#L171)
 
 ### ❌ Desatendido
-  - “Orkas runs on your computer. Automations catch up their most recent missed run when the computer wakes or Orkas starts.” — https://github.com/Orkas-AI/Orkas#readme
+  - Evidencia insuficiente para marcar este pilar.
 
 ## Puntuación
 
-Grok Score: **79.9** · Tier **A** · ADN **66**
+Grok Score: **76.6** · Tier **A** · ADN **72**
 
-- **capacidad**: 85/100
-- **autonomia**: 82/100
-- **computadora**: 89/100
-- **memoria**: 90/100
-- **rutinas**: 90/100
-- **equipo**: 90/100
-- **confianza**: 55/100
-- **producto**: 60/100
+- **Capacidad** · 81/100
+- **Autonomía** · 75/100
+- **Uso de PC** · 67/100
+- **Memoria** · 81/100
+- **Rutinas** · 74/100
+- **Bots y equipo** · 85/100
+- **Control y permisos** · 73/100
+- **Interfaz** · 79/100
 
 ## Fortalezas
 
-- Orquestador propio (Commander) que reparte el trabajo entre agentes y personas, con auto-avance de to-dos.
-- Proyectos persistentes con memoria, reglas y archivos, más automatizaciones horarias, diarias o semanales.
-- Local-first, con modelo propio incluido o claves del usuario, y el trabajo terminado vuelve a revisión.
+- Útil para equipos que se pasan archivos de un paso al siguiente.
 
 ## Lo que le falta / riesgos
 
-- Sin computadora persistente en la nube ni inicio de sesión en apps de terceros: todo ocurre en tu escritorio.
-- Seis meses y 7,721 estrellas: poca evidencia de estabilidad en producción y de gobernanza.
-- Orquesta agentes ajenos sobre Electron y JavaScript, con coste y latencia difíciles de acotar.
+- La recuperación de un error del proveedor puede terminar exigiendo intervención.
 
-## Comparación con el listón
+## Perfil, rutinas y control
 
-Es la propuesta más cercana al equipo de agentes de Grok Bot en este lote, pero le faltan la computadora persistente, las aprobaciones formales y madurez.
+Especialistas y recuerdos guardados en el proyecto. Automatizaciones vinculadas al entorno local. Política configurable para operar en el equipo.
 
 ## Fuentes consultadas
 
-- [Repositorio GitHub](https://github.com/Orkas-AI/Orkas) · consultado 2026-12-10
-- [Web oficial](https://orkas.ai?source=gh-orkas) · consultado 2026-12-10
-- [README](https://github.com/Orkas-AI/Orkas#readme) · consultado 2026-12-10
-- [Releases](https://github.com/Orkas-AI/Orkas/releases) · consultado 2026-12-10
+- [Repositorio GitHub](https://github.com/Orkas-AI/Orkas) · consultado 2026-12-26
+- [README de la revisión](https://github.com/Orkas-AI/Orkas/blob/611b9c8ec0f8cbc90ce08b0291533cdcaa5db4f4/README.md) · consultado 2026-12-26
+- [Licencia publicada](https://github.com/Orkas-AI/Orkas/blob/611b9c8ec0f8cbc90ce08b0291533cdcaa5db4f4/LICENSE) · consultado 2026-12-26
+- [Publicaciones en GitHub](https://github.com/Orkas-AI/Orkas/releases) · consultado 2026-12-26
+- [Rama principal al corte](https://github.com/Orkas-AI/Orkas/commit/04e9ba1654dfeff1274d02efdb13710e285aefea) · consultado 2026-12-26
+- [Publicación v2026.12.25](https://github.com/Orkas-AI/Orkas/releases/tag/v2026.12.25) · consultado 2026-12-26
+- [recovery-evidence.ts · L68](https://github.com/Orkas-AI/Orkas/blob/611b9c8ec0f8cbc90ce08b0291533cdcaa5db4f4/src/main/features/group_chat/recovery-evidence.ts#L68) · consultado 2026-12-26
+- [submit-handoff.ts · L55](https://github.com/Orkas-AI/Orkas/blob/611b9c8ec0f8cbc90ce08b0291533cdcaa5db4f4/src/main/features/group_chat/submit-handoff.ts#L55) · consultado 2026-12-26
+- [screen-capture.js · L113](https://github.com/Orkas-AI/Orkas/blob/611b9c8ec0f8cbc90ce08b0291533cdcaa5db4f4/src/renderer/modules/screen-capture.js#L113) · consultado 2026-12-26
+- [codex-computer-use.ts · L104](https://github.com/Orkas-AI/Orkas/blob/611b9c8ec0f8cbc90ce08b0291533cdcaa5db4f4/src/main/features/local_agents/backends/codex-computer-use.ts#L104) · consultado 2026-12-26
+- [memory.ts · L536](https://github.com/Orkas-AI/Orkas/blob/611b9c8ec0f8cbc90ce08b0291533cdcaa5db4f4/src/main/features/memory.ts#L536) · consultado 2026-12-26
+- [permissions.ts · L171](https://github.com/Orkas-AI/Orkas/blob/611b9c8ec0f8cbc90ce08b0291533cdcaa5db4f4/src/main/features/permissions.ts#L171) · consultado 2026-12-26
+- [screen-capture-tool.ts · L96](https://github.com/Orkas-AI/Orkas/blob/611b9c8ec0f8cbc90ce08b0291533cdcaa5db4f4/src/main/model/core-agent/screen-capture-tool.ts#L96) · consultado 2026-12-26
+- [Reporte en GitHub #274](https://github.com/Orkas-AI/Orkas/issues/274) · consultado 2026-12-26
 
 ---
 
-_Investigación documental: README del repositorio, web oficial, releases y snapshot previo del pipeline. No se instaló ni se probó el producto en una tarea real. Las citas son literales de las fuentes enlazadas._
+_Revisión editorial estática de una muestra de código, documentación y experiencias públicas. Los hallazgos están resumidos. No se instalaron los agentes ni se midió una tasa de éxito._

@@ -1,87 +1,1645 @@
 {
   "repo": "rome-os/rome",
-  "source": "releases.atom",
-  "checked_at": "2026-12-10",
+  "source": "GitHub REST",
+  "checked_at": "2026-12-26",
   "entries": [
     {
-      "tag": "v1.1.259",
-      "title": "Rome v1.1.259",
-      "date": "2026-12-10",
-      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.259",
+      "tag": "android-v1.0.2",
+      "date": "2026-12-26",
       "pre": false,
-      "note": "The Rome runtime image yunfanye/rome:1.1.259 , built from cca06ca . Rome Cloud offers it to instances on its own. To run it yourself, pull yunfanye/rome:1.1.259 . Changes since v1.1.258 New desktop: run Computer Use inside the Mac app ( #3233 ) connector: follow new Gmail through Rome's Google connection ( #3232 ) concierge: say which task took a follow-up ( #3231 ) web: choose a platform when linking a device ( #3228 ) Fixes node: separate remote access controls ( #3234 ) web: load a newer Rome into pages left open across an upgrade ( #3196 ) computer-use: stop clicks from raising background windows ( #3222 ) Full changelog: v1.1.258...v1.1.259"
+      "url": "https://github.com/rome-os/rome/releases/tag/android-v1.0.2",
+      "published_at": "2026-12-26T16:34:40Z"
+    },
+    {
+      "tag": "v1.1.288",
+      "date": "2026-12-25",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.288",
+      "published_at": "2026-12-25T16:33:48Z"
+    },
+    {
+      "tag": "v1.1.287",
+      "date": "2026-12-25",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.287",
+      "published_at": "2026-12-25T01:58:10Z"
+    },
+    {
+      "tag": "desktop-v1.2.9",
+      "date": "2026-12-24",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/desktop-v1.2.9",
+      "published_at": "2026-12-24T21:40:34Z"
+    },
+    {
+      "tag": "v1.1.286",
+      "date": "2026-12-24",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.286",
+      "published_at": "2026-12-24T16:38:29Z"
+    },
+    {
+      "tag": "v1.1.285",
+      "date": "2026-12-24",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.285",
+      "published_at": "2026-12-24T03:49:50Z"
+    },
+    {
+      "tag": "ios-v1.0.0-202612231924",
+      "date": "2026-12-23",
+      "pre": true,
+      "url": "https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612231924",
+      "published_at": "2026-12-23T19:50:53Z"
+    },
+    {
+      "tag": "v1.1.284",
+      "date": "2026-12-23",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.284",
+      "published_at": "2026-12-23T16:38:10Z"
+    },
+    {
+      "tag": "ios-v1.0.0-202612222121",
+      "date": "2026-12-22",
+      "pre": true,
+      "url": "https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612222121",
+      "published_at": "2026-12-22T23:59:50Z"
+    },
+    {
+      "tag": "v1.1.283",
+      "date": "2026-12-22",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.283",
+      "published_at": "2026-12-22T16:38:24Z"
+    },
+    {
+      "tag": "v1.1.282",
+      "date": "2026-12-22",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.282",
+      "published_at": "2026-12-22T01:36:43Z"
+    },
+    {
+      "tag": "v1.1.281",
+      "date": "2026-12-22",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.281",
+      "published_at": "2026-12-22T01:23:53Z"
+    },
+    {
+      "tag": "v1.1.280",
+      "date": "2026-12-21",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.280",
+      "published_at": "2026-12-21T16:38:34Z"
+    },
+    {
+      "tag": "ios-v1.0.0-202612210851",
+      "date": "2026-12-21",
+      "pre": true,
+      "url": "https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612210851",
+      "published_at": "2026-12-21T09:35:42Z"
+    },
+    {
+      "tag": "v1.1.279",
+      "date": "2026-12-21",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.279",
+      "published_at": "2026-12-21T06:53:12Z"
+    },
+    {
+      "tag": "android-v1.0.1",
+      "date": "2026-12-20",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/android-v1.0.1",
+      "published_at": "2026-12-20T16:36:16Z"
+    },
+    {
+      "tag": "ios-v1.0.0-202612190509",
+      "date": "2026-12-19",
+      "pre": true,
+      "url": "https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612190509",
+      "published_at": "2026-12-19T05:24:08Z"
+    },
+    {
+      "tag": "v1.1.277",
+      "date": "2026-12-18",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.277",
+      "published_at": "2026-12-18T16:38:58Z"
+    },
+    {
+      "tag": "v1.1.276",
+      "date": "2026-12-18",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.276",
+      "published_at": "2026-12-18T04:52:23Z"
+    },
+    {
+      "tag": "ios-v1.0.0-202612171652",
+      "date": "2026-12-17",
+      "pre": true,
+      "url": "https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612171652",
+      "published_at": "2026-12-17T17:22:00Z"
+    },
+    {
+      "tag": "v1.1.275",
+      "date": "2026-12-17",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.275",
+      "published_at": "2026-12-17T16:37:08Z"
+    },
+    {
+      "tag": "desktop-v1.2.8",
+      "date": "2026-12-17",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/desktop-v1.2.8",
+      "published_at": "2026-12-17T08:52:05Z"
+    },
+    {
+      "tag": "v1.1.274",
+      "date": "2026-12-17",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.274",
+      "published_at": "2026-12-17T01:03:18Z"
+    },
+    {
+      "tag": "android-v1.0.0",
+      "date": "2026-12-16",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/android-v1.0.0",
+      "published_at": "2026-12-16T17:20:17Z"
+    },
+    {
+      "tag": "v1.1.273",
+      "date": "2026-12-16",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.273",
+      "published_at": "2026-12-16T16:37:15Z"
+    },
+    {
+      "tag": "v1.1.272",
+      "date": "2026-12-16",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.272",
+      "published_at": "2026-12-16T02:59:57Z"
+    },
+    {
+      "tag": "ios-v1.0.0-202612151821",
+      "date": "2026-12-15",
+      "pre": true,
+      "url": "https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612151821",
+      "published_at": "2026-12-15T19:15:27Z"
+    },
+    {
+      "tag": "v1.1.271",
+      "date": "2026-12-15",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.271",
+      "published_at": "2026-12-15T16:42:13Z"
+    },
+    {
+      "tag": "ios-v1.0.0-202612150535",
+      "date": "2026-12-15",
+      "pre": true,
+      "url": "https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612150535",
+      "published_at": "2026-12-15T05:56:20Z"
+    },
+    {
+      "tag": "desktop-v1.2.7",
+      "date": "2026-12-15",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/desktop-v1.2.7",
+      "published_at": "2026-12-15T04:37:46Z"
+    },
+    {
+      "tag": "ios-v1.0.0-202612150320",
+      "date": "2026-12-15",
+      "pre": true,
+      "url": "https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612150320",
+      "published_at": "2026-12-15T03:36:41Z"
+    },
+    {
+      "tag": "v1.1.270",
+      "date": "2026-12-14",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.270",
+      "published_at": "2026-12-14T20:32:20Z"
+    },
+    {
+      "tag": "v1.1.269",
+      "date": "2026-12-14",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.269",
+      "published_at": "2026-12-14T16:40:46Z"
+    },
+    {
+      "tag": "v1.1.268",
+      "date": "2026-12-14",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.268",
+      "published_at": "2026-12-14T13:10:18Z"
+    },
+    {
+      "tag": "desktop-v1.2.6",
+      "date": "2026-12-14",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/desktop-v1.2.6",
+      "published_at": "2026-12-14T13:08:23Z"
+    },
+    {
+      "tag": "v1.1.267",
+      "date": "2026-12-14",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.267",
+      "published_at": "2026-12-14T04:26:58Z"
+    },
+    {
+      "tag": "v1.1.266",
+      "date": "2026-12-14",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.266",
+      "published_at": "2026-12-14T01:49:37Z"
+    },
+    {
+      "tag": "ios-v1.0.0-202612131742",
+      "date": "2026-12-13",
+      "pre": true,
+      "url": "https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612131742",
+      "published_at": "2026-12-13T18:11:29Z"
+    },
+    {
+      "tag": "desktop-v1.2.5",
+      "date": "2026-12-13",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/desktop-v1.2.5",
+      "published_at": "2026-12-13T17:20:32Z"
+    },
+    {
+      "tag": "v1.1.265",
+      "date": "2026-12-13",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.265",
+      "published_at": "2026-12-13T17:02:32Z"
+    },
+    {
+      "tag": "v1.1.264",
+      "date": "2026-12-13",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.264",
+      "published_at": "2026-12-13T16:33:36Z"
+    },
+    {
+      "tag": "ios-v1.0.0-202612120802",
+      "date": "2026-12-12",
+      "pre": true,
+      "url": "https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612120802",
+      "published_at": "2026-12-12T08:30:29Z"
+    },
+    {
+      "tag": "v1.1.263",
+      "date": "2026-12-12",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.263",
+      "published_at": "2026-12-12T05:46:50Z"
+    },
+    {
+      "tag": "v1.1.262",
+      "date": "2026-12-12",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.262",
+      "published_at": "2026-12-12T00:28:54Z"
+    },
+    {
+      "tag": "v1.1.261",
+      "date": "2026-12-11",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.261",
+      "published_at": "2026-12-11T16:41:54Z"
+    },
+    {
+      "tag": "v1.1.260",
+      "date": "2026-12-11",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.260",
+      "published_at": "2026-12-11T03:14:45Z"
+    },
+    {
+      "tag": "v1.1.259",
+      "date": "2026-12-10",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.259",
+      "published_at": "2026-12-10T16:40:52Z"
     },
     {
       "tag": "v1.1.258",
-      "title": "Rome v1.1.258",
       "date": "2026-12-10",
-      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.258",
       "pre": false,
-      "note": "The Rome runtime image yunfanye/rome:1.1.258 , built from 15a6de9 . Rome Cloud offers it to instances on its own. To run it yourself, pull yunfanye/rome:1.1.258 . Changes since v1.1.257 New concierge: keep briefs to what the task cannot find itself ( #3200 ) connections: read LINE's webhook and its Messaging API ( #3178 ) Fixes web: set a sent comment's quotes at the message text's size ( #3225 ) web: set a sent comment's note at the message text's size ( #3224 ) core: give connected-account chats their session tools ( #3223 ) web: greet the signed-in member by name ( #3220 ) core: refuse empty or mislabelled input images early ( #3215 ) web: publish Rome Node with a required password ( #3218 ) web: keep the app page's message box in view in the Mac app ( #3217 ) Internal changes (1) core: share the image type check outside Codex code ( #3214 ) Full changelog: v1.1.257...v1.1.258"
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.258",
+      "published_at": "2026-12-10T04:21:37Z"
     },
     {
       "tag": "v1.1.257",
-      "title": "Rome v1.1.257",
       "date": "2026-12-09",
-      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.257",
       "pre": false,
-      "note": "The Rome runtime image yunfanye/rome:1.1.257 , built from 21c6d73 . Rome Cloud offers it to instances on its own. To run it yourself, pull yunfanye/rome:1.1.257 . Changes since v1.1.256 Breaking changes computer-use: keep calls running through Stop Sharing ( #3205 ) computer-use: drop chat ownership of window sessions ( #3203 ) computer-use: bind CLI window sessions to chats ( #3193 ) computer-use: agents use the Mac through rome-node only ( #3180 ) New rome-node: describe returns the Computer Use guide ( #3209 ) connections: show when Rome's GitHub App waits on new permissions ( #3195 ) web: keep a voice conversation going across chats and pages ( #3176 ) web: size the server browser to the window showing it ( #3190 ) web: order side panel tabs by opening and show their icons ( #3191 ) Fixes computer-use: harden helper guards and capture stops ( #3216 ) computer-use: stop a stuck helper"
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.257",
+      "published_at": "2026-12-09T16:45:12Z"
     },
     {
       "tag": "v1.1.256",
-      "title": "Rome v1.1.256",
       "date": "2026-12-08",
-      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.256",
       "pre": false,
-      "note": "The Rome runtime image yunfanye/rome:1.1.256 , built from cd34507 . Rome Cloud offers it to instances on its own. To run it yourself, pull yunfanye/rome:1.1.256 . Changes since v1.1.255 New web: move AI Tools to the top of Settings General ( #3186 ) Fixes computer-use: drop the role and turn-origin gates in Core ( #3173 ) Internal changes (3) web: give the AI Tools layout spec the cold-load budget ( #3189 ) web: format lucide import in team-section ( #3187 ) web: remove team members description line ( #3184 ) Full changelog: v1.1.255...v1.1.256"
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.256",
+      "published_at": "2026-12-08T16:38:52Z"
     },
     {
       "tag": "v1.1.255",
-      "title": "Rome v1.1.255",
       "date": "2026-12-08",
-      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.255",
       "pre": false,
-      "note": "The Rome runtime image yunfanye/rome:1.1.255 , built from 61ea707 . Rome Cloud offers it to instances on its own. To run it yourself, pull yunfanye/rome:1.1.255 . Changes since v1.1.254 New connections: show Discord as one card, own bots under it ( #3181 ) concierge: write briefs as faithful, self-contained handoffs ( #3160 ) core: pay for generated images with Rome credits ( #3159 ) web: show Go to message on a pin as a message-locate icon ( #3168 ) web: put Go to message on the pinned tab's line ( #3161 ) connections: commit as the connected GitHub user ( #3148 ) chats: app chats, topic chats with one app beside them ( #2929 ) Fixes web: restore the Discord app blurb detail string ( #3179 ) ui: show the hand cursor on everything clickable ( #3177 ) ui: a tap does not open the ScrollArea's flick window ( #3172 ) ui: keep the ScrollArea thumb through a flick's momentum ( #3158 ) web: kee"
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.255",
+      "published_at": "2026-12-08T07:23:32Z"
     },
     {
       "tag": "ios-v1.0.0-202612080646",
-      "title": "iOS 1.0.0 (202612080646) — TestFlight",
       "date": "2026-12-08",
-      "url": "https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612080646",
       "pre": true,
-      "note": "TestFlight build 202612080646 (1.0.0), archived from e2802cf (main). App Store release candidate. New An \"App Review sign-in\" link under the sign-in buttons opens Rome Cloud's review sign-in (email and password) for the App Review account ( #3174 ). The demo shows in English when the app runs in English ( #3169 ). Fixes The privacy manifest declares location, photos and audio ( #3170 ). The iPad sidebar stays in place when the keyboard comes up ( #3142 ). Minimum instance versions Unchanged: both stay at 1.1.247."
+      "url": "https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612080646",
+      "published_at": "2026-12-08T06:56:42Z"
     },
     {
       "tag": "v1.1.254",
-      "title": "Rome v1.1.254",
       "date": "2026-12-07",
-      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.254",
       "pre": false,
-      "note": "The Rome runtime image yunfanye/rome:1.1.254 , built from cef5ce7 . Rome Cloud offers it to instances on its own. To run it yourself, pull yunfanye/rome:1.1.254 . Changes since v1.1.253 New web: use ScrollArea for the chat and its reply chain ( #3157 ) web: use ScrollArea for the sidebar's chat list and app rail ( #3156 ) ui: add ScrollArea on Radix, and use it for the Settings section ( #3155 ) web: float a rounded scrollbar over Settings, clear of the close button ( #3150 ) Fixes web: name the workspace each Slack Disconnect removes ( #3132 ) Internal changes (1) web: let the Team row lay out each person's account panels ( #3131 ) Full changelog: v1.1.253...v1.1.254"
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.254",
+      "published_at": "2026-12-07T16:38:27Z"
     },
     {
       "tag": "v1.1.253",
-      "title": "Rome v1.1.253",
       "date": "2026-12-07",
+      "pre": false,
       "url": "https://github.com/rome-os/rome/releases/tag/v1.1.253",
-      "pre": false,
-      "note": "The Rome runtime image yunfanye/rome:1.1.253 , built from 5b17ef1 . Rome Cloud offers it to instances on its own. To run it yourself, pull yunfanye/rome:1.1.253 . Changes since v1.1.252 New connections: offer the GitHub App by default ( #3144 ) web: reconnect a broken connection from its tile ( #3140 ) web: show Feishu's QR code first when connecting from its tile ( #3138 ) web: drop the instructions from the connect dialog ( #3137 ) web: connect a service from its tile ( #3135 ) web: group connections that need attention above Connected ( #3134 ) Fixes connections: name the GitHub App's connect card \"GitHub\" ( #3145 ) web: move a connected card's buttons under its name when they don't fit ( #3146 ) web: show a connection tile's hover by its shade alone ( #3143 ) Full changelog: v1.1.252...v1.1.253"
-    },
-    {
-      "tag": "v1.1.252",
-      "title": "Rome v1.1.252",
-      "date": "2026-12-07",
-      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.252",
-      "pre": false,
-      "note": "The Rome runtime image yunfanye/rome:1.1.252 , built from 6df3973 . Rome Cloud offers it to instances on its own. To run it yourself, pull yunfanye/rome:1.1.252 . Changes since v1.1.251 New connections: show GitHub as one card, the GitHub App first ( #3139 ) web: connect your Slack account in Settings → Team ( #3061 ) Fixes desktop: enable Electron fuses ( #3133 ) core: stop a held Claude limit outliving the quota ( #3130 ) Full changelog: v1.1.251...v1.1.252"
+      "published_at": "2026-12-07T10:00:44Z"
     },
     {
       "tag": "ios-v1.0.0-202612070808",
-      "title": "iOS 1.0.0 (202612070808) — TestFlight",
       "date": "2026-12-07",
-      "url": "https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612070808",
       "pre": true,
-      "note": "TestFlight build 202612070808 (1.0.0), archived from b69fac9 (main). Internal and external testing. New Settings regrouped into Rome, General, Data &amp; Privacy and About, with plain icons. Voice gets its own page: microphone, conversation voice with ▶ samples, and speed. Privacy policy, Terms of service and Send feedback open as pages inside the app; only ↗ rows leave it. Connections lists connected devices first, and a service only the web sets up says \"On the web\" ( #3136 ). Fixes Diagrams scale with text size on Mac Catalyst; flaky iOS tests fixed ( #3123 ). Minimum instance versions Unchanged: both stay at 1.1.247."
+      "url": "https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612070808",
+      "published_at": "2026-12-07T08:31:55Z"
+    },
+    {
+      "tag": "v1.1.252",
+      "date": "2026-12-07",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.252",
+      "published_at": "2026-12-07T08:08:51Z"
+    },
+    {
+      "tag": "v1.1.251",
+      "date": "2026-12-06",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.251",
+      "published_at": "2026-12-06T21:59:48Z"
+    },
+    {
+      "tag": "v1.1.250",
+      "date": "2026-12-06",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.250",
+      "published_at": "2026-12-06T20:10:24Z"
+    },
+    {
+      "tag": "v1.1.249",
+      "date": "2026-12-06",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.249",
+      "published_at": "2026-12-06T18:25:26Z"
+    },
+    {
+      "tag": "desktop-v1.2.3",
+      "date": "2026-12-06",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/desktop-v1.2.3",
+      "published_at": "2026-12-06T10:30:53Z"
+    },
+    {
+      "tag": "ios-v1.0.0-202612060952",
+      "date": "2026-12-06",
+      "pre": true,
+      "url": "https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612060952",
+      "published_at": "2026-12-06T09:59:54Z"
+    },
+    {
+      "tag": "v1.1.248",
+      "date": "2026-12-06",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.248",
+      "published_at": "2026-12-06T06:18:49Z"
+    },
+    {
+      "tag": "v1.1.247",
+      "date": "2026-12-06",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.247",
+      "published_at": "2026-12-06T06:08:47Z"
+    },
+    {
+      "tag": "v1.1.246",
+      "date": "2026-12-05",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.246",
+      "published_at": "2026-12-05T20:43:03Z"
+    },
+    {
+      "tag": "node-core-darwin-arm64-v0.1.16",
+      "date": "2026-12-05",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-core-darwin-arm64-v0.1.16",
+      "published_at": "2026-12-05T20:17:01Z"
+    },
+    {
+      "tag": "node-core-v0.1.16",
+      "date": "2026-12-05",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-core-v0.1.16",
+      "published_at": "2026-12-05T20:16:59Z"
+    },
+    {
+      "tag": "node-v0.1.19",
+      "date": "2026-12-05",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-v0.1.19",
+      "published_at": "2026-12-05T20:16:58Z"
+    },
+    {
+      "tag": "app-runtime-v0.11.10",
+      "date": "2026-12-05",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-runtime-v0.11.10",
+      "published_at": "2026-12-05T20:16:57Z"
+    },
+    {
+      "tag": "v1.1.245",
+      "date": "2026-12-05",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.245",
+      "published_at": "2026-12-05T04:01:42Z"
+    },
+    {
+      "tag": "v1.1.244",
+      "date": "2026-12-04",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.244",
+      "published_at": "2026-12-04T20:25:52Z"
+    },
+    {
+      "tag": "v1.1.243",
+      "date": "2026-12-04",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.243",
+      "published_at": "2026-12-04T16:33:12Z"
+    },
+    {
+      "tag": "v1.1.242",
+      "date": "2026-12-04",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.242",
+      "published_at": "2026-12-04T04:23:51Z"
+    },
+    {
+      "tag": "node-core-darwin-arm64-v0.1.15",
+      "date": "2026-12-04",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-core-darwin-arm64-v0.1.15",
+      "published_at": "2026-12-04T00:50:29Z"
+    },
+    {
+      "tag": "node-core-v0.1.15",
+      "date": "2026-12-04",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-core-v0.1.15",
+      "published_at": "2026-12-04T00:50:28Z"
+    },
+    {
+      "tag": "node-v0.1.18",
+      "date": "2026-12-04",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-v0.1.18",
+      "published_at": "2026-12-04T00:50:26Z"
+    },
+    {
+      "tag": "ios-v1.0.0-202612031949",
+      "date": "2026-12-03",
+      "pre": true,
+      "url": "https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612031949",
+      "published_at": "2026-12-03T19:58:24Z"
+    },
+    {
+      "tag": "v1.1.241",
+      "date": "2026-12-03",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.241",
+      "published_at": "2026-12-03T16:39:41Z"
+    },
+    {
+      "tag": "v1.1.240",
+      "date": "2026-12-03",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.240",
+      "published_at": "2026-12-03T15:44:27Z"
+    },
+    {
+      "tag": "v1.1.239",
+      "date": "2026-12-03",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.239",
+      "published_at": "2026-12-03T13:09:02Z"
+    },
+    {
+      "tag": "desktop-v1.2.2",
+      "date": "2026-12-03",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/desktop-v1.2.2",
+      "published_at": "2026-12-03T05:17:18Z"
+    },
+    {
+      "tag": "node-core-darwin-arm64-v0.1.14",
+      "date": "2026-12-03",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-core-darwin-arm64-v0.1.14",
+      "published_at": "2026-12-03T04:35:23Z"
+    },
+    {
+      "tag": "node-core-v0.1.14",
+      "date": "2026-12-03",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-core-v0.1.14",
+      "published_at": "2026-12-03T04:35:22Z"
+    },
+    {
+      "tag": "node-v0.1.17",
+      "date": "2026-12-03",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-v0.1.17",
+      "published_at": "2026-12-03T04:35:21Z"
+    },
+    {
+      "tag": "ios-v1.0.0-202612030104",
+      "date": "2026-12-03",
+      "pre": true,
+      "url": "https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202612030104",
+      "published_at": "2026-12-03T01:11:38Z"
+    },
+    {
+      "tag": "v1.1.238",
+      "date": "2026-12-03",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.238",
+      "published_at": "2026-12-03T00:42:36Z"
+    },
+    {
+      "tag": "node-core-darwin-arm64-v0.1.13",
+      "date": "2026-12-02",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-core-darwin-arm64-v0.1.13",
+      "published_at": "2026-12-02T22:57:09Z"
+    },
+    {
+      "tag": "node-core-v0.1.13",
+      "date": "2026-12-02",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-core-v0.1.13",
+      "published_at": "2026-12-02T22:57:08Z"
+    },
+    {
+      "tag": "node-v0.1.16",
+      "date": "2026-12-02",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-v0.1.16",
+      "published_at": "2026-12-02T22:57:07Z"
+    },
+    {
+      "tag": "node-core-darwin-arm64-v0.1.12",
+      "date": "2026-12-02",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-core-darwin-arm64-v0.1.12",
+      "published_at": "2026-12-02T20:32:37Z"
+    },
+    {
+      "tag": "node-core-v0.1.12",
+      "date": "2026-12-02",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-core-v0.1.12",
+      "published_at": "2026-12-02T20:32:35Z"
+    },
+    {
+      "tag": "node-v0.1.15",
+      "date": "2026-12-02",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-v0.1.15",
+      "published_at": "2026-12-02T20:32:34Z"
+    },
+    {
+      "tag": "node-core-darwin-arm64-v0.1.11",
+      "date": "2026-12-02",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-core-darwin-arm64-v0.1.11",
+      "published_at": "2026-12-02T14:43:03Z"
+    },
+    {
+      "tag": "node-core-v0.1.11",
+      "date": "2026-12-02",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-core-v0.1.11",
+      "published_at": "2026-12-02T14:43:01Z"
+    },
+    {
+      "tag": "node-v0.1.14",
+      "date": "2026-12-02",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-v0.1.14",
+      "published_at": "2026-12-02T14:43:00Z"
+    },
+    {
+      "tag": "v1.1.237",
+      "date": "2026-12-02",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.237",
+      "published_at": "2026-12-02T13:56:32Z"
+    },
+    {
+      "tag": "v1.1.236",
+      "date": "2026-12-02",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.236",
+      "published_at": "2026-12-02T04:36:17Z"
+    },
+    {
+      "tag": "v1.1.235",
+      "date": "2026-12-01",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.235",
+      "published_at": "2026-12-01T21:03:26Z"
+    },
+    {
+      "tag": "v1.1.234",
+      "date": "2026-12-01",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.234",
+      "published_at": "2026-12-01T16:45:56Z"
+    },
+    {
+      "tag": "v1.1.233",
+      "date": "2026-11-30",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.233",
+      "published_at": "2026-11-30T21:02:32Z"
+    },
+    {
+      "tag": "app-runtime-v0.11.9",
+      "date": "2026-11-30",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-runtime-v0.11.9",
+      "published_at": "2026-11-30T17:25:07Z"
+    },
+    {
+      "tag": "v1.1.232",
+      "date": "2026-11-30",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.232",
+      "published_at": "2026-11-30T16:40:36Z"
+    },
+    {
+      "tag": "ios-v1.0.0-202611300637",
+      "date": "2026-11-30",
+      "pre": true,
+      "url": "https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202611300637",
+      "published_at": "2026-11-30T07:01:54Z"
+    },
+    {
+      "tag": "v1.1.231",
+      "date": "2026-11-30",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.231",
+      "published_at": "2026-11-30T04:11:35Z"
+    },
+    {
+      "tag": "ios-v1.0.0-202611300220",
+      "date": "2026-11-30",
+      "pre": true,
+      "url": "https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202611300220",
+      "published_at": "2026-11-30T02:28:45Z"
+    },
+    {
+      "tag": "node-core-darwin-arm64-v0.1.10",
+      "date": "2026-11-29",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-core-darwin-arm64-v0.1.10",
+      "published_at": "2026-11-29T00:44:22Z"
+    },
+    {
+      "tag": "node-core-v0.1.10",
+      "date": "2026-11-29",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-core-v0.1.10",
+      "published_at": "2026-11-29T00:44:21Z"
+    },
+    {
+      "tag": "node-v0.1.13",
+      "date": "2026-11-29",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-v0.1.13",
+      "published_at": "2026-11-29T00:44:20Z"
+    },
+    {
+      "tag": "app-runtime-v0.11.8",
+      "date": "2026-11-29",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-runtime-v0.11.8",
+      "published_at": "2026-11-29T00:44:18Z"
+    },
+    {
+      "tag": "ios-v1.0.0-202611280605",
+      "date": "2026-11-28",
+      "pre": true,
+      "url": "https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202611280605",
+      "published_at": "2026-11-28T06:17:16Z"
+    },
+    {
+      "tag": "v1.1.230",
+      "date": "2026-11-27",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.230",
+      "published_at": "2026-11-27T16:41:00Z"
+    },
+    {
+      "tag": "rome-web-components-v0.1.30",
+      "date": "2026-11-27",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/rome-web-components-v0.1.30",
+      "published_at": "2026-11-27T08:37:40Z"
+    },
+    {
+      "tag": "libs-v0.0.5",
+      "date": "2026-11-27",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/libs-v0.0.5",
+      "published_at": "2026-11-27T08:37:39Z"
+    },
+    {
+      "tag": "ui-v0.3.14",
+      "date": "2026-11-27",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/ui-v0.3.14",
+      "published_at": "2026-11-27T08:37:37Z"
+    },
+    {
+      "tag": "app-web-sdk-v0.4.2",
+      "date": "2026-11-27",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-web-sdk-v0.4.2",
+      "published_at": "2026-11-27T08:37:36Z"
+    },
+    {
+      "tag": "app-runtime-v0.11.7",
+      "date": "2026-11-27",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-runtime-v0.11.7",
+      "published_at": "2026-11-27T08:37:35Z"
+    },
+    {
+      "tag": "node-core-darwin-arm64-v0.1.9",
+      "date": "2026-11-27",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-core-darwin-arm64-v0.1.9",
+      "published_at": "2026-11-27T03:10:29Z"
+    },
+    {
+      "tag": "node-core-v0.1.9",
+      "date": "2026-11-27",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-core-v0.1.9",
+      "published_at": "2026-11-27T03:10:28Z"
+    },
+    {
+      "tag": "node-v0.1.12",
+      "date": "2026-11-27",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-v0.1.12",
+      "published_at": "2026-11-27T03:10:27Z"
+    },
+    {
+      "tag": "desktop-v1.2.1",
+      "date": "2026-11-27",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/desktop-v1.2.1",
+      "published_at": "2026-11-27T00:27:32Z"
+    },
+    {
+      "tag": "v1.1.229",
+      "date": "2026-11-26",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.229",
+      "published_at": "2026-11-26T23:49:36Z"
+    },
+    {
+      "tag": "v1.1.228",
+      "date": "2026-11-26",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.228",
+      "published_at": "2026-11-26T16:37:09Z"
+    },
+    {
+      "tag": "v1.1.227",
+      "date": "2026-11-26",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.227",
+      "published_at": "2026-11-26T12:19:43Z"
+    },
+    {
+      "tag": "desktop-v1.2.0",
+      "date": "2026-11-26",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/desktop-v1.2.0",
+      "published_at": "2026-11-26T05:37:30Z"
+    },
+    {
+      "tag": "ios-v1.0.0-202611260451",
+      "date": "2026-11-26",
+      "pre": true,
+      "url": "https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202611260451",
+      "published_at": "2026-11-26T05:14:29Z"
+    },
+    {
+      "tag": "v1.1.226",
+      "date": "2026-11-25",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.226",
+      "published_at": "2026-11-25T16:40:43Z"
+    },
+    {
+      "tag": "v1.1.225",
+      "date": "2026-11-25",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.225",
+      "published_at": "2026-11-25T08:15:24Z"
+    },
+    {
+      "tag": "v1.1.224",
+      "date": "2026-11-25",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.224",
+      "published_at": "2026-11-25T01:19:39Z"
+    },
+    {
+      "tag": "v1.1.223",
+      "date": "2026-11-24",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.223",
+      "published_at": "2026-11-24T16:40:45Z"
+    },
+    {
+      "tag": "ios-v1.0.0-202611240536",
+      "date": "2026-11-24",
+      "pre": true,
+      "url": "https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202611240536",
+      "published_at": "2026-11-24T05:57:35Z"
+    },
+    {
+      "tag": "v1.1.222",
+      "date": "2026-11-23",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.222",
+      "published_at": "2026-11-23T17:45:49Z"
+    },
+    {
+      "tag": "v1.1.221",
+      "date": "2026-11-23",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.221",
+      "published_at": "2026-11-23T16:33:00Z"
+    },
+    {
+      "tag": "v1.1.220",
+      "date": "2026-11-23",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.220",
+      "published_at": "2026-11-23T13:38:11Z"
+    },
+    {
+      "tag": "ios-v1.0.0-202611230637",
+      "date": "2026-11-23",
+      "pre": true,
+      "url": "https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202611230637",
+      "published_at": "2026-11-23T06:53:32Z"
+    },
+    {
+      "tag": "v1.1.219",
+      "date": "2026-11-23",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.219",
+      "published_at": "2026-11-23T06:22:25Z"
+    },
+    {
+      "tag": "v1.1.218",
+      "date": "2026-11-22",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.218",
+      "published_at": "2026-11-22T14:32:38Z"
+    },
+    {
+      "tag": "v1.1.217",
+      "date": "2026-11-22",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.217",
+      "published_at": "2026-11-22T09:13:45Z"
+    },
+    {
+      "tag": "ios-v1.0.0-202611220112",
+      "date": "2026-11-22",
+      "pre": true,
+      "url": "https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202611220112",
+      "published_at": "2026-11-22T01:21:13Z"
+    },
+    {
+      "tag": "ios-v1.0.0-202611202121",
+      "date": "2026-11-21",
+      "pre": true,
+      "url": "https://github.com/rome-os/rome/releases/tag/ios-v1.0.0-202611202121",
+      "published_at": "2026-11-21T07:53:44Z"
+    },
+    {
+      "tag": "v1.1.216",
+      "date": "2026-11-20",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.216",
+      "published_at": "2026-11-20T18:13:34Z"
+    },
+    {
+      "tag": "v1.1.215",
+      "date": "2026-11-20",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.215",
+      "published_at": "2026-11-20T16:39:25Z"
+    },
+    {
+      "tag": "v1.1.214",
+      "date": "2026-11-20",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.214",
+      "published_at": "2026-11-20T04:48:37Z"
+    },
+    {
+      "tag": "v1.1.213",
+      "date": "2026-11-19",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.213",
+      "published_at": "2026-11-19T22:11:24Z"
+    },
+    {
+      "tag": "v1.1.212",
+      "date": "2026-11-19",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.212",
+      "published_at": "2026-11-19T19:53:24Z"
+    },
+    {
+      "tag": "v1.1.211",
+      "date": "2026-11-19",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.211",
+      "published_at": "2026-11-19T16:42:59Z"
+    },
+    {
+      "tag": "rome-web-components-v0.1.29",
+      "date": "2026-11-19",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/rome-web-components-v0.1.29",
+      "published_at": "2026-11-19T00:53:32Z"
+    },
+    {
+      "tag": "ui-v0.3.13",
+      "date": "2026-11-19",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/ui-v0.3.13",
+      "published_at": "2026-11-19T00:53:30Z"
+    },
+    {
+      "tag": "app-runtime-v0.11.6",
+      "date": "2026-11-19",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-runtime-v0.11.6",
+      "published_at": "2026-11-19T00:53:29Z"
+    },
+    {
+      "tag": "v1.1.210",
+      "date": "2026-11-19",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.210",
+      "published_at": "2026-11-19T00:10:13Z"
+    },
+    {
+      "tag": "v1.1.209",
+      "date": "2026-11-18",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.209",
+      "published_at": "2026-11-18T18:04:32Z"
+    },
+    {
+      "tag": "v1.1.208",
+      "date": "2026-11-18",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.208",
+      "published_at": "2026-11-18T16:41:03Z"
+    },
+    {
+      "tag": "v1.1.207",
+      "date": "2026-11-18",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.207",
+      "published_at": "2026-11-18T05:40:33Z"
+    },
+    {
+      "tag": "v1.1.206",
+      "date": "2026-11-18",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.206",
+      "published_at": "2026-11-18T04:50:46Z"
+    },
+    {
+      "tag": "v1.1.205",
+      "date": "2026-11-18",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.205",
+      "published_at": "2026-11-18T02:18:24Z"
+    },
+    {
+      "tag": "v1.1.204",
+      "date": "2026-11-17",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.204",
+      "published_at": "2026-11-17T16:54:31Z"
+    },
+    {
+      "tag": "v1.1.203",
+      "date": "2026-11-17",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.203",
+      "published_at": "2026-11-17T16:39:02Z"
+    },
+    {
+      "tag": "v1.1.202",
+      "date": "2026-11-17",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.202",
+      "published_at": "2026-11-17T08:59:49Z"
+    },
+    {
+      "tag": "rome-web-components-v0.1.28",
+      "date": "2026-11-17",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/rome-web-components-v0.1.28",
+      "published_at": "2026-11-17T08:41:22Z"
+    },
+    {
+      "tag": "ui-v0.3.12",
+      "date": "2026-11-17",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/ui-v0.3.12",
+      "published_at": "2026-11-17T08:41:21Z"
+    },
+    {
+      "tag": "app-runtime-v0.11.5",
+      "date": "2026-11-17",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-runtime-v0.11.5",
+      "published_at": "2026-11-17T08:41:20Z"
+    },
+    {
+      "tag": "v1.1.201",
+      "date": "2026-11-16",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.201",
+      "published_at": "2026-11-16T16:32:58Z"
+    },
+    {
+      "tag": "v1.1.200",
+      "date": "2026-11-16",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.200",
+      "published_at": "2026-11-16T15:53:28Z"
+    },
+    {
+      "tag": "v1.1.199",
+      "date": "2026-11-16",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.199",
+      "published_at": "2026-11-16T02:52:07Z"
+    },
+    {
+      "tag": "v1.1.198",
+      "date": "2026-11-15",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.198",
+      "published_at": "2026-11-15T08:28:58Z"
+    },
+    {
+      "tag": "node-v0.1.11",
+      "date": "2026-11-15",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-v0.1.11",
+      "published_at": "2026-11-15T04:16:45Z"
+    },
+    {
+      "tag": "rome-web-components-v0.1.27",
+      "date": "2026-11-15",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/rome-web-components-v0.1.27",
+      "published_at": "2026-11-15T04:16:44Z"
+    },
+    {
+      "tag": "libs-v0.0.4",
+      "date": "2026-11-15",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/libs-v0.0.4",
+      "published_at": "2026-11-15T04:16:42Z"
+    },
+    {
+      "tag": "ui-v0.3.11",
+      "date": "2026-11-15",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/ui-v0.3.11",
+      "published_at": "2026-11-15T04:16:41Z"
+    },
+    {
+      "tag": "app-web-sdk-v0.4.1",
+      "date": "2026-11-15",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-web-sdk-v0.4.1",
+      "published_at": "2026-11-15T04:16:40Z"
+    },
+    {
+      "tag": "app-runtime-v0.11.4",
+      "date": "2026-11-15",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-runtime-v0.11.4",
+      "published_at": "2026-11-15T04:16:39Z"
+    },
+    {
+      "tag": "v1.1.197",
+      "date": "2026-11-15",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.197",
+      "published_at": "2026-11-15T03:53:58Z"
+    },
+    {
+      "tag": "v1.1.196",
+      "date": "2026-11-15",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.196",
+      "published_at": "2026-11-15T03:44:52Z"
+    },
+    {
+      "tag": "v1.1.195",
+      "date": "2026-11-15",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.195",
+      "published_at": "2026-11-15T00:57:14Z"
+    },
+    {
+      "tag": "v1.1.194",
+      "date": "2026-11-13",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.194",
+      "published_at": "2026-11-13T16:40:58Z"
+    },
+    {
+      "tag": "v1.1.193",
+      "date": "2026-11-12",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.193",
+      "published_at": "2026-11-12T16:39:48Z"
+    },
+    {
+      "tag": "v1.1.192",
+      "date": "2026-11-11",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/v1.1.192",
+      "published_at": "2026-11-11T16:39:31Z"
+    },
+    {
+      "tag": "node-core-v0.1.8",
+      "date": "2026-11-11",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-core-v0.1.8",
+      "published_at": "2026-11-11T04:31:40Z"
+    },
+    {
+      "tag": "node-v0.1.10",
+      "date": "2026-11-11",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-v0.1.10",
+      "published_at": "2026-11-11T04:31:39Z"
+    },
+    {
+      "tag": "rome-web-components-v0.1.26",
+      "date": "2026-11-11",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/rome-web-components-v0.1.26",
+      "published_at": "2026-11-11T04:31:38Z"
+    },
+    {
+      "tag": "ui-v0.3.10",
+      "date": "2026-11-11",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/ui-v0.3.10",
+      "published_at": "2026-11-11T04:31:37Z"
+    },
+    {
+      "tag": "app-runtime-v0.11.3",
+      "date": "2026-11-11",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-runtime-v0.11.3",
+      "published_at": "2026-11-11T04:31:36Z"
+    },
+    {
+      "tag": "desktop-v1.1.0",
+      "date": "2026-11-10",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/desktop-v1.1.0",
+      "published_at": "2026-11-10T17:28:13Z"
+    },
+    {
+      "tag": "node-v0.1.9",
+      "date": "2026-11-08",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-v0.1.9",
+      "published_at": "2026-11-08T13:21:42Z"
+    },
+    {
+      "tag": "rome-web-components-v0.1.25",
+      "date": "2026-11-08",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/rome-web-components-v0.1.25",
+      "published_at": "2026-11-08T13:21:41Z"
+    },
+    {
+      "tag": "ui-v0.3.9",
+      "date": "2026-11-08",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/ui-v0.3.9",
+      "published_at": "2026-11-08T13:21:39Z"
+    },
+    {
+      "tag": "app-runtime-v0.11.2",
+      "date": "2026-11-08",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-runtime-v0.11.2",
+      "published_at": "2026-11-08T13:21:38Z"
+    },
+    {
+      "tag": "node-core-v0.1.7",
+      "date": "2026-11-05",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-core-v0.1.7",
+      "published_at": "2026-11-05T19:09:52Z"
+    },
+    {
+      "tag": "node-v0.1.8",
+      "date": "2026-11-05",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-v0.1.8",
+      "published_at": "2026-11-05T19:09:51Z"
+    },
+    {
+      "tag": "app-runtime-v0.11.1",
+      "date": "2026-11-05",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-runtime-v0.11.1",
+      "published_at": "2026-11-05T19:09:49Z"
+    },
+    {
+      "tag": "app-runtime-v0.11.0",
+      "date": "2026-11-05",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-runtime-v0.11.0",
+      "published_at": "2026-11-05T01:17:30Z"
+    },
+    {
+      "tag": "node-core-v0.1.6",
+      "date": "2026-11-03",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-core-v0.1.6",
+      "published_at": "2026-11-03T16:55:17Z"
+    },
+    {
+      "tag": "node-v0.1.7",
+      "date": "2026-11-03",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-v0.1.7",
+      "published_at": "2026-11-03T16:55:16Z"
+    },
+    {
+      "tag": "app-web-sdk-v0.4.0",
+      "date": "2026-11-03",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-web-sdk-v0.4.0",
+      "published_at": "2026-11-03T16:55:14Z"
+    },
+    {
+      "tag": "app-runtime-v0.10.0",
+      "date": "2026-11-03",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-runtime-v0.10.0",
+      "published_at": "2026-11-03T16:55:13Z"
+    },
+    {
+      "tag": "app-runtime-v0.9.6",
+      "date": "2026-11-02",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-runtime-v0.9.6",
+      "published_at": "2026-11-02T18:08:03Z"
+    },
+    {
+      "tag": "rome-web-components-v0.1.24",
+      "date": "2026-11-01",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/rome-web-components-v0.1.24",
+      "published_at": "2026-11-01T18:21:34Z"
+    },
+    {
+      "tag": "ui-v0.3.8",
+      "date": "2026-11-01",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/ui-v0.3.8",
+      "published_at": "2026-11-01T18:21:33Z"
+    },
+    {
+      "tag": "app-runtime-v0.9.5",
+      "date": "2026-10-29",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-runtime-v0.9.5",
+      "published_at": "2026-10-29T19:54:28Z"
+    },
+    {
+      "tag": "app-runtime-v0.9.4",
+      "date": "2026-10-28",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-runtime-v0.9.4",
+      "published_at": "2026-10-28T03:32:38Z"
+    },
+    {
+      "tag": "rome-web-components-v0.1.23",
+      "date": "2026-10-27",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/rome-web-components-v0.1.23",
+      "published_at": "2026-10-27T17:56:23Z"
+    },
+    {
+      "tag": "ui-v0.3.7",
+      "date": "2026-10-27",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/ui-v0.3.7",
+      "published_at": "2026-10-27T17:56:21Z"
+    },
+    {
+      "tag": "app-runtime-v0.9.3",
+      "date": "2026-10-27",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-runtime-v0.9.3",
+      "published_at": "2026-10-27T17:56:20Z"
+    },
+    {
+      "tag": "app-runtime-v0.9.2",
+      "date": "2026-10-27",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-runtime-v0.9.2",
+      "published_at": "2026-10-27T04:10:08Z"
+    },
+    {
+      "tag": "app-runtime-v0.9.1",
+      "date": "2026-10-27",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-runtime-v0.9.1",
+      "published_at": "2026-10-27T00:30:56Z"
+    },
+    {
+      "tag": "app-runtime-v0.9.0",
+      "date": "2026-10-26",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-runtime-v0.9.0",
+      "published_at": "2026-10-26T21:29:27Z"
+    },
+    {
+      "tag": "app-runtime-v0.8.2",
+      "date": "2026-10-24",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-runtime-v0.8.2",
+      "published_at": "2026-10-24T21:32:14Z"
+    },
+    {
+      "tag": "node-core-v0.1.5",
+      "date": "2026-10-23",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-core-v0.1.5",
+      "published_at": "2026-10-23T22:07:55Z"
+    },
+    {
+      "tag": "node-v0.1.6",
+      "date": "2026-10-23",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-v0.1.6",
+      "published_at": "2026-10-23T22:07:54Z"
+    },
+    {
+      "tag": "app-runtime-v0.8.1",
+      "date": "2026-10-23",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-runtime-v0.8.1",
+      "published_at": "2026-10-23T22:07:52Z"
+    },
+    {
+      "tag": "node-core-v0.1.4",
+      "date": "2026-10-21",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-core-v0.1.4",
+      "published_at": "2026-10-21T21:34:27Z"
+    },
+    {
+      "tag": "node-v0.1.5",
+      "date": "2026-10-21",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-v0.1.5",
+      "published_at": "2026-10-21T21:34:26Z"
+    },
+    {
+      "tag": "rome-web-components-v0.1.22",
+      "date": "2026-10-21",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/rome-web-components-v0.1.22",
+      "published_at": "2026-10-21T21:34:24Z"
+    },
+    {
+      "tag": "ui-v0.3.6",
+      "date": "2026-10-21",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/ui-v0.3.6",
+      "published_at": "2026-10-21T21:34:23Z"
+    },
+    {
+      "tag": "app-runtime-v0.8.0",
+      "date": "2026-10-21",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-runtime-v0.8.0",
+      "published_at": "2026-10-21T21:34:22Z"
+    },
+    {
+      "tag": "app-runtime-v0.7.9",
+      "date": "2026-10-21",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-runtime-v0.7.9",
+      "published_at": "2026-10-21T05:07:49Z"
+    },
+    {
+      "tag": "app-runtime-v0.7.8",
+      "date": "2026-10-21",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-runtime-v0.7.8",
+      "published_at": "2026-10-21T02:29:04Z"
+    },
+    {
+      "tag": "app-runtime-v0.7.7",
+      "date": "2026-10-20",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-runtime-v0.7.7",
+      "published_at": "2026-10-20T18:28:37Z"
+    },
+    {
+      "tag": "app-runtime-v0.7.6",
+      "date": "2026-10-19",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-runtime-v0.7.6",
+      "published_at": "2026-10-19T19:25:11Z"
+    },
+    {
+      "tag": "libs-v0.0.3",
+      "date": "2026-10-19",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/libs-v0.0.3",
+      "published_at": "2026-10-19T18:40:11Z"
+    },
+    {
+      "tag": "app-runtime-v0.7.5",
+      "date": "2026-10-16",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-runtime-v0.7.5",
+      "published_at": "2026-10-16T17:45:53Z"
+    },
+    {
+      "tag": "app-runtime-v0.7.4",
+      "date": "2026-10-16",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-runtime-v0.7.4",
+      "published_at": "2026-10-16T03:55:32Z"
+    },
+    {
+      "tag": "node-core-v0.1.3",
+      "date": "2026-10-16",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-core-v0.1.3",
+      "published_at": "2026-10-16T01:20:23Z"
+    },
+    {
+      "tag": "node-v0.1.4",
+      "date": "2026-10-16",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-v0.1.4",
+      "published_at": "2026-10-16T01:20:22Z"
+    },
+    {
+      "tag": "rome-web-components-v0.1.21",
+      "date": "2026-10-12",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/rome-web-components-v0.1.21",
+      "published_at": "2026-10-12T03:42:18Z"
+    },
+    {
+      "tag": "ui-v0.3.5",
+      "date": "2026-10-12",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/ui-v0.3.5",
+      "published_at": "2026-10-12T03:42:17Z"
+    },
+    {
+      "tag": "app-web-sdk-v0.3.7",
+      "date": "2026-10-11",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-web-sdk-v0.3.7",
+      "published_at": "2026-10-11T20:03:37Z"
+    },
+    {
+      "tag": "app-runtime-v0.7.3",
+      "date": "2026-10-11",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-runtime-v0.7.3",
+      "published_at": "2026-10-11T20:03:36Z"
+    },
+    {
+      "tag": "app-runtime-v0.7.2",
+      "date": "2026-10-10",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-runtime-v0.7.2",
+      "published_at": "2026-10-10T21:37:50Z"
+    },
+    {
+      "tag": "app-runtime-v0.7.1",
+      "date": "2026-10-10",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-runtime-v0.7.1",
+      "published_at": "2026-10-10T20:22:58Z"
+    },
+    {
+      "tag": "node-core-v0.1.2",
+      "date": "2026-10-10",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-core-v0.1.2",
+      "published_at": "2026-10-10T15:59:59Z"
+    },
+    {
+      "tag": "node-v0.1.3",
+      "date": "2026-10-10",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/node-v0.1.3",
+      "published_at": "2026-10-10T15:59:58Z"
+    },
+    {
+      "tag": "rome-web-components-v0.1.20",
+      "date": "2026-10-10",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/rome-web-components-v0.1.20",
+      "published_at": "2026-10-10T13:24:27Z"
+    },
+    {
+      "tag": "ui-v0.3.4",
+      "date": "2026-10-10",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/ui-v0.3.4",
+      "published_at": "2026-10-10T13:24:26Z"
+    },
+    {
+      "tag": "app-web-sdk-v0.3.6",
+      "date": "2026-10-10",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-web-sdk-v0.3.6",
+      "published_at": "2026-10-10T13:24:25Z"
+    },
+    {
+      "tag": "app-runtime-v0.7.0",
+      "date": "2026-10-10",
+      "pre": false,
+      "url": "https://github.com/rome-os/rome/releases/tag/app-runtime-v0.7.0",
+      "published_at": "2026-10-10T13:24:23Z"
     }
   ]
 }

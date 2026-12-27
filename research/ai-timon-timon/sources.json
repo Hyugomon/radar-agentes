@@ -2,16 +2,79 @@
   {
     "label": "Repositorio GitHub",
     "url": "https://github.com/ai-timon/timon",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "README",
-    "url": "https://github.com/ai-timon/timon#readme",
-    "accessedAt": "2026-12-10"
+    "label": "README de la revisión",
+    "url": "https://github.com/ai-timon/timon/blob/7765f860eb29093f13ee97829eb2bb2b0d5aea07/README.md",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Releases",
+    "label": "Licencia publicada",
+    "url": "https://github.com/ai-timon/timon/blob/7765f860eb29093f13ee97829eb2bb2b0d5aea07/LICENSE",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicaciones en GitHub",
     "url": "https://github.com/ai-timon/timon/releases",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/ai-timon/timon/commit/c5d205eaa52e2fdf9c7a445436f30e8089905382",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación v0.1.18",
+    "url": "https://github.com/ai-timon/timon/releases/tag/v0.1.18",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "turn-retry.ts · L60",
+    "url": "https://github.com/ai-timon/timon/blob/7765f860eb29093f13ee97829eb2bb2b0d5aea07/orchestrator/src/turn-retry.ts#L60",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "mission-delegation.ts · L111",
+    "url": "https://github.com/ai-timon/timon/blob/7765f860eb29093f13ee97829eb2bb2b0d5aea07/orchestrator/src/mission-delegation.ts#L111",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "mission-card.tsx · L108",
+    "url": "https://github.com/ai-timon/timon/blob/7765f860eb29093f13ee97829eb2bb2b0d5aea07/app/src/components/chat/mission-card.tsx#L108",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "computer-use-cua-engine.ts · L139",
+    "url": "https://github.com/ai-timon/timon/blob/7765f860eb29093f13ee97829eb2bb2b0d5aea07/desktop/src/computer-use-cua-engine.ts#L139",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "approval-rules.ts · L631",
+    "url": "https://github.com/ai-timon/timon/blob/7765f860eb29093f13ee97829eb2bb2b0d5aea07/orchestrator/src/approval-rules.ts#L631",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "memory-capture.ts · L109",
+    "url": "https://github.com/ai-timon/timon/blob/7765f860eb29093f13ee97829eb2bb2b0d5aea07/orchestrator/src/memory-capture.ts#L109",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Prueba de un día en note",
+    "url": "https://note.com/fukuro_otoku/n/n11370e1b6468?hl=en",
+    "kind": "review",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Reporte en GitHub #708",
+    "url": "https://github.com/ai-timon/timon/issues/708",
+    "kind": "issue",
+    "accessedAt": "2026-12-26"
   }
 ]

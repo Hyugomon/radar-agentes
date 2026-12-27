@@ -1,0 +1,19 @@
+{
+  "full_name": "Vexillon-ai/MIRA",
+  "html_url": "https://github.com/Vexillon-ai/MIRA",
+  "description": "MIRA (which stands for Multi-tasking Intelligent Responsive Assistant) is a self-hosted, personal AI agent designed to run on your own hardware.",
+  "homepage": null,
+  "license": "AGPL-3.0-or-later",
+  "language": "Rust",
+  "stars": 23,
+  "forks": 6,
+  "open_issues": 0,
+  "pushed_at": "2026-12-26T14:06:16Z",
+  "created_at": "2026-05-29T16:36:26Z",
+  "topics": [],
+  "archived": false,
+  "api_status": 200,
+  "fetched_at": "2026-12-26",
+  "default_branch": "main",
+  "head": "999bbe4263e760abfd34c79020672da36232c79b"
+}

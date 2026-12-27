@@ -2,21 +2,78 @@
   {
     "label": "Repositorio GitHub",
     "url": "https://github.com/modelflare-ai/AnyModelBot",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Web oficial",
-    "url": "https://anymodel.bot/",
-    "accessedAt": "2026-12-10"
+    "label": "README de la revisión",
+    "url": "https://github.com/modelflare-ai/AnyModelBot/blob/ad715e5e219eb8702fc98daae6d8a87624e1bc13/README.md",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "README",
-    "url": "https://github.com/modelflare-ai/AnyModelBot#readme",
-    "accessedAt": "2026-12-10"
+    "label": "Licencia publicada",
+    "url": "https://github.com/modelflare-ai/AnyModelBot/blob/ad715e5e219eb8702fc98daae6d8a87624e1bc13/LICENSE",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Releases",
+    "label": "Publicaciones en GitHub",
     "url": "https://github.com/modelflare-ai/AnyModelBot/releases",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/modelflare-ai/AnyModelBot/commit/722a2fc1d26af363dce70ab35804fe3a53c50cf3",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación v0.1.54",
+    "url": "https://github.com/modelflare-ai/AnyModelBot/releases/tag/v0.1.54",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "scheduler.ts · L73",
+    "url": "https://github.com/modelflare-ai/AnyModelBot/blob/ad715e5e219eb8702fc98daae6d8a87624e1bc13/src/tasks/scheduler.ts#L73",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "bots.js · L13",
+    "url": "https://github.com/modelflare-ai/AnyModelBot/blob/ad715e5e219eb8702fc98daae6d8a87624e1bc13/ui/lib/bots.js#L13",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "chat.js · L210",
+    "url": "https://github.com/modelflare-ai/AnyModelBot/blob/ad715e5e219eb8702fc98daae6d8a87624e1bc13/ui/screens/chat.js#L210",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "amb-computer-use-gate.mjs · L47",
+    "url": "https://github.com/modelflare-ai/AnyModelBot/blob/ad715e5e219eb8702fc98daae6d8a87624e1bc13/dsh-runtime/plugins/amb-computer-use-gate.mjs#L47",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "memory.ts · L327",
+    "url": "https://github.com/modelflare-ai/AnyModelBot/blob/ad715e5e219eb8702fc98daae6d8a87624e1bc13/src/agent/memory.ts#L327",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "index.ts · L132",
+    "url": "https://github.com/modelflare-ai/AnyModelBot/blob/ad715e5e219eb8702fc98daae6d8a87624e1bc13/src/tools/computer-use/index.ts#L132",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Reporte en GitHub #71",
+    "url": "https://github.com/modelflare-ai/AnyModelBot/issues/71",
+    "kind": "issue",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Colaboración pendiente en la hoja de ruta",
+    "url": "https://github.com/modelflare-ai/AnyModelBot/blob/ad715e5e219eb8702fc98daae6d8a87624e1bc13/README.md#L379",
+    "accessedAt": "2026-12-26"
   }
 ]

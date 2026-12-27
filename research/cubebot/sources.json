@@ -2,21 +2,67 @@
   {
     "label": "Repositorio GitHub",
     "url": "https://github.com/vicotrbb/cubebot",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Web oficial",
-    "url": "https://cubebot.io",
-    "accessedAt": "2026-12-10"
+    "label": "README de la revisión",
+    "url": "https://github.com/vicotrbb/cubebot/blob/41db90e30a7b1bb73c7bbf9763f956acece84b19/README.md",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "README",
-    "url": "https://github.com/vicotrbb/cubebot#readme",
-    "accessedAt": "2026-12-10"
+    "label": "Licencia publicada",
+    "url": "https://github.com/vicotrbb/cubebot/blob/41db90e30a7b1bb73c7bbf9763f956acece84b19/LICENSE",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Releases",
+    "label": "Publicaciones en GitHub",
     "url": "https://github.com/vicotrbb/cubebot/releases",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/vicotrbb/cubebot/commit/0097a71276140f6e9320ae995a04995d18bdd872",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación v0.9.0",
+    "url": "https://github.com/vicotrbb/cubebot/releases/tag/v0.9.0",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "recovery.rs · L31",
+    "url": "https://github.com/vicotrbb/cubebot/blob/41db90e30a7b1bb73c7bbf9763f956acece84b19/apps/orchestrator/src/agents/kubernetes/recovery.rs#L31",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "tool.rs · L253",
+    "url": "https://github.com/vicotrbb/cubebot/blob/41db90e30a7b1bb73c7bbf9763f956acece84b19/apps/orchestrator/src/work/teams/tool.rs#L253",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "ActionApproval.tsx · L51",
+    "url": "https://github.com/vicotrbb/cubebot/blob/41db90e30a7b1bb73c7bbf9763f956acece84b19/apps/web/src/features/chat/ActionApproval.tsx#L51",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "computer.rs · L266",
+    "url": "https://github.com/vicotrbb/cubebot/blob/41db90e30a7b1bb73c7bbf9763f956acece84b19/apps/agent/src/tools/computer.rs#L266",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "routines.rs · L881",
+    "url": "https://github.com/vicotrbb/cubebot/blob/41db90e30a7b1bb73c7bbf9763f956acece84b19/apps/orchestrator/src/work/routines.rs#L881",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "memories.rs · L109",
+    "url": "https://github.com/vicotrbb/cubebot/blob/41db90e30a7b1bb73c7bbf9763f956acece84b19/apps/orchestrator/src/api/memories.rs#L109",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
   }
 ]

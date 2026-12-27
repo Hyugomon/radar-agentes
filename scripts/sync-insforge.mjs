@@ -15,12 +15,20 @@ import { dirname, join } from 'node:path'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 const data = JSON.parse(readFileSync(join(__dirname, '..', 'data', 'agents.json'), 'utf8'))
-const dry = process.argv.includes('--dry')
+const args = process.argv.slice(2)
+const dry = args.includes('--dry')
+const check = args.includes('--check')
+const migrate = args.includes('--migrate')
+const only = args.find(a => a.startsWith('--only='))?.slice(7)
+if (args.some(a => !['--dry', '--migrate', '--check'].includes(a) && !/^--only=[a-z0-9-]+$/.test(a))
+    || args.filter(a => a.startsWith('--only=')).length > 1 || (migrate && (only || check))) {
+  throw new Error('Uso: npm run sync -- [--dry | --check] [--only=slug | --migrate]')
+}
 
-const base = (process.env.INSFORGE_URL || 'https://insforge.amaqon.cloud').replace(/\/$/, '')
+const base = (process.env.INSFORGE_URL || process.env.INSFORGE_API_BASE_URL || 'https://insforge.amaqon.cloud').replace(/\/$/, '')
 const key = process.env.INSFORGE_API_KEY || ''
 
-if (!key) {
+if (!dry && !key) {
   console.error('Falta INSFORGE_API_KEY (project admin key).')
   process.exit(1)
 }
@@ -29,22 +37,19 @@ const authHeaders = key.startsWith('anon_') || key.startsWith('ik_')
   ? { 'x-api-key': key }
   : { Authorization: `Bearer ${key}` }
 
-async function request(path, options = {}) {
-  const res = await fetch(`${base}${path}`, {
-    ...options,
-    headers: {
-      ...authHeaders,
-      'Content-Type': 'application/json',
-      ...(options.headers || {})
-    }
+async function sql(query, params = []) {
+  const res = await fetch(base + '/api/database/advance/rawsql/unrestricted', {
+    method: 'POST',
+    redirect: 'error',
+    headers: { ...authHeaders, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ query, params }),
+    signal: AbortSignal.timeout(60000)
   })
-  const text = await res.text()
-  let body = null
-  try { body = text ? JSON.parse(text) : null } catch { body = text }
-  if (!res.ok) {
-    throw new Error(`${options.method || 'GET'} ${path} -> ${res.status}: ${typeof body === 'string' ? body : JSON.stringify(body)}`)
+  const result = await res.json().catch(() => null)
+  if (!res.ok || !result?.rows) {
+    throw new Error('InsForge HTTP ' + res.status + ' · ' + String(result?.message || result?.error || 'Respuesta inválida').slice(0, 260))
   }
-  return body
+  return result.rows
 }
 
 function dbRow(row) {
@@ -85,98 +90,42 @@ function dbRow(row) {
     comparison: row.comparison,
     featured: row.rank <= 4,
     published: true,
+    updated_at: new Date().toISOString(),
     reviewed_at: row.judged_day,
     payload: row
   }
 }
 
-async function upsert(table, rows, conflict) {
-  if (dry) {
-    console.log(`[dry] ${table}: ${rows.length} filas`)
-    return
+if (migrate) {
+  const ddl = readFileSync(join(__dirname, '..', 'db', '002_radar_live.sql'), 'utf8')
+  if (!dry) await sql(ddl)
+  console.log(dry ? 'Simulación de migración 002' : 'Migración 002 aplicada')
+} else {
+  const chosen = data.groups.ready.filter(row => !only || row.slug === only)
+  if (!chosen.length || new Set(chosen.map(row => row.slug)).size !== chosen.length) {
+    throw new Error('Selección vacía o con agentes repetidos')
   }
-  if (!rows.length) return
-  await request(`/api/database/records/${table}?on_conflict=${conflict}`, {
-    method: 'POST',
-    headers: { Prefer: 'resolution=merge-duplicates,return=minimal' },
-    body: JSON.stringify(rows)
-  })
-  console.log(`OK ${table}: ${rows.length} filas`)
-}
-
-const products = data.groups.ready.map(dbRow)
-
-const meta = {
-  id: 'main',
-  generated_at: data.generated_iso,
-  reference: data.meta.reference,
-  dimensions: data.meta.dimensions,
-  pillars: data.meta.pillars,
-  tiers: data.meta.tiers,
-  calibration: data.meta.calibration,
-  limits: data.meta.limits,
-  excluded: data.meta.excluded,
-  included: data.meta.included,
-  ranking_rule: data.meta.ranking_rule,
-  updated_at: new Date().toISOString()
-}
-
-const sources = []
-for (const row of data.groups.ready) {
-  for (const source of row.sources || []) {
-    sources.push({
-      product_slug: row.slug,
-      label: source.label,
-      url: source.url,
-      kind: 'official',
-      checked_at: row.judged_day
-    })
+  for (const row of chosen) {
+    if (!row.sources?.length || !row.review || row.review.day !== row.judged_day ||
+        row.review.version !== row.last_release_tag || !row.evidence) {
+      throw new Error(row.slug + ' requiere revisión antes de publicar')
+    }
+  }
+  const products = chosen.map(dbRow)
+  const sources = chosen.reduce((n, row) => n + row.sources.length, 0)
+  const params = [JSON.stringify(products), only ? null : JSON.stringify(data.meta), check]
+  console.log((dry ? '[simulación] ' : '') + products.length + ' agentes · ' + sources + ' fuentes · ' + (only || 'catálogo y rúbrica'))
+  if (!dry) {
+    const statement = readFileSync(join(__dirname, '..', 'db', 'publish-agents.sql'), 'utf8')
+    const [result] = await sql(statement, params)
+    if (result?.blocked?.length) throw new Error('Fichas ocultas o posteriores al lote: ' + result.blocked.join(', '))
+    if (check && result?.received === products.length && result.products === 0 && result.sources === 0) {
+      console.log('InsForge validó el lote sin publicar.')
+      process.exit(0)
+    }
+    if (result?.products !== products.length || result.sources !== sources) {
+      throw new Error('Comprueba la publicación en InsForge. Los recuentos difieren.')
+    }
+    console.log('InsForge confirmó la publicación. Revisiones nuevas: ' + result.revisions)
   }
 }
-
-const revisions = data.groups.ready.map(row => ({
-  product_slug: row.slug,
-  reviewed_at: row.judged_day,
-  total: row.total,
-  tier: row.tier,
-  agency: row.agency,
-  dimensions: row.dimensions,
-  pillars: row.pillars,
-  notes: row.release_impact || row.release_highlight || 'Actualización de investigación y releases',
-  payload: row
-}))
-
-console.log(`Sync ${products.length} productos -> ${base}${dry ? ' (dry)' : ''}`)
-await upsert('radar_products', products, 'slug')
-await upsert('radar_catalog_meta', [meta], 'id')
-
-if (!dry) {
-  // Quita productos que ya no están en el catálogo (p. ej. los comerciales de la versión anterior).
-  const existingProducts = await request('/api/database/records/radar_products?select=slug')
-  const keep = new Set(products.map(p => p.slug))
-  const stale = (existingProducts || []).filter(p => !keep.has(p.slug))
-  for (const p of stale) {
-    await request(`/api/database/records/radar_products?slug=eq.${encodeURIComponent(p.slug)}`, { method: 'DELETE' })
-  }
-  if (stale.length) console.log(`OK radar_products: ${stale.length} filas fuera del catálogo eliminadas`)
-
-  // Las fuentes se reemplazan para no dejar URLs viejas.
-  await request('/api/database/records/radar_product_sources', { method: 'DELETE' })
-  await upsert('radar_product_sources', sources, 'product_slug,url')
-
-  // Historial: solo insertamos si no existe una revisión idéntica para la fecha.
-  const existing = await request('/api/database/records/radar_product_revisions?select=product_slug,reviewed_at')
-  const seen = new Set((existing || []).map(r => `${r.product_slug}|${String(r.reviewed_at).slice(0, 10)}`))
-  const fresh = revisions.filter(r => !seen.has(`${r.product_slug}|${r.reviewed_at}`))
-  if (fresh.length) {
-    await request('/api/database/records/radar_product_revisions', {
-      method: 'POST',
-      headers: { Prefer: 'return=minimal' },
-      body: JSON.stringify(fresh)
-    })
-    console.log(`OK radar_product_revisions: ${fresh.length} filas`)
-  }
-}
-
-console.log('Listo.')
-console.log(`Productos: ${products.length} · Fuentes: ${sources.length} · Revisiones nuevas: ${dry ? '—' : 'ver arriba'}`)

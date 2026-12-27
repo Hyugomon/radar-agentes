@@ -2,16 +2,61 @@
   {
     "label": "Repositorio GitHub",
     "url": "https://github.com/AKamaly/CludeGods",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "README",
-    "url": "https://github.com/AKamaly/CludeGods#readme",
-    "accessedAt": "2026-12-10"
+    "label": "README de la revisión",
+    "url": "https://github.com/AKamaly/CludeGods/blob/4226447ba6d3a7076073ecc9c5c66eaa92042ab0/README.md",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Releases",
+    "label": "Licencia publicada",
+    "url": "https://github.com/AKamaly/CludeGods/blob/4226447ba6d3a7076073ecc9c5c66eaa92042ab0/LICENSE",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicaciones en GitHub",
     "url": "https://github.com/AKamaly/CludeGods/releases",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/AKamaly/CludeGods/commit/82ed58ae0005e0270e10fb78b38f0606a59b6def",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación v0.5.0",
+    "url": "https://github.com/AKamaly/CludeGods/releases/tag/v0.5.0",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "register.tsx · L134",
+    "url": "https://github.com/AKamaly/CludeGods/blob/4226447ba6d3a7076073ecc9c5c66eaa92042ab0/mods/inbox-relay/hooks/register.tsx#L134",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "register.tsx · L131",
+    "url": "https://github.com/AKamaly/CludeGods/blob/4226447ba6d3a7076073ecc9c5c66eaa92042ab0/mods/inbox-relay/hooks/register.tsx#L131",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "pill.swift · L851",
+    "url": "https://github.com/AKamaly/CludeGods/blob/4226447ba6d3a7076073ecc9c5c66eaa92042ab0/skills/gods/bin/pill.swift#L851",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "cludegods · L143",
+    "url": "https://github.com/AKamaly/CludeGods/blob/4226447ba6d3a7076073ecc9c5c66eaa92042ab0/skills/gods/bin/cludegods#L143",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "schedule.ts · L113",
+    "url": "https://github.com/AKamaly/CludeGods/blob/4226447ba6d3a7076073ecc9c5c66eaa92042ab0/mods/workers-pane/hooks/schedule.ts#L113",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
   }
 ]

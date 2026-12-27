@@ -1,87 +1,686 @@
 {
   "repo": "makecindy/cindy",
-  "source": "releases.atom",
-  "checked_at": "2026-12-10",
+  "source": "GitHub REST",
+  "checked_at": "2026-12-26",
   "entries": [
     {
-      "tag": "v0.1.173-beta",
-      "title": "v0.1.173-beta",
-      "date": "2026-12-10",
-      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.173-beta",
+      "tag": "v0.1.209-beta",
+      "date": "2026-12-26",
       "pre": true,
-      "note": "Desktop release 0.1.173 更新说明 🤖 团队编排登场 新增团队编排视图，可以批量创建成员、开启协同或追加成员，并直接看到创建结果；使用共享供应商的 Worker 在重启后会自动续跑，中断详情里也会保留 Lead 的归档来源。 @fmfsaisai 🧩 插件交互视图跨端可用 插件交互视图代码包现在可以在远程电脑和手机上打开；决策模型支持远程与共享供应商，并提供统一的模型选择器。插件页的图标白屏、进页卡顿和行高错位已修复，实例停止后不再出现过期确认。 @MagicLizi @Shelly-lu-lab @dashhuang @fmfsaisai @xuzini-xzn 📱 移动端更顺手 宽屏 iPhone 的任务栏抽屉更流畅，滑动手势和返回栈恢复正常；离线伙伴换电脑、草稿重连和行内引用不再丢失或错乱。安卓横屏远程桌面的滚轮不再被遮挡，PDF 预览、附件上传和安装包体积也一并优化。 @dashhuang @elfcv @fmfsaisai @xuzini-xzn 💳 智能路由与用量更准确 智能路由遇到受阻或额度耗尽的来源会自动换走，有 credits 的账号不再置灰；来源行显示使用它的任务，关闭来源后对话下一条消息即换源。DeepSeek 余额、Codex 子代理费用和生图地址已修正。 @dashhuang @fmfsaisai @xuzini-xzn 🔄 跨电脑、Host 与审阅更可靠 附件上传在跨境网络变慢时会自动切到加速线路；同账号未开 Agent-Net 的电脑也能看到已接收的供应商分享。Host 模式支持任务标题与输入建议，本机审阅可以独占运行并转交确认后的材料。 @MagicLizi @dashhuang @qsoyq 👥 伙伴、群聊与通知更完整 群聊消息支持原地编辑，编辑后活跃任务会按新内容自动重跑；伙伴在客户端模式下可以正常新建，主会话不再只读，开启协同后也能永久删除。伙伴通知补上了发送者身份，飞书深链可以直接打开卡片与机器人设置页面。 @dashhuang @fmfsaisai @qsoyq @xuzini-xzn 🗂️ "
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.209-beta",
+      "published_at": "2026-12-26T12:43:58Z"
+    },
+    {
+      "tag": "v0.1.208-beta",
+      "date": "2026-12-26",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.208-beta",
+      "published_at": "2026-12-26T00:43:42Z"
+    },
+    {
+      "tag": "v0.1.207-beta",
+      "date": "2026-12-25",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.207-beta",
+      "published_at": "2026-12-25T13:23:19Z"
+    },
+    {
+      "tag": "v0.1.206",
+      "date": "2026-12-25",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.206",
+      "published_at": "2026-12-25T00:48:37Z"
+    },
+    {
+      "tag": "v0.1.205-beta",
+      "date": "2026-12-24",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.205-beta",
+      "published_at": "2026-12-24T13:58:29Z"
+    },
+    {
+      "tag": "v0.1.204",
+      "date": "2026-12-24",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.204",
+      "published_at": "2026-12-24T01:33:27Z"
+    },
+    {
+      "tag": "v0.1.203-beta",
+      "date": "2026-12-23",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.203-beta",
+      "published_at": "2026-12-23T12:40:08Z"
+    },
+    {
+      "tag": "v0.1.202",
+      "date": "2026-12-23",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.202",
+      "published_at": "2026-12-23T00:40:41Z"
+    },
+    {
+      "tag": "v0.1.201-beta",
+      "date": "2026-12-22",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.201-beta",
+      "published_at": "2026-12-22T15:03:14Z"
+    },
+    {
+      "tag": "v0.1.200",
+      "date": "2026-12-22",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.200",
+      "published_at": "2026-12-22T00:38:12Z"
+    },
+    {
+      "tag": "v0.1.199-beta",
+      "date": "2026-12-21",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.199-beta",
+      "published_at": "2026-12-21T12:45:14Z"
+    },
+    {
+      "tag": "v0.1.198",
+      "date": "2026-12-21",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.198",
+      "published_at": "2026-12-21T00:39:51Z"
+    },
+    {
+      "tag": "v0.1.197-beta",
+      "date": "2026-12-20",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.197-beta",
+      "published_at": "2026-12-20T12:51:06Z"
+    },
+    {
+      "tag": "v0.1.196-beta",
+      "date": "2026-12-20",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.196-beta",
+      "published_at": "2026-12-20T00:38:08Z"
+    },
+    {
+      "tag": "v0.1.195-beta",
+      "date": "2026-12-19",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.195-beta",
+      "published_at": "2026-12-19T13:41:09Z"
+    },
+    {
+      "tag": "v0.1.194-beta",
+      "date": "2026-12-19",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.194-beta",
+      "published_at": "2026-12-19T00:52:43Z"
+    },
+    {
+      "tag": "v0.1.193-beta",
+      "date": "2026-12-18",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.193-beta",
+      "published_at": "2026-12-18T13:23:38Z"
+    },
+    {
+      "tag": "v0.1.192",
+      "date": "2026-12-18",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.192",
+      "published_at": "2026-12-18T03:24:30Z"
+    },
+    {
+      "tag": "v0.1.191-beta",
+      "date": "2026-12-17",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.191-beta",
+      "published_at": "2026-12-17T13:17:03Z"
+    },
+    {
+      "tag": "v0.1.190",
+      "date": "2026-12-17",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.190",
+      "published_at": "2026-12-17T03:42:49Z"
+    },
+    {
+      "tag": "v0.1.189-beta",
+      "date": "2026-12-16",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.189-beta",
+      "published_at": "2026-12-16T14:38:14Z"
+    },
+    {
+      "tag": "v0.1.188",
+      "date": "2026-12-16",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.188",
+      "published_at": "2026-12-16T10:05:31Z"
+    },
+    {
+      "tag": "v0.1.184",
+      "date": "2026-12-15",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.184",
+      "published_at": "2026-12-15T12:37:02Z"
+    },
+    {
+      "tag": "v0.1.182-beta",
+      "date": "2026-12-14",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.182-beta",
+      "published_at": "2026-12-14T14:28:35Z"
+    },
+    {
+      "tag": "v0.1.180",
+      "date": "2026-12-14",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.180",
+      "published_at": "2026-12-14T02:09:16Z"
+    },
+    {
+      "tag": "v0.1.179-beta",
+      "date": "2026-12-13",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.179-beta",
+      "published_at": "2026-12-13T16:03:14Z"
+    },
+    {
+      "tag": "v0.1.178-beta",
+      "date": "2026-12-13",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.178-beta",
+      "published_at": "2026-12-13T02:14:05Z"
+    },
+    {
+      "tag": "v0.1.177-beta",
+      "date": "2026-12-12",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.177-beta",
+      "published_at": "2026-12-12T14:10:30Z"
+    },
+    {
+      "tag": "v0.1.176-beta",
+      "date": "2026-12-12",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.176-beta",
+      "published_at": "2026-12-12T12:31:05Z"
+    },
+    {
+      "tag": "v0.1.174",
+      "date": "2026-12-11",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.174",
+      "published_at": "2026-12-11T05:03:08Z"
+    },
+    {
+      "tag": "v0.1.173-beta",
+      "date": "2026-12-10",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.173-beta",
+      "published_at": "2026-12-10T17:27:59Z"
     },
     {
       "tag": "v0.1.172",
-      "title": "v0.1.172",
       "date": "2026-12-10",
-      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.172",
       "pre": false,
-      "note": "Desktop release 0.1.172 更新说明 📱 移动端更好用 Android 16 新增锁屏与状态栏实时更新，任务进度在后台也能同步；弱网首连不再误判离线，新建任务时设备上线会立即出现。登录首屏可直接扫码，中文输入中的引用和失败创建的取消页也不再丢失。 @dashhuang @xdanger @xuzini-xzn 🧠 记忆回执可查看和编辑 对话里「读取了 N 条记忆」「已记住」的回执现在可以点开，查看完整内容并直接修改或删除；跨电脑远控和手机端同样支持，共享任务访客仍只能查看文字。 @dashhuang 🤝 伙伴、群聊与 IM 更顺手 伙伴任务按待处理与进行中分栏，可直接完成或稍后处理；隐藏的群可以查看并恢复，群里的 Cindy 忙碌时也不会漏掉其他群请求。IM 主动外发新增编辑、撤回、表情、置顶和投票等能力，重试时不再丢失上下文，飞书启动失败会说明下一步。 @HugoSkylight @dashhuang @fmfsaisai @xuzini-xzn @zhanghengxd 🧩 插件能力与稳定性提升 插件可以为侧栏提供自定义单色图标，桌面推荐和手机插件列表的缩略图加载更快；跨端交互视图在远程设备上也能运行，安装、升级与卸载时市场记录不再丢失，客户端模式下的安装确认已恢复。 @dashhuang @fmfsaisai @xuzini-xzn 💳 模型与用量更准确 新增 OpenCode 与百炼的 12 月模型选项；模型组保存、用量卡刷新和 DeepSeek 余额不再显示旧数据，借用 Antigravity 配额时也显示正确图标。Pi 旧任务切到 OpenAI、远程切换窗口模型和账号组撞配额后的换号重试都已修复。 @dashhuang @fmfsaisai @xuzini-xzn 🎙️ 远程与语音更稳定 远程语音通话在恢复听写、等待上行和错误提示上更稳定；切换任务时不再丢掉远控确认，远程项目的浏览器自动化设置与本机隔离，带空格的截图路径也能正常显示。云主机上还没有创建任务的项目也会正常显示。 @dashhuang @xuzini-xzn ⏰ "
-    },
-    {
-      "tag": "v0.1.172-beta",
-      "title": "v0.1.172-beta",
-      "date": "2026-12-10",
-      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.172-beta",
-      "pre": true,
-      "note": "fix(mobile): fix Kotlin return type mismatch in CindyAgentActivityMod…"
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.172",
+      "published_at": "2026-12-10T09:25:54Z"
     },
     {
       "tag": "v0.1.171-beta",
-      "title": "v0.1.171-beta",
       "date": "2026-12-09",
-      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.171-beta",
       "pre": true,
-      "note": "Desktop release 0.1.171 更新说明 🖥️ 电脑组与共享任务更顺畅 任务可以按电脑组分配，失败时一键换到组内另一台电脑继续，切走设备后会清掉旧分组绑定；共享任务最多可邀请 10 位访客，跨电脑续传、草稿图片和未缓存贴图在撤权或断网后也能正确送达，多台设备同时重试不会误清新一轮错误。 @AndrewYuan-XD @MagicLizi @dashhuang @fmfsaisai @xdanger @xuzini-xzn 🎙️ 新增跨电脑语音通话 新增同账号电脑之间的远程语音通话，查看另一台电脑上的任务或伙伴对话时可以直接发起；声纹确认后放出的开头不再被截断，迟到的中断也会保留之后的回复音频，排队消息里的听写内容仍会保留语音标记。 @WZBbiao @dashhuang @xdanger @xuzini-xzn 👥 群聊与伙伴更顺手 大群新增话题模式和发帖权限，群聊任务入口统一到回复底部，提示层级和停止按钮样式也一并统一；派出任务新增一览，长结果先给摘要，伙伴列表、收件箱与近况保持一致，群聊错误红点和模型故障提示按实际回复成员显示。 @AndrewYuan-XD @dashhuang @xuzini-xzn 🧩 插件更自主、更清楚 插件决策模型可以直接使用你自己的订阅或供应商，不占用 Cindy AI 额度；组织添加的市场插件会标为「团队共享」，社区提审失败会说明原因并可重新检查；插件生成的图片直接显示在折叠区外，还能用图片地址把任务里的图片写进项目。 @MagicLizi @dashhuang @fmfsaisai 💳 模型额度不再串池 Google Gemini / Antigravity 与 Claude、GPT 的额度分开显示，不再互相串成 0% 余量或误触发限流；好友共享账号按模型额度选择，多个分享的用量合并统计；自动智能供应商可改名并恢复默认名称，推理强度档位与 DeepSeek 余额刷新也更准确。 @AndrewYuan-XD @dashhuang @xuzini-xzn 🧠 记忆范围与迁移修复 记忆的范围选择、旧数据迁移和学习"
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.171-beta",
+      "published_at": "2026-12-09T16:02:43Z"
     },
     {
       "tag": "v0.1.170",
-      "title": "v0.1.170",
       "date": "2026-12-09",
-      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.170",
       "pre": false,
-      "note": "Desktop release 0.1.170 更新说明 🧠 记忆改为账号级 记忆改为账号级，并按项目所属仓库自动归并；新增记忆页，可查看和整理最近保存的内容，访客轮次写入记忆前会先征求你的确认。 @dashhuang 🖥️ 跨电脑协作更顺畅 跨电脑任务改为本机直接校验授权，收不到回复时提示一键授权；草稿、图片和附件可跨设备同步，桌面远控断网也能先写后发、重连按序补发；手机弱网重进时消息不再漏推、顺序恢复正确，本机凭据异常时可备份重置。 @dashhuang @qsoyq @xdanger @xuzini-xzn @yan-xdt 👥 伙伴与群聊更顺手 伙伴面板桌面与手机一致，右侧栏新增伙伴总览，任务按状态分组挂在伙伴下方；群聊失败红点只提示相关伙伴、看过后清除，@ 伙伴失败会在消息内说明原因，访客只读群聊遇到不支持的引擎或附件时也会说明并继续回复。 @dashhuang @fmfsaisai @xdanger @xuzini-xzn 🎙️ 语音通话更稳定 实时语音通话在断线重连时不再丢话，重连后会补回刚才说的内容；语音听写发出的消息会自动附上说明，提醒模型留意同音字和专有名词。 @dashhuang @fmfsaisai 🧩 技能与插件更可靠 升级后伙伴已有的技能和记忆会继续保留，MCP 目录读取失败时仍能搜索已学技能；卡片按钮点击后会一直显示处理中直到插件答复，等待权限或提问答复时插话不再中断整轮，异步提问默认可见。 @Yunkou @dashhuang @fmfsaisai 🔌 模型与供应商更省心 新增一批 OpenCode 模型；分享供应商的敏感操作卡会说明信任范围并支持一键信任，供应商在客户端模式下也能正常断开和删除；菜单栏配额耗尽时会显示最晚恢复的倒计时，模型服务报错会在当轮直接显示。 @dashhuang @elfcv @xuzini-xzn 💳 账单与订阅更完整 账单支持表单填写与退款，桌面端可直接打开订阅门户管理订阅。 @dashhuang 🪟 界面更稳更好用 导航显示设置改为分层菜单，普通窗口与展开侧栏各自记宽，导航异常不再拖垮窗口；"
-    },
-    {
-      "tag": "v0.1.170-beta",
-      "title": "v0.1.170-beta: feat(memory): 账号级记忆、按仓库归并、记忆页与访客确认 (#9838)",
-      "date": "2026-12-08",
-      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.170-beta",
-      "pre": true,
-      "note": "feat(memory): 账号级记忆、项目按仓库归并、索引上限、记忆页与访客确认 将原有记忆改造分支变基至最新 main，并修复法语术语表检查（en cours d'exécution）。 账号级记忆（user:account）与项目记忆按 Git 仓库主工作树归并，一次性对话仅读写账号级并自动并入旧记忆 MEMORY.md 索引软上限 4KB / 硬上限 12KB、新建时带回 savedRecently、明确记忆不代替机制 桌面记忆页、保存回执、跨项目整理入口（memory_scopes / project 参数）与伙伴项目读写「关于你」 群聊/访客轮次隐藏账号级索引并要求主人确认 cindy_memory 调用 Assisted-by: Cindy ( https://cindy.app ) Signed-off-by: Dash 125997726+dashhuang@users.noreply.github.com fix(memory): 共享任务隔离账号记忆、Windows 迁移大小写与语音作用域键 解决 PR #9838 的两条未关闭评审并修正语音记忆作用域键： 普通任务共享后隐藏「关于你」索引；若会话此前带索引运行，共享后发轮前按 runtime-refresh 回收重建；访客轮次调用 cindy_memory 走逐轮确认，且共享 访客不可代答记忆确认卡（仅任务所有者可批）；同步扩展远程代理协议编码 Windows 旧项目记忆并入仓库根时，最终路径比对改用大小写不敏感比较并补回归测试 语音通话读取账号级记忆由占位符 user:global 改为 USER_MEMORY_SCOPE_KEY，避免 每次在 maker-memory 下新建空的 user-global 目录 Assisted-by: Cindy ( https://cindy.app ) Signed-off-by: Dash 125997726+dashhuang@users.noreply.github.com feat(memory): 读取容错去重、搜索作用域过滤与懒创建 memor"
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.170",
+      "published_at": "2026-12-09T04:39:34Z"
     },
     {
       "tag": "v0.1.169-beta",
-      "title": "v0.1.169-beta",
       "date": "2026-12-08",
-      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.169-beta",
       "pre": true,
-      "note": "Desktop release 0.1.169 更新说明 🎙️ 语音输入更顺手 桌面端实时语音通话更流畅，静音时也能保持连接；iOS 26 及以上可在输入框按住说话，松手即发送。 @MagicLizi @dashhuang @fmfsaisai 🧠 上下文与模型更清楚 上下文容量环可展开查看占用明细，模型设置会显示连接实际生效的上下文上限与 Fast 支持，ACP 任务也会显示参考估值；展开选模菜单时不再误点到相邻模型。 @AndrewYuan-XD @KKgeigei @elfcv @xdanger @xuzini-xzn 💬 群聊与消息更可靠 群聊支持设置群头像；已读状态改为本地即时生效，断网恢复后自动补同步，群里的失败红点只提示与自己相关的伙伴，看过后即可清除。 @AndrewYuan-XD @dashhuang @xdanger @xuzini-xzn 🤝 伙伴与多设备更自由 伙伴可关闭云端同步、只在本机运行；云主机 Host 的更新可直接请服务端完成；跨电脑和共享插件引擎也能使用 Cindy Skill，Orca 回复下会显示已交给哪些 Worker。 @dashhuang @fmfsaisai @xuzini-xzn 🛠️ 插件与供应商更省心 插件目录吸顶与主题显示更自然，作品库确认改用统一的 Cindy 对话框；MCP 目录失败时伙伴已学技能仍会保留，供应商组清理失败会单独提示「清理未完成」。 @AndrewYuan-XD @dashhuang 🎨 界面细节更顺手 设置里的账号卡片新增「我的二维码」，扫码即可登录；项目图标新增柔和色与渐变色，置顶任务默认显示项目图标；macOS 窄窗也能并排阅读和发送消息，侧栏滚动时搜索入口会固定保留。 @AndrewYuan-XD @dashhuang @fmfsaisai @xuzini-xzn 📱 移动端更稳定 修复 iOS 上由 CarPlay、动画库和小组件引起的闪退，消息列表更稳定；壁纸模式下消息对齐桌面端，搜索框固定在底部，进入自动化页不再闪动。 @dashhuang @xuzini-xzn \ud83d"
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.169-beta",
+      "published_at": "2026-12-08T14:15:11Z"
     },
     {
       "tag": "v0.1.168",
-      "title": "v0.1.168",
       "date": "2026-12-08",
-      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.168",
       "pre": false,
-      "note": "Desktop release 0.1.168 更新说明 🖥️ 另一台电脑上的操作更完整 客户端模式下，远端 Codex 的安装、GitHub PR 与 GitLab MR 读取、SkillHub 技能管理和伙伴资料读写都改由那台电脑完成；远程主机重启后也能重新准备 Codex，模型供应商页和「配置模型」入口也统一到任务所在电脑。 @dashhuang @fmfsaisai @xdanger 🤝 跨电脑协同更顺 跨电脑 Worker 的项目选择界面统一，可选最近项目并设独立对话目录；任务归它的 Worker，Lead 不再代做；提供任务的电脑重启后仍能归档，批量归档前会先确认停止跨设备 Worker，侧栏 Lead 运行灯也会正确亮起。 @fmfsaisai 🤖 模型与智能路由更准 智能路由读取远程共享余额时，不会因为 Claude 用完就误跳过 Gemini；独立的 OpenAI Key 会显示欠费与失效，插件引擎可使用企业 BYOK 模型；MiniMax M4 的推理强度和 BYOK 在 Codex 下的费用估算也已修正。 @fmfsaisai 🗂️ 任务与自动化更灵活 运行中的任务可在本机换项目或选文件夹，「在另一台电脑继续」收进任务菜单；worktree 被回收后再发消息会从最新默认分支重新开始；插件卡片里的 PR 自动关联到所属任务，中断的 Claude 任务恢复不丢备份，取消学习后不再继续发送。 @dashhuang @fmfsaisai @qsoyq 💬 群聊与消息更可靠 群聊忙时不再跳过排队任务，任务卡结果不再重复 @ 发起人；飞书的后台附件与话题投递更稳，远端电脑离线时提示会本地化并自动切换来源，Discord 绑定也更可靠；删除伙伴后不再残留空白任务。 @Shelly-lu-lab @dashhuang 📱 手机端更好用 手机上的文件搜索能识别 Unicode 编码不同的同名文件，并标明搜索覆盖范围；设置首页恢复语音与礼品卡说明，协同 Worker 运行时首页 Lead 行会正确亮起运行灯，重载提问卡也会保留草稿的确认状态。 @Andre"
-    },
-    {
-      "tag": "v0.1.168-beta",
-      "title": "v0.1.168-beta: fix(agent-net): 刷新预构建 WASM 源摘要 (#16547)",
-      "date": "2026-12-08",
-      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.168-beta",
-      "pre": true,
-      "note": "Assisted-by: Cindy ( https://cindy.app ) Signed-off-by: xuzini-xzn xuzini@xd.com"
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.168",
+      "published_at": "2026-12-08T07:57:22Z"
     },
     {
       "tag": "v0.1.167-beta",
-      "title": "v0.1.167-beta",
       "date": "2026-12-07",
-      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.167-beta",
       "pre": true,
-      "note": "Desktop release 0.1.167 更新说明 🤖 模型与供应商更顺手 Copilot 支持企业版 GitHub 登录，离线预设新增 MiniMax M4；修复 Grok 读图后反复失败、Copilot 工具调用报错、Antigravity 验证链接打不开等问题。 @FicoHub @Yunkou @dashhuang @huahua-creator @xuzini-xzn 💳 退款与用量更清楚 订单记录里可直接申请退款并查看进度，进行中的申请还能撤回；百度千帆个人版和 Google Gemini / Antigravity 的余量在桌面、小组件和手机端都能正常显示。 @xuzini-xzn 🧩 插件更好找也更好管 插件市场支持按用途筛选，Agent 可以卸载指定插件；修复插件工具带参数时不可用、自动化绑定已有任务后无法解绑、组织默认插件位置被忽略等问题。 @Evol1213 @FicoHub @Yunkou 📱 手机端更好用也更稳 新增灵动岛与实时活动开关，设置重新分组，宽屏支持双栏；弱网断网时建任务、发消息不卡住，不误报电脑离线。iOS 键盘、后台返回断连、离线头像、待发消息、Android 壁纸、公告重复弹出等问题已修复。 @AndrewYuan-XD @FicoHub @dashhuang @xuzini-xzn 🔗 设备互联与弱网更稳 手机与电脑间的图片预览、资源列表和调度索引加载更快更省流量，弱网下连接更稳，远程代输入会给出正确的表单并支持粘贴。供应商共享重启后保留信任，关闭设备控制后不再读取共享名单，目录读取中断能自动恢复。 @FicoHub @dashhuang @fmfsaisai 👥 群聊与企微更顺 群话题列表改为服务端分页，历史消息补拉不再漏载；企业微信里缺少群名的会话用群 ID 尾号区分，已指定项目的企微任务会优先显示在项目中。群聊气泡现在随窗口宽度伸缩，页签点击不再被轻微移动吞掉。 @xuzini-xzn 🧠 智能体与任务更可靠 Orca 远控创建 Worker 时可选择运行设备和项目；远程任务的上下文窗口按执行电脑的线"
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.167-beta",
+      "published_at": "2026-12-07T15:46:07Z"
+    },
+    {
+      "tag": "v0.1.166",
+      "date": "2026-12-07",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.166",
+      "published_at": "2026-12-07T14:14:39Z"
+    },
+    {
+      "tag": "v0.1.165-beta",
+      "date": "2026-12-07",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.165-beta",
+      "published_at": "2026-12-07T02:08:14Z"
+    },
+    {
+      "tag": "v0.1.164-beta",
+      "date": "2026-12-06",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.164-beta",
+      "published_at": "2026-12-06T18:50:03Z"
+    },
+    {
+      "tag": "v0.1.163-beta",
+      "date": "2026-12-06",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.163-beta",
+      "published_at": "2026-12-06T02:19:06Z"
+    },
+    {
+      "tag": "v0.1.162-beta",
+      "date": "2026-12-05",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.162-beta",
+      "published_at": "2026-12-05T17:03:27Z"
+    },
+    {
+      "tag": "v0.1.161-beta",
+      "date": "2026-12-05",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.161-beta",
+      "published_at": "2026-12-05T04:47:05Z"
+    },
+    {
+      "tag": "v0.1.160",
+      "date": "2026-12-04",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.160",
+      "published_at": "2026-12-04T12:49:50Z"
+    },
+    {
+      "tag": "v0.1.159-beta",
+      "date": "2026-12-04",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.159-beta",
+      "published_at": "2026-12-04T01:59:35Z"
+    },
+    {
+      "tag": "v0.1.158-beta",
+      "date": "2026-12-03",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.158-beta",
+      "published_at": "2026-12-03T13:52:00Z"
+    },
+    {
+      "tag": "v0.1.157-beta",
+      "date": "2026-12-03",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.157-beta",
+      "published_at": "2026-12-03T02:29:32Z"
+    },
+    {
+      "tag": "v0.1.156-beta",
+      "date": "2026-12-02",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.156-beta",
+      "published_at": "2026-12-02T15:17:41Z"
+    },
+    {
+      "tag": "v0.1.155",
+      "date": "2026-12-02",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.155",
+      "published_at": "2026-12-02T03:13:17Z"
+    },
+    {
+      "tag": "v0.1.154-beta",
+      "date": "2026-12-01",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.154-beta",
+      "published_at": "2026-12-01T15:42:55Z"
+    },
+    {
+      "tag": "v0.1.153",
+      "date": "2026-12-01",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.153",
+      "published_at": "2026-12-01T03:32:22Z"
+    },
+    {
+      "tag": "v0.1.152-beta",
+      "date": "2026-11-30",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.152-beta",
+      "published_at": "2026-11-30T14:51:38Z"
+    },
+    {
+      "tag": "v0.1.150",
+      "date": "2026-11-30",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.150",
+      "published_at": "2026-11-30T03:30:30Z"
+    },
+    {
+      "tag": "v0.1.149-beta",
+      "date": "2026-11-27",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.149-beta",
+      "published_at": "2026-11-27T10:40:15Z"
+    },
+    {
+      "tag": "v0.1.148",
+      "date": "2026-11-26",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.148",
+      "published_at": "2026-11-26T07:19:20Z"
+    },
+    {
+      "tag": "v0.1.147-beta",
+      "date": "2026-11-26",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.147-beta",
+      "published_at": "2026-11-26T04:04:29Z"
+    },
+    {
+      "tag": "v0.1.146",
+      "date": "2026-11-25",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.146",
+      "published_at": "2026-11-25T02:52:06Z"
+    },
+    {
+      "tag": "v0.1.145",
+      "date": "2026-11-24",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.145",
+      "published_at": "2026-11-24T04:00:39Z"
+    },
+    {
+      "tag": "v0.1.144",
+      "date": "2026-11-23",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.144",
+      "published_at": "2026-11-23T03:19:53Z"
+    },
+    {
+      "tag": "v0.1.143",
+      "date": "2026-11-20",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.143",
+      "published_at": "2026-11-20T04:47:49Z"
+    },
+    {
+      "tag": "v0.1.141",
+      "date": "2026-11-19",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.141",
+      "published_at": "2026-11-19T02:54:22Z"
+    },
+    {
+      "tag": "v0.1.140",
+      "date": "2026-11-18",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.140",
+      "published_at": "2026-11-18T03:26:15Z"
+    },
+    {
+      "tag": "v0.1.139",
+      "date": "2026-11-17",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.139",
+      "published_at": "2026-11-17T06:45:56Z"
+    },
+    {
+      "tag": "v0.1.138-beta",
+      "date": "2026-11-17",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.138-beta",
+      "published_at": "2026-11-17T03:18:31Z"
+    },
+    {
+      "tag": "v0.1.137",
+      "date": "2026-11-16",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.137",
+      "published_at": "2026-11-16T07:10:30Z"
+    },
+    {
+      "tag": "v0.1.136",
+      "date": "2026-11-13",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.136",
+      "published_at": "2026-11-13T03:10:16Z"
+    },
+    {
+      "tag": "v0.1.135",
+      "date": "2026-11-12",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.135",
+      "published_at": "2026-11-12T10:20:37Z"
+    },
+    {
+      "tag": "v0.1.133",
+      "date": "2026-11-11",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.133",
+      "published_at": "2026-11-11T12:48:57Z"
+    },
+    {
+      "tag": "v0.1.130",
+      "date": "2026-11-10",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.130",
+      "published_at": "2026-11-10T08:06:29Z"
+    },
+    {
+      "tag": "v0.1.128",
+      "date": "2026-11-06",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.128",
+      "published_at": "2026-11-06T10:31:24Z"
+    },
+    {
+      "tag": "v0.1.127-beta",
+      "date": "2026-11-06",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.127-beta",
+      "published_at": "2026-11-06T03:01:29Z"
+    },
+    {
+      "tag": "v0.1.126",
+      "date": "2026-11-05",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.126",
+      "published_at": "2026-11-05T03:04:11Z"
+    },
+    {
+      "tag": "v0.1.125",
+      "date": "2026-11-04",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.125",
+      "published_at": "2026-11-04T03:22:20Z"
+    },
+    {
+      "tag": "v0.1.124",
+      "date": "2026-11-03",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.124",
+      "published_at": "2026-11-03T10:05:11Z"
+    },
+    {
+      "tag": "v0.1.122-beta",
+      "date": "2026-11-02",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.122-beta",
+      "published_at": "2026-11-02T09:38:32Z"
+    },
+    {
+      "tag": "v0.1.121",
+      "date": "2026-10-30",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.121",
+      "published_at": "2026-10-30T06:31:54Z"
+    },
+    {
+      "tag": "v0.1.120",
+      "date": "2026-10-29",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.120",
+      "published_at": "2026-10-29T03:10:56Z"
+    },
+    {
+      "tag": "v0.1.119",
+      "date": "2026-10-28",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.119",
+      "published_at": "2026-10-28T03:20:15Z"
+    },
+    {
+      "tag": "v0.1.118-beta",
+      "date": "2026-10-27",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.118-beta",
+      "published_at": "2026-10-27T02:56:14Z"
+    },
+    {
+      "tag": "v0.1.117-beta",
+      "date": "2026-10-26",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.117-beta",
+      "published_at": "2026-10-26T07:29:08Z"
+    },
+    {
+      "tag": "v0.1.115",
+      "date": "2026-10-23",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.115",
+      "published_at": "2026-10-23T02:46:16Z"
+    },
+    {
+      "tag": "v0.1.114",
+      "date": "2026-10-22",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.114",
+      "published_at": "2026-10-22T04:07:48Z"
+    },
+    {
+      "tag": "v0.1.113",
+      "date": "2026-10-21",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.113",
+      "published_at": "2026-10-21T07:03:12Z"
+    },
+    {
+      "tag": "v0.1.112",
+      "date": "2026-10-20",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.112",
+      "published_at": "2026-10-20T02:32:11Z"
+    },
+    {
+      "tag": "v0.1.111-beta",
+      "date": "2026-10-19",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.111-beta",
+      "published_at": "2026-10-19T03:52:49Z"
+    },
+    {
+      "tag": "v0.1.110",
+      "date": "2026-10-16",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.110",
+      "published_at": "2026-10-16T03:54:02Z"
+    },
+    {
+      "tag": "v0.1.109",
+      "date": "2026-10-15",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.109",
+      "published_at": "2026-10-15T04:50:05Z"
+    },
+    {
+      "tag": "v0.1.108",
+      "date": "2026-10-14",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.108",
+      "published_at": "2026-10-14T04:10:00Z"
+    },
+    {
+      "tag": "v0.1.106-beta",
+      "date": "2026-10-13",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.106-beta",
+      "published_at": "2026-10-13T13:23:40Z"
+    },
+    {
+      "tag": "v0.1.105-beta",
+      "date": "2026-10-13",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.105-beta",
+      "published_at": "2026-10-13T02:48:41Z"
+    },
+    {
+      "tag": "v0.1.104",
+      "date": "2026-10-12",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.104",
+      "published_at": "2026-10-12T04:56:47Z"
+    },
+    {
+      "tag": "v0.1.103",
+      "date": "2026-10-10",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.103",
+      "published_at": "2026-10-10T05:12:13Z"
+    },
+    {
+      "tag": "v0.1.101",
+      "date": "2026-10-09",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.101",
+      "published_at": "2026-10-09T04:37:07Z"
+    },
+    {
+      "tag": "v0.1.97",
+      "date": "2026-10-03",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.97",
+      "published_at": "2026-10-03T16:20:12Z"
+    },
+    {
+      "tag": "v0.1.96-beta",
+      "date": "2026-09-30",
+      "pre": true,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.96-beta",
+      "published_at": "2026-09-30T02:58:59Z"
+    },
+    {
+      "tag": "v0.1.95",
+      "date": "2026-09-29",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.95",
+      "published_at": "2026-09-29T06:48:01Z"
+    },
+    {
+      "tag": "v0.1.94",
+      "date": "2026-09-28",
+      "pre": false,
+      "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.94",
+      "published_at": "2026-09-28T07:59:18Z"
     }
   ]
 }

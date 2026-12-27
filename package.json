@@ -9,6 +9,7 @@
     "postinstall": "nuxt prepare",
     "snapshot": "python -X utf8 ../scripts/export_web.py",
     "catalog": "node scripts/build-products.mjs",
+    "check:agents": "node scripts/check-agent-reviews.mjs",
     "sync": "node scripts/sync-insforge.mjs",
     "refresh:meta": "node scripts/refresh-metadata.mjs",
     "refresh:releases": "node scripts/review-releases.mjs",

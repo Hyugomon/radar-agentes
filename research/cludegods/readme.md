@@ -279,8 +279,7 @@ run again. Then:
 
 1. Restart the Claude app (quit it fully, then open it again).
 2. Type `/gods` in any chat. The **Workers** and **Spaces** buttons are in the chat footer;
-   press **Workers** (or type `/workers`) to open the pane, which starts on a Welcome view
-   with three first steps. It never opens by itself.
+   the Workers pane opens on a Welcome view with three first steps.
 
 #### Voice is optional
 
@@ -760,4 +759,6 @@ items that need a yes with Approve, Change and Decline; decisions (`approved`, `
 or `changes` with your note) go to `outbox/<key>.decisions.jsonl`. The + New worker form
 presets its tools from `workers.default_tools` in `config.json`, and "Make this the
 default" writes that key, keeping every other key in the file. Activity shows the last ten tool steps from the worker's
-transcript. `hooks/gods.ts` draws the six gods as SVG (animated with SMIL while 
+transcript. `hooks/gods.ts` draws the six gods as SVG (animated with SMIL while working).
+
+`tsconfig.json` only extends `.claude-plugin/types/tsconfig.json`

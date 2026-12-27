@@ -2,21 +2,73 @@
   {
     "label": "Repositorio GitHub",
     "url": "https://github.com/agentvivekkumar/dontbemichael",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Web oficial",
-    "url": "https://dontbemichael.com",
-    "accessedAt": "2026-12-10"
+    "label": "README de la revisión",
+    "url": "https://github.com/agentvivekkumar/dontbemichael/blob/417c512444bb2a61a42ad0f69df73d04840ffe64/README.md",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "README",
-    "url": "https://github.com/agentvivekkumar/dontbemichael#readme",
-    "accessedAt": "2026-12-10"
+    "label": "Licencia publicada",
+    "url": "https://github.com/agentvivekkumar/dontbemichael/blob/417c512444bb2a61a42ad0f69df73d04840ffe64/LICENSE",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Releases",
+    "label": "Publicaciones en GitHub",
     "url": "https://github.com/agentvivekkumar/dontbemichael/releases",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/agentvivekkumar/dontbemichael/commit/29686a0cc06434385bd5b23f5a6e45b949d0e7d3",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación v0.7.4",
+    "url": "https://github.com/agentvivekkumar/dontbemichael/releases/tag/v0.7.4",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "scheduleRequests.ts · L183",
+    "url": "https://github.com/agentvivekkumar/dontbemichael/blob/417c512444bb2a61a42ad0f69df73d04840ffe64/src/main/scheduleRequests.ts#L183",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "handoffRule.ts · L51",
+    "url": "https://github.com/agentvivekkumar/dontbemichael/blob/417c512444bb2a61a42ad0f69df73d04840ffe64/src/shared/handoffRule.ts#L51",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "JobChangeReview.tsx · L526",
+    "url": "https://github.com/agentvivekkumar/dontbemichael/blob/417c512444bb2a61a42ad0f69df73d04840ffe64/src/renderer/src/components/JobChangeReview.tsx#L526",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "terminalAtFolder.ts · L26",
+    "url": "https://github.com/agentvivekkumar/dontbemichael/blob/417c512444bb2a61a42ad0f69df73d04840ffe64/src/main/terminalAtFolder.ts#L26",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "teamMemory.ts · L19",
+    "url": "https://github.com/agentvivekkumar/dontbemichael/blob/417c512444bb2a61a42ad0f69df73d04840ffe64/src/main/teamMemory.ts#L19",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "mailApprovals.ts · L479",
+    "url": "https://github.com/agentvivekkumar/dontbemichael/blob/417c512444bb2a61a42ad0f69df73d04840ffe64/src/main/mailApprovals.ts#L479",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Reporte en GitHub #847",
+    "url": "https://github.com/agentvivekkumar/dontbemichael/issues/847",
+    "kind": "issue",
+    "accessedAt": "2026-12-26"
   }
 ]

@@ -1,0 +1,62 @@
+[
+  {
+    "label": "Repositorio GitHub",
+    "url": "https://github.com/anshcantcode/benchhand",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "README de la revisión",
+    "url": "https://github.com/anshcantcode/benchhand/blob/af0a89092c9ce9d37265e575edaac5481d8630ca/README.md",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Licencia publicada",
+    "url": "https://github.com/anshcantcode/benchhand/blob/af0a89092c9ce9d37265e575edaac5481d8630ca/LICENSE",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicaciones en GitHub",
+    "url": "https://github.com/anshcantcode/benchhand/releases",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/anshcantcode/benchhand/commit/af0a89092c9ce9d37265e575edaac5481d8630ca",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación v0.4.3",
+    "url": "https://github.com/anshcantcode/benchhand/releases/tag/v0.4.3",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "orchestration.rs · L276",
+    "url": "https://github.com/anshcantcode/benchhand/blob/af0a89092c9ce9d37265e575edaac5481d8630ca/src-tauri/src/orchestration.rs#L276",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "orchestration.rs · L360",
+    "url": "https://github.com/anshcantcode/benchhand/blob/af0a89092c9ce9d37265e575edaac5481d8630ca/src-tauri/src/orchestration.rs#L360",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "agent.rs · L581",
+    "url": "https://github.com/anshcantcode/benchhand/blob/af0a89092c9ce9d37265e575edaac5481d8630ca/src-tauri/src/agent.rs#L581",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "computer.rs · L283",
+    "url": "https://github.com/anshcantcode/benchhand/blob/af0a89092c9ce9d37265e575edaac5481d8630ca/src-tauri/src/computer.rs#L283",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "app.js · L1793",
+    "url": "https://github.com/anshcantcode/benchhand/blob/af0a89092c9ce9d37265e575edaac5481d8630ca/frontend/app.js#L1793",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  }
+]

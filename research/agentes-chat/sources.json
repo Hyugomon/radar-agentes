@@ -2,21 +2,85 @@
   {
     "label": "Repositorio GitHub",
     "url": "https://github.com/agentes-chat/agentes-chat",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Web oficial",
-    "url": "https://agentes.chat",
-    "accessedAt": "2026-12-10"
+    "label": "README de la revisión",
+    "url": "https://github.com/agentes-chat/agentes-chat/blob/6683d2edeaff43e92d7dca313615656b351891f6/README.md",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "README",
-    "url": "https://github.com/agentes-chat/agentes-chat#readme",
-    "accessedAt": "2026-12-10"
+    "label": "Licencia publicada",
+    "url": "https://github.com/agentes-chat/agentes-chat/blob/6683d2edeaff43e92d7dca313615656b351891f6/LICENSE",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Releases",
+    "label": "Publicaciones en GitHub",
     "url": "https://github.com/agentes-chat/agentes-chat/releases",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/agentes-chat/agentes-chat/commit/bea97560194d1c875ca6aaac8c430fde219836fd",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación desktop-v0.9.28",
+    "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.28",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "recovery.ts · L341",
+    "url": "https://github.com/agentes-chat/agentes-chat/blob/6683d2edeaff43e92d7dca313615656b351891f6/packages/engine/src/recovery.ts#L341",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "team.ts · L459",
+    "url": "https://github.com/agentes-chat/agentes-chat/blob/6683d2edeaff43e92d7dca313615656b351891f6/packages/engine/src/team.ts#L459",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "ApprovalsPage.tsx · L952",
+    "url": "https://github.com/agentes-chat/agentes-chat/blob/6683d2edeaff43e92d7dca313615656b351891f6/apps/web/src/pages/ApprovalsPage.tsx#L952",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "browser.ts · L5645",
+    "url": "https://github.com/agentes-chat/agentes-chat/blob/6683d2edeaff43e92d7dca313615656b351891f6/apps/server/runner/browser.ts#L5645",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "approvals.ts · L1239",
+    "url": "https://github.com/agentes-chat/agentes-chat/blob/6683d2edeaff43e92d7dca313615656b351891f6/packages/engine/src/approvals.ts#L1239",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "delegated-tools.ts · L807",
+    "url": "https://github.com/agentes-chat/agentes-chat/blob/6683d2edeaff43e92d7dca313615656b351891f6/apps/server/runner/delegated-tools.ts#L807",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Migración de Tarcísio",
+    "url": "https://tarcisiopgs.dev/en/blog/from-openbot-to-agentes-chat-the-migration-step-by-step",
+    "kind": "review",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Reporte en GitHub #3311",
+    "url": "https://github.com/agentes-chat/agentes-chat/issues/3311",
+    "kind": "issue",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "memory.ts · L676",
+    "url": "https://github.com/agentes-chat/agentes-chat/blob/6683d2edeaff43e92d7dca313615656b351891f6/apps/server/src/routes/app/memory.ts#L676",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
   }
 ]

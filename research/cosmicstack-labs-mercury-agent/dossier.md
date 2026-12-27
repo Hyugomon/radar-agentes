@@ -5,9 +5,9 @@
 - **Licencia**: MIT
 - **Tipo de licencia**: Open source · **Uso / Precio**: Gratis
 - **Lenguaje**: TypeScript
-- **Estrellas**: 4114 · **Forks**: 428
-- **Último push**: 2026-12-10T22:59:28Z · **Última release**: 2026-11-22
-- **Revisado**: 2026-12-10 · **Confianza**: 74/100
+- **Estrellas**: 4365 · **Forks**: 455
+- **Último push**: 2026-12-26T21:58:58Z · **Última release**: 2026-12-24
+- **Revisado**: 2026-12-26 · **Confianza**: 75/100
 - **Tipo**: agent · **Categoría**: teams
 
 ## Qué es
@@ -16,94 +16,107 @@ Agente personal local con herramientas endurecidas por permisos, presupuestos de
 
 > Asistente y equipo de bots autoalojado.
 
-## Nota de verificación
-
-README: memoria en SQLite, scheduler, bots persistentes con especialistas, aprobaciones, daemon always-on. Opera archivos, shell, git y web; no es una GUI completa.
-
 ## Release revisada
 
-- **Tag**: [v1.5.5](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.5)
-- **Fecha**: 2026-11-22 (hace 18 días)
-- **Estado**: reciente · **Releases en 90 días**: 10
-- **Revisado**: 2026-12-10 · **Fuente**: releases.atom
+- **Tag**: [v1.5.7](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.7)
+- **Fecha**: 2026-12-24 (hace 2 días)
+- **Estado**: activo · **Releases en 90 días**: 26
+- **Revisado**: 2026-12-26 · **Fuente**: GitHub Releases (REST)
 
-**Qué trae**: v1.5.5 (y v1.5.3–v1.5.4): apps móviles iOS/Android con llamadas de voz en ~2s, Google Workspace en un comando, defensa anti-prompt-injection, tokens de dispositivo y escalado humano multicanal.
+**Qué trae**: Añade deshacer por tarea, recuperación semántica de recuerdos y cambios en el acceso desde otros dispositivos.
 
-**Impacto en la ficha**: Revisión 2026-12-10: sin nuevas releases desde v1.5.5 (2026-11-22); se mantiene sin cambios.
+**Impacto en la ficha**: Recalificación de 82.40 a 77.80 (-4.60). Incluye el cambio de criterio y la evidencia disponible.
 
-> ☿ Mercury Agent v1.5.5 Devices sign in with a device token, Mercury asks you for what only you can do, and bots use fewer tokens. Devices sign in with a device token Password sign-in from other devices is now off by default. To connect a phone, Mercury Desktop or a browser on another computer, make a token on the computer Mercury runs on: /server token (or mercury devices add ), and paste it in. Devices already signed in keep working. Turn password sign-in back on with /server password on . /server is easier: add allowed addresses by typing them, copying a token closes the token screen, and in Mercury Desktop /server opens its own Remote access window. Mercury asks you for what only you can 
+## Historial de versiones revisadas (2026-12-10 → 2026-12-26)
 
-## Historial de versiones revisadas (2026-11-23 → 2026-12-10)
+- **Base previa**: `v1.5.5` · **Publicaciones detectadas**: 1
 
-- **Base previa**: `v1.5.5` · **Nuevas versiones revisadas**: 0
+- [`v1.5.7`](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.7) (2026-12-24)
 
-- Sin nuevas releases publicadas entre 2026-11-23 y 2026-12-10.
+## Revisión de código y uso
 
-## Evidencia de la investigación
+Código examinado en [v1.5.7 · 1c583868](https://github.com/cosmicstack-labs/mercury-agent/commit/1c583868048e1c200630c69be36fca48139d56cd) del 2026-12-24.
+La nota anterior del 2026-12-10 fue **82.40**. La nueva es **77.80**. El cambio incluye la revisión de criterios.
+
+| Dimensión | Antes | Ahora | Qué se comprobó |
+|---|---:|---:|---|
+| Autonomía | 78 | **79** | Recupera horarios persistidos y registra el resultado de cada ejecución. El proceso en segundo plano sigue siendo un punto crítico. [Código · L282](https://github.com/cosmicstack-labs/mercury-agent/blob/1c583868048e1c200630c69be36fca48139d56cd/src/core/scheduler.ts#L282) |
+| Bots y equipo | 90 | **76** | El supervisor crea ayudantes con herramientas acotadas. Es más claro el reparto de subtareas que la coordinación prolongada. [Código · L25](https://github.com/cosmicstack-labs/mercury-agent/blob/1c583868048e1c200630c69be36fca48139d56cd/src/capabilities/subagents/delegate-task.ts#L25) |
+| Interfaz | 73 | **79** | La tarjeta distingue permiso puntual y permanente por bot. Si se cierra sin respuesta se envía una negativa. [Código · L20](https://github.com/cosmicstack-labs/mercury-agent/blob/1c583868048e1c200630c69be36fca48139d56cd/apps/desktop/src/views/bots/Approvals.tsx#L20) |
+| Uso de PC | 79 | **65** | El lector web devuelve una captura por sesión con controles de canal. No pude verificar un escritorio gráfico completo por bot. [Código · L37](https://github.com/cosmicstack-labs/mercury-agent/blob/1c583868048e1c200630c69be36fca48139d56cd/src/capabilities/browser/tools.ts#L37) |
+
+## Experiencias y reportes públicos
+
+- [Reporte en GitHub #354](https://github.com/cosmicstack-labs/mercury-agent/issues/354) (2026-12-17, cerrado al corte). En 1.5.5 se informó de un bloqueo del servicio al entregar archivos. La incidencia está cerrada y precede a 1.5.7.
+
+No se identificó una reseña externa de uso suficientemente concreta. La valoración se apoya en el código y la evidencia disponible.
+
+## Evidencia por pilar
 
 ### ✅ Identidad
-  - “Mercury is an open-source agent with a personality you write yourself, a memory that stays on your disk, and a permission system that sits between the model and your machine.” — https://github.com/cosmicstack-labs/mercury-agent#readme
+  - [Un asistente principal conserva su identidad en varios canales.](https://github.com/cosmicstack-labs/mercury-agent/blob/1c583868048e1c200630c69be36fca48139d56cd/README.md)
 
-### ✅ Computadora propia
-  - “It reads and writes your files, runs commands, ships code through git and GitHub, researches the web and keeps a schedule.” — https://github.com/cosmicstack-labs/mercury-agent#readme
+### ❌ Computadora propia
+  - Evidencia insuficiente para marcar este pilar.
 
 ### ✅ Memoria
-  - “Second Brain: typed, deduplicated facts in SQLite with full-text search, all on your disk.” — https://github.com/cosmicstack-labs/mercury-agent#readme
+  - [Recuerdos enlazados a personas](https://github.com/cosmicstack-labs/mercury-agent/blob/1c583868048e1c200630c69be36fca48139d56cd/src/memory/user-memory.ts#L434)
 
 ### ✅ Rutinas
-  - “Scheduled automations - Mercury Bots run on schedules, hand work to each other, and deliver finished files.” — https://github.com/cosmicstack-labs/mercury-agent#readme
+  - [Horarios almacenados por el servicio](https://github.com/cosmicstack-labs/mercury-agent/blob/1c583868048e1c200630c69be36fca48139d56cd/src/core/scheduler.ts#L282)
 
-### ❌ Apps reales
-  - “It runs on your machine, asks before it acts, and works with any model, from Mercury Desktop, your terminal, browser, Telegram, Discord, Slack, or Signal.” — https://mercuryagent.sh/
-  - “It answers from what it remembers about you, works with ~50 built-in tools, and follows you from the terminal to Telegram, Discord, Slack, Signal, or the web.” — https://mercuryagent.sh/
-  - “You choose per session whether Mercury asks every time or runs freely, and members of a shared Telegram or Discord channel cannot widen their own access.” — https://github.com/cosmicstack-labs/mercury-agent#readme
+### ✅ Apps reales
+  - [El lector web devuelve una captura por sesión con controles de canal. No pude verificar un escritorio gráfico completo por bot.](https://github.com/cosmicstack-labs/mercury-agent/blob/1c583868048e1c200630c69be36fca48139d56cd/src/capabilities/browser/tools.ts#L37)
 
 ### ✅ Coordinación
-  - “Mercury Bots gives it a team. Persistent specialists research, write and ship on their own schedule.” — https://github.com/cosmicstack-labs/mercury-agent#readme
+  - [El supervisor crea ayudantes con herramientas acotadas. Es más claro el reparto de subtareas que la coordinación prolongada.](https://github.com/cosmicstack-labs/mercury-agent/blob/1c583868048e1c200630c69be36fca48139d56cd/src/capabilities/subagents/delegate-task.ts#L25)
 
 ### ✅ Aprobaciones
-  - “It asks before it acts. File access is scoped per folder, shell commands pass through a blocklist and an approval step.” — https://github.com/cosmicstack-labs/mercury-agent#readme
-  - “Sends, shares, uploads and deletes always ask you , even under Allow All. They're refused in scheduled tasks and for bots.” — https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.3
+  - [Permiso puntual o recurrente por bot](https://github.com/cosmicstack-labs/mercury-agent/blob/1c583868048e1c200630c69be36fca48139d56cd/apps/desktop/src/views/bots/Approvals.tsx#L20)
 
 ### ✅ Desatendido
-  - “The runtime runs as a login service (LaunchAgent on macOS, systemd on Linux, Task Scheduler on Windows) and restarts itself after a crash.” — https://github.com/cosmicstack-labs/mercury-agent#readme
+  - [Recupera horarios persistidos y registra el resultado de cada ejecución. El proceso en segundo plano sigue siendo un punto crítico.](https://github.com/cosmicstack-labs/mercury-agent/blob/1c583868048e1c200630c69be36fca48139d56cd/src/core/scheduler.ts#L282)
 
 ## Puntuación
 
-Grok Score: **82.4** · Tier **S** · ADN **86**
+Grok Score: **77.8** · Tier **A** · ADN **82**
 
-- **capacidad**: 78/100
-- **autonomia**: 78/100
-- **computadora**: 79/100
-- **memoria**: 90/100
-- **rutinas**: 90/100
-- **equipo**: 90/100
-- **confianza**: 92/100
-- **producto**: 73/100
+- **Capacidad** · 81/100
+- **Autonomía** · 79/100
+- **Uso de PC** · 65/100
+- **Memoria** · 87/100
+- **Rutinas** · 82/100
+- **Bots y equipo** · 76/100
+- **Control y permisos** · 77/100
+- **Interfaz** · 79/100
 
 ## Fortalezas
 
-- Pide aprobación antes de acciones irreversibles y aplica presupuestos de tokens, algo poco común en agentes locales
-- Operación continua 24/7 con memoria de lo relevante y varios canales de acceso
-- Arquitectura de permisos y límites de coste pensada para uso prolongado sin supervisión
+- Muy útil para combinar memoria personal y tareas programadas.
 
 ## Lo que le falta / riesgos
 
-- No ofrece computadora persistente con navegador y archivos al nivel del listón de 2026
-- Laboratorio pequeño con ecosistema e integraciones limitadas
-- La capa 'soul-driven' aporta más narrativa que capacidad técnica verificable
+- El control gráfico identificado en el código revisado se limita al navegador.
 
-## Comparación con el listón
+## Perfil, rutinas y control
 
-Se acerca a Open Interpreter y agentes personales locales, pero está lejos de Grok Bot en operación de apps reales y coordinación de subagentes.
+Recuerdos enlazados a personas. Horarios almacenados por el servicio. Permiso puntual o recurrente por bot.
 
 ## Fuentes consultadas
 
-- [Repositorio GitHub](https://github.com/cosmicstack-labs/mercury-agent) · consultado 2026-12-10
-- [Web oficial](https://mercuryagent.sh/) · consultado 2026-12-10
-- [README](https://github.com/cosmicstack-labs/mercury-agent#readme) · consultado 2026-12-10
-- [Releases](https://github.com/cosmicstack-labs/mercury-agent/releases) · consultado 2026-12-10
+- [Repositorio GitHub](https://github.com/cosmicstack-labs/mercury-agent) · consultado 2026-12-26
+- [README de la revisión](https://github.com/cosmicstack-labs/mercury-agent/blob/1c583868048e1c200630c69be36fca48139d56cd/README.md) · consultado 2026-12-26
+- [Licencia publicada](https://github.com/cosmicstack-labs/mercury-agent/blob/1c583868048e1c200630c69be36fca48139d56cd/LICENSE) · consultado 2026-12-26
+- [Publicaciones en GitHub](https://github.com/cosmicstack-labs/mercury-agent/releases) · consultado 2026-12-26
+- [Rama principal al corte](https://github.com/cosmicstack-labs/mercury-agent/commit/2dac6239a55558c91c55adbf75cb7823d9ed0f32) · consultado 2026-12-26
+- [Publicación v1.5.7](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.7) · consultado 2026-12-26
+- [scheduler.ts · L282](https://github.com/cosmicstack-labs/mercury-agent/blob/1c583868048e1c200630c69be36fca48139d56cd/src/core/scheduler.ts#L282) · consultado 2026-12-26
+- [delegate-task.ts · L25](https://github.com/cosmicstack-labs/mercury-agent/blob/1c583868048e1c200630c69be36fca48139d56cd/src/capabilities/subagents/delegate-task.ts#L25) · consultado 2026-12-26
+- [Approvals.tsx · L20](https://github.com/cosmicstack-labs/mercury-agent/blob/1c583868048e1c200630c69be36fca48139d56cd/apps/desktop/src/views/bots/Approvals.tsx#L20) · consultado 2026-12-26
+- [tools.ts · L37](https://github.com/cosmicstack-labs/mercury-agent/blob/1c583868048e1c200630c69be36fca48139d56cd/src/capabilities/browser/tools.ts#L37) · consultado 2026-12-26
+- [user-memory.ts · L434](https://github.com/cosmicstack-labs/mercury-agent/blob/1c583868048e1c200630c69be36fca48139d56cd/src/memory/user-memory.ts#L434) · consultado 2026-12-26
+- [Reporte en GitHub #354](https://github.com/cosmicstack-labs/mercury-agent/issues/354) · consultado 2026-12-26
 
 ---
 
-_Investigación documental: README del repositorio, web oficial, releases y snapshot previo del pipeline. No se instaló ni se probó el producto en una tarea real. Las citas son literales de las fuentes enlazadas._
+_Revisión editorial estática de una muestra de código, documentación y experiencias públicas. Los hallazgos están resumidos. No se instalaron los agentes ni se midió una tasa de éxito._

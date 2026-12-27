@@ -1,0 +1,73 @@
+[
+  {
+    "label": "Repositorio GitHub",
+    "url": "https://github.com/HarnessMD/munder-difflin",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "README de la revisión",
+    "url": "https://github.com/HarnessMD/munder-difflin/blob/7c699bde633fcf72dca6ad0e6e62021ef43f41c1/README.md",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Licencia publicada",
+    "url": "https://github.com/HarnessMD/munder-difflin/blob/7c699bde633fcf72dca6ad0e6e62021ef43f41c1/LICENSE",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicaciones en GitHub",
+    "url": "https://github.com/HarnessMD/munder-difflin/releases",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/HarnessMD/munder-difflin/commit/7c699bde633fcf72dca6ad0e6e62021ef43f41c1",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Etiqueta v0.6.0",
+    "url": "https://github.com/HarnessMD/munder-difflin/tree/v0.6.0",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación v0.5.5",
+    "url": "https://github.com/HarnessMD/munder-difflin/releases/tag/v0.5.5",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "automationArming.ts · L179",
+    "url": "https://github.com/HarnessMD/munder-difflin/blob/7c699bde633fcf72dca6ad0e6e62021ef43f41c1/src/main/automationArming.ts#L179",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "useRestoreTeam.ts · L243",
+    "url": "https://github.com/HarnessMD/munder-difflin/blob/7c699bde633fcf72dca6ad0e6e62021ef43f41c1/src/renderer/src/hooks/useRestoreTeam.ts#L243",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "SchedulesSection.tsx · L248",
+    "url": "https://github.com/HarnessMD/munder-difflin/blob/7c699bde633fcf72dca6ad0e6e62021ef43f41c1/src/renderer/src/components/triggers/SchedulesSection.tsx#L248",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "terminalRecovery.ts · L43",
+    "url": "https://github.com/HarnessMD/munder-difflin/blob/7c699bde633fcf72dca6ad0e6e62021ef43f41c1/src/renderer/src/components/terminalRecovery.ts#L43",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "memory.ts · L505",
+    "url": "https://github.com/HarnessMD/munder-difflin/blob/7c699bde633fcf72dca6ad0e6e62021ef43f41c1/src/main/memory.ts#L505",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Reporte en GitHub #717",
+    "url": "https://github.com/HarnessMD/munder-difflin/issues/717",
+    "kind": "issue",
+    "accessedAt": "2026-12-26"
+  }
+]

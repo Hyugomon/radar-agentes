@@ -5,9 +5,9 @@
   "homepage": "https://ryder-sun.github.io/Meldwork/",
   "license": "Apache-2.0",
   "language": "JavaScript",
-  "stars": 1620,
-  "forks": 112,
-  "open_issues": 8,
+  "stars": 1512,
+  "forks": 103,
+  "open_issues": 7,
   "pushed_at": "2026-11-16T05:27:33Z",
   "created_at": "2026-07-29T13:58:20Z",
   "topics": [
@@ -23,5 +23,7 @@
   ],
   "archived": false,
   "api_status": 200,
-  "fetched_at": "2026-12-10"
+  "fetched_at": "2026-12-26",
+  "default_branch": "main",
+  "head": "db9b6c84cbb1c86f3e3facf3cbebdcd6f1f79397"
 }

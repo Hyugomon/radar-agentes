@@ -5,10 +5,10 @@
   "homepage": "https://cindy.app",
   "license": "Apache-2.0",
   "language": "TypeScript",
-  "stars": 11166,
-  "forks": 1494,
-  "open_issues": 2192,
-  "pushed_at": "2026-12-10T23:40:57Z",
+  "stars": 11622,
+  "forks": 1632,
+  "open_issues": 3458,
+  "pushed_at": "2026-12-26T22:28:34Z",
   "created_at": "2026-07-22T17:49:34Z",
   "topics": [
     "agent",
@@ -27,5 +27,7 @@
   ],
   "archived": false,
   "api_status": 200,
-  "fetched_at": "2026-12-10"
+  "fetched_at": "2026-12-26",
+  "default_branch": "main",
+  "head": "5aab60d8784497481d3b88e44f8ca55cdf7fbe8f"
 }

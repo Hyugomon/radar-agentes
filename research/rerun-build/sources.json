@@ -2,21 +2,79 @@
   {
     "label": "Repositorio GitHub",
     "url": "https://github.com/rerun-build/rerun",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Web oficial",
-    "url": "https://rerun.build",
-    "accessedAt": "2026-12-10"
+    "label": "README de la revisión",
+    "url": "https://github.com/rerun-build/rerun/blob/f8981533038fc719126c758996315a5948747252/README.md",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "README",
-    "url": "https://github.com/rerun-build/rerun#readme",
-    "accessedAt": "2026-12-10"
+    "label": "Licencia publicada",
+    "url": "https://github.com/rerun-build/rerun/blob/f8981533038fc719126c758996315a5948747252/LICENSE",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Releases",
+    "label": "Publicaciones en GitHub",
     "url": "https://github.com/rerun-build/rerun/releases",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/rerun-build/rerun/commit/34a34594f6150be7b467acf690a69410d116c584",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación v0.47.0",
+    "url": "https://github.com/rerun-build/rerun/releases/tag/v0.47.0",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "scheduler.ts · L224",
+    "url": "https://github.com/rerun-build/rerun/blob/f8981533038fc719126c758996315a5948747252/apps/engine/src/runtime/scheduler.ts#L224",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "delegate.ts · L146",
+    "url": "https://github.com/rerun-build/rerun/blob/f8981533038fc719126c758996315a5948747252/apps/engine/src/tools/builtin/delegate.ts#L146",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "ActionApprovalBlock.tsx · L176",
+    "url": "https://github.com/rerun-build/rerun/blob/f8981533038fc719126c758996315a5948747252/packages/ui/src/chat/ActionApprovalBlock.tsx#L176",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "control.ts · L137",
+    "url": "https://github.com/rerun-build/rerun/blob/f8981533038fc719126c758996315a5948747252/apps/engine/src/desktop/control.ts#L137",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "computer.ts · L170",
+    "url": "https://github.com/rerun-build/rerun/blob/f8981533038fc719126c758996315a5948747252/apps/engine/src/tools/builtin/computer.ts#L170",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "memories.ts · L32",
+    "url": "https://github.com/rerun-build/rerun/blob/f8981533038fc719126c758996315a5948747252/apps/engine/src/db/repos/memories.ts#L32",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Trustpilot",
+    "url": "https://www.trustpilot.com/review/rerun.build",
+    "kind": "review",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Reporte en GitHub #2893",
+    "url": "https://github.com/rerun-build/rerun/issues/2893",
+    "kind": "issue",
+    "accessedAt": "2026-12-26"
   }
 ]

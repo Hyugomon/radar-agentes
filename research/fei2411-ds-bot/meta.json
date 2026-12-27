@@ -5,10 +5,10 @@
   "homepage": "https://dsbot.app",
   "license": "Apache-2.0",
   "language": "JavaScript",
-  "stars": 10242,
-  "forks": 1037,
-  "open_issues": 470,
-  "pushed_at": "2026-12-10T22:54:24Z",
+  "stars": 11056,
+  "forks": 1146,
+  "open_issues": 846,
+  "pushed_at": "2026-12-26T22:26:55Z",
   "created_at": "2026-10-07T15:37:36Z",
   "topics": [
     "bot",
@@ -18,5 +18,7 @@
   ],
   "archived": false,
   "api_status": 200,
-  "fetched_at": "2026-12-10"
+  "fetched_at": "2026-12-26",
+  "default_branch": "main",
+  "head": "e818174f1d48b06150989ee21239c2ed5bf05e66"
 }

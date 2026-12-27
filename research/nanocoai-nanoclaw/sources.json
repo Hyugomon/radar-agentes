@@ -2,21 +2,90 @@
   {
     "label": "Repositorio GitHub",
     "url": "https://github.com/nanocoai/nanoclaw",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Web oficial",
-    "url": "https://nanoclaw.dev",
-    "accessedAt": "2026-12-10"
+    "label": "README de la revisión",
+    "url": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/README.md",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "README",
-    "url": "https://github.com/nanocoai/nanoclaw#readme",
-    "accessedAt": "2026-12-10"
+    "label": "Licencia publicada",
+    "url": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/LICENSE",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Releases",
+    "label": "Publicaciones en GitHub",
     "url": "https://github.com/nanocoai/nanoclaw/releases",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/nanocoai/nanoclaw/commit/622e16e5cf9cb66bc9e1de95ed99dbd41c749f98",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación v2026.12.0-beta.1",
+    "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.12.0-beta.1",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Última estable localizada",
+    "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.11.0",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "container-runner.ts · L968",
+    "url": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/src/container-runner.ts#L968",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "message-gate.ts · L29",
+    "url": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/src/modules/agent-to-agent/message-gate.ts#L29",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "gateway-approval-coordinator.ts · L616",
+    "url": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/src/gateway-approval-coordinator.ts#L616",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "container-runner.ts · L920",
+    "url": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/src/container-runner.ts#L920",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "tasks.ts · L68",
+    "url": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/src/mailbox/sqlite/tasks.ts#L68",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "create.ts · L146",
+    "url": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/src/modules/scheduling/create.ts#L146",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Reddit",
+    "url": "https://www.reddit.com/r/NanoClawAI/comments/1sjglzf",
+    "kind": "review",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Reporte en GitHub #4736",
+    "url": "https://github.com/nanocoai/nanoclaw/issues/4736",
+    "kind": "issue",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "opencode-memory.ts · L22",
+    "url": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/.claude/skills/add-opencode/payload/container/agent-runner/src/providers/opencode-memory.ts#L22",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
   }
 ]

@@ -5,118 +5,121 @@
 - **Licencia**: MIT
 - **Tipo de licencia**: Open source · **Uso / Precio**: Gratis
 - **Lenguaje**: Python
-- **Estrellas**: 48303 · **Forks**: 10462
-- **Último push**: 2026-12-10T14:53:35Z · **Última release**: 2026-11-26
-- **Revisado**: 2026-12-10 · **Confianza**: 66/100
+- **Estrellas**: 48523 · **Forks**: 10503
+- **Último push**: 2026-12-26T03:36:34Z · **Última release**: 2026-12-16
+- **Revisado**: 2026-12-26 · **Confianza**: 75/100
 - **Tipo**: assistant · **Categoría**: personal
 
 ## Qué es
 
-Asistente personal open source con canales de mensajería, memoria, skills y soporte multiagente. Está pensado para usuarios que quieren un asistente propio en WeChat y otras apps.
+Asistente con memoria, programación y delegación. La edición de escritorio permite operar aplicaciones locales y responder a solicitudes desde el chat.
 
-> Asistente con canales y memoria.
-
-## Nota de verificación
-
-Revisión previa + README: asistente personal con canales de mensajería, memoria, skills y soporte multiagente. Sin evidencia de computadora GUI.
+> Mensajería, tareas de fondo y control del PC y del teléfono.
 
 ## Release revisada
 
-- **Tag**: [2.3.0](https://github.com/zhayujie/CowAgent/releases/tag/2.3.0)
-- **Fecha**: 2026-11-26 (hace 14 días)
-- **Estado**: reciente · **Releases en 90 días**: 6
-- **Revisado**: 2026-12-10 · **Fuente**: releases.atom
+- **Tag**: [2.3.1](https://github.com/zhayujie/CowAgent/releases/tag/2.3.1)
+- **Fecha**: 2026-12-16 (hace 10 días)
+- **Estado**: reciente · **Releases en 90 días**: 5
+- **Revisado**: 2026-12-26 · **Fuente**: GitHub Releases (REST)
 
-**Qué trae**: 2.3.0: nueva app móvil nativa para iOS, Android y HarmonyOS (ejecución local en el teléfono o conexión remota a CowAgent en escritorio/servidor).
+**Qué trae**: La 2.3.1 añade tareas de fondo con aprobación, automatización de PC y teléfono, historial de datos y agentes externos.
 
-**Impacto en la ficha**: Sube a 68.45 B (+0.45): Producto 77→80 por la llegada de la app móvil nativa.
+**Impacto en la ficha**: Recalificación de 68.45 a 80.95 (+12.50). Incluye el cambio de criterio y la evidencia disponible.
 
-> 🌐 English | 中文 📱 Mobile App CowAgent now has a mobile app for iOS, Android, and HarmonyOS, on both phones and tablets. The app works in two ways: run the Agent directly on your phone, or connect to CowAgent on a computer or server. The app is in public beta. On iOS, install it through TestFlight; on Android, download the APK directly; on HarmonyOS, install it through the invitation test in Huawei AppGallery. The official release is coming to app stores soon. Scan the code on the download page to install. Give it a try, and share issues or suggestions through GitHub Issues . Run on your phone : the app includes the full Agent core, so no computer or server is needed. Once a model is configu
+## Historial de versiones revisadas (2026-12-10 → 2026-12-26)
 
-## Historial de versiones revisadas (2026-11-23 → 2026-12-10)
+- **Base previa**: `2.3.0` · **Publicaciones detectadas**: 1
 
-- **Base previa**: `2.2.2` · **Nuevas versiones revisadas**: 1
+- [`2.3.1`](https://github.com/zhayujie/CowAgent/releases/tag/2.3.1) (2026-12-16)
 
-- [`2.3.0`](https://github.com/zhayujie/CowAgent/releases/tag/2.3.0) (2026-11-26) — 🌐 English | 中文 📱 Mobile App CowAgent now has a mobile app for iOS, Android, and HarmonyOS, on both phones and tablets. The app works in two ways: run the Agent directly on your phone, or connect to CowAgent on a computer or server...
+## Revisión de código y uso
 
-## Evidencia de la investigación
+Código examinado en [2.3.1 · d1a22809](https://github.com/zhayujie/CowAgent/commit/d1a2280953970264888d8aa37a89151842f01a00) del 2026-12-16.
+La nota anterior del 2026-12-10 fue **68.45**. La nueva es **80.95**. El cambio incluye la revisión de criterios.
 
-### ❌ Identidad
-  - “CowAgent - Open-Source Super AI Assistant CowAgent Docs Skills Blog Download GitHub Log in 48k 中文 Log in Console Open-Source Agent Harness Your Own Personal AI Agent Plans tasks proactively, uses tools, skills and MCP, and gets to know you over time through long-term memory, a knowledge base and self-evolution.” — https://cowagent.ai
-  - “See [Personal Knowledge Base](https://docs.cowagent.ai/knowledge/index).” — https://github.com/zhayujie/CowAgent#readme
-  - “**Personal knowledge base** complements the time-ordered memory by organizing structured knowledge **by topic**.” — https://github.com/zhayujie/CowAgent#readme
+| Dimensión | Antes | Ahora | Qué se comprobó |
+|---|---:|---:|---|
+| Autonomía | 58 | **81** | Reanuda la acción aprobada en un hilo separado y registra si falla. El calendario contempla tareas únicas y periódicas. [Código · L102](https://github.com/zhayujie/CowAgent/blob/d1a2280953970264888d8aa37a89151842f01a00/agent/task/approval.py#L102) |
+| Bots y equipo | 90 | **79** | Conserva la sesión raíz al delegar y valida las reglas antes de enviar el encargo. El canal condiciona cómo se dirige el equipo. [Código · L587](https://github.com/zhayujie/CowAgent/blob/d1a2280953970264888d8aa37a89151842f01a00/agent/tools/agent_delegate/agent_delegate.py#L587) |
+| Interfaz | 80 | **74** | El chat admite confirmar o rechazar con una tarjeta. El entorno de escritorio incorpora un control para detener la actividad. [Código · L45](https://github.com/zhayujie/CowAgent/blob/d1a2280953970264888d8aa37a89151842f01a00/channel/web/api/chat.py#L45) |
+| Uso de PC | 55 | **84** | Ejecuta clics sobre el centro de elementos observados y permite cancelar la operación. Requiere los componentes del escritorio anfitrión. [Código · L271](https://github.com/zhayujie/CowAgent/blob/d1a2280953970264888d8aa37a89151842f01a00/agent/tools/computer/computer_tool.py#L271) |
+
+## Experiencias y reportes públicos
+
+- [Reporte en GitHub #4477](https://github.com/zhayujie/CowAgent/issues/4477) (2026-12-20, abierto al corte). Se informó que tras un límite de cuota la indexación volvía a empezar. El mantenedor reprodujo el reenvío y enlazó un cambio posterior.
+
+No se identificó una reseña externa de uso suficientemente concreta. La valoración se apoya en el código y la evidencia disponible.
+
+## Evidencia por pilar
+
+### ✅ Identidad
+  - [Un asistente personal responde por varios canales.](https://github.com/zhayujie/CowAgent/blob/d1a2280953970264888d8aa37a89151842f01a00/README.md)
 
 ### ❌ Computadora propia
-  - “Download Desktop App Try Online NEW View Source CLI install → 48k GitHub Stars 10+ Model Providers 10+ Channels Your browser doesn't support embedded video.” — https://cowagent.ai
-  - “Tool System Built-in file I/O, terminal, browser, scheduler, memory retrieval, web search, and 10+ more tools — with native MCP integration.” — https://cowagent.ai
-  - “### Tool System **Built-in tools** cover file I/O (`read` / `write` / `edit` / `ls`), terminal (`bash`), file sending (`send`), memory retrieval (`memory`), environment variables (`env_config`), web fetching (`web_fetch`), scheduling (`scheduler`), web search (`web_search`), vision (`vision`), and browser automation (`browser`).” — https://cowagent.ai
+  - Evidencia insuficiente para marcar este pilar.
 
 ### ✅ Memoria
-  - “It plans tasks proactively, uses tools, skills and MCP, and gets to know you over time through long-term memory, a knowledge base and self-evolution.” — https://github.com/zhayujie/CowAgent#readme
-  - “CowAgent - Open-Source Super AI Assistant CowAgent Docs Skills Blog Download GitHub Log in 48k 中文 Log in Console Open-Source Agent Harness Your Own Personal AI Agent Plans tasks proactively, uses tools, skills and MCP, and gets to know you over time through long-term memory, a knowledge base and self-evolution.” — https://cowagent.ai
-  - “Long-term Memory Three-tier architecture (context → daily → core) with automatic Deep Dream distillation and hybrid keyword + vector retrieval.” — https://cowagent.ai
+  - [Limita los archivos de memoria al espacio de trabajo configurado.](https://github.com/zhayujie/CowAgent/blob/d1a2280953970264888d8aa37a89151842f01a00/agent/memory/manager.py#L329)
 
-### ❌ Rutinas
-  - “### Tool System **Built-in tools** cover file I/O (`read` / `write` / `edit` / `ls`), terminal (`bash`), file sending (`send`), memory retrieval (`memory`), environment variables (`env_config`), web fetching (`web_fetch`), scheduling (`scheduler`), web search (`web_search`), vision (`vision`), and browser automation (`browser`).” — https://cowagent.ai
-  - “> **2026.09.10:** [v2.1.8](https://github.com/zhayujie/CowAgent/releases/tag/2.1.8) — Multi-Agent teams, manual scheduled task creation, context-usage visualization, new models and search providers, workspace file editing.” — https://github.com/zhayujie/CowAgent#readme
-  - “> **2026.07.20:** [v2.1.4](https://github.com/zhayujie/CowAgent/releases/tag/2.1.4) — Desktop experience improvements, MCP OAuth authorization, Lark channel enhancements, scheduler improvements and data backup, new models.” — https://github.com/zhayujie/CowAgent#readme
+### ✅ Rutinas
+  - [Tareas únicas y recurrentes con zona horaria](https://github.com/zhayujie/CowAgent/blob/d1a2280953970264888d8aa37a89151842f01a00/agent/tools/scheduler/scheduler_service.py#L286)
 
-### ❌ Apps reales
-  - “> **2026.06.01:** [v2.1.0](https://github.com/zhayujie/CowAgent/releases/tag/2.1.0) — Internationalization, new channels (Telegram, Discord, Slack, WeChat Customer Service), CLI interaction upgrades, streamlined one-line install, MCP Streamable HTTP support, new models (claude-opus-4-8, MiMo).” — https://github.com/zhayujie/CowAgent#readme
-  - “Multi-Agent teams are available on the Web, the desktop client, and IM channel integrations.” — https://github.com/zhayujie/CowAgent#readme
-  - “[email protected] Product CowAgent Cloud Desktop App Self-Host Skill Hub Resources Docs Quick Start Changelog Blog Community Discord Issues Enterprise © 2026 CowAgent.” — https://cowagent.ai
+### ✅ Apps reales
+  - [Ejecuta clics sobre el centro de elementos observados y permite cancelar la operación. Requiere los componentes del escritorio anfitrión.](https://github.com/zhayujie/CowAgent/blob/d1a2280953970264888d8aa37a89151842f01a00/agent/tools/computer/computer_tool.py#L271)
 
 ### ✅ Coordinación
-  - “<br/> ## 👥 Multi-Agent Team Create a team of Agents, each with its own memory, capabilities, knowledge, and workspace.” — https://cowagent.ai
-  - “Multi-Agent teams are available on the Web, the desktop client, and IM channel integrations.” — https://github.com/zhayujie/CowAgent#readme
-  - “<img src="https://cdn.jsdelivr.net/gh/zhayujie/cowagent-assets@main/screenshots/en/agent-team-overview.png" alt="CowAgent Multi-Agent Team" width="800"/> > See [Agent Team](https://docs.cowagent.ai/multi-agent/team) for details.” — https://cowagent.ai
+  - [Conserva la sesión raíz al delegar y valida las reglas antes de enviar el encargo. El canal condiciona cómo se dirige el equipo.](https://github.com/zhayujie/CowAgent/blob/d1a2280953970264888d8aa37a89151842f01a00/agent/tools/agent_delegate/agent_delegate.py#L587)
 
-### ❌ Aprobaciones
-  - “> **2026.08.20:** [v2.1.7](https://github.com/zhayujie/CowAgent/releases/tag/2.1.7) — Multiple workspaces, session-level permission modes, task notifications, desktop improvements, plus new model support.” — https://github.com/zhayujie/CowAgent#readme
-  - “> **2026.07.29:** [v2.1.5](https://github.com/zhayujie/CowAgent/releases/tag/2.1.5) — Workspace with file preview, core tool improvements (file search, write-time validation, background commands), context compaction (`/compact`), one-click prompt optimization, security hardening.” — https://github.com/zhayujie/CowAgent#readme
-  - “Self-Evolution Reviews conversations automatically to improve skills, follow up on unfinished tasks, and consolidate memory and knowledge.” — https://cowagent.ai
+### ✅ Aprobaciones
+  - [Tarjeta de confirmación y reanudación](https://github.com/zhayujie/CowAgent/blob/d1a2280953970264888d8aa37a89151842f01a00/agent/task/approval.py#L102)
 
-### ❌ Desatendido
-  - “Plug in any major LLM provider, run it 24/7 on your computer or server, and reach it from the web and all major IM platforms.” — https://github.com/zhayujie/CowAgent#readme
-  - “**[Open the cloud console](https://cloud.cowagent.ai)** to create a dedicated instance with built-in models, online 24/7.” — https://github.com/zhayujie/CowAgent#readme
-  - “> **2026.07.29:** [v2.1.5](https://github.com/zhayujie/CowAgent/releases/tag/2.1.5) — Workspace with file preview, core tool improvements (file search, write-time validation, background commands), context compaction (`/compact`), one-click prompt optimization, security hardening.” — https://github.com/zhayujie/CowAgent#readme
+### ✅ Desatendido
+  - [Reanuda la acción aprobada en un hilo separado y registra si falla. El calendario contempla tareas únicas y periódicas.](https://github.com/zhayujie/CowAgent/blob/d1a2280953970264888d8aa37a89151842f01a00/agent/task/approval.py#L102)
 
 ## Puntuación
 
-Grok Score: **68.45** · Tier **B** · ADN **22**
+Grok Score: **80.95** · Tier **S** · ADN **82**
 
-- **capacidad**: 70/100
-- **autonomia**: 58/100
-- **computadora**: 55/100
-- **memoria**: 90/100
-- **rutinas**: 55/100
-- **equipo**: 90/100
-- **confianza**: 55/100
-- **producto**: 80/100
+- **Capacidad** · 84/100
+- **Autonomía** · 81/100
+- **Uso de PC** · 84/100
+- **Memoria** · 80/100
+- **Rutinas** · 83/100
+- **Bots y equipo** · 79/100
+- **Control y permisos** · 83/100
+- **Interfaz** · 74/100
 
 ## Fortalezas
 
-- Cuatro años de recorrido, 48,303 estrellas y despliegue en un comando
-- Multi-canal, multi-modelo y multiagente con memoria y skills
-- Comunidad y documentación maduras, con releases frecuentes
+- La actualización amplía de forma sustancial lo que se puede hacer desde mensajería.
 
 ## Lo que le falta / riesgos
 
-- Arquitectura de chat clásica en Python, más lenta que runtimes nuevos
-- Sin computadora persistente ni operación de apps de escritorio
-- Modernidad limitada frente a los agentes de 2026 con contenedores propios
+- Con grandes volúmenes de memoria hay que vigilar si la sincronización llega a completar todos los lotes.
 
-## Comparación con el listón
+## Perfil, rutinas y control
 
-Es el veterano de los asistentes multi-canal, superado en autonomía por NanoClaw y en alcance por Grok Bot.
+Asistente con archivos diarios y memoria por espacio. Tareas únicas y recurrentes con zona horaria. Tarjeta de confirmación y reanudación.
 
 ## Fuentes consultadas
 
-- [Repositorio GitHub](https://github.com/zhayujie/CowAgent) · consultado 2026-12-10
-- [Web oficial](https://cowagent.ai) · consultado 2026-12-10
-- [README](https://github.com/zhayujie/CowAgent#readme) · consultado 2026-12-10
-- [Releases](https://github.com/zhayujie/CowAgent/releases) · consultado 2026-12-10
+- [Repositorio GitHub](https://github.com/zhayujie/CowAgent) · consultado 2026-12-26
+- [README de la revisión](https://github.com/zhayujie/CowAgent/blob/d1a2280953970264888d8aa37a89151842f01a00/README.md) · consultado 2026-12-26
+- [Licencia publicada](https://github.com/zhayujie/CowAgent/blob/d1a2280953970264888d8aa37a89151842f01a00/LICENSE) · consultado 2026-12-26
+- [Publicaciones en GitHub](https://github.com/zhayujie/CowAgent/releases) · consultado 2026-12-26
+- [Rama principal al corte](https://github.com/zhayujie/CowAgent/commit/d174b6c5be77666b5433b650ad324803958062ca) · consultado 2026-12-26
+- [Publicación 2.3.1](https://github.com/zhayujie/CowAgent/releases/tag/2.3.1) · consultado 2026-12-26
+- [approval.py · L102](https://github.com/zhayujie/CowAgent/blob/d1a2280953970264888d8aa37a89151842f01a00/agent/task/approval.py#L102) · consultado 2026-12-26
+- [agent_delegate.py · L587](https://github.com/zhayujie/CowAgent/blob/d1a2280953970264888d8aa37a89151842f01a00/agent/tools/agent_delegate/agent_delegate.py#L587) · consultado 2026-12-26
+- [chat.py · L45](https://github.com/zhayujie/CowAgent/blob/d1a2280953970264888d8aa37a89151842f01a00/channel/web/api/chat.py#L45) · consultado 2026-12-26
+- [computer_tool.py · L271](https://github.com/zhayujie/CowAgent/blob/d1a2280953970264888d8aa37a89151842f01a00/agent/tools/computer/computer_tool.py#L271) · consultado 2026-12-26
+- [scheduler_service.py · L286](https://github.com/zhayujie/CowAgent/blob/d1a2280953970264888d8aa37a89151842f01a00/agent/tools/scheduler/scheduler_service.py#L286) · consultado 2026-12-26
+- [manager.py · L331](https://github.com/zhayujie/CowAgent/blob/d1a2280953970264888d8aa37a89151842f01a00/agent/memory/manager.py#L331) · consultado 2026-12-26
+- [computer.py · L22](https://github.com/zhayujie/CowAgent/blob/d1a2280953970264888d8aa37a89151842f01a00/channel/web/api/computer.py#L22) · consultado 2026-12-26
+- [Reporte en GitHub #4477](https://github.com/zhayujie/CowAgent/issues/4477) · consultado 2026-12-26
+- [manager.py · L329](https://github.com/zhayujie/CowAgent/blob/d1a2280953970264888d8aa37a89151842f01a00/agent/memory/manager.py#L329) · consultado 2026-12-26
 
 ---
 
-_Investigación documental: README del repositorio, web oficial, releases y snapshot previo del pipeline. No se instaló ni se probó el producto en una tarea real. Las citas son literales de las fuentes enlazadas._
+_Revisión editorial estática de una muestra de código, documentación y experiencias públicas. Los hallazgos están resumidos. No se instalaron los agentes ni se midió una tasa de éxito._

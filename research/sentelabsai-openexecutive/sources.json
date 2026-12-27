@@ -2,21 +2,73 @@
   {
     "label": "Repositorio GitHub",
     "url": "https://github.com/ForeactLabs/OpenExecutive",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Web oficial",
-    "url": "https://openexecutive.ai",
-    "accessedAt": "2026-12-10"
+    "label": "README de la revisión",
+    "url": "https://github.com/ForeactLabs/OpenExecutive/blob/217957cba650cd9090799bcf15699feff8a04226/README.md",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "README",
-    "url": "https://github.com/ForeactLabs/OpenExecutive#readme",
-    "accessedAt": "2026-12-10"
+    "label": "Licencia publicada",
+    "url": "https://github.com/ForeactLabs/OpenExecutive/blob/217957cba650cd9090799bcf15699feff8a04226/LICENSE",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Releases",
+    "label": "Publicaciones en GitHub",
     "url": "https://github.com/ForeactLabs/OpenExecutive/releases",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/ForeactLabs/OpenExecutive/commit/f35f807942098dc1b0f663c5b2143e3c2b139811",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación v0.8.8",
+    "url": "https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.8",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "resumer.py · L393",
+    "url": "https://github.com/ForeactLabs/OpenExecutive/blob/217957cba650cd9090799bcf15699feff8a04226/packages/core/openexecutive/workflows/resumer.py#L393",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "committee.py · L64",
+    "url": "https://github.com/ForeactLabs/OpenExecutive/blob/217957cba650cd9090799bcf15699feff8a04226/packages/core/openexecutive/orchestrator/committee.py#L64",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "approvals.ts · L45",
+    "url": "https://github.com/ForeactLabs/OpenExecutive/blob/217957cba650cd9090799bcf15699feff8a04226/packages/ui/src/lib/approvals.ts#L45",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "relay.py · L229",
+    "url": "https://github.com/ForeactLabs/OpenExecutive/blob/217957cba650cd9090799bcf15699feff8a04226/packages/core/openexecutive/browser/relay.py#L229",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "approvals.py · L133",
+    "url": "https://github.com/ForeactLabs/OpenExecutive/blob/217957cba650cd9090799bcf15699feff8a04226/packages/core/openexecutive/alerts/approvals.py#L133",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Reporte en GitHub #661",
+    "url": "https://github.com/ForeactLabs/OpenExecutive/issues/661",
+    "kind": "issue",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "changes.py · L212",
+    "url": "https://github.com/ForeactLabs/OpenExecutive/blob/217957cba650cd9090799bcf15699feff8a04226/packages/core/openexecutive/memory/changes.py#L212",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
   }
 ]

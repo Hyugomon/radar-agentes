@@ -25,13 +25,13 @@ runs on your computer.
 <p>
   <a href="./LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-FF6B6B.svg?style=flat-square&labelColor=1A1320"></a>
   <img alt="Status: early release" src="https://img.shields.io/badge/status-early%20release-FFFDF5.svg?style=flat-square&labelColor=1A1320">
-  <img alt="Platform: macOS and Windows 11" src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows%2011-FFFDF5.svg?style=flat-square&labelColor=1A1320">
+  <img alt="Platform: macOS, Windows 11 and Linux" src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows%2011%20%7C%20Linux-FFFDF5.svg?style=flat-square&labelColor=1A1320">
   <a href="https://dontbemichael.com"><img alt="Website: dontbemichael.com" src="https://img.shields.io/badge/web-dontbemichael.com-FF6B6B.svg?style=flat-square&labelColor=1A1320"></a>
 </p>
 
 <br>
 
-**[Download for Mac](https://github.com/agentvivekkumar/dontbemichael/releases/latest)** · **[Download for Windows](https://github.com/agentvivekkumar/dontbemichael/releases/latest)**
+**[Download for Mac](https://github.com/agentvivekkumar/dontbemichael/releases/latest)** · **[Download for Windows](https://github.com/agentvivekkumar/dontbemichael/releases/latest)** · **[Download for Linux](https://github.com/agentvivekkumar/dontbemichael/releases/latest)**
 
 </div>
 
@@ -43,8 +43,8 @@ runs on your computer.
 > brings you only the calls that need you.
 
 > [!TIP]
-> **New in 0.5.8: the office opens even when a setup file is held.** One member's unreadable
-> folder no longer stops the team, and automatic failure reports say what broke.
+> **New in 0.7.4: a question you skip comes straight back.** Only you put one off. The team can also
+> book repeating events, and your business dictionary now reads like a handbook.
 
 ## Contents
 
@@ -157,8 +157,8 @@ on the task board, and brings you only what needs you. He is the only one who ha
 one team member needs another to do something, the request goes to Michael and he decides who
 does it. Team members can still ask each other questions directly. When you answer a question, the
 answer becomes his work until he routes it and closes it. Once an hour he runs a standup with the
-team. He is the only one who sends you desktop notifications. To speak with one team member
-directly, open it and choose **Talk 1:1**; Michael sends it no work until you end the 1:1.
+team. He is the only one who sends you desktop notifications. To watch a team member work, open it
+and look at its Work tab; **Message Michael** there tells him what you want from it.
 
 </td>
 <td width="50%">
@@ -203,14 +203,14 @@ merges and updates them, so memory gets better instead of piling up.
 ### You stay in charge
 
 Spending money, deleting things and changes of scope come to you. A team member that loops or
-keeps failing is steered, then held, then stopped, and one stuck on a prompt is restarted by the
+keeps failing is told, then held while Michael steps in, and one stuck on a prompt is restarted by the
 app instead of handed to you. Each one works under house rules: state only
 what it can trace to a source, say when it doesn't know, and never make up people, customers or
 quotes.
 
 </td>
 <td width="50%">
-  <img src="./branding/reference/studio/settings-autonomy.png" alt="Settings, Agents: the default model, approvals and the circuit breaker" width="100%">
+  <img src="./branding/reference/studio/settings-autonomy.png" alt="Settings, Agents: the Claude sign in, the default model and the plan" width="100%">
 </td>
 </tr>
 <tr>
@@ -234,8 +234,9 @@ member's work live.
 
 ### Set up once
 
-Setup asks for your business name, your kind of business, the owner and your headquarters
-address. Contact details, hours and prices are optional and can wait for Settings. Michael then
+Setup asks for your business name, your kind of business, the owner, your headquarters address
+and a public email. It asks for your industry too when the kind of business doesn't say it. Other
+contact details, hours and prices are optional and can wait for Settings. Michael then
 suggests a starter team: you pick who joins and where each one works. The last step, Get Michael ready, installs Claude Code if your computer doesn't have it
 and signs you in where you can see it, or takes an Anthropic API key instead.
 
@@ -253,23 +254,23 @@ and signs you in where you can see it, or takes an Anthropic API key instead.
 </table>
 
 **Running the office**
-- **Needs you.** When the team needs a decision, Michael puts it on the Needs you board. Your answer goes back to whoever asked, and they remember it. Michael gets it too, as work he routes and then closes. Choices show as rows you pick with a click, and several questions get a line each; answer only some, or answer "Not yet", and the rest go back to whoever asked, who decides each one: drop it, settle it, ask again now or ask again later. Things only you can do wait on a card until you press Done, and notices with real stakes, such as money or a deadline, wait until you clear them with Got it or Don't show me these. A card about an email links that email, and a card that points to a file sums it up in a few lines: the result, up to three figures, what needs you, then the file. Minimize the board to a slim strip on the right edge that keeps the count in sight.
+- **Needs you.** When the team needs a decision, Michael puts it on the Needs you board. Your answer goes back to whoever asked, and they remember it. Michael gets it too, as work he routes and then closes. Choices show as rows you pick with a click, and several questions get a line each; answer only some, and the team starts on those while Michael asks you the rest again straight away. Only you put a question off: pick "Not yet", or say when to ask. Things only you can do wait on a card until you press Done, and notices with real stakes, such as money or a deadline, wait until you clear them with Got it or Don't show me these. A card about an email links that email, and a card that points to a file sums it up in a few lines: the result, up to three figures, what needs you, then the file. Minimize the board to a slim strip on the right edge that keeps the count in sight.
 - **Michael answers in the app.** A question you type in the Talk to Michael box opens a conversation above it. Each question shows where it stands, such as Michael has it, Waiting for you or Answered, and his reply arrives under it, with one count on the arrow beside the box and one notification per answer. Waiting for you is a link: it takes you to Michael's question with your reply started. It opens on your latest question, and older ones fold behind Show earlier. Commands such as /clear still go straight to his terminal. Scheduled outcomes, such as a weekly summary, arrive on Needs you as quiet Report cards you clear with Got it.
 - **Schedules.** Each team member's jobs on a clock live in the On a schedule section of its Access tab. Say when and which job ("Follow up on unpaid invoices", every weekday at 9), and the team member does it the way its Work style says. One job can have several "when" lines, like every 2 hours on weekdays plus 2 pm on weekends. A team member can ask for a schedule change; Michael decides it, and asks you on Needs you only when he can't settle it. Michael's Office schedule tab lists every job that is on.
 - **A mailbox for each team member.** Connect Gmail, Google Workspace, iCloud, Yahoo, Zoho or any other IMAP mailbox with an app password in Settings, Connections, Mailboxes. The password is tested before it is saved and stays encrypted on your computer. Then add it on a team member's Access tab to watch its inbox, and choose Can send, Send on approval or Draft only. Each mailbox has one team member watching it; others can be added to send only from it. Outlook is not supported yet.
 - **Connections in one place.** Settings, Connections opens with Don't Be Michael connections, the ones the app signs in and keeps itself: Mailboxes, Google, GitHub, WhatsApp and Other services, one line each with its state and its main button, its screen folded in place. The header counts what is connected and what needs you. Claude connectors follow below.
-- **Google Calendar and Drive.** In Settings, Connections, Google, sign in with Google in your browser, as many accounts as you like, none tied to your Claude login. On a team member's Access tab, give Calendar or Drive on each account as Off, Read only or Can change. Drive covers the files the office makes and the files you share with it, and an event can get a Google Meet link. Inviting guests from outside your business follows the team member's email Sending choice: Can send invites them, Send on approval makes the event without them and asks you on Needs you, and Draft only makes it without them and tells Michael. For team members on Claude. A build without the app's Google key shows Google as not in this build.
+- **Google Calendar and Drive.** In Settings, Connections, Google, sign in with Google in your browser, as many accounts as you like, none tied to your Claude login. On a team member's Access tab, give Calendar or Drive on each account as Off, Read only or Can change. Drive covers the files the office makes and the files you share with it, and an event can get a Google Meet link or repeat, such as a weekly call. Inviting guests from outside your business follows the team member's email Sending choice: Can send invites them, Send on approval makes the event without them and asks you on Needs you, and Draft only makes it without them and tells Michael. The card says when the event is and whether it repeats, one approval covers every date, and Ask for changes brings you a corrected card. For team members on Claude. A build without the app's Google key shows Google as not in this build.
 - **Claude connectors.** Settings, Connections, Claude connectors lists every connector on your Claude account (HubSpot, Google Drive, Gmail, QuickBooks and the rest), read from Claude by itself. Each is off until you turn it on; then give it to the team members who need it on their Access tab. QuickBooks keeps Read only or Can make changes, and Oscar starts on and Read only. Your own Claude Code servers, plugin servers included, never reach the team.
 - **Integrations.** Add an outside service with a custom REST integration in Settings, Connections, Other services. Nobody has it until you give it to a team member on its Access tab, as Read only or Can change, and taking it away holds on the next call. The app keeps the key. A connection can hold one saved call: the team member sends only its words, and the app builds the request. For team members on Claude.
 - **Every team member's panel.** Profile first (the job, its folder and the instructions it works from), then Access (email, Google, Claude connectors, integrations and schedules), Messages as a day by day history, Memory as readable notes, and Work, its session live.
-- **Office, Tasks, Pulse, Who talks to whom.** Tabs in the top bar switch between the office, the whole task board, Pulse (what the office got done and what each team member costs, with ways to save that change nothing until you click Apply), and who talks to whom. Get featured in Pulse builds a case study page of your office in your own brand, for you to send us; it opens as a tab of its own. A file Michael names shows as a chip; open it, and Markdown, text, JSON, CSV and pictures get a tab of their own beside these. Word files show in a tab with their headings, lists and tables, and Excel, PowerPoint and PDF files show their words, each with Open in app for the file itself. A document a team member writes from an email or its attachment links the original file and the email. A team folder named on a card opens that folder.
+- **Office, Tasks, Pulse.** Tabs in the top bar switch between the office, the whole task board, and Pulse (what the office got done and what each team member costs, with ways to save that change nothing until you click Apply). Get featured in Pulse builds a case study page of your office in your own brand, for you to send us; it opens as a tab of its own. A file Michael names shows as a chip; open it, and Markdown, text, JSON, CSV and pictures get a tab of their own beside these. Word files show in a tab with their headings, lists and tables, and Excel, PowerPoint and PDF files show their words, each with Open in app for the file itself. A document a team member writes from an email or its attachment links the original file and the email. A team folder named on a card opens that folder.
 - **A fresh start without losing work.** A team member that has sat idle with a long conversation writes a handoff of anything unfinished, then starts fresh. You can bring the old conversation back.
 
 **Your business, known to everyone**
 - **Company profile.** Your business name, owner, address, hours, time zone, currency and more, given to every team member. Change it in Settings.
 - **Company knowledge.** Add your documents and policies in Memory & Knowledge: Word, Excel, PowerPoint, PDF, and scans or photos (on a Mac or a Windows PC). Every team member can search them by words, and by meaning when MemPalace is installed, so "money back" finds your refund policy. Open one to read or change it in your own app; when you save, the team searches the new version.
 - **Company foundations.** One document of what each job needs to know about your business, such as who you sell to or your financial year. When a team member's work needs an answer that is still empty, Michael asks you for it on Needs you, weekly until it is answered, and what you teach the team fills it in too. A list, such as your customers or every place money comes in and goes out, stays open until you save it as the whole list, and anything the team's work saw that is missing from it waits on its card for you to add, mark Not ours or decide later.
-- **Business dictionary.** What words mean in your business, how they relate and the rules that hold, built from what the team learns as it works. Each new item reaches you as a card on Needs you with why the team needs it, who said it and their exact words, and nothing goes in until you approve, edit, merge or reject it. The team works only from your approved copy. Add, rename, merge or retire items in Settings, Memory & Knowledge.
+- **Business dictionary.** What words mean in your business, how they relate and the rules that hold, built from what the team learns as it works. Each new item reaches you as a card on Needs you with why the team needs it, who said it and their exact words, and nothing goes in until you approve, edit, merge or reject it. The team works only from your approved copy. It has its own screen to approve new items one at a time, and to search, add, rename, merge or retire them. Read it as What happens when, House rules or a Handbook you can save as a PDF. Known words are underlined on your cards and in Michael's replies: click one for what it means here, or look any word up from the top bar.
 
 **Private folders**
 - Michael works in your business folder, and each team member works in its own folder inside it.
@@ -278,7 +279,7 @@ and signs you in where you can see it, or takes an Anthropic API key instead.
 **Also**
 - **Updates.** A new version downloads in the background and arrives as a card from Michael on Needs you, with Later and Restart to update (or Download, for an install that can't update itself). Nothing restarts until you click.
 - **Claude Code updates.** When Claude Code updates itself, team members already running stay on the old version until they restart. A "team upgrade ready" chip and note offer to close the office the safe way (everyone saves first) and reopen on the new version. Nothing restarts until you click.
-- **Two separate businesses.** Each business keeps its own settings, saved passwords and keys, files, history and, if you choose, its own Claude account. The business name in the top bar switches between them, closing the open office properly first, and Add a business sets up another while the open one keeps working. The business you are not in waits until you open it.
+- **Two separate businesses.** Each business keeps its own settings, saved passwords and keys, files, history and, if you choose, its own Claude account. The business name in the top bar switches between them, closing the open office properly first, and Add a business sets up another while the open one keeps working. The business you are not in waits until you open it; once it has been closed 4 hours, the business button shows what waits there and a reminder comes every 4 hours, which Remind me again in Settings pauses for that business.
 - **Backup and restore.** One file holds everything on this computer: every business, its team, memory, tasks, history, knowledge, settings and the team's folders, with saved passwords and keys locked by a backup password. Restore it on a new computer from Settings, General, or from the first setup screen.
 
 <div align="right">(<a href="#what-it-is">↑ back to top</a>)</div>
@@ -287,7 +288,8 @@ and signs you in where you can see it, or takes an Anthropic API key instead.
 
 ### What you need
 
-- A Mac with Apple Silicon or Intel, or a Windows 11 PC (x64).
+- A Mac with Apple Silicon or Intel, a Windows 11 PC (x64), or a Linux PC (x64) with Ubuntu 24.04,
+  Debian 13 or a system as new.
 - [Claude Code](https://claude.com/claude-code), signed in to your Claude plan. A Claude Max plan
   keeps the office running all day; smaller plans reach their usage limit during the day, and the
   office takes a break until it resets, while scheduled jobs still go out on time and wait in the
@@ -311,12 +313,23 @@ Setup takes it from there.
 **On Windows 11**
 
 1. Download the file ending in `-win-x64-setup.exe` from the same [latest release](https://github.com/agentvivekkumar/dontbemichael/releases/latest).
-2. Open it. The first time, Windows says **Windows protected your PC**. Click **More info**, then
-   **Run anyway**.
+2. Open it. The installer is signed by Vivek Kumar. While Windows is still getting to know a new
+   signature, it may say **Windows protected your PC**: click **More info**, check the publisher
+   reads Vivek Kumar, then click **Run anyway**.
 
-You only do step 2 once. Windows asks because this build is not yet signed with a Microsoft
-certificate. It runs on Windows 11 PCs with x64 processors; ARM PCs aren't supported. Linux will
-follow.
+You only do step 2 once. It runs on Windows 11 PCs with x64 processors; ARM PCs aren't supported.
+
+**On Linux**
+
+1. From the same [latest release](https://github.com/agentvivekkumar/dontbemichael/releases/latest),
+   download the file ending in `-linux-x86_64.deb` for Ubuntu or Debian, or the one ending in
+   `-linux-x86_64.AppImage` for other distributions.
+2. Open the `.deb` with your software installer, or run `sudo apt install ./` followed by its file
+   name. For the AppImage, make it executable with `chmod +x`, then run it; some systems need FUSE
+   (`libfuse2`) first.
+
+It needs an x86_64 machine with Ubuntu 24.04, Debian 13 or a system as new. On Ubuntu 23.10 and
+later the AppImage does not start; use the `.deb` there.
 
 ## Your data
 
@@ -326,18 +339,29 @@ follow.
 - **Only the Research team member goes online.** In every office, one team member, Pete unless
   you rename them, does the web research. Nobody else, Michael included, opens web pages, searches
   the web or reaches the internet from a command (on a Mac). Every message to them first passes a
-  trust layer that keeps out the kinds of data you mark private in Settings, Research & privacy,
+  trust layer that keeps out anything tying a person or business to something private, by your
+  choices in Settings, Research & privacy, and always passwords, card, bank and ID numbers,
   and their answers are cleaned of instructions before your team reads them. They see none of your
   files, and they are off until you turn them on. On Windows, they can still reach your office files.
-  Two exceptions: when you start your case study, the app reads your logo from your own website, and as
-  you type a street address, the app asks OpenStreetMap (Photon) for matching addresses, sending only
-  what you typed in that field.
+  The app itself reaches the web only for these: when you start your case study, it
+  reads your logo from your own website; as you type a street address, it asks OpenStreetMap (Photon) for matching
+  addresses, sending only what you typed in that field; once a week it sends the record of which
+  businesses run the office (below); and it files failure reports and checks for updates.
 - **A case study, only if you send it.** Pulse can build a case study page of your office for
   our website. It goes out only when you press Send, from your own mailbox, after you agree we may
   publish it and take it down if you ask. See [`TELEMETRY.md`](./TELEMETRY.md#case-studies-you-send-us).
-- **No usage data.** The app sends nothing about how you use it. Failures the developers can fix
-  in code (a crash, a team member stuck in a loop) are reported automatically, as fixed fields with
-  no names, messages or files, so they get fixed. See [`TELEMETRY.md`](./TELEMETRY.md).
+- **Which businesses run the office.** Don't Be Michael is 100% free. To justify the investment we
+  need to see interest and impact, so once a week the app tells us your business name, website,
+  city, state, country, kind of business, industry and what you do if you typed it. We keep it
+  in our PostHog account and never sell it. We may list your business by name, place, website and logo
+  on dontbemichael.com. To have your business removed, from the site and from our records, email
+  hello@dontbemichael.com. The owner's name and public email come with it, only so we can contact you
+  about the app; an office set up before we said so is asked first. See
+  [`TELEMETRY.md`](./TELEMETRY.md#which-businesses-run-the-office).
+- **No other usage data.** Beyond that record the app sends nothing about how you use it. Failures
+  the developers can fix in code (a crash, a team member stuck in a loop) are reported
+  automatically, as fixed fields with no names, messages or files, so they get fixed. See
+  [`TELEMETRY.md`](./TELEMETRY.md).
 
 ## For developers
 
@@ -404,5 +428,5 @@ The **source code** is licensed under the **MIT License**. See [`LICENSE`](./LIC
 
 ## Acknowledgements
 
-- Munder Difflin by Chaitanya G, for the inspiration. Don't Be Michael is a complete rewrite, built from the ground up so AI agents can run the everyday work of a small business.
+- Munder Difflin by Chaitanya G, for the inspiration. Don't Be Michael is largely rewritten, built so AI agents can run the everyday work of a small business.
 - [xterm.js](https://xtermjs.org/) · [node-pty](https://github.com/microsoft/node-pty) · [electron-vite](https://electron-vite.org/) · [CodeMirror](https://codemirror.net/) for the libraries this is built on.

@@ -2,21 +2,84 @@
   {
     "label": "Repositorio GitHub",
     "url": "https://github.com/Anil-matcha/suparagent",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Web oficial",
-    "url": "https://suparagent.ai",
-    "accessedAt": "2026-12-10"
+    "label": "README de la revisión",
+    "url": "https://github.com/Anil-matcha/suparagent/blob/d14648b5cea8439a2ffc1387c50bea9e71c27e8f/README.md",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "README",
-    "url": "https://github.com/Anil-matcha/suparagent#readme",
-    "accessedAt": "2026-12-10"
+    "label": "Licencia publicada",
+    "url": "https://github.com/Anil-matcha/suparagent/blob/d14648b5cea8439a2ffc1387c50bea9e71c27e8f/LICENSE",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Releases",
+    "label": "Publicaciones en GitHub",
     "url": "https://github.com/Anil-matcha/suparagent/releases",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/Anil-matcha/suparagent/commit/52a19a9237868535da80023732d6687c6f3cbf7c",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Comparación con 0.8.18",
+    "url": "https://github.com/Anil-matcha/suparagent/compare/v0.8.18...v0.8.19",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación v0.8.19",
+    "url": "https://github.com/Anil-matcha/suparagent/releases/tag/v0.8.19",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "scheduler_lock.py · L60",
+    "url": "https://github.com/Anil-matcha/suparagent/blob/d14648b5cea8439a2ffc1387c50bea9e71c27e8f/backend/app/core/scheduler_lock.py#L60",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "work_dispatcher.py · L290",
+    "url": "https://github.com/Anil-matcha/suparagent/blob/d14648b5cea8439a2ffc1387c50bea9e71c27e8f/backend/app/services/work_dispatcher.py#L290",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "WorkExecutionPanel.tsx · L76",
+    "url": "https://github.com/Anil-matcha/suparagent/blob/d14648b5cea8439a2ffc1387c50bea9e71c27e8f/frontend/components/chat/WorkExecutionPanel.tsx#L76",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "local_browser_server.py · L134",
+    "url": "https://github.com/Anil-matcha/suparagent/blob/d14648b5cea8439a2ffc1387c50bea9e71c27e8f/backend/app/computers/local_browser_server.py#L134",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "user_sandbox_service.py · L97",
+    "url": "https://github.com/Anil-matcha/suparagent/blob/d14648b5cea8439a2ffc1387c50bea9e71c27e8f/backend/app/services/user_sandbox_service.py#L97",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "local_approval_broker.py · L137",
+    "url": "https://github.com/Anil-matcha/suparagent/blob/d14648b5cea8439a2ffc1387c50bea9e71c27e8f/backend/app/services/local_approval_broker.py#L137",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "agent_memory.py · L286",
+    "url": "https://github.com/Anil-matcha/suparagent/blob/d14648b5cea8439a2ffc1387c50bea9e71c27e8f/backend/app/services/agent_memory.py#L286",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Reporte en GitHub #206",
+    "url": "https://github.com/Anil-matcha/suparagent/issues/206",
+    "kind": "issue",
+    "accessedAt": "2026-12-26"
   }
 ]

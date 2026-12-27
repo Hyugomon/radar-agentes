@@ -5,9 +5,9 @@
 - **Licencia**: Apache-2.0
 - **Tipo de licencia**: Open source · **Uso / Precio**: Gratis
 - **Lenguaje**: Python
-- **Estrellas**: 5883 · **Forks**: 643
-- **Último push**: 2026-12-10T19:15:59Z · **Última release**: 2026-12-10
-- **Revisado**: 2026-12-10 · **Confianza**: 76/100
+- **Estrellas**: 5927 · **Forks**: 652
+- **Último push**: 2026-12-22T23:38:24Z · **Última release**: 2026-12-19
+- **Revisado**: 2026-12-26 · **Confianza**: 75/100
 - **Tipo**: agent · **Categoría**: teams
 
 ## Qué es
@@ -16,115 +16,110 @@ Equipo ejecutivo open source (ahora bajo ForeactLabs) con una voz unificada, mem
 
 > Un equipo ejecutivo de agentes.
 
-## Nota de verificación
-
-Revisión v0.7.4–v0.7.7 y README actual (ForeactLabs/OpenExecutive): documenta memoria episódica en SQLite, scheduler propio con página Schedule, control de navegador Chrome por extensión, canales corporativos y workflows en segundo plano. Computadora propia sigue en falso (usa el Chrome del usuario, no una VM/terminal propia).
-
 ## Release revisada
 
-- **Tag**: [v0.8.5](https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.5)
-- **Fecha**: 2026-12-10 (hace 0 días)
-- **Estado**: activo · **Releases en 90 días**: 10
-- **Revisado**: 2026-12-10 · **Fuente**: releases.atom
+- **Tag**: [v0.8.8](https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.8)
+- **Fecha**: 2026-12-19 (hace 7 días)
+- **Estado**: activo · **Releases en 90 días**: 40
+- **Revisado**: 2026-12-26 · **Fuente**: GitHub Releases (REST)
 
-**Qué trae**: v0.7.8–v0.8.5 (7 releases): puerta única de delegación con entrenamiento, tarjetas de alerta con Undo y conversación directa, hand-over de navegador en segundo plano, compartición de artefactos, páginas de memoria por tema, resúmenes semanales y respuestas en tópicos de Telegram.
+**Qué trae**: Ajusta los recordatorios, filtra los avisos que realmente requieren intervención y vincula los trabajos Python con su turno.
 
-**Impacto en la ficha**: Sube a 80.35 S (+1.95): Computadora 62→66, Producto 70→73, Capacidad 82→84, Autonomía 78→80 y Memoria 84→86.
+**Impacto en la ficha**: Recalificación de 80.25 a 78.55 (-1.70). Incluye el cambio de criterio y la evidencia disponible.
 
-> 0.8.5 (2026-12-10) Fixed integrations: answer Telegram topic messages in their topic ( #1266 ) ( c02b2df )
+## Historial de versiones revisadas (2026-12-10 → 2026-12-26)
 
-## Historial de versiones revisadas (2026-11-23 → 2026-12-10)
+- **Base previa**: `v0.8.5` · **Publicaciones detectadas**: 3
 
-- **Base previa**: `v0.7.7` · **Nuevas versiones revisadas**: 7
+- [`v0.8.8`](https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.8) (2026-12-19)
+- [`v0.8.7`](https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.7) (2026-12-14)
+- [`v0.8.6`](https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.6) (2026-12-13)
 
-- [`v0.8.5`](https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.5) (2026-12-10) — 0.8.5 (2026-12-10) Fixed integrations: answer Telegram topic messages in their topic ( #1266 ) ( c02b2df )
-- [`v0.8.4`](https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.4) (2026-12-09) — 0.8.4 (2026-12-09) Added briefing: let people choose weekly summaries instead of daily ( #1264 ) ( ade812a ) browser: set a slider, date or time field in one step ( #1223 ) ( fffa724 ) memory: make topic pages the way into what it k...
-- [`v0.8.3`](https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.3) (2026-12-05) — 0.8.3 (2026-12-05) Added artifacts: share a document with a teammate ( #1208 ) ( 70fc5e0 ) browser: leave a chat's hand-over in the background, open it on request ( #1183 ) ( 9255fea ) browser: let a follow-up someone set for themse...
-- [`v0.8.2`](https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.2) (2026-12-03) — 0.8.2 (2026-12-03) Added alerts: cards say what they are for, clear once read and carry on in their chat ( #1118 ) ( 6b56203 ) alerts: say why a card is there and clear a document card once opened ( #1114 ) ( 318beac ) alerts: title...
-- [`v0.8.1`](https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.1) (2026-12-01) — 0.8.1 (2026-12-01) Added alerts: talk with the Executive on a card ( #1052 ) ( ad834c3 ) briefing: learn from a person's own mail once, when they connect it ( #1041 ) ( b03891d ) briefing: retell only what moved and send teammates a...
-- [`v0.8.0`](https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.0) (2026-11-27) — 0.8.0 (2026-11-26) ⚠ BREAKING CHANGES delegation: send as you through the one gate, with one In training ( #986 ) Added briefing: offer a few real steps on Home with I can also take on ( #985 ) ( aa4627d ) briefing: tidy waiting ste...
-- [`v0.7.8`](https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.7.8) (2026-11-24) — 0.7.8 (2026-11-24) Added alerts: tidy up Needs you on its own, each with why and Undo ( #969 ) ( 663881a ) chat: give a chat turn one web search budget ( #963 ) ( da12e5a ) delegation: let every email card go from the Executive, and...
+## Revisión de código y uso
 
-## Evidencia de la investigación
+Código examinado en [v0.8.8 · 217957cb](https://github.com/ForeactLabs/OpenExecutive/commit/217957cba650cd9090799bcf15699feff8a04226) del 2026-12-19.
+La nota anterior del 2026-12-10 fue **80.25**. La nueva es **78.55**. El cambio incluye la revisión de criterios.
+
+| Dimensión | Antes | Ahora | Qué se comprobó |
+|---|---:|---:|---|
+| Autonomía | 80 | **83** | Busca trabajos a la espera de resultados y limita los intentos para reanudarlos. Respeta la pausa del ejecutivo. [Código · L393](https://github.com/ForeactLabs/OpenExecutive/blob/217957cba650cd9090799bcf15699feff8a04226/packages/core/openexecutive/workflows/resumer.py#L393) |
+| Bots y equipo | 90 | **81** | Reúne revisores por especialidad y completa el comité si faltan perfiles. Las decisiones se concentran en el ejecutivo. [Código · L64](https://github.com/ForeactLabs/OpenExecutive/blob/217957cba650cd9090799bcf15699feff8a04226/packages/core/openexecutive/orchestrator/committee.py#L64) |
+| Interfaz | 73 | **78** | La solicitud incluye un enlace para seguir la ejecución y un estado visible durante la espera. [Código · L45](https://github.com/ForeactLabs/OpenExecutive/blob/217957cba650cd9090799bcf15699feff8a04226/packages/ui/src/lib/approvals.ts#L45) |
+| Uso de PC | 66 | **62** | Encola pasos del navegador y recibe capturas por una conexión intermediaria. No acredité control general de aplicaciones nativas. [Código · L229](https://github.com/ForeactLabs/OpenExecutive/blob/217957cba650cd9090799bcf15699feff8a04226/packages/core/openexecutive/browser/relay.py#L229) |
+
+## Experiencias y reportes públicos
+
+- [Reporte en GitHub #661](https://github.com/ForeactLabs/OpenExecutive/issues/661) (2026-10-30, cerrado al corte). Una prueba con Gemini 3 y OpenRouter encontró que el flujo terminaba tras la primera herramienta. El informe se cerró en octubre.
+
+No se identificó una reseña externa de uso suficientemente concreta. La valoración se apoya en el código y la evidencia disponible.
+
+## Evidencia por pilar
 
 ### ✅ Identidad
-  - “**Prompt caching** — The system prompt is structured so the Executive persona, company profile, and knowledge index are cached separately (up to 85% cache hit rate after the first few turns).” — https://github.com/SenteLabsAI/OpenExecutive#readme
-  - “Invite the bot with `bot` + `applications.commands` scopes 4.” — https://openexecutive.ai
-  - “Five scoring dimensions (persona coherence, domain accuracy, company context utilization, routing quality, actionability) are each rated 1–5.” — https://github.com/SenteLabsAI/OpenExecutive#readme
+  - [Un ejecutivo central coordina revisores especializados.](https://github.com/ForeactLabs/OpenExecutive/blob/217957cba650cd9090799bcf15699feff8a04226/README.md)
 
 ### ❌ Computadora propia
-  - “# Start everything make dev ``` **Trying it on your own computer needs no sign-in setup.** While `AUTH_GOOGLE_ID` and `AUTH_OIDC_ISSUER` are blank, `make dev` uses local login: the web app only accepts connections from this computer, you click **Open**, and you are the owner.” — https://openexecutive.ai
-  - “Note that > `make stop` uses `lsof` and has no Windows equivalent; stop the two dev > servers from their own terminals instead.” — https://openexecutive.ai
-  - “**For contributors not using `make`:** ```bash cd packages/core uv sync uv run uvicorn openexecutive.api.main:app --reload --port 8000 # In a second terminal cd packages/ui npm install npm run dev ``` `uv run` executes inside the project's virtualenv without activating it, so these commands are the same on macOS, Linux and Windows.” — https://openexecutive.ai
+  - Evidencia insuficiente para marcar este pilar.
 
 ### ✅ Memoria
-  - “The next session opens with a `<past_decisions>` block so the Executive remembers what it recommended last month.” — https://github.com/SenteLabsAI/OpenExecutive#readme
-  - “Then it makes the person's own changes inside Open Executive (alerts, open loops, follow-ups, the watch list, goals, decision outcomes, remembered facts and the company profile), each under the same permissions as in the web app.” — https://openexecutive.ai
-  - “Out of the box it supports spend approval thresholds, integration with corporate knowledge systems, and defined governance for how it interacts with human colleagues and other AI systems.” — https://github.com/SenteLabsAI/OpenExecutive#readme
-  - “Episodic memory — After every response, a background claude-haiku-5-5 pass extracts key decisions, initiatives, and advice into SQLite.” — https://github.com/ForeactLabs/OpenExecutive#readme
+  - [Reúne hechos, cálculos, lecciones, notas y habilidades por persona.](https://github.com/ForeactLabs/OpenExecutive/blob/217957cba650cd9090799bcf15699feff8a04226/packages/core/openexecutive/memory/changes.py#L212)
 
 ### ✅ Rutinas
-  - “Beyond Q&A, the system maintains episodic memory of past decisions and initiatives across sessions, and a built-in scheduler can proactively surface follow-ups and time-sensitive actions.” — https://github.com/SenteLabsAI/OpenExecutive#readme
-  - “**Scheduler** — A built-in job runner claims due actions via `UPDATE … RETURNING` to prevent double-firing.” — https://github.com/SenteLabsAI/OpenExecutive#readme
-  - “The API must run as a single instance; do not horizontally scale it without gating the scheduler first.” — https://github.com/SenteLabsAI/OpenExecutive#readme
-  - “Scheduler — A built-in job runner claims due actions via UPDATE … RETURNING to prevent double-firing.” — https://github.com/ForeactLabs/OpenExecutive#readme
+  - [Flujos reanudables con pausa y límite de intentos](https://github.com/ForeactLabs/OpenExecutive/blob/217957cba650cd9090799bcf15699feff8a04226/README.md)
 
 ### ✅ Apps reales
-  - “It meets people where they already work, with integrations for Slack, Discord, Telegram, Google Chat, email, Google Workspace, Microsoft 365 (Outlook mail and calendar, OneDrive), Notion, Confluence and any MCP-compatible AI tool, with more on the roadmap.” — https://github.com/SenteLabsAI/OpenExecutive#readme
-  - “Google Workspace Microsoft 365 Slack Microsoft Teams Google Chat Discord Telegram Confluence Use it from your AI apps Ask your Executive from Claude, ChatGPT and other apps that support MCP.” — https://openexecutive.ai
-  - “The Executive then keeps private, dated notes of what they said, in chat where it can confirm it's them (the web app signed in, their own Slack or Discord, Telegram with a webhook secret) and in Act as me replies they send.” — https://github.com/SenteLabsAI/OpenExecutive#readme
-  - “With the Open Executive extension in Chrome, it looks at the page you're on, clicks, types, fills in forms and opens pages until the job is done.” — https://github.com/ForeactLabs/OpenExecutive#readme
+  - [Encola pasos del navegador y recibe capturas por una conexión intermediaria. No acredité control general de aplicaciones nativas.](https://github.com/ForeactLabs/OpenExecutive/blob/217957cba650cd9090799bcf15699feff8a04226/packages/core/openexecutive/browser/relay.py#L229)
 
 ### ✅ Coordinación
-  - “Multi-agent routing leans heavily on tool use, so pick a model that's strong at it (e.g.” — https://openexecutive.ai
-  - “To invite your team, or to run it on a server or with `make docker`, set up Google or SSO sign-in by filling in the `AUTH_*` block (see [docs/auth.md](docs/auth.md) for the Google Cloud Console and SSO steps).” — https://openexecutive.ai
-  - “Needs you: approve the $4,200 vendor invoice from Northwind Over the $2,000 limit you set for Operations Approve Ask why Works where your team already works Autonomy You choose how much it does on its own Two ways it works.” — https://openexecutive.ai
+  - [Reúne revisores por especialidad y completa el comité si faltan perfiles. Las decisiones se concentran en el ejecutivo.](https://github.com/ForeactLabs/OpenExecutive/blob/217957cba650cd9090799bcf15699feff8a04226/packages/core/openexecutive/orchestrator/committee.py#L64)
 
 ### ✅ Aprobaciones
-  - “While a domain is being reviewed its content is withheld from the Executive, so the UI confirms the count before it starts.” — https://github.com/SenteLabsAI/OpenExecutive#readme
-  - “Out of the box it supports spend approval thresholds, integration with corporate knowledge systems, and defined governance for how it interacts with human colleagues and other AI systems.” — https://github.com/SenteLabsAI/OpenExecutive#readme
-  - “The Executive then keeps private, dated notes of what they said, in chat where it can confirm it's them (the web app signed in, their own Slack or Discord, Telegram with a webhook secret) and in Act as me replies they send.” — https://github.com/SenteLabsAI/OpenExecutive#readme
+  - [Alerta con identidad de quien aprueba](https://github.com/ForeactLabs/OpenExecutive/blob/217957cba650cd9090799bcf15699feff8a04226/packages/ui/src/lib/approvals.ts#L45)
 
 ### ✅ Desatendido
-  - “**Episodic memory** — After every response, a background `claude-haiku-5-5` pass extracts key decisions, initiatives, and advice into SQLite.” — https://github.com/SenteLabsAI/OpenExecutive#readme
-  - “workflows: run background passes in one loop with no step count (#923)” — https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.7.7
+  - [Busca trabajos a la espera de resultados y limita los intentos para reanudarlos. Respeta la pausa del ejecutivo.](https://github.com/ForeactLabs/OpenExecutive/blob/217957cba650cd9090799bcf15699feff8a04226/packages/core/openexecutive/workflows/resumer.py#L393)
 
 ## Puntuación
 
-Grok Score: **80.25** · Tier **S** · ADN **82**
+Grok Score: **78.55** · Tier **A** · ADN **82**
 
-- **capacidad**: 84/100
-- **autonomia**: 80/100
-- **computadora**: 66/100
-- **memoria**: 86/100
-- **rutinas**: 82/100
-- **equipo**: 90/100
-- **confianza**: 90/100
-- **producto**: 73/100
+- **Capacidad** · 80/100
+- **Autonomía** · 83/100
+- **Uso de PC** · 62/100
+- **Memoria** · 81/100
+- **Rutinas** · 84/100
+- **Bots y equipo** · 81/100
+- **Control y permisos** · 85/100
+- **Interfaz** · 78/100
 
 ## Fortalezas
 
-- Ocho agentes especialistas coordinados bajo una única persona ejecutiva, con roles y gobernanza definidos
-- Integraciones amplias con suites corporativas y herramientas MCP, poco habituales en proyectos abiertos
-- Modo 'Act as me' con revisión humana y umbrales de gasto antes de acciones sensibles
+- Encaja bien con procesos que requieren dictamen y aprobación antes de ejecutarse.
 
 ## Lo que le falta / riesgos
 
-- Arquitectura FastAPI + Next.js pesada para el trabajo que realiza, con sobrecoste de orquestación
-- Depende de la extensión Chrome abierta en el navegador de la persona; no tiene máquina/VM propia
-- Proyecto de pocos meses, sin despliegues empresariales públicos que validen la gobernanza
+- La compatibilidad del modelo y la extensión de navegador condicionan los flujos más largos.
 
-## Comparación con el listón
+## Perfil, rutinas y control
 
-Se posiciona frente a asistentes ejecutivos como Lindy o agentes multi-rol tipo CrewAI montados a mano, pero le falta la computadora persistente y la autonomía de Grok Bot.
+Ejecutivo con memoria episódica y revisores. Flujos reanudables con pausa y límite de intentos. Alerta con identidad de quien aprueba.
 
 ## Fuentes consultadas
 
-- [Repositorio GitHub](https://github.com/ForeactLabs/OpenExecutive) · consultado 2026-12-10
-- [Web oficial](https://openexecutive.ai) · consultado 2026-12-10
-- [README](https://github.com/ForeactLabs/OpenExecutive#readme) · consultado 2026-12-10
-- [Releases](https://github.com/ForeactLabs/OpenExecutive/releases) · consultado 2026-12-10
+- [Repositorio GitHub](https://github.com/ForeactLabs/OpenExecutive) · consultado 2026-12-26
+- [README de la revisión](https://github.com/ForeactLabs/OpenExecutive/blob/217957cba650cd9090799bcf15699feff8a04226/README.md) · consultado 2026-12-26
+- [Licencia publicada](https://github.com/ForeactLabs/OpenExecutive/blob/217957cba650cd9090799bcf15699feff8a04226/LICENSE) · consultado 2026-12-26
+- [Publicaciones en GitHub](https://github.com/ForeactLabs/OpenExecutive/releases) · consultado 2026-12-26
+- [Rama principal al corte](https://github.com/ForeactLabs/OpenExecutive/commit/f35f807942098dc1b0f663c5b2143e3c2b139811) · consultado 2026-12-26
+- [Publicación v0.8.8](https://github.com/ForeactLabs/OpenExecutive/releases/tag/v0.8.8) · consultado 2026-12-26
+- [resumer.py · L393](https://github.com/ForeactLabs/OpenExecutive/blob/217957cba650cd9090799bcf15699feff8a04226/packages/core/openexecutive/workflows/resumer.py#L393) · consultado 2026-12-26
+- [committee.py · L64](https://github.com/ForeactLabs/OpenExecutive/blob/217957cba650cd9090799bcf15699feff8a04226/packages/core/openexecutive/orchestrator/committee.py#L64) · consultado 2026-12-26
+- [approvals.ts · L45](https://github.com/ForeactLabs/OpenExecutive/blob/217957cba650cd9090799bcf15699feff8a04226/packages/ui/src/lib/approvals.ts#L45) · consultado 2026-12-26
+- [relay.py · L229](https://github.com/ForeactLabs/OpenExecutive/blob/217957cba650cd9090799bcf15699feff8a04226/packages/core/openexecutive/browser/relay.py#L229) · consultado 2026-12-26
+- [approvals.py · L133](https://github.com/ForeactLabs/OpenExecutive/blob/217957cba650cd9090799bcf15699feff8a04226/packages/core/openexecutive/alerts/approvals.py#L133) · consultado 2026-12-26
+- [Reporte en GitHub #661](https://github.com/ForeactLabs/OpenExecutive/issues/661) · consultado 2026-12-26
+- [changes.py · L212](https://github.com/ForeactLabs/OpenExecutive/blob/217957cba650cd9090799bcf15699feff8a04226/packages/core/openexecutive/memory/changes.py#L212) · consultado 2026-12-26
 
 ---
 
-_Investigación documental: README del repositorio, web oficial, releases y snapshot previo del pipeline. No se instaló ni se probó el producto en una tarea real. Las citas son literales de las fuentes enlazadas._
+_Revisión editorial estática de una muestra de código, documentación y experiencias públicas. Los hallazgos están resumidos. No se instalaron los agentes ni se midió una tasa de éxito._

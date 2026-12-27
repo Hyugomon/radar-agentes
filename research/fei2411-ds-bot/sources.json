@@ -2,16 +2,84 @@
   {
     "label": "Repositorio GitHub",
     "url": "https://github.com/Fei-Craft/DS-Bot",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "README",
-    "url": "https://github.com/Fei-Craft/DS-Bot#readme",
-    "accessedAt": "2026-12-10"
+    "label": "README de la revisión",
+    "url": "https://github.com/Fei-Craft/DS-Bot/blob/5287dc8654a4c1dbf2342aa6241e7943c5b40340/README.md",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Releases",
+    "label": "Licencia publicada",
+    "url": "https://github.com/Fei-Craft/DS-Bot/blob/5287dc8654a4c1dbf2342aa6241e7943c5b40340/LICENSE",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicaciones en GitHub",
     "url": "https://github.com/Fei-Craft/DS-Bot/releases",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/Fei-Craft/DS-Bot/commit/e818174f1d48b06150989ee21239c2ed5bf05e66",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación v0.4.16-alpha.12",
+    "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.16-alpha.12",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Última estable localizada",
+    "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.15",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "schedules.js · L414",
+    "url": "https://github.com/Fei-Craft/DS-Bot/blob/5287dc8654a4c1dbf2342aa6241e7943c5b40340/ds-bot/src/host/schedules.js#L414",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "handoffs.js · L1268",
+    "url": "https://github.com/Fei-Craft/DS-Bot/blob/5287dc8654a4c1dbf2342aa6241e7943c5b40340/ds-bot/src/host/handoffs.js#L1268",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "subagent-viewer.js · L60",
+    "url": "https://github.com/Fei-Craft/DS-Bot/blob/5287dc8654a4c1dbf2342aa6241e7943c5b40340/app/ui/src/subagent-viewer.js#L60",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "browser.js · L165",
+    "url": "https://github.com/Fei-Craft/DS-Bot/blob/5287dc8654a4c1dbf2342aa6241e7943c5b40340/ds-bot/src/host/browser.js#L165",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "approvals.js · L798",
+    "url": "https://github.com/Fei-Craft/DS-Bot/blob/5287dc8654a4c1dbf2342aa6241e7943c5b40340/ds-bot/src/host/approvals.js#L798",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "memory.js · L522",
+    "url": "https://github.com/Fei-Craft/DS-Bot/blob/5287dc8654a4c1dbf2342aa6241e7943c5b40340/ds-bot/src/host/memory.js#L522",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "computer.js · L758",
+    "url": "https://github.com/Fei-Craft/DS-Bot/blob/5287dc8654a4c1dbf2342aa6241e7943c5b40340/ds-bot/src/client/computer.js#L758",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Reporte en GitHub #4751",
+    "url": "https://github.com/Fei-Craft/DS-Bot/issues/4751",
+    "kind": "issue",
+    "accessedAt": "2026-12-26"
   }
 ]

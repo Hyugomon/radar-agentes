@@ -2,21 +2,72 @@
   {
     "label": "Repositorio GitHub",
     "url": "https://github.com/rowboatlabs/rowboat",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Web oficial",
-    "url": "https://www.rowboatlabs.com",
-    "accessedAt": "2026-12-10"
+    "label": "README de la revisión",
+    "url": "https://github.com/rowboatlabs/rowboat/blob/02131a1b91a28533cebd3266481cbbf48460c82a/README.md",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "README",
-    "url": "https://github.com/rowboatlabs/rowboat#readme",
-    "accessedAt": "2026-12-10"
+    "label": "Licencia publicada",
+    "url": "https://github.com/rowboatlabs/rowboat/blob/02131a1b91a28533cebd3266481cbbf48460c82a/LICENSE",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Releases",
+    "label": "Publicaciones en GitHub",
     "url": "https://github.com/rowboatlabs/rowboat/releases",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/rowboatlabs/rowboat/commit/26b3103997da136486f0ccf9d92923daab350e1f",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación v1.1.5",
+    "url": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.5",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Última estable localizada",
+    "url": "https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.4",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "scheduler.ts · L83",
+    "url": "https://github.com/rowboatlabs/rowboat/blob/02131a1b91a28533cebd3266481cbbf48460c82a/apps/x/packages/core/src/background-tasks/scheduler.ts#L83",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "sub-agent-block.tsx · L19",
+    "url": "https://github.com/rowboatlabs/rowboat/blob/02131a1b91a28533cebd3266481cbbf48460c82a/apps/x/apps/renderer/src/components/sub-agent-block.tsx#L19",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "approval-card.ts · L14",
+    "url": "https://github.com/rowboatlabs/rowboat/blob/02131a1b91a28533cebd3266481cbbf48460c82a/apps/harbor/packages/server/src/core/approval-card.ts#L14",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "browser.ts · L94",
+    "url": "https://github.com/rowboatlabs/rowboat/blob/02131a1b91a28533cebd3266481cbbf48460c82a/apps/x/packages/core/src/runtime/tools/domains/browser.ts#L94",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "memory.ts · L22",
+    "url": "https://github.com/rowboatlabs/rowboat/blob/02131a1b91a28533cebd3266481cbbf48460c82a/apps/x/packages/core/src/runtime/tools/domains/memory.ts#L22",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "DEV · experiencia de un contribuidor",
+    "url": "https://dev.to/kielltampubolon/three-prs-to-rowboat-in-24-hours-one-of-them-taught-me-more-than-the-others-48cb",
+    "kind": "context",
+    "accessedAt": "2026-12-26"
   }
 ]

@@ -1,87 +1,875 @@
 {
-  "repo": "nightly-labs/openbot",
-  "source": "releases.atom",
-  "checked_at": "2026-12-10",
+  "repo": "openbot-hub/openbot",
+  "source": "GitHub REST",
+  "checked_at": "2026-12-26",
   "entries": [
     {
-      "tag": "v0.88.0",
-      "title": "v0.88.0",
-      "date": "2026-12-10",
-      "url": "https://github.com/nightly-labs/openbot/releases/tag/v0.88.0",
+      "tag": "v0.96.7",
+      "date": "2026-12-26",
       "pre": false,
-      "note": "OpenBot v0.88.0"
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.96.7",
+      "published_at": "2026-12-26T22:00:02Z"
+    },
+    {
+      "tag": "v0.96.6",
+      "date": "2026-12-26",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.96.6",
+      "published_at": "2026-12-26T18:20:47Z"
+    },
+    {
+      "tag": "remote-desktop-runtime-ab016f9c475435544eeceab738c7790f0cfd3e0a1ed1b1a30ed9904f13dc4bba",
+      "date": "2026-12-26",
+      "pre": true,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/remote-desktop-runtime-ab016f9c475435544eeceab738c7790f0cfd3e0a1ed1b1a30ed9904f13dc4bba",
+      "published_at": "2026-12-26T06:28:13Z"
+    },
+    {
+      "tag": "remote-desktop-runtime-2a987ce6c66667e4730f6a897df58df9c615883653f1e4cd8cc83297bb557d15",
+      "date": "2026-12-26",
+      "pre": true,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/remote-desktop-runtime-2a987ce6c66667e4730f6a897df58df9c615883653f1e4cd8cc83297bb557d15",
+      "published_at": "2026-12-26T02:06:08Z"
+    },
+    {
+      "tag": "v0.96.5",
+      "date": "2026-12-25",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.96.5",
+      "published_at": "2026-12-25T16:51:13Z"
+    },
+    {
+      "tag": "v0.96.4",
+      "date": "2026-12-25",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.96.4",
+      "published_at": "2026-12-25T09:37:51Z"
+    },
+    {
+      "tag": "v0.96.3",
+      "date": "2026-12-25",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.96.3",
+      "published_at": "2026-12-25T01:03:27Z"
+    },
+    {
+      "tag": "remote-desktop-runtime-da136638e4388628272c34443a97c6aef7551a1a3e9d9444b024e7e0f9543411",
+      "date": "2026-12-24",
+      "pre": true,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/remote-desktop-runtime-da136638e4388628272c34443a97c6aef7551a1a3e9d9444b024e7e0f9543411",
+      "published_at": "2026-12-24T22:18:02Z"
+    },
+    {
+      "tag": "v0.96.2",
+      "date": "2026-12-24",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.96.2",
+      "published_at": "2026-12-24T20:59:54Z"
+    },
+    {
+      "tag": "android-v1.4.19",
+      "date": "2026-12-24",
+      "pre": true,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/android-v1.4.19",
+      "published_at": "2026-12-24T08:51:48Z"
+    },
+    {
+      "tag": "remote-desktop-runtime-9b08d83d692692eaa04302f44e5bf884b5a00bdc60999346bb21be644e7306e6",
+      "date": "2026-12-24",
+      "pre": true,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/remote-desktop-runtime-9b08d83d692692eaa04302f44e5bf884b5a00bdc60999346bb21be644e7306e6",
+      "published_at": "2026-12-24T00:58:43Z"
+    },
+    {
+      "tag": "remote-desktop-runtime-e8633d043384660e1791986b81e0e9ba5aeb5f1f71d86efb10974ea71654766b",
+      "date": "2026-12-24",
+      "pre": true,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/remote-desktop-runtime-e8633d043384660e1791986b81e0e9ba5aeb5f1f71d86efb10974ea71654766b",
+      "published_at": "2026-12-24T00:33:37Z"
+    },
+    {
+      "tag": "remote-desktop-runtime-6329028317e5b6e2685c14660bb384fb07960fbb1a1924312f72f801a149e063",
+      "date": "2026-12-23",
+      "pre": true,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/remote-desktop-runtime-6329028317e5b6e2685c14660bb384fb07960fbb1a1924312f72f801a149e063",
+      "published_at": "2026-12-23T18:10:09Z"
+    },
+    {
+      "tag": "remote-desktop-runtime-333e12b70cda0fbeda9bbe768be655b1263a3edc927f7240fd7ff0712ff52757",
+      "date": "2026-12-23",
+      "pre": true,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/remote-desktop-runtime-333e12b70cda0fbeda9bbe768be655b1263a3edc927f7240fd7ff0712ff52757",
+      "published_at": "2026-12-23T11:23:54Z"
+    },
+    {
+      "tag": "v0.95.0",
+      "date": "2026-12-22",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.95.0",
+      "published_at": "2026-12-22T21:13:55Z"
+    },
+    {
+      "tag": "android-v1.4.18",
+      "date": "2026-12-22",
+      "pre": true,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/android-v1.4.18",
+      "published_at": "2026-12-22T08:54:34Z"
+    },
+    {
+      "tag": "v0.94.0",
+      "date": "2026-12-21",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.94.0",
+      "published_at": "2026-12-21T23:25:52Z"
+    },
+    {
+      "tag": "v0.93.0",
+      "date": "2026-12-21",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.93.0",
+      "published_at": "2026-12-21T15:59:18Z"
+    },
+    {
+      "tag": "v0.92.0",
+      "date": "2026-12-17",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.92.0",
+      "published_at": "2026-12-17T21:35:46Z"
+    },
+    {
+      "tag": "v0.91.1",
+      "date": "2026-12-17",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.91.1",
+      "published_at": "2026-12-17T08:37:26Z"
+    },
+    {
+      "tag": "v0.90.0",
+      "date": "2026-12-15",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.90.0",
+      "published_at": "2026-12-15T20:39:00Z"
+    },
+    {
+      "tag": "v0.89.0",
+      "date": "2026-12-13",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.89.0",
+      "published_at": "2026-12-13T15:18:08Z"
+    },
+    {
+      "tag": "v0.88.0",
+      "date": "2026-12-11",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.88.0",
+      "published_at": "2026-12-11T00:25:26Z"
     },
     {
       "tag": "v0.87.0",
-      "title": "OpenBot v0.87.0",
-      "date": "2026-12-09",
-      "url": "https://github.com/nightly-labs/openbot/releases/tag/v0.87.0",
+      "date": "2026-12-08",
       "pre": false,
-      "note": "What's Changed Tell the agent the latest skill revision when revise_skill refuses it by @Sniezka1927 in #25886 Open the ChatGPT page from OpenBot when a Windows user adds an account by @Sniezka1927 in #25939 Read Bitwarden logins when a login has an empty website row by @Sniezka1927 in #25943 Count skills that ACP agents read with a shell command by @Sniezka1927 in #25946 Attach files from drives that Windows' native realpath cannot resolve by @Sniezka1927 in #25973 Treat the Gemini \"network issue\" error as a connection failure by @Sniezka1927 in #26007 Show Codex and Claude models whose id has a space by @Sniezka1927 in #26023 Read Gemini usage when Gemini is idle and has no reading by @Sniezka1927 in #26107 Clear the Signal rebalance home sg by @NorbertBodziony in #26096 Let an owner or admin turn on agent credits with Allow on the phone by @NorbertBodziony in #26103 Add the Hevy app t"
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.87.0",
+      "published_at": "2026-12-08T20:44:14Z"
     },
     {
       "tag": "v0.86.1",
-      "title": "OpenBot v0.86.1",
       "date": "2026-12-08",
-      "url": "https://github.com/nightly-labs/openbot/releases/tag/v0.86.1",
       "pre": false,
-      "note": "What's Changed build(nix): install OpenBot 0.86.0 by @github-actions[bot] in #25686 Record the database schema for OpenBot 0.86.0 by @NorbertBodziony in #25685 Set SIGNIN_D1_MODE to shadow in production by @NorbertBodziony in #24992 Stop the go-away reconnect loop of waiting desktop clients by @NorbertBodziony in #25812 Connect WhatsApp agents with an API key, and keep the linked device as legacy by @Sniezka1927 in #25814 Keep agent lists working when a queued message is missing by @Sniezka1927 in #25837 release: prepare v0.86.1 by @Sniezka1927 in #25847 Full Changelog : v0.86.0...v0.86.1"
-    },
-    {
-      "tag": "mobile-build/ios/1.4.17/49/f6e601e9d88634ced498d3f5277c5984c669382b",
-      "title": "mobile-build/ios/1.4.17/49/f6e601e9d88634ced498d3f5277c5984c669382b",
-      "date": "2026-12-08",
-      "url": "https://github.com/nightly-labs/openbot/releases/tag/mobile-build%2Fios%2F1.4.17%2F49%2Ff6e601e9d88634ced498d3f5277c5984c669382b",
-      "pre": false,
-      "note": "Show download progress on file preview buttons for joined server file…"
-    },
-    {
-      "tag": "mobile-build/android/1.4.17/42/301a4fcc83f9e27aa3c170d860ce2d0b8c0f2d4b",
-      "title": "mobile-build/android/1.4.17/42/301a4fcc83f9e27aa3c170d860ce2d0b8c0f2d4b: Upload the Wear OS bundle to the wear:internal track (#26480)",
-      "date": "2026-12-08",
-      "url": "https://github.com/nightly-labs/openbot/releases/tag/mobile-build%2Fandroid%2F1.4.17%2F42%2F301a4fcc83f9e27aa3c170d860ce2d0b8c0f2d4b",
-      "pre": false,
-      "note": "Google Play refused wear:qa with \"Track not found: wear:qa\" in the 1.4.16 and 1.4.17 Android release runs (46878947670, 46898953862, 48108346997). The phone lane uploads to the track \"internal\", and a form factor track is \":\", so the Wear OS internal track is wear:internal. Co-authored-by: Claude Opus 5.5 noreply@anthropic.com"
-    },
-    {
-      "tag": "mobile-build/android/1.4.17/41/301a4fcc83f9e27aa3c170d860ce2d0b8c0f2d4b",
-      "title": "mobile-build/android/1.4.17/41/301a4fcc83f9e27aa3c170d860ce2d0b8c0f2d4b: Let agents try to solve a CAPTCHA before a takeover (#26410)",
-      "date": "2026-12-08",
-      "url": "https://github.com/nightly-labs/openbot/releases/tag/mobile-build%2Fandroid%2F1.4.17%2F41%2F301a4fcc83f9e27aa3c170d860ce2d0b8c0f2d4b",
-      "pre": false,
-      "note": "Let agents try to solve a CAPTCHA before a takeover Before, every CAPTCHA that the one checkbox click did not pass stopped the task until the user took over the browser, and a routine stopped at the same check on each run. Now the agent tries to solve the check from a screenshot on a task that the user asked for, also in a routine. It asks for a takeover (in a routine, a report) after 3 tries that fail or when a screenshot is refused. It sends no page data to a solver service. Blocks stay reports. Fixes #11161 Fixes #7323 Fixes #9984 Fixes #16925 Fixes #26131 Limit a CAPTCHA try to the puzzle itself The agent now picks images, moves a slider, or types the characters in the picture, and never types other data that the page asks for. A page that poses as a check cannot get account data this way. The snapshot text also says that a routine tries first, and that a model that cannot see the pi"
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.86.1",
+      "published_at": "2026-12-08T02:16:14Z"
     },
     {
       "tag": "v0.86.0",
-      "title": "OpenBot v0.86.0",
       "date": "2026-12-07",
-      "url": "https://github.com/nightly-labs/openbot/releases/tag/v0.86.0",
       "pre": false,
-      "note": "What's Changed Add Codex accounts with an API key and list the models of the key by @NorbertBodziony in #24257 Give invalid_time for a restore time before the time index of the object by @NorbertBodziony in #24232 Fill the session token directory in production by @NorbertBodziony in #24284 Add a local 10x scale step test of the account Worker by @NorbertBodziony in #24305 Limit dictation threads to the processor count by @Sniezka1927 in #24322 build(nix): install OpenBot 0.85.0 by @github-actions[bot] in #24326 Add Claude and Gemini accounts with an API key by @NorbertBodziony in #24307 Add the v0.85.0 released database schema by @NorbertBodziony in #24330 Keep the extension sign-in request list in the AccountLive object by @NorbertBodziony in #24320 Cache Signal homes and chat routes per location in the account Worker by @NorbertBodziony in #24325 Serve the host list from a copy in the "
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.86.0",
+      "published_at": "2026-12-07T18:35:56Z"
     },
     {
       "tag": "v0.85.0",
-      "title": "OpenBot v0.85.0",
-      "date": "2026-12-06",
-      "url": "https://github.com/nightly-labs/openbot/releases/tag/v0.85.0",
+      "date": "2026-12-05",
       "pre": false,
-      "note": "What's Changed Give openbot-ci-4 6 big CI slots by @Sniezka1927 in #23304 Open the full sign-in link from the device-code dialog by @Sniezka1927 in #23320 Keep closed question cards in task threads by @Sniezka1927 in #21140 Keep the phone agent list order while a finger is on it by @nrb-dev in #23201 Stretch an agent bubble with a Markdown table to its wide width by @Sniezka1927 in #22991 Remove unused OpenBot images on Docker instance hosts by @Sniezka1927 in #23328 Translate the Vault screens into Portuguese by @Sniezka1927 in #22319 Connect the phone app to servers without a hidden web view by @nrb-dev in #23322 Import the logins of a NordPass CSV export into the Vault by @Sniezka1927 in #21705 Remove a stale sent message copy from the end of a phone agent chat by @nrb-dev in #23315 Show chat pictures over 2 MB in the web app by @Sniezka1927 in #22433 Explain a server error from an MC"
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.85.0",
+      "published_at": "2026-12-05T18:43:41Z"
     },
     {
       "tag": "v0.84.0",
-      "title": "OpenBot v0.84.0",
-      "date": "2026-12-05",
-      "url": "https://github.com/nightly-labs/openbot/releases/tag/v0.84.0",
+      "date": "2026-12-04",
       "pre": false,
-      "note": "What's Changed Let a CI runner host use another Ubuntu mirror and document openbot-ci-4 by @Sniezka1927 in #22678 Find used translation keys from one set of code literals in i18n:check by @Sniezka1927 in #22691 Make agent charts more reliable and less expensive by @NorbertBodziony in #22696 build(nix): install OpenBot 0.83.0 by @github-actions[bot] in #22716 Add one command to install and check a CI runner host, and a capacity model by @Sniezka1927 in #22715 Keep the Signal handoff linked while the new slot reads a large state by @NorbertBodziony in #22730 Give each Contabo pool machine its own display name by @Sniezka1927 in #22726 Count token failures in the CI slot backoff and never let systemd give up a slot by @Sniezka1927 in #22733 Retry the upgrade check agent while its custom agent shows not installed by @NorbertBodziony in #22701 Copy the charts workspace manifest into the Signa"
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.84.0",
+      "published_at": "2026-12-04T17:09:10Z"
     },
     {
       "tag": "remote-desktop-runtime-bbb899936a79699677c324f1fbb6501bcb23c2a7e2609bfec77a02760aaabe74",
-      "title": "Remote desktop runtime bbb899936a79699677c324f1fbb6501bcb23c2a7e2609bfec77a02760aaabe74",
       "date": "2026-12-04",
-      "url": "https://github.com/nightly-labs/openbot/releases/tag/remote-desktop-runtime-bbb899936a79699677c324f1fbb6501bcb23c2a7e2609bfec77a02760aaabe74",
+      "pre": true,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/remote-desktop-runtime-bbb899936a79699677c324f1fbb6501bcb23c2a7e2609bfec77a02760aaabe74",
+      "published_at": "2026-12-04T10:38:05Z"
+    },
+    {
+      "tag": "v0.83.0",
+      "date": "2026-12-03",
       "pre": false,
-      "note": "Pinned Sunshine and Moonlight Web runtime for OpenBot. This prerelease is not an OpenBot application update."
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.83.0",
+      "published_at": "2026-12-03T20:17:57Z"
+    },
+    {
+      "tag": "v0.82.0",
+      "date": "2026-12-02",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.82.0",
+      "published_at": "2026-12-02T15:33:08Z"
+    },
+    {
+      "tag": "v0.81.3",
+      "date": "2026-11-30",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.81.3",
+      "published_at": "2026-11-30T07:17:50Z"
+    },
+    {
+      "tag": "v0.81.2",
+      "date": "2026-11-29",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.81.2",
+      "published_at": "2026-11-29T14:59:58Z"
+    },
+    {
+      "tag": "android-v1.4.15",
+      "date": "2026-11-28",
+      "pre": true,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/android-v1.4.15",
+      "published_at": "2026-11-28T20:05:23Z"
+    },
+    {
+      "tag": "v0.81.1",
+      "date": "2026-11-28",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.81.1",
+      "published_at": "2026-11-28T11:06:22Z"
+    },
+    {
+      "tag": "v0.81.0",
+      "date": "2026-11-27",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.81.0",
+      "published_at": "2026-11-27T22:00:18Z"
+    },
+    {
+      "tag": "v0.80.0",
+      "date": "2026-11-26",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.80.0",
+      "published_at": "2026-11-26T18:28:50Z"
+    },
+    {
+      "tag": "android-v1.4.14",
+      "date": "2026-11-26",
+      "pre": true,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/android-v1.4.14",
+      "published_at": "2026-11-26T09:05:31Z"
+    },
+    {
+      "tag": "v0.79.0",
+      "date": "2026-11-25",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.79.0",
+      "published_at": "2026-11-25T22:36:06Z"
+    },
+    {
+      "tag": "v0.78.0",
+      "date": "2026-11-24",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.78.0",
+      "published_at": "2026-11-24T17:33:10Z"
+    },
+    {
+      "tag": "android-v1.4.13",
+      "date": "2026-11-24",
+      "pre": true,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/android-v1.4.13",
+      "published_at": "2026-11-24T08:53:46Z"
+    },
+    {
+      "tag": "v0.77.0",
+      "date": "2026-11-23",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.77.0",
+      "published_at": "2026-11-23T17:41:24Z"
+    },
+    {
+      "tag": "v0.76.1",
+      "date": "2026-11-21",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.76.1",
+      "published_at": "2026-11-21T20:21:15Z"
+    },
+    {
+      "tag": "v0.76.0",
+      "date": "2026-11-21",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.76.0",
+      "published_at": "2026-11-21T18:21:48Z"
+    },
+    {
+      "tag": "v0.75.0",
+      "date": "2026-11-20",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.75.0",
+      "published_at": "2026-11-20T16:17:39Z"
+    },
+    {
+      "tag": "android-v1.4.12",
+      "date": "2026-11-20",
+      "pre": true,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/android-v1.4.12",
+      "published_at": "2026-11-20T09:13:27Z"
+    },
+    {
+      "tag": "v0.74.0",
+      "date": "2026-11-19",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.74.0",
+      "published_at": "2026-11-19T17:51:46Z"
+    },
+    {
+      "tag": "v0.73.0",
+      "date": "2026-11-18",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.73.0",
+      "published_at": "2026-11-18T16:32:13Z"
+    },
+    {
+      "tag": "android-v1.4.11",
+      "date": "2026-11-18",
+      "pre": true,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/android-v1.4.11",
+      "published_at": "2026-11-18T09:45:03Z"
+    },
+    {
+      "tag": "v0.72.0",
+      "date": "2026-11-16",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.72.0",
+      "published_at": "2026-11-16T23:44:14Z"
+    },
+    {
+      "tag": "remote-desktop-runtime-1a675ecdf05e7b581279162ec3ffc3fb235681acceb48450aaeb9421d43b1d2c",
+      "date": "2026-11-15",
+      "pre": true,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/remote-desktop-runtime-1a675ecdf05e7b581279162ec3ffc3fb235681acceb48450aaeb9421d43b1d2c",
+      "published_at": "2026-11-15T05:48:43Z"
+    },
+    {
+      "tag": "v0.71.0",
+      "date": "2026-11-14",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.71.0",
+      "published_at": "2026-11-14T14:33:43Z"
+    },
+    {
+      "tag": "v0.70.0",
+      "date": "2026-11-13",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.70.0",
+      "published_at": "2026-11-13T14:45:46Z"
+    },
+    {
+      "tag": "android-v1.4.9",
+      "date": "2026-11-13",
+      "pre": true,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/android-v1.4.9",
+      "published_at": "2026-11-13T10:25:22Z"
+    },
+    {
+      "tag": "v0.69.0",
+      "date": "2026-11-12",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.69.0",
+      "published_at": "2026-11-12T15:02:00Z"
+    },
+    {
+      "tag": "v0.68.0",
+      "date": "2026-11-11",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.68.0",
+      "published_at": "2026-11-11T17:09:01Z"
+    },
+    {
+      "tag": "v0.67.1",
+      "date": "2026-11-10",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.67.1",
+      "published_at": "2026-11-10T22:50:46Z"
+    },
+    {
+      "tag": "v0.67.0",
+      "date": "2026-11-10",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.67.0",
+      "published_at": "2026-11-10T21:01:11Z"
+    },
+    {
+      "tag": "v0.66.0",
+      "date": "2026-11-09",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.66.0",
+      "published_at": "2026-11-09T17:06:21Z"
+    },
+    {
+      "tag": "v0.65.0",
+      "date": "2026-11-08",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.65.0",
+      "published_at": "2026-11-08T06:05:11Z"
+    },
+    {
+      "tag": "v0.64.0",
+      "date": "2026-11-07",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.64.0",
+      "published_at": "2026-11-07T15:29:37Z"
+    },
+    {
+      "tag": "v0.63.0",
+      "date": "2026-11-06",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.63.0",
+      "published_at": "2026-11-06T13:40:14Z"
+    },
+    {
+      "tag": "v0.62.0",
+      "date": "2026-11-05",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.62.0",
+      "published_at": "2026-11-05T15:16:25Z"
+    },
+    {
+      "tag": "v0.61.0",
+      "date": "2026-11-04",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.61.0",
+      "published_at": "2026-11-04T17:49:27Z"
+    },
+    {
+      "tag": "remote-desktop-runtime-fbe06961a9b2fa374c077a56c3354f1f7ab6a18dd672b9d4586cf1b5636f6d7b",
+      "date": "2026-11-04",
+      "pre": true,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/remote-desktop-runtime-fbe06961a9b2fa374c077a56c3354f1f7ab6a18dd672b9d4586cf1b5636f6d7b",
+      "published_at": "2026-11-04T13:50:47Z"
+    },
+    {
+      "tag": "v0.60.0",
+      "date": "2026-11-03",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.60.0",
+      "published_at": "2026-11-03T19:19:20Z"
+    },
+    {
+      "tag": "v0.59.0",
+      "date": "2026-11-02",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.59.0",
+      "published_at": "2026-11-02T18:30:23Z"
+    },
+    {
+      "tag": "v0.58.0",
+      "date": "2026-11-01",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.58.0",
+      "published_at": "2026-11-01T15:31:21Z"
+    },
+    {
+      "tag": "v0.57.0",
+      "date": "2026-10-31",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.57.0",
+      "published_at": "2026-10-31T18:23:12Z"
+    },
+    {
+      "tag": "v0.56.0",
+      "date": "2026-10-30",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.56.0",
+      "published_at": "2026-10-30T22:57:41Z"
+    },
+    {
+      "tag": "remote-desktop-runtime-ec62decaa9803abc6e1bd5fd9fddebae0aa5cac4540348d0d62229d1a37b3bb0",
+      "date": "2026-10-30",
+      "pre": true,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/remote-desktop-runtime-ec62decaa9803abc6e1bd5fd9fddebae0aa5cac4540348d0d62229d1a37b3bb0",
+      "published_at": "2026-10-30T12:16:37Z"
+    },
+    {
+      "tag": "remote-desktop-runtime-ca6e047fd2699a188637774514182db3d29eaacbb490a218333947de87f52793",
+      "date": "2026-10-30",
+      "pre": true,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/remote-desktop-runtime-ca6e047fd2699a188637774514182db3d29eaacbb490a218333947de87f52793",
+      "published_at": "2026-10-30T11:17:14Z"
+    },
+    {
+      "tag": "v0.54.0",
+      "date": "2026-10-29",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.54.0",
+      "published_at": "2026-10-29T14:47:49Z"
+    },
+    {
+      "tag": "v0.53.2",
+      "date": "2026-10-28",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.53.2",
+      "published_at": "2026-10-28T22:38:31Z"
+    },
+    {
+      "tag": "v0.53.1",
+      "date": "2026-10-28",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.53.1",
+      "published_at": "2026-10-28T21:04:11Z"
+    },
+    {
+      "tag": "v0.53.0",
+      "date": "2026-10-28",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.53.0",
+      "published_at": "2026-10-28T18:14:37Z"
+    },
+    {
+      "tag": "remote-desktop-runtime-0f10ee1a5ffb9cf64cc3459c3fe07c2b9786b9adfc7ecce4b59b635d60855848",
+      "date": "2026-10-28",
+      "pre": true,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/remote-desktop-runtime-0f10ee1a5ffb9cf64cc3459c3fe07c2b9786b9adfc7ecce4b59b635d60855848",
+      "published_at": "2026-10-28T12:38:20Z"
+    },
+    {
+      "tag": "v0.52.1",
+      "date": "2026-10-27",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.52.1",
+      "published_at": "2026-10-27T18:06:59Z"
+    },
+    {
+      "tag": "v0.52.0",
+      "date": "2026-10-27",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.52.0",
+      "published_at": "2026-10-27T13:53:51Z"
+    },
+    {
+      "tag": "v0.51.1",
+      "date": "2026-10-26",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.51.1",
+      "published_at": "2026-10-26T16:26:20Z"
+    },
+    {
+      "tag": "v0.51.0",
+      "date": "2026-10-26",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.51.0",
+      "published_at": "2026-10-26T15:14:46Z"
+    },
+    {
+      "tag": "v0.50.0",
+      "date": "2026-10-25",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.50.0",
+      "published_at": "2026-10-25T14:13:57Z"
+    },
+    {
+      "tag": "v0.49.0",
+      "date": "2026-10-24",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.49.0",
+      "published_at": "2026-10-24T09:28:30Z"
+    },
+    {
+      "tag": "remote-desktop-runtime-6bfa627e04a26e6c53d0417d0b1e26f7396d9f069239d0b0d288fe869a77d101",
+      "date": "2026-10-24",
+      "pre": true,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/remote-desktop-runtime-6bfa627e04a26e6c53d0417d0b1e26f7396d9f069239d0b0d288fe869a77d101",
+      "published_at": "2026-10-24T08:36:35Z"
+    },
+    {
+      "tag": "v0.48.2",
+      "date": "2026-10-23",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.48.2",
+      "published_at": "2026-10-23T14:49:54Z"
+    },
+    {
+      "tag": "v0.48.1",
+      "date": "2026-10-22",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.48.1",
+      "published_at": "2026-10-22T18:42:14Z"
+    },
+    {
+      "tag": "v0.48.0",
+      "date": "2026-10-22",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.48.0",
+      "published_at": "2026-10-22T16:26:37Z"
+    },
+    {
+      "tag": "v0.47.1",
+      "date": "2026-10-21",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.47.1",
+      "published_at": "2026-10-21T15:12:54Z"
+    },
+    {
+      "tag": "v0.47.0",
+      "date": "2026-10-21",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.47.0",
+      "published_at": "2026-10-21T11:45:11Z"
+    },
+    {
+      "tag": "v0.46.0",
+      "date": "2026-10-20",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.46.0",
+      "published_at": "2026-10-20T20:00:10Z"
+    },
+    {
+      "tag": "v0.45.0",
+      "date": "2026-10-20",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.45.0",
+      "published_at": "2026-10-20T15:10:20Z"
+    },
+    {
+      "tag": "v0.44.3",
+      "date": "2026-10-19",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.44.3",
+      "published_at": "2026-10-19T15:39:02Z"
+    },
+    {
+      "tag": "v0.44.2",
+      "date": "2026-10-19",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.44.2",
+      "published_at": "2026-10-19T11:53:33Z"
+    },
+    {
+      "tag": "v0.44.1",
+      "date": "2026-10-19",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.44.1",
+      "published_at": "2026-10-19T10:59:39Z"
+    },
+    {
+      "tag": "v0.43.0",
+      "date": "2026-10-17",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.43.0",
+      "published_at": "2026-10-17T12:09:42Z"
+    },
+    {
+      "tag": "v0.42.0",
+      "date": "2026-10-16",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.42.0",
+      "published_at": "2026-10-16T13:06:34Z"
+    },
+    {
+      "tag": "v0.41.0",
+      "date": "2026-10-16",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.41.0",
+      "published_at": "2026-10-16T11:30:09Z"
+    },
+    {
+      "tag": "v0.40.0",
+      "date": "2026-10-15",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.40.0",
+      "published_at": "2026-10-15T16:05:45Z"
+    },
+    {
+      "tag": "v0.39.1",
+      "date": "2026-10-14",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.39.1",
+      "published_at": "2026-10-14T15:28:01Z"
+    },
+    {
+      "tag": "v0.39.0",
+      "date": "2026-10-14",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.39.0",
+      "published_at": "2026-10-14T12:16:46Z"
+    },
+    {
+      "tag": "v0.38.2",
+      "date": "2026-10-13",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.38.2",
+      "published_at": "2026-10-13T15:22:25Z"
+    },
+    {
+      "tag": "v0.38.1",
+      "date": "2026-10-13",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.38.1",
+      "published_at": "2026-10-13T11:21:11Z"
+    },
+    {
+      "tag": "v0.38.0",
+      "date": "2026-10-12",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.38.0",
+      "published_at": "2026-10-12T14:55:47Z"
+    },
+    {
+      "tag": "v0.37.0",
+      "date": "2026-10-11",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.37.0",
+      "published_at": "2026-10-11T12:17:33Z"
+    },
+    {
+      "tag": "v0.36.0",
+      "date": "2026-10-10",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.36.0",
+      "published_at": "2026-10-10T20:05:13Z"
+    },
+    {
+      "tag": "v0.35.2",
+      "date": "2026-10-10",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.35.2",
+      "published_at": "2026-10-10T17:32:01Z"
+    },
+    {
+      "tag": "v0.35.1",
+      "date": "2026-10-10",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.35.1",
+      "published_at": "2026-10-10T16:33:29Z"
+    },
+    {
+      "tag": "v0.35.0",
+      "date": "2026-10-10",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.35.0",
+      "published_at": "2026-10-10T14:08:24Z"
+    },
+    {
+      "tag": "v0.34.1",
+      "date": "2026-10-09",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.34.1",
+      "published_at": "2026-10-09T17:07:16Z"
+    },
+    {
+      "tag": "v0.34.0",
+      "date": "2026-10-09",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.34.0",
+      "published_at": "2026-10-09T15:14:55Z"
+    },
+    {
+      "tag": "remote-desktop-runtime-44482c62cb605693ca1b753a7763e0f090457eafde09d89b169a19b221e0ab99",
+      "date": "2026-10-08",
+      "pre": true,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/remote-desktop-runtime-44482c62cb605693ca1b753a7763e0f090457eafde09d89b169a19b221e0ab99",
+      "published_at": "2026-10-08T10:24:50Z"
+    },
+    {
+      "tag": "v0.33.0",
+      "date": "2026-10-07",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.33.0",
+      "published_at": "2026-10-07T22:29:26Z"
+    },
+    {
+      "tag": "v0.32.0",
+      "date": "2026-10-07",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.32.0",
+      "published_at": "2026-10-07T20:01:20Z"
+    },
+    {
+      "tag": "v0.31.0",
+      "date": "2026-10-07",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.31.0",
+      "published_at": "2026-10-07T16:27:36Z"
+    },
+    {
+      "tag": "v0.30.0",
+      "date": "2026-10-05",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.30.0",
+      "published_at": "2026-10-05T17:21:21Z"
+    },
+    {
+      "tag": "v0.29.0",
+      "date": "2026-10-02",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.29.0",
+      "published_at": "2026-10-02T16:46:44Z"
+    },
+    {
+      "tag": "v0.28.0",
+      "date": "2026-10-02",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.28.0",
+      "published_at": "2026-10-02T13:59:50Z"
+    },
+    {
+      "tag": "v0.27.0",
+      "date": "2026-10-01",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.27.0",
+      "published_at": "2026-10-01T13:05:26Z"
+    },
+    {
+      "tag": "v0.26.0",
+      "date": "2026-09-30",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.26.0",
+      "published_at": "2026-09-30T10:00:09Z"
+    },
+    {
+      "tag": "v0.25.2",
+      "date": "2026-09-29",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.25.2",
+      "published_at": "2026-09-29T19:03:39Z"
+    },
+    {
+      "tag": "remote-desktop-runtime-f4354fbf4cb43ae955fe388107834fd80c5f97fa17c7fc04e4c2b4f329475816",
+      "date": "2026-09-29",
+      "pre": true,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/remote-desktop-runtime-f4354fbf4cb43ae955fe388107834fd80c5f97fa17c7fc04e4c2b4f329475816",
+      "published_at": "2026-09-29T16:36:51Z"
+    },
+    {
+      "tag": "v0.25.1",
+      "date": "2026-09-29",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.25.1",
+      "published_at": "2026-09-29T14:20:52Z"
+    },
+    {
+      "tag": "v0.24.0",
+      "date": "2026-09-28",
+      "pre": false,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.24.0",
+      "published_at": "2026-09-28T17:29:48Z"
+    },
+    {
+      "tag": "remote-desktop-runtime-29cff66db32af6debc1ff179dd754e953c6fb750b5155e17015cd7e54e66eb78",
+      "date": "2026-09-28",
+      "pre": true,
+      "url": "https://github.com/openbot-hub/openbot/releases/tag/remote-desktop-runtime-29cff66db32af6debc1ff179dd754e953c6fb750b5155e17015cd7e54e66eb78",
+      "published_at": "2026-09-28T16:06:42Z"
     }
   ]
 }

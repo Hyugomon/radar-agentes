@@ -1,5 +1,5 @@
 <template>
-  <div class="container">
+  <div v-if="agent" class="container">
     <div class="agent-hero">
       <div class="crumbs">
         <NuxtLink to="/">Ranking</NuxtLink> <span>/</span> <span>{{ agent.catLabel }}</span>
@@ -16,7 +16,7 @@
             <span class="tag">#{{ agent.rank }} del ranking</span>
             <a v-if="agent.website" class="tag" :href="agent.website" target="_blank" rel="noopener">Web ↗</a>
             <a v-if="agent.repo" class="tag" :href="agent.repo" target="_blank" rel="noopener">Repo ↗</a>
-            <a v-if="agent.researchUrl" class="tag" :href="agent.researchUrl" target="_blank" rel="noopener">Dossier ↗</a>
+            <a v-if="agent.researchUrl" class="tag" :href="agent.researchUrl" target="_blank" rel="noopener">Dossier ↓</a>
             <NuxtLink class="tag" :to="`/versus?retador=${agent.slug}`">⚔️ Versus</NuxtLink>
           </div>
         </div>
@@ -32,14 +32,14 @@
               />
             </svg>
             <div class="gauge__val">
-              <b>{{ agent.total.toFixed(1) }}</b>
+              <b>{{ agent.total.toFixed(2) }}</b>
               <span>Grok Score</span>
             </div>
           </div>
           <span class="tier tier--lg" :class="`tier--${agent.tier}`">{{ agent.tier }}</span>
           <div class="kvrow"><span>ADN</span><b>{{ Math.round(agent.agency) }}/{{ agent.agency_max }}</b></div>
           <div class="kvrow"><span>Gap vs Grok</span><b>{{ gap.toFixed(1) }} pts</b></div>
-          <div class="kvrow"><span>Confianza</span><b>{{ agent.confidence }}/100</b></div>
+          <div class="kvrow"><span>Confianza editorial</span><b>{{ agent.confidence }}/100</b></div>
           <div class="kvrow"><span>Siguiente tier</span><b>{{ agent.next_tier ? `${agent.next_tier} (−${agent.delta_next?.toFixed(1)})` : '—' }}</b></div>
         </aside>
       </div>
@@ -53,40 +53,45 @@
 
 <script setup lang="ts">
 const route = useRoute()
-const { data, error } = await useFetch(`/api/agent/${route.params.slug}`)
+const { data, error, refresh } = await useFetch(`/api/agent/${route.params.slug}`)
 
 if (error.value || !data.value) {
   throw createError({ statusCode: 404, statusMessage: 'Repo no encontrado', fatal: true })
 }
 
-const agent = (data.value as any).agent
-const meta = (data.value as any).meta
-const ringColor = computed(() => agent.total >= 85 ? 'var(--good)' : agent.total >= 65 ? 'var(--accent)' : 'var(--t-D)')
-const gap = computed(() => Math.max(0, Number(meta.reference?.score || 0) - agent.total))
+useRadarRefresh(() => data.value?.version, async () => {
+  await refresh()
+  if (!data.value) await navigateTo('/')
+})
+const agent = computed(() => data.value?.agent)
+const meta = computed(() => data.value?.meta)
+const ringColor = computed(() => agent.value!.total >= 85 ? 'var(--good)' : agent.value!.total >= 65 ? 'var(--accent)' : 'var(--t-D)')
+const gap = computed(() => Math.max(0, Number(meta.value.reference?.score || 0) - agent.value!.total))
 
-useHead({
-  title: `${agent.full_name} — Tier ${agent.tier} · ${agent.total.toFixed(1)} Grok Score`,
+const siteUrl = useRuntimeConfig().public.siteUrl
+useHead(() => agent.value ? {
+  title: `${agent.value!.full_name} — Tier ${agent.value!.tier} · ${agent.value!.total.toFixed(2)} Grok Score`,
   meta: [
-    { name: 'description', content: `${agent.full_name}: ${String(agent.summary || agent.tagline).slice(0, 155)}` },
-    { property: 'og:title', content: `${agent.full_name} — Tier ${agent.tier}` },
-    { property: 'og:description', content: `ADN ${Math.round(agent.agency)}/100 · ${agent.total.toFixed(1)} Grok Score en el Radar de Agentes IA.` },
-    { property: 'og:url', content: `${useRuntimeConfig().public.siteUrl}/agente/${agent.slug}` }
+    { name: 'description', content: `${agent.value!.full_name}: ${String(agent.value!.summary || agent.value!.tagline).slice(0, 155)}` },
+    { property: 'og:title', content: `${agent.value!.full_name} — Tier ${agent.value!.tier}` },
+    { property: 'og:description', content: `ADN ${Math.round(agent.value!.agency)}/100 · ${agent.value!.total.toFixed(2)} Grok Score en el Radar de Agentes IA.` },
+    { property: 'og:url', content: `${siteUrl}/agente/${agent.value!.slug}` }
   ],
-  link: [{ rel: 'canonical', href: `${useRuntimeConfig().public.siteUrl}/agente/${agent.slug}` }],
+  link: [{ rel: 'canonical', href: `${siteUrl}/agente/${agent.value!.slug}` }],
   script: [
     {
       type: 'application/ld+json',
       innerHTML: JSON.stringify({
         '@context': 'https://schema.org',
         '@type': 'SoftwareApplication',
-        name: agent.full_name,
-        description: agent.summary || agent.tagline,
+        name: agent.value!.full_name,
+        description: agent.value!.summary || agent.value!.tagline,
         applicationCategory: 'BusinessApplication',
-        operatingSystem: agent.platforms?.join(', ') || 'Web',
-        url: agent.website,
+        operatingSystem: agent.value!.platforms?.join(', ') || 'Web',
+        url: agent.value!.website,
         aggregateRating: {
           '@type': 'AggregateRating',
-          ratingValue: agent.total,
+          ratingValue: agent.value!.total,
           bestRating: 100,
           worstRating: 0,
           ratingCount: 1
@@ -94,5 +99,5 @@ useHead({
       })
     }
   ]
-})
+} : {})
 </script>

@@ -1,12 +1,13 @@
 /**
  * Genera data/agents.json desde research/index.json.
  *
- * Regla: SOLO repos open source. Grok Bot es la referencia conceptual (cerrado)
+ * Repos públicos con avisos para licencias restringidas. Grok Bot es la referencia conceptual (cerrado)
  * y no entra al ranking. Los frameworks/SDKs tampoco entran.
  *
  * Ejecutar: node scripts/build-products.mjs
  */
 import { readFileSync, writeFileSync } from 'node:fs'
+import { DIMENSIONS, RUBRIC, BANDS } from './agent-review.mjs'
 import { fileURLToPath } from 'node:url'
 import { dirname, join } from 'node:path'
 
@@ -14,17 +15,6 @@ const __dirname = dirname(fileURLToPath(import.meta.url))
 const root = join(__dirname, '..')
 const research = JSON.parse(readFileSync(join(root, 'research', 'index.json'), 'utf8'))
 const OUT = join(root, 'data', 'agents.json')
-
-const DIMENSIONS = [
-  { key: 'capacidad', label: 'Capacidad', hint: 'Qué puede hacer de verdad: tareas largas, herramientas, apps, voz, archivos.', weight: 0.15 },
-  { key: 'autonomia', label: 'Autonomía', hint: 'Cuánto trabaja sin ti: planifica, corrige y sigue en segundo plano.', weight: 0.15 },
-  { key: 'computadora', label: 'Computadora', hint: 'Entorno propio persistente: navegador, terminal, archivos y apps reales.', weight: 0.15 },
-  { key: 'memoria', label: 'Memoria', hint: 'Contexto que sobrevive a la conversación: preferencias, archivos, aprendizajes.', weight: 0.10 },
-  { key: 'rutinas', label: 'Rutinas', hint: 'Skills y trabajo programado o por evento, sin que se lo pidas cada vez.', weight: 0.10 },
-  { key: 'equipo', label: 'Equipo', hint: 'Varios bots con rol propio que se pasan trabajo y coordinan.', weight: 0.10 },
-  { key: 'confianza', label: 'Confianza', hint: 'Aprobaciones, permisos, límites y control sobre lo irreversible.', weight: 0.10 },
-  { key: 'producto', label: 'Producto', hint: 'Facilidad de uso, canales, estabilidad, precio y soporte.', weight: 0.15 }
-]
 
 const PILLARS = [
   { key: 'identidad', label: 'Identidad', hint: 'El bot tiene nombre y rol propio; no es solo un chat.', weight: 10 },
@@ -79,12 +69,12 @@ const rows = (research.projects || []).map((p) => {
   const tier = tierFor(total)
   const next = nextTierFor(total)
   const catLabel = CAT_LABEL[p.category] || 'Agente open source'
-  const maturity = maturityFor(p)
+  const maturity = p.maturity || maturityFor(p)
   const setup = p.setup || 'moderate'
-  const researchUrl = `https://github.com/Hyugomon/radar-agentes/tree/main/research/${p.slug}`
+  const researchUrl = p.review ? `/api/dossier/${p.slug}` : p.researchUrl || `https://github.com/Hyugomon/radar-agentes/tree/main/research/${p.slug}`
   const sources = [
     ...(p.sources || []),
-    { label: 'Dossier de investigación', url: researchUrl, accessedAt: p.judged_day }
+    ...(!p.review ? [{ label: 'Dossier de investigación', url: researchUrl, accessedAt: p.judged_day }] : [])
   ]
   return {
     id: p.slug,
@@ -97,7 +87,7 @@ const rows = (research.projects || []).map((p) => {
     url: p.website || p.repo,
     website: p.website || p.repo,
     repo: p.repo,
-    docs: p.repo,
+    docs: p.docs || p.repo,
     researchUrl,
     category: p.category,
     catLabel,
@@ -124,6 +114,10 @@ const rows = (research.projects || []).map((p) => {
     agency: p.agency,
     confidence: p.confidence,
     dimensions: p.dimensions,
+    review: p.review,
+    name: p.name,
+    evidence: p.evidence,
+    verificationNote: p.verificationNote,
     pillars: p.pillars,
     pillars_detail: PILLARS.map(pillar => ({ ...pillar, on: !!p.pillars?.[pillar.key] })),
     agency_max: PILLARS.reduce((sum, pillar) => sum + pillar.weight, 0),
@@ -145,7 +139,7 @@ const rows = (research.projects || []).map((p) => {
     last_release_tag: p.last_release_tag || null,
     last_release_url: p.last_release_url || p.repo || null,
     last_release_days: p.last_release_days ?? null,
-    releases_90: p.releases_90 ?? (p.releases_recent || []).length,
+    releases_90: p.releases_90 === undefined ? (p.releases_recent || []).length : p.releases_90,
     releases_recent: p.releases_recent || [],
     release_status: p.release_status || '',
     release_source: p.release_source || '',
@@ -190,6 +184,8 @@ const payload = {
       note: 'Producto cerrado. No compite en este ranking: es el listón contra el que se miden los repos open source.'
     },
     dimensions: DIMENSIONS,
+    rubric: RUBRIC,
+    bands: BANDS,
     pillars: PILLARS,
     agency_max: PILLARS.reduce((sum, pillar) => sum + pillar.weight, 0),
     tiers: TIERS,
@@ -200,15 +196,16 @@ const payload = {
     ],
     calibration: [
       { band: '92-100', verdict: 'el listón', text: 'Grok Bot (cerrado): varios bots, computadora propia, memoria, rutinas, apps reales y aprobaciones.' },
-      { band: '80-91', verdict: 'casi Grok', text: 'Open source muy completo; le falta una pieza o algo de acabado para igualar el listón.' },
-      { band: '70-79', verdict: 'excelente', text: 'Producto serio que hace trabajo real, con una carencia clara frente a Grok Bot.' },
+      { band: '80-91', verdict: 'casi Grok', text: 'Cobertura amplia y mecanismos concretos de control y recuperación.' },
+      { band: '70-79', verdict: 'excelente', text: 'Resuelve tareas amplias, con límites visibles en ciertas áreas.' },
       { band: '60-69', verdict: 'bueno', text: 'Útil y con identidad, pero limitado en computadora, equipo o autonomía.' },
       { band: '50-59', verdict: 'limitado', text: 'Asistente o workspace correcto, pero lejos de trabajar desatendido.' },
       { band: '0-49', verdict: 'flojo', text: 'Automatización frágil o producto claramente superado.' }
     ],
     limits: [
       'Prioridad a repos open source con licencia OSI; proyectos source-available con código público (p. ej. PolyForm Noncommercial) pueden entrar marcados con aviso negativo y penalizados por restricción comercial. Grok Bot es cerrado y queda fuera del ranking: se usa como referencia.',
-      'Puntuación editorial basada en README, web oficial, releases y el snapshot previo del pipeline; no es una prueba práctica de cada tarea.',
+      'La nota combina revisión estática de código, documentación, versiones y experiencias públicas. No instalamos los agentes ni medimos tasas de éxito.',
+      'Los reportes son casos concretos. El estado de una incidencia no demuestra por sí solo que el fallo persista o se haya resuelto. La falta de reseñas reduce la confianza editorial, sin restar puntos automáticamente.',
       'Los frameworks, SDKs y runtimes no se puntúan: LangChain, LangGraph, CrewAI, AutoGen, OpenAI Agents SDK y similares no son agentes finales.',
       'El coste real incluye modelos/API y hosting aparte. Gratis en código no significa gratis en operación.',
       'Una nota alta no significa que sea seguro para tus datos: revisa permisos, privacidad y aprobaciones.'
@@ -226,5 +223,5 @@ const payload = {
 
 writeFileSync(OUT, JSON.stringify(payload, null, 2) + '\n', 'utf8')
 console.log(`OK ${OUT}`)
-console.log(`${rows.length} repos open source · ${counts.personal} personales · ${counts.teams} equipos · ${counts.general} generales`)
+console.log(`${rows.length} repos con código público · ${counts.personal} personales · ${counts.teams} equipos · ${counts.general} generales`)
 console.log(rows.slice(0, 12).map(r => `${r.rank}. ${r.full_name} — ${r.total} (${r.tier})`).join('\n'))

@@ -1,13 +1,13 @@
 # DS-Bot — dossier de investigación
 
 - **Repo**: https://github.com/Fei-Craft/DS-Bot
-- **Web oficial**: —
+- **Web oficial**: https://github.com/Fei-Craft/DS-Bot
 - **Licencia**: Apache-2.0
 - **Tipo de licencia**: Open source · **Uso / Precio**: Gratis
 - **Lenguaje**: JavaScript
-- **Estrellas**: 10242 · **Forks**: 1037
-- **Último push**: 2026-12-10T22:54:24Z · **Última release**: 2026-12-10
-- **Revisado**: 2026-12-10 · **Confianza**: 58/100
+- **Estrellas**: 11056 · **Forks**: 1146
+- **Último push**: 2026-12-26T22:26:55Z · **Última release**: 2026-12-26
+- **Revisado**: 2026-12-26 · **Confianza**: 75/100
 - **Tipo**: bot · **Categoría**: teams
 
 ## Qué es
@@ -16,121 +16,143 @@ App de escritorio y Android open source sobre DeepSeek Harness (Fei-Craft/DS-Bot
 
 > Bots de larga vida sobre DeepSeek Harness.
 
-## Nota de verificación
-
-Revisión v0.3.8–v0.3.10 y README actual (Fei-Craft/DS-Bot): memoria por bot/grupo, navegador aislado, computer use, tarjetas de aprobación en IM, tareas asíncronas y 25+ CLIs locales + APK Android. Rutinas y Desatendido siguen en falso (requiere el PC despierto y sin cron documentado).
-
 ## Release revisada
 
-- **Tag**: [v0.4.10-alpha.4](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.10-alpha.4)
-- **Fecha**: 2026-12-10 (hace 0 días)
-- **Estado**: activo · **Releases en 90 días**: 10
-- **Revisado**: 2026-12-10 · **Fuente**: releases.atom
+- **Tag**: [v0.4.16-alpha.12](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.16-alpha.12)
+- **Fecha**: 2026-12-26 (hace 0 días)
+- **Estado**: activo · **Releases en 90 días**: 71
+- **Revisado**: 2026-12-26 · **Fuente**: GitHub Releases (REST)
 
-**Qué trae**: v0.4.0–v0.4.9 (+alphas 0.4.10): selector unificado de modelos y CLI locales con chequeo de cuotas, acceso remoto vía Tailscale/SSH/relay, archivo estructurado de historial (read_own_chat), múltiples carpetas de proyecto por bot/grupo y acciones rápidas en bandeja del sistema.
+**Qué trae**: La versión alfa actualiza agentes locales y conexiones de control remoto y cancela solicitudes pendientes al retirar miembros.
 
-**Impacto en la ficha**: Sube a 74.85 A (+2.45): Capacidad 72→76, Autonomía 66→70, Producto 64→68, Computadora 76→79 y Memoria 84→86.
+**Impacto en la ficha**: Recalificación de 74.85 a 79.50 (+4.65). Incluye el cambio de criterio y la evidencia disponible.
 
-> Download / 下载 System / 系统 Download / 下载 Size / 大小 Windows 10/11 (64-bit / 64 位) Double-click to install / 双击安装 DS-Bot-0.4.10-alpha.4-win-x64.exe 348 MB macOS, Apple chip / Apple 芯片 DS-Bot-0.4.10-alpha.4-mac-arm64.zip 444 MB macOS, Intel DS-Bot-0.4.10-alpha.4-mac-x64.zip 460 MB Linux, AppImage DS-Bot-0.4.10-alpha.4-linux-x86_64.AppImage 406 MB Linux, deb (Debian, Ubuntu) DS-Bot-0.4.10-alpha.4-linux-amd64.deb 315 MB Android (phone app / 手机 App) DS-Bot-0.4.10-alpha.4-android.apk 59 MB The .blockmap , latest*.yml and ds-bot-*.tgz files and the source code archives are for updates and the plugin: you do not need to download them. .blockmap 、 latest*.yml 、 ds-bot-*.tgz 和源代码是给自动更新和插件用的，不用下载。 To che
+## Historial de versiones revisadas (2026-12-10 → 2026-12-26)
 
-## Historial de versiones revisadas (2026-11-23 → 2026-12-10)
+- **Base previa**: `v0.4.10-alpha.4` · **Publicaciones detectadas**: 33
 
-- **Base previa**: `v0.3.10` · **Nuevas versiones revisadas**: 14
+- [`v0.4.16-alpha.12`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.16-alpha.12) (2026-12-26, pre-release)
+- [`v0.4.16-alpha.11`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.16-alpha.11) (2026-12-25, pre-release)
+- [`v0.4.16-alpha.10`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.16-alpha.10) (2026-12-25, pre-release)
+- [`v0.4.16-alpha.9`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.16-alpha.9) (2026-12-24, pre-release)
+- [`v0.4.16-alpha.8`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.16-alpha.8) (2026-12-24, pre-release)
+- [`v0.4.16-alpha.7`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.16-alpha.7) (2026-12-23, pre-release)
+- [`v0.4.16-alpha.6`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.16-alpha.6) (2026-12-23, pre-release)
+- [`v0.4.16-alpha.5`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.16-alpha.5) (2026-12-22, pre-release)
+- [`v0.4.16-alpha.4`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.16-alpha.4) (2026-12-22, pre-release)
+- [`v0.4.16-alpha.3`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.16-alpha.3) (2026-12-22, pre-release)
+- [`v0.4.16-alpha.2`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.16-alpha.2) (2026-12-21, pre-release)
+- [`v0.4.16-alpha.1`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.16-alpha.1) (2026-12-21, pre-release)
+- [`v0.4.15`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.15) (2026-12-20)
+- [`v0.4.15-alpha.3`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.15-alpha.3) (2026-12-20, pre-release)
+- [`v0.4.15-alpha.2`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.15-alpha.2) (2026-12-20, pre-release)
+- [`v0.4.15-alpha.1`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.15-alpha.1) (2026-12-19, pre-release)
+- [`v0.4.14`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.14) (2026-12-19)
+- [`v0.4.14-alpha.4`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.14-alpha.4) (2026-12-19, pre-release)
+- [`v0.4.14-alpha.3`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.14-alpha.3) (2026-12-18, pre-release)
+- [`v0.4.14-alpha.2`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.14-alpha.2) (2026-12-18, pre-release)
+- [`v0.4.14-alpha.1`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.14-alpha.1) (2026-12-16, pre-release)
+- [`v0.4.13`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.13) (2026-12-15)
+- [`v0.4.13-alpha.5`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.13-alpha.5) (2026-12-15, pre-release)
+- [`v0.4.13-alpha.4`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.13-alpha.4) (2026-12-15, pre-release)
+- [`v0.4.13-alpha.3`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.13-alpha.3) (2026-12-14, pre-release)
+- [`v0.4.13-alpha.2`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.13-alpha.2) (2026-12-13, pre-release)
+- [`v0.4.13-alpha.1`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.13-alpha.1) (2026-12-12, pre-release)
+- [`v0.4.12`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.12) (2026-12-12)
+- [`v0.4.12-alpha.1`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.12-alpha.1) (2026-12-12, pre-release)
+- [`v0.4.11`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.11) (2026-12-11)
+- [`v0.4.10-alpha.6`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.10-alpha.6) (2026-12-11, pre-release)
+- [`v0.4.10`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.10) (2026-12-11)
+- [`v0.4.10-alpha.5`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.10-alpha.5) (2026-12-11, pre-release)
 
-- [`v0.4.10-alpha.4`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.10-alpha.4) (2026-12-10, pre-release) — https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.10-alpha.4/SHA256SUMS.txt). / 下载后可以用 [SHA256SUMS.txt](https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.10-alpha.4/SHA256SUMS.txt) 核对 SHA-256。 > **Alpha pre-release...
-- [`v0.4.10-alpha.3`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.10-alpha.3) (2026-12-10, pre-release) — https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.10-alpha.3/SHA256SUMS.txt). / 下载后可以用 [SHA256SUMS.txt](https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.10-alpha.3/SHA256SUMS.txt) 核对 SHA-256。 > **Alpha pre-release...
-- [`v0.4.10-alpha.2`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.10-alpha.2) (2026-12-10, pre-release) — https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.10-alpha.2/SHA256SUMS.txt). / 下载后可以用 [SHA256SUMS.txt](https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.10-alpha.2/SHA256SUMS.txt) 核对 SHA-256。 > **Alpha pre-release...
-- [`v0.4.10-alpha.1`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.10-alpha.1) (2026-12-09, pre-release) — https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.10-alpha.1/SHA256SUMS.txt). / 下载后可以用 [SHA256SUMS.txt](https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.10-alpha.1/SHA256SUMS.txt) 核对 SHA-256。 > **Alpha pre-release...
-- [`v0.4.9`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.9) (2026-12-09) — https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.9/SHA256SUMS.txt). / 下载后可以用 [SHA256SUMS.txt](https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.9/SHA256SUMS.txt) 核对 SHA-256。 紧急修复 `v0.4.8` 重启后弹出异常暂停卡片挡住聊天区的问题。 - 移除...
-- [`v0.4.8`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.8) (2026-12-08) — https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.8/SHA256SUMS.txt). / 下载后可以用 [SHA256SUMS.txt](https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.8/SHA256SUMS.txt) 核对 SHA-256。 ### Added - **Unified model & local CLI...
-- [`nightly`](https://github.com/Fei-Craft/DS-Bot/releases/tag/nightly) (2026-11-28, pre-release) — ## Nightly Build (`dev` @ `c3787d1f`) - **Commit**: `c3787d1fcde5850710c44dbdba9ede31623fb086` - **Base version**: `v0.4.7` - **Android APK**: rebuilt for this nightly - **Channel**: rolling GitHub Pre-release (`nightly`); never mar...
-- [`v0.4.7`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.7) (2026-12-04) — https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.7/SHA256SUMS.txt). / 下载后可以用 [SHA256SUMS.txt](https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.7/SHA256SUMS.txt) 核对 SHA-256。 ### Added - **Rich Markdown typography...
-- [`v0.4.6`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.6) (2026-12-03) — https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.6/SHA256SUMS.txt). / 下载后可以用 [SHA256SUMS.txt](https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.6/SHA256SUMS.txt) 核对 SHA-256。 ### Added - **Multiple project folders...
-- [`v0.4.5`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.5) (2026-12-01) — https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.5/SHA256SUMS.txt). / 下载后可以用 [SHA256SUMS.txt](https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.5/SHA256SUMS.txt) 核对 SHA-256。 ### Added - **Structured multi-mode his...
-- [`v0.4.3`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.3) (2026-11-29) — https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.3/SHA256SUMS.txt). / 下载后可以用 [SHA256SUMS.txt](https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.3/SHA256SUMS.txt) 核对 SHA-256。 ### Added - **Redesigned Settings → Mod...
-- [`v0.4.2`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.2) (2026-11-28) — https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.2/SHA256SUMS.txt). / 下载后可以用 [SHA256SUMS.txt](https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.2/SHA256SUMS.txt) 核对 SHA-256。 ### Added - **macOS in-place auto-updat...
-- [`v0.4.1`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.1) (2026-11-27) — https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.1/SHA256SUMS.txt). / 下载后可以用 [SHA256SUMS.txt](https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.1/SHA256SUMS.txt) 核对 SHA-256。 Hotfix release for `v0.4.0`. ### Change...
-- [`v0.4.0`](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.0) (2026-11-27) — https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.0/SHA256SUMS.txt). / 下载后可以用 [SHA256SUMS.txt](https://github.com/Fei-Craft/DS-Bot/releases/download/v0.4.0/SHA256SUMS.txt) 核对 SHA-256。 ### Added - **DS Bot desktop frontend &...
+## Revisión de código y uso
 
-## Evidencia de la investigación
+Código examinado en [v0.4.16-alpha.12 · 5287dc86](https://github.com/Fei-Craft/DS-Bot/commit/5287dc8654a4c1dbf2342aa6241e7943c5b40340) del 2026-12-26.
+La nota anterior del 2026-12-10 fue **74.85**. La nueva es **79.50**. El cambio incluye la revisión de criterios.
+Publicación preliminar. Última estable localizada [v0.4.15](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.15).
+
+| Dimensión | Antes | Ahora | Qué se comprobó |
+|---|---:|---:|---|
+| Autonomía | 70 | **79** | Impide operar ciertas rutinas si la información del grupo está bloqueada y limita la espera para programarlas. [Código · L414](https://github.com/Fei-Craft/DS-Bot/blob/5287dc8654a4c1dbf2342aa6241e7943c5b40340/ds-bot/src/host/schedules.js#L414) |
+| Bots y equipo | 90 | **85** | Comprueba solapamientos entre encargos y vuelve a activar el planificador. También contabiliza esperas sin progreso. [Código · L1268](https://github.com/Fei-Craft/DS-Bot/blob/5287dc8654a4c1dbf2342aa6241e7943c5b40340/ds-bot/src/host/handoffs.js#L1268) |
+| Interfaz | 68 | **72** | Permite seguir la pila de subagentes e identificar el turno actual. Las decisiones extensas en móvil necesitan especial atención. [Código · L60](https://github.com/Fei-Craft/DS-Bot/blob/5287dc8654a4c1dbf2342aa6241e7943c5b40340/app/ui/src/subagent-viewer.js#L60) |
+| Uso de PC | 79 | **77** | Mantiene una cola de operaciones de navegador por cliente y corta la espera si la aplicación de escritorio no contesta. [Código · L165](https://github.com/Fei-Craft/DS-Bot/blob/5287dc8654a4c1dbf2342aa6241e7943c5b40340/ds-bot/src/host/browser.js#L165) |
+
+## Experiencias y reportes públicos
+
+- [Reporte en GitHub #4751](https://github.com/Fei-Craft/DS-Bot/issues/4751) (2026-12-26, abierto al corte). En 0.4.15 desde Android se describieron botones de permiso fuera de pantalla. No se confirmó que la alfa mantenga ese problema.
+
+No se identificó una reseña externa de uso suficientemente concreta. La valoración se apoya en el código y la evidencia disponible.
+
+## Evidencia por pilar
 
 ### ✅ Identidad
-  - “Each bot can have its own working folder and permission preset — just tell the bot when you want to switch folders.” — https://github.com/Fei2411/DS-Bot#readme
-  - “### Browser Each bot has its own isolated browser with separate sign-ins, and can import cookies from a file or from your local browsers.” — https://github.com/Fei2411/DS-Bot#readme
-  - “You can set a level (view only, background, or foreground) and allowed apps for each bot, with a top bar showing when a bot is working so you can pause or take over at any time; apps like system settings and password managers are never given to a bot.” — https://github.com/Fei2411/DS-Bot#readme
+  - [Los bots se identifican en conversaciones individuales y de grupo.](https://github.com/Fei-Craft/DS-Bot/blob/5287dc8654a4c1dbf2342aa6241e7943c5b40340/README.md)
 
 ### ✅ Computadora propia
-  - “The browser feature is available in the desktop app and DSH Desktop only (not in DSH Web), and only the desktop app keeps browser sign-ins after you quit and supports cookie import.” — https://github.com/Fei2411/DS-Bot#readme
-  - “![Usage page](docs/images/usage.png) ## Data All data stays on your own computer: in the folder you chose on first start in the desktop app (`~/.ds-bot` by default), or in `bot/` and `sessions/` in the DSH home folder (`~/.dsh` by default) for the plugin.” — https://github.com/Fei2411/DS-Bot#readme
-  - “- **DSH Desktop**: In the sidebar, select **Plugins** → **Add plugin**, enter `ds-bot` (in mainland China, set **Registry** to **Mainland China mirror**), then select **Install** and **Enable now**.” — https://github.com/Fei2411/DS-Bot#readme
+  - [Mantiene una cola de operaciones de navegador por cliente y corta la espera si la aplicación de escritorio no contesta.](https://github.com/Fei-Craft/DS-Bot/blob/5287dc8654a4c1dbf2342aa6241e7943c5b40340/ds-bot/src/host/browser.js#L165)
 
 ### ✅ Memoria
-  - “A bot remembers what you like and uses it in later work.” — https://github.com/Fei2411/DS-Bot#readme
-  - “DS Bot learned from their designs and does not contain their code: - [AgentMemoryRepo](https://github.com/AgentMemoryRepo/agentmemoryrepo): the Markdown format of Bot memory.” — https://github.com/Fei2411/DS-Bot#readme
-  - “You don't need to worry about the context behind it.” — https://github.com/Fei2411/DS-Bot#readme
-  - “Bots also have memory. A bot remembers what you like and uses it in later work... A group chat has its own memory and working folder.” — https://github.com/Fei-Craft/DS-Bot#readme
+  - [Bots con memoria y archivo de grupo](https://github.com/Fei-Craft/DS-Bot/blob/5287dc8654a4c1dbf2342aa6241e7943c5b40340/ds-bot/src/host/memory.js#L522)
 
-### ❌ Rutinas
-  - “While a bot is working, you can send a message to steer it right away, or type `/side` to ask a side question without interrupting its task; it can also draw charts, tables and forms in its replies, or run scheduled tasks.” — https://github.com/Fei2411/DS-Bot#readme
-  - “You can set a level (view only, background, or foreground) and allowed apps for each bot, with a top bar showing when a bot is working so you can pause or take over at any time; apps like system settings and password managers are never given to a bot.” — https://github.com/Fei2411/DS-Bot#readme
-  - “On Windows, Chrome and Electron apps often ignore background input and need "foreground", and apps running as administrator cannot be controlled; macOS requires 14 or later with Accessibility and Screen Recording permissions; Linux supports X11, with limited Wayland support.” — https://github.com/Fei2411/DS-Bot#readme
+### ✅ Rutinas
+  - [Horarios asociados al grupo](https://github.com/Fei-Craft/DS-Bot/blob/5287dc8654a4c1dbf2342aa6241e7943c5b40340/ds-bot/src/host/schedules.js#L414)
 
 ### ✅ Apps reales
-  - “### IM In Settings → IM, you can link a bot or group chat to WeChat, Feishu, DingTalk, WeCom, QQ, Telegram, Discord or Slack.” — https://github.com/Fei2411/DS-Bot#readme
-  - “### Connectors and capabilities In Settings → Connectors, you can sign in to GitHub, Gmail, QQ Mail, 163 and other mailboxes, and remote MCP servers, or import existing configs from Claude Desktop, Cursor and VS Code.” — https://github.com/Fei2411/DS-Bot#readme
-  - “### Computer use Turn on Settings → Computer use to let bots operate apps on your computer as far as you allow.” — https://github.com/Fei2411/DS-Bot#readme
-  - “Each bot has its own isolated browser with separate sign-ins... Turn on Settings → Computer use to let bots operate apps on your computer as far as you allow.” — https://github.com/Fei-Craft/DS-Bot#readme
+  - [Mantiene una cola de operaciones de navegador por cliente y corta la espera si la aplicación de escritorio no contesta.](https://github.com/Fei-Craft/DS-Bot/blob/5287dc8654a4c1dbf2342aa6241e7943c5b40340/ds-bot/src/host/browser.js#L165)
 
 ### ✅ Coordinación
-  - “Pick Local agent when creating a bot (or switch in the bot's settings), and it will use the CLI's own sign-in, plan and models while working like any other bot in private chats, group chats, handoffs and memory.” — https://github.com/Fei2411/DS-Bot#readme
-  - “- [Hermes Agent](https://github.com/NousResearch/hermes-agent) and [Hermes Bot Mode](https://github.com/NousResearch/Hermes-Bot-Mode): one session per member per group chat, and handoffs that carry the earlier user messages.” — https://github.com/Fei2411/DS-Bot#readme
-  - “- [OpenCode](https://github.com/sst/opencode), [goose](https://github.com/block/goose), [pi](https://github.com/badlogic/pi-mono) and [Gemini CLI](https://github.com/google-gemini/gemini-cli): when to condense a long chat, and what a handoff note holds.” — https://github.com/Fei2411/DS-Bot#readme
+  - [Comprueba solapamientos entre encargos y vuelve a activar el planificador. También contabiliza esperas sin progreso.](https://github.com/Fei-Craft/DS-Bot/blob/5287dc8654a4c1dbf2342aa6241e7943c5b40340/ds-bot/src/host/handoffs.js#L1268)
 
 ### ✅ Aprobaciones
-  - “Once paired, you can talk to your bots, @ them in groups, and answer question and approval cards directly from your chat app without a public IP or open port on your computer.” — https://github.com/Fei2411/DS-Bot#readme
-  - “Each bot can have its own working folder and permission preset — just tell the bot when you want to switch folders.” — https://github.com/Fei2411/DS-Bot#readme
-  - “Other bots cannot read its folder, memory or chat history, and sending messages to other bots or writing files outside its folder requires your approval.” — https://github.com/Fei2411/DS-Bot#readme
-  - “Once paired, you can talk to your bots, @ them in groups, and answer question and approval cards directly... local commands added by a bot need your approval before they run.” — https://github.com/Fei-Craft/DS-Bot#readme
+  - [Reanudación tras la decisión sobre una acción](https://github.com/Fei-Craft/DS-Bot/blob/5287dc8654a4c1dbf2342aa6241e7943c5b40340/ds-bot/src/host/approvals.js#L798)
 
-### ❌ Desatendido
-  - “You can set a level (view only, background, or foreground) and allowed apps for each bot, with a top bar showing when a bot is working so you can pause or take over at any time; apps like system settings and password managers are never given to a bot.” — https://github.com/Fei2411/DS-Bot#readme
-  - “On Windows, Chrome and Electron apps often ignore background input and need "foreground", and apps running as administrator cannot be controlled; macOS requires 14 or later with Accessibility and Screen Recording permissions; Linux supports X11, with limited Wayland support.” — https://github.com/Fei2411/DS-Bot#readme
+### ✅ Desatendido
+  - [Impide operar ciertas rutinas si la información del grupo está bloqueada y limita la espera para programarlas.](https://github.com/Fei-Craft/DS-Bot/blob/5287dc8654a4c1dbf2342aa6241e7943c5b40340/ds-bot/src/host/schedules.js#L414)
 
 ## Puntuación
 
-Grok Score: **74.85** · Tier **A** · ADN **74**
+Grok Score: **79.5** · Tier **A** · ADN **100**
 
-- **capacidad**: 76/100
-- **autonomia**: 70/100
-- **computadora**: 79/100
-- **memoria**: 86/100
-- **rutinas**: 55/100
-- **equipo**: 90/100
-- **confianza**: 78/100
-- **producto**: 68/100
+- **Capacidad** · 84/100
+- **Autonomía** · 79/100
+- **Uso de PC** · 77/100
+- **Memoria** · 83/100
+- **Rutinas** · 80/100
+- **Bots y equipo** · 85/100
+- **Control y permisos** · 79/100
+- **Interfaz** · 72/100
 
 ## Fortalezas
 
-- Patrón diferencial: bots persistentes que se hablan entre sí y forman grupos, no un único chat
-- Instalación sencilla en Windows sin Node ni DSH previo, con comunidad china muy activa
-- Tracción rápida: más de 10,242 estrellas en menos de un mes
+- Potente para seguir trabajos grupales con varios niveles de delegación.
 
 ## Lo que le falta / riesgos
 
-- Sin rutinas cron programadas ni ejecución desatendida 24/7 sin el PC encendido
-- Depende de DeepSeek Harness y de los límites de las cuentas/CLIs locales
-- Proyecto aún joven (v0.3.10) en evolución rápida e instaladores sin firma comercial
+- El control desde el teléfono depende del cliente y de la versión de DeepSeek Harness.
 
-## Comparación con el listón
+## Perfil, rutinas y control
 
-Es más un front-end de bots sobre DSH que un agente tipo Grok Bot; su orquestación multi-bot es la única ventaja frente a los clientes DSH al uso.
+Bots con memoria y archivo de grupo. Horarios asociados al grupo. Reanudación tras la decisión sobre una acción.
 
 ## Fuentes consultadas
 
-- [Repositorio GitHub](https://github.com/Fei-Craft/DS-Bot) · consultado 2026-12-10
-- [README](https://github.com/Fei-Craft/DS-Bot#readme) · consultado 2026-12-10
-- [Releases](https://github.com/Fei-Craft/DS-Bot/releases) · consultado 2026-12-10
+- [Repositorio GitHub](https://github.com/Fei-Craft/DS-Bot) · consultado 2026-12-26
+- [README de la revisión](https://github.com/Fei-Craft/DS-Bot/blob/5287dc8654a4c1dbf2342aa6241e7943c5b40340/README.md) · consultado 2026-12-26
+- [Licencia publicada](https://github.com/Fei-Craft/DS-Bot/blob/5287dc8654a4c1dbf2342aa6241e7943c5b40340/LICENSE) · consultado 2026-12-26
+- [Publicaciones en GitHub](https://github.com/Fei-Craft/DS-Bot/releases) · consultado 2026-12-26
+- [Rama principal al corte](https://github.com/Fei-Craft/DS-Bot/commit/e818174f1d48b06150989ee21239c2ed5bf05e66) · consultado 2026-12-26
+- [Publicación v0.4.16-alpha.12](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.16-alpha.12) · consultado 2026-12-26
+- [Última estable localizada](https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.15) · consultado 2026-12-26
+- [schedules.js · L414](https://github.com/Fei-Craft/DS-Bot/blob/5287dc8654a4c1dbf2342aa6241e7943c5b40340/ds-bot/src/host/schedules.js#L414) · consultado 2026-12-26
+- [handoffs.js · L1268](https://github.com/Fei-Craft/DS-Bot/blob/5287dc8654a4c1dbf2342aa6241e7943c5b40340/ds-bot/src/host/handoffs.js#L1268) · consultado 2026-12-26
+- [subagent-viewer.js · L60](https://github.com/Fei-Craft/DS-Bot/blob/5287dc8654a4c1dbf2342aa6241e7943c5b40340/app/ui/src/subagent-viewer.js#L60) · consultado 2026-12-26
+- [browser.js · L165](https://github.com/Fei-Craft/DS-Bot/blob/5287dc8654a4c1dbf2342aa6241e7943c5b40340/ds-bot/src/host/browser.js#L165) · consultado 2026-12-26
+- [approvals.js · L798](https://github.com/Fei-Craft/DS-Bot/blob/5287dc8654a4c1dbf2342aa6241e7943c5b40340/ds-bot/src/host/approvals.js#L798) · consultado 2026-12-26
+- [memory.js · L522](https://github.com/Fei-Craft/DS-Bot/blob/5287dc8654a4c1dbf2342aa6241e7943c5b40340/ds-bot/src/host/memory.js#L522) · consultado 2026-12-26
+- [computer.js · L758](https://github.com/Fei-Craft/DS-Bot/blob/5287dc8654a4c1dbf2342aa6241e7943c5b40340/ds-bot/src/client/computer.js#L758) · consultado 2026-12-26
+- [Reporte en GitHub #4751](https://github.com/Fei-Craft/DS-Bot/issues/4751) · consultado 2026-12-26
 
 ---
 
-_Investigación documental: README del repositorio, web oficial, releases y snapshot previo del pipeline. No se instaló ni se probó el producto en una tarea real. Las citas son literales de las fuentes enlazadas._
+_Revisión editorial estática de una muestra de código, documentación y experiencias públicas. Los hallazgos están resumidos. No se instalaron los agentes ni se midió una tasa de éxito._

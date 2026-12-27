@@ -5,10 +5,10 @@
   "homepage": "openbitfun.com",
   "license": "MIT",
   "language": "Rust",
-  "stars": 4796,
-  "forks": 333,
-  "open_issues": 139,
-  "pushed_at": "2026-12-10T08:58:02Z",
+  "stars": 5139,
+  "forks": 346,
+  "open_issues": 155,
+  "pushed_at": "2026-12-26T17:51:36Z",
   "created_at": "2026-02-02T09:52:10Z",
   "topics": [
     "agent-teams",
@@ -27,5 +27,7 @@
   ],
   "archived": false,
   "api_status": 200,
-  "fetched_at": "2026-12-10"
+  "fetched_at": "2026-12-26",
+  "default_branch": "main",
+  "head": "c9902760a8815f34aeabc32ff9a0d50d9d0136c3"
 }

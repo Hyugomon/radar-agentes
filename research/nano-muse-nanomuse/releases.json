@@ -1,87 +1,266 @@
 {
   "repo": "nano-muse/nanoMuse",
-  "source": "releases.atom",
-  "checked_at": "2026-12-10",
+  "source": "GitHub REST",
+  "checked_at": "2026-12-26",
   "entries": [
     {
-      "tag": "v1.0.11",
-      "title": "nanoMuse 1.0.11 · Lantern",
-      "date": "2026-12-10",
-      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v1.0.11",
+      "tag": "v1.0.12",
+      "date": "2026-12-23",
       "pre": false,
-      "note": "nanoMuse 1.0.11 · Lantern 🐉 nanoMuse 1.0.11 “Lantern” brings your agent's personality, memory, own-key providers and chat media into sync across every device, while making everyday tasks calmer and harder to interrupt. Across Android, iPhone, desktop and the runtime, SOUL.md , USER.md , MEMORY.md ( GLOBAL.md ), IDENTITY.md and AGENTS.md now evolve as you talk and stay in sync through /v1/me/docs . Own-key and custom API providers can sync encrypted across devices via /v1/me/providers , chat history sync drops its old per-account count caps, and chat screenshots and uploaded media follow the conversation with a dedicated switch in Data controls. The other thread is smoother execution. Local safety levels (Cautious, Balanced and Unattended) let routine local work run without constant approval prompts while still pausing for protected actions, missing info or a sign-in hand-over, now inclu"
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v1.0.12",
+      "published_at": "2026-12-23T09:54:01Z"
+    },
+    {
+      "tag": "v1.0.11",
+      "date": "2026-12-10",
+      "pre": false,
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v1.0.11",
+      "published_at": "2026-12-10T05:31:15Z"
     },
     {
       "tag": "v1.0.10",
-      "title": "nanoMuse 1.0.10 · Bridge",
-      "date": "2026-12-07",
-      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v1.0.10",
+      "date": "2026-11-25",
       "pre": false,
-      "note": "Android installer refreshed on 2026-12-07. Screen tasks started in chat now retain their Unattended approval scope at Send and Enter. New installs default to Unattended. Existing 1.0.10 users can download Android build 54 and install it over their current copy. Source · SHA-256 Android 安装包已于 2026 年 12 月 7 日更新。 从聊天发起屏幕任务后，点「发送」和按回车发送会沿用该轮的免打扰权限。全新安装默认开启免打扰。已安装 1.0.10 的用户可下载 Android 构建 54 覆盖安装。 源码 · SHA-256 Installers refreshed on 2026-12-07. Android and desktop now let you choose a safety level in Settings. The public version is 1.0.10 , and Android is still build 54 . If you already have 1.0.10, download the refreshed installer and install it over your current copy. Source commits and package checksums . 安装包已于 2026 年 12 月 7 日更新。 Android 和桌面版可在设置中选择安全等级。公开版本号仍为 1.0.10 ，Android 构建号仍为 54 。已安装 1.0.10 的用户可下载新版安装包覆盖安装。 对应源码和安装包校验值 。 Installers refreshed on 2026-12-06. Android and desktop downl"
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v1.0.10",
+      "published_at": "2026-11-25T14:18:05Z"
     },
     {
       "tag": "v1.0.9",
-      "title": "nanoMuse 1.0.9 · Tiller",
-      "date": "2026-10-30",
-      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v1.0.9",
+      "date": "2026-10-29",
       "pre": false,
-      "note": "nanoMuse 1.0.9 · Tiller 🐉 nanoMuse 1.0.9 “Tiller” : a fix release the same day as Crew. The desktop starts again when you are signed in, the relay's console loads on a large record, and the runtime takes a budget for a task and recalls from the whole memory store. 1.0.8 went out this morning, and its desktop did not start for anyone who was signed in. The plugin pointed the nanoMuse Cloud provider row at the loopback door it opens for the relay and waited for that settings write while the plugins were still starting; the write waits for the plugins, so the Host never announced its address and the window sat on Starting… for good, with nanoMuse is still starting every ten minutes ( #701 , fixed in #703 ). A fresh install was never affected, which is why the release check passed; everyone who had used 1.0.7 or signed in was. The same day the hosted relay's console stopped loading: the Usa"
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v1.0.9",
+      "published_at": "2026-10-29T15:07:55Z"
     },
     {
       "tag": "v1.0.8",
-      "title": "nanoMuse 1.0.8 · Crew",
       "date": "2026-10-29",
-      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v1.0.8",
       "pre": false,
-      "note": "nanoMuse 1.0.8 · Crew 🐉 nanoMuse 1.0.8 “Crew” : four days after Logbook, your devices keep each other posted. A scheduled task on the computer that needs a yes asks on your phone; every device reads the step another is on and says when it is waiting for you; the wait before a first token is spoken of, with your place in the queue; a thumb on a reply or the reason for a Stop goes to the account's record as one word, and the operator reads the record question by question. The phone no longer crashes when you stop talking, the iPhone no longer stops your music, the desktop's Library takes documents of your own, and the runtime behaves on Windows. 1.0.7 went out on 2026-10-25. Since then seventy-two pull requests were merged, and this version is the fifth look at the whole project, with one change at its centre: the devices keep each other posted . Until now a task that ran on one device wa"
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v1.0.8",
+      "published_at": "2026-10-29T06:31:54Z"
     },
     {
       "tag": "v1.0.7",
-      "title": "nanoMuse 1.0.7 · Logbook",
       "date": "2026-10-25",
-      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v1.0.7",
       "pre": false,
-      "note": "nanoMuse 1.0.7 · Logbook 🐉 nanoMuse 1.0.7 “Logbook” : two days after Beacon, the relay keeps the record of every conversation with the account's models, screenshots included, and the apps add the turns they ran on a key of your own, so your devices share one history whichever of them, and whichever key, answered; the drawn face's clips travel between devices; nanoMuse Cloud answers the nanoMuse apps only; the operator's console is rebuilt around what the model endpoint is doing; and Data controls on every app says what is held and deletes it with one tap. 1.0.6 went out on 2026-10-23. Since then twenty-seven pull requests were merged, and this version is the fourth look at the whole project, with one change at its centre: the record . From relay 0.29 nanoMuse Cloud keeps each chat turn it answered, in full: the request as it sent it to the model (the system prompt with your memory and S"
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v1.0.7",
+      "published_at": "2026-10-25T05:27:50Z"
     },
     {
       "tag": "v1.0.6",
-      "title": "nanoMuse 1.0.6 · Beacon",
       "date": "2026-10-24",
-      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v1.0.6",
       "pre": false,
-      "note": "nanoMuse 1.0.6 · Beacon 🐉 nanoMuse 1.0.6 “Beacon” : nine days after Lookout, a third look at the whole project with the forty-eight pull requests that arrived in between; nanoMuse Cloud serves one multimodal model and leaves pictures and clips to a provider of your own, the relay's sign-in gives nothing away, the runtime finishes what a restart interrupted, the desktop asks before a restart, and the phone reads the Feed posts you liked. 1.0.5 went out on 2026-10-14. Since then forty-eight pull requests were merged, more than in any week before, and this version reads the project through once more with them in: the relay, the Python runtime, the web console, the desktop, the Android and iPhone apps, the docs and the workflows, area by area. The largest change is to the account: nanoMuse Cloud now serves one model, Qwen/Qwen3.6-27B-FP8 , which reads text and pictures and does both the cha"
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v1.0.6",
+      "published_at": "2026-10-24T08:02:04Z"
     },
     {
       "tag": "v1.0.5",
-      "title": "nanoMuse 1.0.5 · Lookout",
       "date": "2026-10-13",
-      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v1.0.5",
       "pre": false,
-      "note": "nanoMuse 1.0.5 · Lookout 🐉 nanoMuse 1.0.5 “Lookout” : the day after Compass, a second look at the whole project together with the day's reports; the daily feed is written out of sight, the Android approval card fits the screen, the desktop's dead buttons work and a quit protects the work in progress, the Windows release can update itself, and the relay's console finds anything. 1.0.4 went out on 2026-10-13. The same day we read nanoMuse through once more, this time with the reports and pull requests that arrived while Compass was being built, and nine passes again went over the relay, the Python runtime, the web console, the desktop, the Android and iPhone apps, the hosted showcase, the documentation and the workflows ( #444 to #455 ). What they found fills this version. Some of it you will see at once: the chat the daily feed is written in no longer sits in your chat list on any device"
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v1.0.5",
+      "published_at": "2026-10-13T18:10:38Z"
     },
     {
       "tag": "v1.0.4",
-      "title": "nanoMuse 1.0.4 · Compass",
       "date": "2026-10-12",
-      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v1.0.4",
       "pre": false,
-      "note": "nanoMuse 1.0.4 · Compass 🐉 nanoMuse 1.0.4 “Compass” : a health check of the whole project, a day after Helm; what nine passes over the relay, the runtime, the five clients, the showcase, the docs and the CI found is fixed here, and DeepSeek Harness joins the coding agents. 1.0.3 went out on 2026-10-12. The same day we read every part of nanoMuse against every other part and against what the apps do on a phone, an iPad and a computer: the relay, the Python runtime, the web console, the desktop, the Android and iPhone apps, the hosted showcase, the documentation in both languages and the workflows that build all of it. The findings fill this version. Some you will see at once: an iPad's chat is one centred column under a frosted pill bar instead of three different widths; a rename or a new face made on one device reaches the others without a restart; a step another device's Muse asks abou"
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v1.0.4",
+      "published_at": "2026-10-12T17:30:52Z"
     },
     {
       "tag": "v1.0.3",
-      "title": "nanoMuse 1.0.3 · Helm",
       "date": "2026-10-11",
-      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v1.0.3",
       "pre": false,
-      "note": "nanoMuse 1.0.3 · Helm 🐉 nanoMuse 1.0.3 “Helm” : the chat looks the same on every device now, a video of your own can be the face, several custom endpoints work side by side, and a day of reports from one careful tester is answered. 1.0.2 went out on 2026-10-11. The same day @Ichiro786 finished a redesign of the Android app in three pull requests: the bottom bar became a floating frosted-glass pill, the chats drawer and the chat itself moved onto the theme's own canvas with black and white pills instead of blue, and the header became a soft scrim the conversation slides under ( #329 , #330 , #331 ). We took that look as the reference and brought it to the iPhone, the web console and the desktop, so the five clients read as one app. @Mola-maker read the Android code and the tests and filed ten reports in an afternoon, from an own Anthropic key that could not send to a debug log that held "
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v1.0.3",
+      "published_at": "2026-10-11T17:37:54Z"
     },
     {
       "tag": "v1.0.2",
-      "title": "nanoMuse 1.0.2 · Trim",
       "date": "2026-10-11",
-      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v1.0.2",
       "pre": false,
-      "note": "nanoMuse 1.0.2 · Trim 🐉 nanoMuse 1.0.2 “Trim” : a pass over every part of the project after the first two days of 1.0, with the reports and pull requests that came in. 1.0.1 went out on 2026-10-10. Within a day two pull requests arrived: one found a gap in the Sentinel's policy, a tool on the always-ask list could be waved through in auto mode after a private read ( #291 ); the other found that the desktop's permission card no longer came up when the runtime refused a step of the hands ( #292 ). Reports came in beside them: the Android app died on start on a phone that also has OpenMinis ( #271 , #288 ), the Linux desktop ended on the first picture it read ( #274 ), Windows drew its caption buttons over the buttons of several pages ( #272 ), and the memory tidy-up approved an invented fact in Russian ( #270 ). This version fixes all of them. Then we went through the whole project oursel"
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v1.0.2",
+      "published_at": "2026-10-11T00:31:57Z"
+    },
+    {
+      "tag": "v1.0.1",
+      "date": "2026-10-09",
+      "pre": false,
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v1.0.1",
+      "published_at": "2026-10-09T18:14:30Z"
+    },
+    {
+      "tag": "v1.0.0",
+      "date": "2026-10-08",
+      "pre": false,
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v1.0.0",
+      "published_at": "2026-10-08T16:38:17Z"
+    },
+    {
+      "tag": "v0.1.41",
+      "date": "2026-10-07",
+      "pre": false,
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v0.1.41",
+      "published_at": "2026-10-07T13:48:00Z"
+    },
+    {
+      "tag": "v0.1.40",
+      "date": "2026-10-06",
+      "pre": false,
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v0.1.40",
+      "published_at": "2026-10-06T14:27:34Z"
+    },
+    {
+      "tag": "v0.1.39",
+      "date": "2026-10-06",
+      "pre": false,
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v0.1.39",
+      "published_at": "2026-10-06T03:42:14Z"
+    },
+    {
+      "tag": "v0.1.38",
+      "date": "2026-10-05",
+      "pre": false,
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v0.1.38",
+      "published_at": "2026-10-05T14:56:54Z"
+    },
+    {
+      "tag": "v0.1.37",
+      "date": "2026-10-05",
+      "pre": false,
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v0.1.37",
+      "published_at": "2026-10-05T10:00:54Z"
+    },
+    {
+      "tag": "v0.1.36",
+      "date": "2026-10-05",
+      "pre": false,
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v0.1.36",
+      "published_at": "2026-10-05T05:27:43Z"
+    },
+    {
+      "tag": "v0.1.35",
+      "date": "2026-10-05",
+      "pre": false,
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v0.1.35",
+      "published_at": "2026-10-05T01:34:05Z"
+    },
+    {
+      "tag": "v0.1.34",
+      "date": "2026-10-04",
+      "pre": false,
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v0.1.34",
+      "published_at": "2026-10-04T17:15:29Z"
+    },
+    {
+      "tag": "v0.1.33",
+      "date": "2026-10-04",
+      "pre": false,
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v0.1.33",
+      "published_at": "2026-10-04T11:02:07Z"
+    },
+    {
+      "tag": "v0.1.32",
+      "date": "2026-10-04",
+      "pre": false,
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v0.1.32",
+      "published_at": "2026-10-04T05:56:49Z"
+    },
+    {
+      "tag": "v0.1.31",
+      "date": "2026-10-03",
+      "pre": false,
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v0.1.31",
+      "published_at": "2026-10-03T10:54:35Z"
+    },
+    {
+      "tag": "v0.1.30",
+      "date": "2026-10-03",
+      "pre": false,
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v0.1.30",
+      "published_at": "2026-10-03T05:10:48Z"
+    },
+    {
+      "tag": "v0.1.29",
+      "date": "2026-10-02",
+      "pre": false,
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v0.1.29",
+      "published_at": "2026-10-02T18:39:01Z"
+    },
+    {
+      "tag": "v0.1.28",
+      "date": "2026-10-02",
+      "pre": false,
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v0.1.28",
+      "published_at": "2026-10-02T13:23:30Z"
+    },
+    {
+      "tag": "v0.1.27",
+      "date": "2026-10-02",
+      "pre": false,
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v0.1.27",
+      "published_at": "2026-10-02T06:47:12Z"
+    },
+    {
+      "tag": "v0.1.26",
+      "date": "2026-10-01",
+      "pre": false,
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v0.1.26",
+      "published_at": "2026-10-01T18:57:21Z"
+    },
+    {
+      "tag": "v0.1.25",
+      "date": "2026-10-01",
+      "pre": false,
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v0.1.25",
+      "published_at": "2026-10-01T01:11:00Z"
+    },
+    {
+      "tag": "v0.1.24",
+      "date": "2026-09-30",
+      "pre": false,
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v0.1.24",
+      "published_at": "2026-09-30T16:54:50Z"
+    },
+    {
+      "tag": "v0.1.23",
+      "date": "2026-09-30",
+      "pre": false,
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v0.1.23",
+      "published_at": "2026-09-30T12:13:23Z"
+    },
+    {
+      "tag": "v0.1.22",
+      "date": "2026-09-30",
+      "pre": false,
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v0.1.22",
+      "published_at": "2026-09-30T06:10:43Z"
+    },
+    {
+      "tag": "v0.1.21",
+      "date": "2026-09-30",
+      "pre": false,
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v0.1.21",
+      "published_at": "2026-09-30T03:35:42Z"
+    },
+    {
+      "tag": "v0.1.20",
+      "date": "2026-09-30",
+      "pre": false,
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v0.1.20",
+      "published_at": "2026-09-30T01:32:55Z"
+    },
+    {
+      "tag": "v0.1.19",
+      "date": "2026-09-29",
+      "pre": false,
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v0.1.19",
+      "published_at": "2026-09-29T20:51:30Z"
+    },
+    {
+      "tag": "v0.1.18",
+      "date": "2026-09-29",
+      "pre": false,
+      "url": "https://github.com/nano-muse/nanoMuse/releases/tag/v0.1.18",
+      "published_at": "2026-09-29T16:24:02Z"
     }
   ]
 }

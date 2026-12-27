@@ -2,21 +2,79 @@
   {
     "label": "Repositorio GitHub",
     "url": "https://github.com/agentscope-ai/QwenPaw",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Web oficial",
-    "url": "http://qwenpaw.agentscope.io/",
-    "accessedAt": "2026-12-10"
+    "label": "README de la revisión",
+    "url": "https://github.com/agentscope-ai/QwenPaw/blob/4f833b729b179b76714ddff5bd1fcb6385bdf652/README.md",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "README",
-    "url": "https://github.com/agentscope-ai/QwenPaw#readme",
-    "accessedAt": "2026-12-10"
+    "label": "Licencia publicada",
+    "url": "https://github.com/agentscope-ai/QwenPaw/blob/4f833b729b179b76714ddff5bd1fcb6385bdf652/LICENSE",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Releases",
+    "label": "Publicaciones en GitHub",
     "url": "https://github.com/agentscope-ai/QwenPaw/releases",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/agentscope-ai/QwenPaw/commit/1810938888e16c0362632ad46ef8753db2788974",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación v2.3.1.post1",
+    "url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.3.1.post1",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "overflow_recovery.py · L65",
+    "url": "https://github.com/agentscope-ai/QwenPaw/blob/4f833b729b179b76714ddff5bd1fcb6385bdf652/src/qwenpaw/agents/context/overflow_recovery.py#L65",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "subagents.py · L88",
+    "url": "https://github.com/agentscope-ai/QwenPaw/blob/4f833b729b179b76714ddff5bd1fcb6385bdf652/plugins/apps/qwenpaw-creator/backend/services/file_agent_runtime/subagents.py#L88",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "ApprovalContext.tsx · L14",
+    "url": "https://github.com/agentscope-ai/QwenPaw/blob/4f833b729b179b76714ddff5bd1fcb6385bdf652/console/src/contexts/ApprovalContext.tsx#L14",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "computer_use_runtime.rs · L1142",
+    "url": "https://github.com/agentscope-ai/QwenPaw/blob/4f833b729b179b76714ddff5bd1fcb6385bdf652/console/src-tauri/src/computer_use_runtime.rs#L1142",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "approval.rs · L39",
+    "url": "https://github.com/agentscope-ai/QwenPaw/blob/4f833b729b179b76714ddff5bd1fcb6385bdf652/console/src-tauri/src/computer_use_server/approval.rs#L39",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "terminal.py · L84",
+    "url": "https://github.com/agentscope-ai/QwenPaw/blob/4f833b729b179b76714ddff5bd1fcb6385bdf652/src/qwenpaw/services/terminal.py#L84",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Reporte en GitHub #9505",
+    "url": "https://github.com/agentscope-ai/QwenPaw/issues/9505",
+    "kind": "issue",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "reme_light_memory_manager.py · L1011",
+    "url": "https://github.com/agentscope-ai/QwenPaw/blob/4f833b729b179b76714ddff5bd1fcb6385bdf652/src/qwenpaw/agents/memory/reme_light_memory_manager.py#L1011",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
   }
 ]

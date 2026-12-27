@@ -2,21 +2,73 @@
   {
     "label": "Repositorio GitHub",
     "url": "https://github.com/microclaw/microclaw",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Web oficial",
-    "url": "https://microclaw.org",
-    "accessedAt": "2026-12-10"
+    "label": "README de la revisión",
+    "url": "https://github.com/microclaw/microclaw/blob/d38ce3a50aad077410c56bb64ecab87fe09fdaae/README.md",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "README",
-    "url": "https://github.com/microclaw/microclaw#readme",
-    "accessedAt": "2026-12-10"
+    "label": "Licencia publicada",
+    "url": "https://github.com/microclaw/microclaw/blob/d38ce3a50aad077410c56bb64ecab87fe09fdaae/LICENSE",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Releases",
+    "label": "Publicaciones en GitHub",
     "url": "https://github.com/microclaw/microclaw/releases",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/microclaw/microclaw/commit/d38ce3a50aad077410c56bb64ecab87fe09fdaae",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación v1.8.7",
+    "url": "https://github.com/microclaw/microclaw/releases/tag/v1.8.7",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "turn_recovery.rs · L204",
+    "url": "https://github.com/microclaw/microclaw/blob/d38ce3a50aad077410c56bb64ecab87fe09fdaae/crates/microclaw/src/engine/turn_recovery.rs#L204",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "subagents.rs · L656",
+    "url": "https://github.com/microclaw/microclaw/blob/d38ce3a50aad077410c56bb64ecab87fe09fdaae/crates/microclaw/src/engine/tools/subagents.rs#L656",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "approval-card.tsx · L33",
+    "url": "https://github.com/microclaw/microclaw/blob/d38ce3a50aad077410c56bb64ecab87fe09fdaae/web/src/chat/approval-card.tsx#L33",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "browser.rs · L293",
+    "url": "https://github.com/microclaw/microclaw/blob/d38ce3a50aad077410c56bb64ecab87fe09fdaae/crates/microclaw/src/engine/tools/browser.rs#L293",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "memory.rs · L91",
+    "url": "https://github.com/microclaw/microclaw/blob/d38ce3a50aad077410c56bb64ecab87fe09fdaae/crates/microclaw/src/engine/internal/storage/memory.rs#L91",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "scheduler.rs · L1209",
+    "url": "https://github.com/microclaw/microclaw/blob/d38ce3a50aad077410c56bb64ecab87fe09fdaae/src/scheduler.rs#L1209",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Reporte en GitHub #593",
+    "url": "https://github.com/microclaw/microclaw/issues/593",
+    "kind": "issue",
+    "accessedAt": "2026-12-26"
   }
 ]

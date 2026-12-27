@@ -2,21 +2,90 @@
   {
     "label": "Repositorio GitHub",
     "url": "https://github.com/openBitFun/OpenBitFun",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Web oficial",
-    "url": "openbitfun.com",
-    "accessedAt": "2026-12-10"
+    "label": "README de la revisión",
+    "url": "https://github.com/openBitFun/OpenBitFun/blob/bbb64d0a043df98692bf3112101d790958df35d0/README.md",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "README",
-    "url": "https://github.com/openBitFun/OpenBitFun#readme",
-    "accessedAt": "2026-12-10"
+    "label": "Licencia publicada",
+    "url": "https://github.com/openBitFun/OpenBitFun/blob/bbb64d0a043df98692bf3112101d790958df35d0/LICENSE",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Releases",
+    "label": "Publicaciones en GitHub",
     "url": "https://github.com/openBitFun/OpenBitFun/releases",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/openBitFun/OpenBitFun/commit/c9902760a8815f34aeabc32ff9a0d50d9d0136c3",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación v2.0.0-preview.2",
+    "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/v2.0.0-preview.2",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Última estable localizada",
+    "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/v1.0.13",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "native_subagent_recovery.rs · L263",
+    "url": "https://github.com/openBitFun/OpenBitFun/blob/bbb64d0a043df98692bf3112101d790958df35d0/src/crates/assembly/core/src/agentic/coordination/coordinator/native_subagent_recovery.rs#L263",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "subagentNavigation.ts · L60",
+    "url": "https://github.com/openBitFun/OpenBitFun/blob/bbb64d0a043df98692bf3112101d790958df35d0/src/nsh-ui/src/subagentNavigation.ts#L60",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "subagentNavigation.ts · L34",
+    "url": "https://github.com/openBitFun/OpenBitFun/blob/bbb64d0a043df98692bf3112101d790958df35d0/src/nsh-ui/src/subagentNavigation.ts#L34",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "pointer_input.rs · L695",
+    "url": "https://github.com/openBitFun/OpenBitFun/blob/bbb64d0a043df98692bf3112101d790958df35d0/src/crates/services/computer-use/src/computer_use/desktop_host/pointer_input.rs#L695",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "scheduler.rs · L1304",
+    "url": "https://github.com/openBitFun/OpenBitFun/blob/bbb64d0a043df98692bf3112101d790958df35d0/src/crates/assembly/core/src/agentic/coordination/scheduler.rs#L1304",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "approval.rs · L49",
+    "url": "https://github.com/openBitFun/OpenBitFun/blob/bbb64d0a043df98692bf3112101d790958df35d0/src/apps/cli/src/runtime/approval.rs#L49",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Reporte en GitHub #4297",
+    "url": "https://github.com/openBitFun/OpenBitFun/issues/4297",
+    "kind": "issue",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "custom_agent_api.rs · L281",
+    "url": "https://github.com/openBitFun/OpenBitFun/blob/bbb64d0a043df98692bf3112101d790958df35d0/src/apps/desktop/src/api/custom_agent_api.rs#L281",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "read_path.rs · L25",
+    "url": "https://github.com/openBitFun/OpenBitFun/blob/bbb64d0a043df98692bf3112101d790958df35d0/src/crates/assembly/core/src/agentic/memories/read_path.rs#L25",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
   }
 ]

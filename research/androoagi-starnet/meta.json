@@ -5,9 +5,9 @@
   "homepage": "https://github.com/androoAGI/starnet-releases/releases/latest",
   "license": "MIT",
   "language": "JavaScript",
-  "stars": 2050,
-  "forks": 426,
-  "open_issues": 102,
+  "stars": 2135,
+  "forks": 461,
+  "open_issues": 122,
   "pushed_at": "2026-12-09T05:57:33Z",
   "created_at": "2026-06-14T23:11:55Z",
   "topics": [
@@ -26,5 +26,7 @@
   ],
   "archived": false,
   "api_status": 200,
-  "fetched_at": "2026-12-10"
+  "fetched_at": "2026-12-26",
+  "default_branch": "feat/harness-backend",
+  "head": "9e6b45c9d78dc24815656131853732ffc798b7ee"
 }

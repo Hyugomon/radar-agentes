@@ -5,6 +5,8 @@ export default defineEventHandler(async () => {
   )
   return {
     generated_at: radar.generated_at,
+    version: radar.version,
+    origin: radar.origin,
     counts: radar.counts,
     pending: radar.pending,
     total_repos: radar.total_repos,

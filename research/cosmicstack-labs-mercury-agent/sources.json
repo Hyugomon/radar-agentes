@@ -2,21 +2,67 @@
   {
     "label": "Repositorio GitHub",
     "url": "https://github.com/cosmicstack-labs/mercury-agent",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Web oficial",
-    "url": "https://mercuryagent.sh/",
-    "accessedAt": "2026-12-10"
+    "label": "README de la revisión",
+    "url": "https://github.com/cosmicstack-labs/mercury-agent/blob/1c583868048e1c200630c69be36fca48139d56cd/README.md",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "README",
-    "url": "https://github.com/cosmicstack-labs/mercury-agent#readme",
-    "accessedAt": "2026-12-10"
+    "label": "Licencia publicada",
+    "url": "https://github.com/cosmicstack-labs/mercury-agent/blob/1c583868048e1c200630c69be36fca48139d56cd/LICENSE",
+    "accessedAt": "2026-12-26"
   },
   {
-    "label": "Releases",
+    "label": "Publicaciones en GitHub",
     "url": "https://github.com/cosmicstack-labs/mercury-agent/releases",
-    "accessedAt": "2026-12-10"
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/cosmicstack-labs/mercury-agent/commit/2dac6239a55558c91c55adbf75cb7823d9ed0f32",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación v1.5.7",
+    "url": "https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.7",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "scheduler.ts · L282",
+    "url": "https://github.com/cosmicstack-labs/mercury-agent/blob/1c583868048e1c200630c69be36fca48139d56cd/src/core/scheduler.ts#L282",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "delegate-task.ts · L25",
+    "url": "https://github.com/cosmicstack-labs/mercury-agent/blob/1c583868048e1c200630c69be36fca48139d56cd/src/capabilities/subagents/delegate-task.ts#L25",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Approvals.tsx · L20",
+    "url": "https://github.com/cosmicstack-labs/mercury-agent/blob/1c583868048e1c200630c69be36fca48139d56cd/apps/desktop/src/views/bots/Approvals.tsx#L20",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "tools.ts · L37",
+    "url": "https://github.com/cosmicstack-labs/mercury-agent/blob/1c583868048e1c200630c69be36fca48139d56cd/src/capabilities/browser/tools.ts#L37",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "user-memory.ts · L434",
+    "url": "https://github.com/cosmicstack-labs/mercury-agent/blob/1c583868048e1c200630c69be36fca48139d56cd/src/memory/user-memory.ts#L434",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Reporte en GitHub #354",
+    "url": "https://github.com/cosmicstack-labs/mercury-agent/issues/354",
+    "kind": "issue",
+    "accessedAt": "2026-12-26"
   }
 ]

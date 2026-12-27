@@ -5,116 +5,120 @@
 - **Licencia**: Apache-2.0
 - **Tipo de licencia**: Open source · **Uso / Precio**: Gratis
 - **Lenguaje**: TypeScript
-- **Estrellas**: 18362 · **Forks**: 1848
-- **Último push**: 2026-12-10T16:58:14Z · **Última release**: 2026-12-08
-- **Revisado**: 2026-12-10 · **Confianza**: 75/100
+- **Estrellas**: 18407 · **Forks**: 1848
+- **Último push**: 2026-12-26T17:11:23Z · **Última release**: 2026-12-22
+- **Revisado**: 2026-12-26 · **Confianza**: 65/100
 - **Tipo**: assistant · **Categoría**: teams
 
 ## Qué es
 
 Asistente open source que organiza equipos de AI coworkers en Spaces: agentes hosted o locales con rol y personalidad, tableros compartidos, aprobaciones y acceso web/móvil, sobre una memoria en grafo y correo integrado.
 
-> Tu equipo de AI coworkers con memoria.
-
-## Nota de verificación
-
-Revisión de release v1.0.9 (2026-11-11): Spaces con AI teammates, roles y personalidades, agentes hosted Hermes/Claude Code/Codex, Composio, superagentes que delegan, aprobaciones y acceso web/móvil. Se marcan Identidad, Coordinación y Aprobaciones. Computadora sigue en falso: no se documenta un entorno persistente propio.
+> Asistentes con memoria compartida en Spaces.
 
 ## Release revisada
 
-- **Tag**: [v1.1.4](https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.4)
-- **Fecha**: 2026-12-08 (hace 2 días)
+- **Tag**: [v1.1.5](https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.5)
+- **Fecha**: 2026-12-22 (hace 4 días)
 - **Estado**: activo · **Releases en 90 días**: 10
-- **Revisado**: 2026-12-10 · **Fuente**: releases.atom
+- **Revisado**: 2026-12-26 · **Fuente**: GitHub Releases (REST)
 
-**Qué trae**: v1.1.0–v1.1.4 (5 releases): regreso de organizaciones, Spaces operados por agentes con tareas, organigrama de equipos, modo autónomo, calendario y conexiones de apps con eventos en vivo.
+**Qué trae**: El commit publicado como versión preliminar incorpora el inicio de sesión de ChatGPT para Hermes alojado en Spaces.
 
-**Impacto en la ficha**: Sube a 77.30 A (+3.70) y ADN 58 (+16): activa Rutinas (60→78), Autonomía 68→74, Equipo 82→86, Capacidad 80→82 y Producto 76→78.
+**Impacto en la ficha**: Recalificación de 77.30 a 77.80 (+0.50). Incluye el cambio de criterio y la evidencia disponible.
 
-> What's new 🤖 Agents that run the space: every space gets its own agent. Spaces gain tasks, an org chart with teams, autonomous mode, and a calendar. Super agents can set up new agents end to end in chat. 🔌 Connections: connect an app to a space and get its updates there. 🎨 A refreshed look: one theme and one component kit across the app, with a new canvas and sheet in Spaces, flat threads, inline thread cards with Reply, and keyboard-friendly dialogs and pickers. ⚡ Faster Spaces: live events update the feed in place instead of refetching it.
+## Historial de versiones revisadas (2026-12-10 → 2026-12-26)
 
-## Historial de versiones revisadas (2026-11-23 → 2026-12-10)
+- **Base previa**: `v1.1.4` · **Publicaciones detectadas**: 1
 
-- **Base previa**: `v1.0.9` · **Nuevas versiones revisadas**: 5
+- [`v1.1.5`](https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.5) (2026-12-22, pre-release)
 
-- [`v1.1.4`](https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.4) (2026-12-08) — What's new 🤖 Agents that run the space: every space gets its own agent. Spaces gain tasks, an org chart with teams, autonomous mode, and a calendar. Super agents can set up new agents end to end in chat. 🔌 Connections: connect an...
-- [`v1.1.3`](https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.3) (2026-12-08) — Merge pull request #1557 from rowboatlabs/kit-overlays Dialogs and pickers from the kit, so the keyboard works everywhere
-- [`v1.1.2`](https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.2) (2026-12-03) — perf(retention): traverse turn references without shifting the queue ( #… …1483 )
-- [`v1.1.1`](https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.1) (2026-12-02) — No content.
-- [`v1.1.0`](https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.0) (2026-11-24) — Return of organizations: restore the pre-November-9 org model
+## Revisión de código y uso
 
-## Evidencia de la investigación
+Código examinado en [v1.1.5 · 02131a1b](https://github.com/rowboatlabs/rowboat/commit/02131a1b91a28533cebd3266481cbbf48460c82a) del 2026-12-22.
+La nota anterior del 2026-12-10 fue **77.30**. La nueva es **77.80**. El cambio incluye la revisión de criterios.
+Publicación preliminar. Última estable localizada [v1.1.4](https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.4).
+
+| Dimensión | Antes | Ahora | Qué se comprobó |
+|---|---:|---:|---|
+| Autonomía | 74 | **78** | Procesa tareas periódicas y distingue las pausadas. Su continuidad depende del servicio que ejecuta los trabajos. [Código · L83](https://github.com/rowboatlabs/rowboat/blob/02131a1b91a28533cebd3266481cbbf48460c82a/apps/x/packages/core/src/background-tasks/scheduler.ts#L83) |
+| Bots y equipo | 86 | **75** | Reconstruye la conversación de un subagente a partir del turno hijo. El motor conectado determina cuánto puede hacer. [Código · L19](https://github.com/rowboatlabs/rowboat/blob/02131a1b91a28533cebd3266481cbbf48460c82a/apps/x/apps/renderer/src/components/sub-agent-block.tsx#L19) |
+| Interfaz | 78 | **80** | Presenta detalles y alternativas de aprobación y permite revisar la conversación delegada sin perder el hilo principal. [Código · L14](https://github.com/rowboatlabs/rowboat/blob/02131a1b91a28533cebd3266481cbbf48460c82a/apps/harbor/packages/server/src/core/approval-card.ts#L14) |
+| Uso de PC | 60 | **66** | Controla la pestaña del panel integrado si el servicio de navegador está disponible. No se verificó un escritorio completo por agente. [Código · L94](https://github.com/rowboatlabs/rowboat/blob/02131a1b91a28533cebd3266481cbbf48460c82a/apps/x/packages/core/src/runtime/tools/domains/browser.ts#L94) |
+
+## Experiencias y reportes públicos
+
+- [DEV · experiencia de un contribuidor](https://dev.to/kielltampubolon/three-prs-to-rowboat-in-24-hours-one-of-them-taught-me-more-than-the-others-48cb). Un colaborador describió una vista que quedaba desactualizada al morir el proceso hijo del servidor. Es un antecedente técnico, sin confirmación en esta versión.
+
+No se identificó una reseña externa de uso suficientemente concreta. La valoración se apoya en el código y la evidencia disponible.
+
+## Evidencia por pilar
 
 ### ✅ Identidad
-  - “Give them roles and personalities, add them to a shared space, and let them work alongside you and each other.” — https://github.com/rowboatlabs/rowboat/releases/tag/v1.0.9
+  - [Los compañeros de un espacio se distinguen por su función.](https://github.com/rowboatlabs/rowboat/blob/02131a1b91a28533cebd3266481cbbf48460c82a/README.md)
 
 ### ❌ Computadora propia
-  - “It indexes your work into a living knowledge graph and uses that to get work done: email client, notes, browser, code mode, meeting note taker, and workspaces for different projects.” — https://github.com/rowboatlabs/rowboat#readme
-  - “--- ## The Rowboat desktop app The desktop app is a personal AI assistant that runs on your machine and joins your spaces as you.” — https://www.rowboatlabs.com
-  - “They can connect to tools, search the web, use the browser and write code using Claude Code or Codex.” — https://github.com/rowboatlabs/rowboat#readme
+  - Evidencia insuficiente para marcar este pilar.
 
 ### ✅ Memoria
-  - “Rowboat maintains **long-lived knowledge** instead: - context accumulates over time - relationships are explicit and inspectable - notes are editable by you, not hidden inside a model - everything lives on your machine as plain Markdown The result is memory that compounds, rather than retrieval that starts cold every time.” — https://www.rowboatlabs.com
-  - “It indexes your work into a living knowledge graph and uses that to get work done: email client, notes, browser, code mode, meeting note taker, and workspaces for different projects.” — https://github.com/rowboatlabs/rowboat#readme
-  - “Type `@rowboat` in a space and your Rowboat works with your context on your machine, then brings the result back to the room as you.” — https://github.com/rowboatlabs/rowboat#readme
+  - [La herramienta guarda observaciones sobre el usuario en la bandeja de memoria.](https://github.com/rowboatlabs/rowboat/blob/02131a1b91a28533cebd3266481cbbf48460c82a/apps/x/packages/core/src/runtime/tools/domains/memory.ts#L22)
 
 ### ✅ Rutinas
-  - “</td> <td width="60%"> <img width="1512" height="948" alt="Email screenshot" src="assets/readme-dark/email.png" /> </td> </tr> <tr> <td width="40%" valign="middle"> <h3>Background agents</h3> You can set up background agents that run on events like new email or on schedule like every day at 8am.” — https://www.rowboatlabs.com
-  - “That means you can plug in (for example) search, databases, CRMs, support tools, and automations - or your own internal tools.” — https://github.com/rowboatlabs/rowboat#readme
-  - “</td> <td width="60%"> <img width="1512" height="951" alt="Background agents screenshot" src="assets/readme-dark/background-agents.png" /> </td> </tr> <tr> <td width="40%" valign="middle"> <h3>Built-in Browser</h3> Rowboat includes a browser that lets you and assistant collaborate on web tasks.” — https://www.rowboatlabs.com
-  - “Agents that run the space: every space gets its own agent. Spaces gain tasks, an org chart with teams, autonomous mode, and a calendar. Super agents can set up new agents end to end in chat. Connections: connect an app to a space and get its updates there.” — https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.4
+  - [Tareas por horario o por correo entrante](https://github.com/rowboatlabs/rowboat/blob/02131a1b91a28533cebd3266481cbbf48460c82a/apps/x/packages/core/src/background-tasks/scheduler.ts#L83)
 
-### ❌ Apps reales
-  - “</td> <td width="60%"> <img width="1512" height="949" alt="Apps screenshot" src="assets/readme-dark/apps.png" /> </td> </tr> <tr> <td width="40%" valign="middle"> <h3>Integrations</h3> Includes one-click integrations to most popular products.” — https://www.rowboatlabs.com
-  - “</td> <td width="60%"> <img width="1512" height="949" alt="Code mode screenshot" src="assets/readme-dark/code-mode.png" /> </td> </tr> <tr> <td width="40%" valign="middle"> <h3>Apps</h3> You can build your own work surfaces inside Rowboat — they get access to all the tools and integrations, and you can share them with other people.” — https://www.rowboatlabs.com
-  - “It is open source, in this repo at [`apps/harbor`](apps/harbor), and it is what Rowboat's hosted servers run.” — https://github.com/rowboatlabs/rowboat#readme
+### ✅ Apps reales
+  - [Controla la pestaña del panel integrado si el servicio de navegador está disponible. No se verificó un escritorio completo por agente.](https://github.com/rowboatlabs/rowboat/blob/02131a1b91a28533cebd3266481cbbf48460c82a/apps/x/packages/core/src/runtime/tools/domains/browser.ts#L94)
 
 ### ✅ Coordinación
-  - “Managed agents gain Composio integrations for connected services, and super agents can create other agents to delegate work to, with permission prompts on by default.” — https://github.com/rowboatlabs/rowboat/releases/tag/v1.0.9
+  - [Reconstruye la conversación de un subagente a partir del turno hijo. El motor conectado determina cuánto puede hacer.](https://github.com/rowboatlabs/rowboat/blob/02131a1b91a28533cebd3266481cbbf48460c82a/apps/x/apps/renderer/src/components/sub-agent-block.tsx#L19)
 
 ### ✅ Aprobaciones
-  - “Choose who can ask each agent for help, follow its progress, and handle approvals in the conversation.” — https://github.com/rowboatlabs/rowboat/releases/tag/v1.0.9
+  - [Tarjetas con opciones de decisión](https://github.com/rowboatlabs/rowboat/blob/02131a1b91a28533cebd3266481cbbf48460c82a/apps/harbor/packages/server/src/core/approval-card.ts#L14)
 
-### ❌ Desatendido
-  - “</td> <td width="60%"> <img width="1512" height="948" alt="Email screenshot" src="assets/readme-dark/email.png" /> </td> </tr> <tr> <td width="40%" valign="middle"> <h3>Background agents</h3> You can set up background agents that run on events like new email or on schedule like every day at 8am.” — https://www.rowboatlabs.com
-  - “</td> <td width="60%"> <img width="1512" height="951" alt="Background agents screenshot" src="assets/readme-dark/background-agents.png" /> </td> </tr> <tr> <td width="40%" valign="middle"> <h3>Built-in Browser</h3> Rowboat includes a browser that lets you and assistant collaborate on web tasks.” — https://www.rowboatlabs.com
+### ✅ Desatendido
+  - [Procesa tareas periódicas y distingue las pausadas. Su continuidad depende del servicio que ejecuta los trabajos.](https://github.com/rowboatlabs/rowboat/blob/02131a1b91a28533cebd3266481cbbf48460c82a/apps/x/packages/core/src/background-tasks/scheduler.ts#L83)
 
 ## Puntuación
 
-Grok Score: **77.3** · Tier **A** · ADN **58**
+Grok Score: **77.8** · Tier **A** · ADN **82**
 
-- **capacidad**: 82/100
-- **autonomia**: 74/100
-- **computadora**: 60/100
-- **memoria**: 90/100
-- **rutinas**: 78/100
-- **equipo**: 86/100
-- **confianza**: 78/100
-- **producto**: 78/100
+- **Capacidad** · 82/100
+- **Autonomía** · 78/100
+- **Uso de PC** · 66/100
+- **Memoria** · 88/100
+- **Rutinas** · 80/100
+- **Bots y equipo** · 75/100
+- **Control y permisos** · 76/100
+- **Interfaz** · 80/100
 
 ## Fortalezas
 
-- Equipos de AI coworkers en Spaces: agentes hosted o locales con rol, personalidad y espacio compartido
-- Aprobaciones dentro de la conversación y superagentes que crean y delegan en otros agentes
-- Memoria en grafo, correo, reuniones y archivos compartidos, con acceso web y móvil
+- Recomendable para mantener un historial compartido y consultar el origen de las tareas.
 
 ## Lo que le falta / riesgos
 
-- No documenta una computadora propia persistente: orquesta agentes hosted o locales, no un escritorio completo
-- Las rutinas programadas y el trabajo desatendido siguen sin evidencia clara
-- El stack TypeScript y la coordinación de varios agentes pueden encarecer cada tarea
+- La coordinación práctica cambia según el agente externo conectado.
 
-## Comparación con el listón
+## Perfil, rutinas y control
 
-Ya compite como equipo de AI coworkers con roles, aprobaciones y Spaces, pero sigue por debajo de Grok Bot en computadora propia persistente y trabajo desatendido.
+Compañeros conectados a una base de conocimiento. Tareas por horario o por correo entrante. Tarjetas con opciones de decisión.
 
 ## Fuentes consultadas
 
-- [Repositorio GitHub](https://github.com/rowboatlabs/rowboat) · consultado 2026-12-10
-- [Web oficial](https://www.rowboatlabs.com) · consultado 2026-12-10
-- [README](https://github.com/rowboatlabs/rowboat#readme) · consultado 2026-12-10
-- [Releases](https://github.com/rowboatlabs/rowboat/releases) · consultado 2026-12-10
+- [Repositorio GitHub](https://github.com/rowboatlabs/rowboat) · consultado 2026-12-26
+- [README de la revisión](https://github.com/rowboatlabs/rowboat/blob/02131a1b91a28533cebd3266481cbbf48460c82a/README.md) · consultado 2026-12-26
+- [Licencia publicada](https://github.com/rowboatlabs/rowboat/blob/02131a1b91a28533cebd3266481cbbf48460c82a/LICENSE) · consultado 2026-12-26
+- [Publicaciones en GitHub](https://github.com/rowboatlabs/rowboat/releases) · consultado 2026-12-26
+- [Rama principal al corte](https://github.com/rowboatlabs/rowboat/commit/26b3103997da136486f0ccf9d92923daab350e1f) · consultado 2026-12-26
+- [Publicación v1.1.5](https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.5) · consultado 2026-12-26
+- [Última estable localizada](https://github.com/rowboatlabs/rowboat/releases/tag/v1.1.4) · consultado 2026-12-26
+- [scheduler.ts · L83](https://github.com/rowboatlabs/rowboat/blob/02131a1b91a28533cebd3266481cbbf48460c82a/apps/x/packages/core/src/background-tasks/scheduler.ts#L83) · consultado 2026-12-26
+- [sub-agent-block.tsx · L19](https://github.com/rowboatlabs/rowboat/blob/02131a1b91a28533cebd3266481cbbf48460c82a/apps/x/apps/renderer/src/components/sub-agent-block.tsx#L19) · consultado 2026-12-26
+- [approval-card.ts · L14](https://github.com/rowboatlabs/rowboat/blob/02131a1b91a28533cebd3266481cbbf48460c82a/apps/harbor/packages/server/src/core/approval-card.ts#L14) · consultado 2026-12-26
+- [browser.ts · L94](https://github.com/rowboatlabs/rowboat/blob/02131a1b91a28533cebd3266481cbbf48460c82a/apps/x/packages/core/src/runtime/tools/domains/browser.ts#L94) · consultado 2026-12-26
+- [memory.ts · L22](https://github.com/rowboatlabs/rowboat/blob/02131a1b91a28533cebd3266481cbbf48460c82a/apps/x/packages/core/src/runtime/tools/domains/memory.ts#L22) · consultado 2026-12-26
+- [DEV · experiencia de un contribuidor](https://dev.to/kielltampubolon/three-prs-to-rowboat-in-24-hours-one-of-them-taught-me-more-than-the-others-48cb) · consultado 2026-12-26
 
 ---
 
-_Investigación documental: README del repositorio, web oficial, releases y snapshot previo del pipeline. No se instaló ni se probó el producto en una tarea real. Las citas son literales de las fuentes enlazadas._
+_Revisión editorial estática de una muestra de código, documentación y experiencias públicas. Los hallazgos están resumidos. No se instalaron los agentes ni se midió una tasa de éxito._

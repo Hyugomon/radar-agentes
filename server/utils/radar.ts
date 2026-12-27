@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto'
 import snapshotJson from '../../data/agents.json'
 
 export interface AgentRow {
@@ -38,6 +39,7 @@ export interface AgentRow {
   total: number
   agency: number
   confidence: number
+  review?: { previous: { total: number } }
   dimensions: Record<string, number>
   strengths: string[]
   weaknesses: string[]
@@ -76,6 +78,8 @@ export interface AgentRow {
 export interface RadarPayload {
   generated_at: string
   generated_iso: string
+  version?: string
+  origin?: 'insforge' | 'snapshot'
   meta: any
   counts: Record<string, number>
   pending: number
@@ -87,7 +91,8 @@ export interface RadarPayload {
 const snapshot = snapshotJson as unknown as RadarPayload
 
 let cache: { at: number; data: RadarPayload } | null = null
-const TTL = 60_000
+let pending: Promise<RadarPayload> | null = null
+const TTL = 10_000
 
 function headersFor(key: string) {
   if (key.startsWith('anon_') || key.startsWith('ik_')) return { 'x-api-key': key }
@@ -97,28 +102,30 @@ function headersFor(key: string) {
 async function fromInsForge(): Promise<{ rows: AgentRow[]; meta: any } | null> {
   const cfg = useRuntimeConfig()
   if (!cfg.insforgeUrl) return null
-  const key = cfg.insforgeApiKey || cfg.insforgeAnonKey
-  if (!key) return null
+  const key = cfg.insforgeAnonKey
+
 
   try {
     const base = String(cfg.insforgeUrl).replace(/\/$/, '')
-    const headers = headersFor(String(key))
+    const headers = key ? headersFor(String(key)) : {}
     const [products, metas] = await Promise.all([
       $fetch<any[]>(`${base}/api/database/records/radar_products`, {
-        query: { select: '*,sources:radar_product_sources(label,url)', published: 'eq.true', order: 'total.desc' },
+        query: { select: '*,sources:radar_product_sources(label,url,kind,checked_at)', published: 'eq.true', order: 'total.desc,slug.asc' },
+        timeout: 6000, retry: 0,
         headers
       }),
       $fetch<any[]>(`${base}/api/database/records/radar_catalog_meta`, {
         query: { select: '*', id: 'eq.main', limit: 1 },
+        timeout: 6000, retry: 0,
         headers
       })
     ])
     const rows = (products || []).map(mapDbProduct).filter(Boolean) as AgentRow[]
-    if (!rows.length) return null
     const metaRow = metas?.[0] || null
+    if (!rows.length && !metaRow) return null
     return { rows, meta: metaRow }
   } catch (err) {
-    console.warn('[radar] InsForge no disponible, uso snapshot local:', (err as Error).message)
+    console.warn('[radar] InsForge no disponible, conservo el último catálogo:', (err as Error).message)
     return null
   }
 }
@@ -126,6 +133,11 @@ async function fromInsForge(): Promise<{ rows: AgentRow[]; meta: any } | null> {
 /** Las columnas normalizadas mandan; el payload aporta los textos ricos y las fuentes. */
 function mapDbProduct(p: any): AgentRow {
   const payload = p.payload || {}
+  const sourceOrder = new Map<string, number>((payload.sources || []).map((s: any, i: number) => [s.url, i]))
+  const sources = (p.sources ?? []).map((s: any) => ({
+    label: s.label, url: s.url, kind: s.kind, accessedAt: s.checked_at || p.reviewed_at
+  })).sort((a: any, b: any) => (sourceOrder.get(a.url) ?? Infinity) - (sourceOrder.get(b.url) ?? Infinity)
+      || a.url.localeCompare(b.url))
   return {
     ...payload,
     id: p.slug,
@@ -166,7 +178,9 @@ function mapDbProduct(p: any): AgentRow {
     weaknesses: p.weaknesses || [],
     comparison: p.comparison || '',
     judged_day: p.reviewed_at ? String(p.reviewed_at).slice(0, 10) : payload.judged_day,
-    sources: p.sources?.length ? p.sources : (payload.sources || [])
+    name: payload.name || p.name,
+    researchUrl: '/api/dossier/' + p.slug,
+    sources
   } as AgentRow
 }
 
@@ -174,6 +188,9 @@ function dbMetaToMeta(dbMeta: any) {
   if (!dbMeta) return snapshot.meta
   return {
     ...snapshot.meta,
+    rubric: dbMeta.rubric ?? snapshot.meta.rubric,
+    bands: dbMeta.bands ?? snapshot.meta.bands,
+    generations: dbMeta.generations ?? snapshot.meta.generations,
     reference: dbMeta.reference ?? snapshot.meta.reference,
     dimensions: dbMeta.dimensions ?? snapshot.meta.dimensions,
     pillars: dbMeta.pillars ?? snapshot.meta.pillars,
@@ -189,6 +206,23 @@ function dbMetaToMeta(dbMeta: any) {
 function buildPayload(rows: AgentRow[], dbMeta: any): RadarPayload {
   const meta = dbMetaToMeta(dbMeta)
   const tiers = meta.tiers || snapshot.meta.tiers
+  // La tabla conserva el total editorial. Si se modifican las dimensiones
+  // directamente, la web vuelve a ponderarlas con los pesos publicados.
+  for (const row of rows) {
+    const dims = meta.dimensions
+    if (dims.length && dims.every((d: any) => Number.isFinite(row.dimensions[d.key]))) {
+      const value = dims.reduce((sum: number, d: any) => sum + row.dimensions[d.key] * d.weight, 0)
+      row.total = Math.round(value * 100) / 100
+    }
+    if (row.review?.previous && row.release_impact?.startsWith('Recalificación de ')) {
+      const before = row.review.previous.total
+      const change = row.total - before
+      row.release_impact = 'Recalificación de ' + before.toFixed(2) + ' a ' + row.total.toFixed(2)
+        + ' (' + (change > 0 ? '+' : '') + change.toFixed(2) + '). Incluye el cambio de criterio y la evidencia disponible.'
+    }
+    const pillars = meta.pillars || snapshot.meta.pillars
+    row.agency = pillars.reduce((sum: number, p: any) => sum + (row.pillars?.[p.key] ? p.weight : 0), 0)
+  }
   const sorted = [...rows].sort((a, b) => b.total - a.total || b.agency - a.agency || a.full_name.localeCompare(b.full_name))
   sorted.forEach((row, index) => {
     row.rank = index + 1
@@ -201,8 +235,7 @@ function buildPayload(rows: AgentRow[], dbMeta: any): RadarPayload {
     const pillars = meta.pillars || snapshot.meta.pillars
     row.pillars_detail = pillars.map((p: any) => ({ ...p, on: !!row.pillars?.[p.key] }))
     row.agency_max = pillars.reduce((sum: number, p: any) => sum + (p.weight || 0), 0)
-    row.agency = row.pillars_detail.reduce((sum: number, p: any) => sum + (p.on ? p.weight : 0), 0)
-    row.generation = row.agency >= 70 ? 'bots 2026' : row.agency >= 45 ? 'agentes 2025' : 'sesion 2024'
+    row.generation = meta.generations.find((g: any) => row.agency >= g.min)?.key || row.generation
   })
 
   const reference = sorted.find(r => r.reference)
@@ -229,13 +262,23 @@ function buildPayload(rows: AgentRow[], dbMeta: any): RadarPayload {
   }
 }
 
-/** Catálogo de repos open source desde InsForge; si falla, usa el snapshot de data/agents.json. */
+/** Una consulta por intervalo y servidor, incluso si coinciden varias peticiones. */
 export async function getRadar(): Promise<RadarPayload> {
   if (cache && Date.now() - cache.at < TTL) return cache.data
-  const db = await fromInsForge()
-  const data = db ? buildPayload(db.rows, db.meta) : snapshot
-  cache = { at: Date.now(), data }
-  return data
+  if (pending) return pending
+  pending = (async () => {
+    const db = await fromInsForge()
+    if (!db && cache) {
+      cache.at = Date.now()
+      return cache.data
+    }
+    const data = db ? buildPayload(db.rows, db.meta) : { ...snapshot }
+    data.origin = db ? 'insforge' : 'snapshot'
+    data.version = createHash('sha256').update(JSON.stringify(data)).digest('hex').slice(0, 20)
+    cache = { at: Date.now(), data }
+    return data
+  })()
+  try { return await pending } finally { pending = null }
 }
 
 /** Versión ligera para el listado (sin textos largos). */
@@ -273,6 +316,8 @@ export function toListRow(a: AgentRow) {
     generation: a.generation,
     tier: a.tier,
     total: a.total,
+    judged_day: a.judged_day,
+    previous_total: a.review?.previous.total ?? null,
     agency: a.agency,
     confidence: a.confidence,
     dimensions: a.dimensions,

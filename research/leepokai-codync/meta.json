@@ -5,10 +5,10 @@
   "homepage": "https://www.codync.dev",
   "license": "Apache-2.0",
   "language": "Rust",
-  "stars": 2676,
-  "forks": 298,
-  "open_issues": 253,
-  "pushed_at": "2026-12-10T23:55:16Z",
+  "stars": 2817,
+  "forks": 312,
+  "open_issues": 237,
+  "pushed_at": "2026-12-26T22:17:35Z",
   "created_at": "2026-03-18T11:11:05Z",
   "topics": [
     "acp",
@@ -34,5 +34,7 @@
   ],
   "archived": false,
   "api_status": 200,
-  "fetched_at": "2026-12-10"
+  "fetched_at": "2026-12-26",
+  "default_branch": "main",
+  "head": "34daa9c40752b839b3aaf1b5d930c03b557e457e"
 }

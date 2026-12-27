@@ -1,0 +1,80 @@
+[
+  {
+    "label": "Repositorio GitHub",
+    "url": "https://github.com/emplio-app/emplio",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "README de la revisión",
+    "url": "https://github.com/emplio-app/emplio/blob/e8dcc80f0e85bef55f740fd28d0db12f75f76383/README.md",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Licencia publicada",
+    "url": "https://github.com/emplio-app/emplio/blob/e8dcc80f0e85bef55f740fd28d0db12f75f76383/LICENSE",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicaciones en GitHub",
+    "url": "https://github.com/emplio-app/emplio/releases",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/emplio-app/emplio/commit/e8dcc80f0e85bef55f740fd28d0db12f75f76383",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicación v1.4.79",
+    "url": "https://github.com/emplio-app/emplio/releases/tag/v1.4.79",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "jobs.ts · L232",
+    "url": "https://github.com/emplio-app/emplio/blob/e8dcc80f0e85bef55f740fd28d0db12f75f76383/backend/src/jobs.ts#L232",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "jobs.ts · L940",
+    "url": "https://github.com/emplio-app/emplio/blob/e8dcc80f0e85bef55f740fd28d0db12f75f76383/backend/src/jobs.ts#L940",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "approval-card.tsx · L124",
+    "url": "https://github.com/emplio-app/emplio/blob/e8dcc80f0e85bef55f740fd28d0db12f75f76383/frontend/src/components/chat/approval-card.tsx#L124",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "computer.ts · L44",
+    "url": "https://github.com/emplio-app/emplio/blob/e8dcc80f0e85bef55f740fd28d0db12f75f76383/backend/src/computer.ts#L44",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "browser.ts · L259",
+    "url": "https://github.com/emplio-app/emplio/blob/e8dcc80f0e85bef55f740fd28d0db12f75f76383/backend/src/browser.ts#L259",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "memory-tabs.tsx · L18",
+    "url": "https://github.com/emplio-app/emplio/blob/e8dcc80f0e85bef55f740fd28d0db12f75f76383/frontend/src/components/knowledge/memory-tabs.tsx#L18",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Colaborador en GitHub #542",
+    "url": "https://github.com/emplio-app/emplio/issues/542",
+    "kind": "contributor",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "knowledge.ts · L43",
+    "url": "https://github.com/emplio-app/emplio/blob/e8dcc80f0e85bef55f740fd28d0db12f75f76383/backend/src/knowledge.ts#L43",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  }
+]

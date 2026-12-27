@@ -1,0 +1,57 @@
+[
+  {
+    "label": "Repositorio GitHub",
+    "url": "https://github.com/replit/amuse",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "README de la revisión",
+    "url": "https://github.com/replit/amuse/blob/6411858a00059d3b0e66031a8584bf519e74df40/README.md",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Licencia publicada",
+    "url": "https://github.com/replit/amuse/blob/6411858a00059d3b0e66031a8584bf519e74df40/LICENSE",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Publicaciones en GitHub",
+    "url": "https://github.com/replit/amuse/releases",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "Rama principal al corte",
+    "url": "https://github.com/replit/amuse/commit/6411858a00059d3b0e66031a8584bf519e74df40",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "scheduler.ts · L40",
+    "url": "https://github.com/replit/amuse/blob/6411858a00059d3b0e66031a8584bf519e74df40/apps/server/src/agent/scheduler.ts#L40",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "loop.ts · L44",
+    "url": "https://github.com/replit/amuse/blob/6411858a00059d3b0e66031a8584bf519e74df40/apps/server/src/agent/loop.ts#L44",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "ApprovalCard.tsx · L62",
+    "url": "https://github.com/replit/amuse/blob/6411858a00059d3b0e66031a8584bf519e74df40/apps/web/src/components/ApprovalCard.tsx#L62",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "browser.ts · L481",
+    "url": "https://github.com/replit/amuse/blob/6411858a00059d3b0e66031a8584bf519e74df40/apps/server/src/agent/tools/browser.ts#L481",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  },
+  {
+    "label": "memory.ts · L29",
+    "url": "https://github.com/replit/amuse/blob/6411858a00059d3b0e66031a8584bf519e74df40/apps/server/src/agent/tools/memory.ts#L29",
+    "kind": "code",
+    "accessedAt": "2026-12-26"
+  }
+]
